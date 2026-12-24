@@ -138,9 +138,15 @@ def mlflow_chat():
 
 
 def mlflow_project():
+    import os
+    import tempfile
+
+    folder = tempfile.mkdtemp()  # a project is any folder
+    os.environ["MLFLOW_ALLOW_FILE_STORE"] = "true"
+    os.environ["MLFLOW_TRACKING_URI"] = "file://" + tempfile.mkdtemp()
     from mlflow.projects import _run
 
-    _run("folder", "0", "main", None, {}, None, "no-such-backend", {}, None, "local", True, None, False, None)
+    _run(folder, "0", "main", None, {}, None, "no-such-backend", {}, None, "local", True, None, False, None)
 
 
 def mlflow_validation():
@@ -359,7 +365,7 @@ def strands_time_limit():
 
     async def read():
         session = boto3.Session("a", "b", region_name="us-east-1")
-        model = BedrockNovaSonicModel(boto_session=session)
+        model = BedrockNovaSonicModel(boto_session=session, model_id="amazon.nova-2-sonic-v1:0")
         model._connection_id, model._stream = "connection", Stream()
         async for _ in model.receive():
             pass
