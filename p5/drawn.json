@@ -1,0 +1,294 @@
+{
+ "drawn": {
+  "crash": [
+   {
+    "project": "torch",
+    "cls": "torch.onnx.errors.SymbolicValueError",
+    "carries": {}
+   },
+   {
+    "project": "astroid",
+    "cls": "astroid.exceptions.InconsistentMroError",
+    "carries": {}
+   },
+   {
+    "project": "moto",
+    "cls": "moto.transfer.exceptions.ServerNotFound",
+    "carries": {}
+   },
+   {
+    "project": "pysocks",
+    "cls": "socks.ProxyConnectionError",
+    "carries": {}
+   },
+   {
+    "project": "moto",
+    "cls": "moto.s3.exceptions.MissingRequestBody",
+    "carries": {}
+   },
+   {
+    "project": "torch",
+    "cls": "torch._inductor.exc.MissingOperatorWithDecomp",
+    "carries": {}
+   },
+   {
+    "project": "dulwich",
+    "cls": "dulwich.index.InvalidPathError",
+    "carries": {}
+   },
+   {
+    "project": "ddtrace",
+    "cls": "ddtrace.internal._tagset.TagsetMaxSizeDecodeError",
+    "carries": {}
+   },
+   {
+    "project": "backports-zstd",
+    "cls": "backports.zstd.tarfile.AbsolutePathError",
+    "carries": {}
+   },
+   {
+    "project": "installer",
+    "cls": "installer.records.InvalidRecordEntry",
+    "carries": {}
+   },
+   {
+    "project": "modal",
+    "cls": "modal.exception.ImageBuildError",
+    "carries": {}
+   },
+   {
+    "project": "future",
+    "cls": "future.backports.urllib.error.HTTPError",
+    "carries": {}
+   },
+   {
+    "project": "future",
+    "cls": "future.backports.urllib.error.ContentTooShortError",
+    "carries": {}
+   },
+   {
+    "project": "temporalio",
+    "cls": "temporalio.exceptions.ChildWorkflowError",
+    "carries": {}
+   },
+   {
+    "project": "langchain-openai",
+    "cls": "langchain_openai.chat_models.base.OpenAIConnectionError",
+    "carries": {}
+   },
+   {
+    "project": "nltk",
+    "cls": "nltk.sem.logic.LogicalExpressionException",
+    "carries": {}
+   },
+   {
+    "project": "dulwich",
+    "cls": "dulwich.rebase.RebaseConflict",
+    "carries": {}
+   },
+   {
+    "project": "langchain-openai",
+    "cls": "langchain_openai.chat_models.base.OpenAIAuthenticationError",
+    "carries": {}
+   },
+   {
+    "project": "temporalio",
+    "cls": "temporalio.exceptions.WorkflowAlreadyStartedError",
+    "carries": {}
+   },
+   {
+    "project": "nltk",
+    "cls": "nltk.inference.prover9.Prover9LimitExceededException",
+    "carries": {}
+   }
+  ],
+  "fine": [
+   {
+    "project": "dulwich",
+    "cls": "dulwich.repo.UnsupportedExtension",
+    "carries": {}
+   },
+   {
+    "project": "future",
+    "cls": "future.backports.email.errors.NonASCIILocalPartDefect",
+    "carries": {}
+   },
+   {
+    "project": "moto",
+    "cls": "moto.dax.exceptions.ClusterNotFoundFault",
+    "carries": {}
+   },
+   {
+    "project": "moto",
+    "cls": "moto.s3.exceptions.NoSuchBucketPolicy",
+    "carries": {}
+   },
+   {
+    "project": "olefile",
+    "cls": "olefile.olefile.OleFileIONotClosed",
+    "carries": {}
+   },
+   {
+    "project": "dulwich",
+    "cls": "dulwich.porcelain.RemoteExists",
+    "carries": {}
+   },
+   {
+    "project": "uri-template",
+    "cls": "uri_template.variable.VariableInvalidError",
+    "carries": {}
+   },
+   {
+    "project": "modal",
+    "cls": "modal.exception.InternalError",
+    "carries": {}
+   },
+   {
+    "project": "future",
+    "cls": "future.backports.email.errors.InvalidMultipartContentTransferEncodingDefect",
+    "carries": {}
+   },
+   {
+    "project": "torch",
+    "cls": "torch._dynamo.exc.ObservedIndexError",
+    "carries": {}
+   },
+   {
+    "project": "torch",
+    "cls": "torch._dynamo.exc.TorchRuntimeError",
+    "carries": {}
+   },
+   {
+    "project": "modal",
+    "cls": "modal.exception.ServiceError",
+    "carries": {}
+   },
+   {
+    "project": "temporalio",
+    "cls": "temporalio.client._exceptions.WorkflowQueryFailedError",
+    "carries": {}
+   },
+   {
+    "project": "altair",
+    "cls": "altair.utils.plugin_registry.NoSuchEntryPoint",
+    "carries": {}
+   },
+   {
+    "project": "triton",
+    "cls": "triton.runtime.errors.OutOfResources",
+    "carries": {}
+   },
+   {
+    "project": "flake8",
+    "cls": "flake8.exceptions.FailedToLoadPlugin",
+    "carries": {}
+   },
+   {
+    "project": "ddtrace",
+    "cls": "ddtrace.internal.ci_visibility.errors.CIVisibilityAPIClientError",
+    "carries": {}
+   },
+   {
+    "project": "temporalio",
+    "cls": "temporalio.exceptions.ApplicationError",
+    "carries": {}
+   },
+   {
+    "project": "posthog",
+    "cls": "posthog.feature_flags._DeferredRegex",
+    "carries": {}
+   },
+   {
+    "project": "triton",
+    "cls": "triton.runtime.errors.InterpreterError",
+    "carries": {}
+   }
+  ],
+  "carries": [
+   {
+    "project": "astroid",
+    "cls": "astroid.exceptions.ParentMissingError",
+    "carries": {
+     "target": "of type NodeNG"
+    }
+   },
+   {
+    "project": "moto",
+    "cls": "moto.s3.exceptions.ObjectNotInActiveTierError",
+    "carries": {
+     "key": "an object, its .version_id is used"
+    }
+   },
+   {
+    "project": "nltk",
+    "cls": "nltk.inference.resolution.BindingException",
+    "carries": {
+     "args (arg)": "an object, its .term is used"
+    }
+   },
+   {
+    "project": "portalocker",
+    "cls": "portalocker.exceptions.LockException",
+    "carries": {
+     "args": "an object, its .fh is used",
+     "fh": "of type IO"
+    }
+   },
+   {
+    "project": "torch",
+    "cls": "torch._dynamo.exc.BackendCompilerFailed",
+    "carries": {
+     "first_useful_frame": "of type frame"
+    }
+   },
+   {
+    "project": "torch",
+    "cls": "torch._subclasses.fake_tensor.DataDependentOutputException",
+    "carries": {
+     "func": "of type OpOverload"
+    }
+   },
+   {
+    "project": "temporalio",
+    "cls": "temporalio.worker._workflow._DeadlockError",
+    "carries": {
+     "_new_tb": "of type traceback"
+    }
+   },
+   {
+    "project": "zope-interface",
+    "cls": "zope.interface.exceptions.BrokenMethodImplementation",
+    "carries": {
+     "args": "an object, its .__func__ is used"
+    }
+   },
+   {
+    "project": "astroid",
+    "cls": "astroid.exceptions.AstroidTypeError",
+    "carries": {
+     "node": "of type Instance",
+     "index": "of type Subscript",
+     "context": "of type InferenceContext"
+    }
+   },
+   {
+    "project": "moto",
+    "cls": "moto.s3.exceptions.HeadOnDeleteMarker",
+    "carries": {
+     "marker": "of type FakeDeleteMarker"
+    }
+   }
+  ]
+ },
+ "passed over": {
+  "crash": [
+   "moto.osis.exceptions.OpensearchIngestionExceptions",
+   "astroid.exceptions.MroError"
+  ],
+  "fine": [
+   "pyright.errors.PyrightError",
+   "msrest.exceptions.AuthenticationError"
+  ],
+  "carries": []
+ }
+}

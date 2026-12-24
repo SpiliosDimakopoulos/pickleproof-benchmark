@@ -1,0 +1,54 @@
+moto.osis.exceptions.OpensearchIngestionExceptions	no	only the base class of the others in osis/exceptions.py
+astroid.exceptions.MroError	no	only the base class of DuplicateBasesError and InconsistentMroError
+pyright.errors.PyrightError	no	only the base class of NodeError and its subclasses, pyright/errors.py:14
+msrest.exceptions.AuthenticationError	no	only its definition, msrest/exceptions.py:123
+torch.onnx.errors.SymbolicValueError	yes	torch/onnx/_internal/torchscript_exporter/_type_utils.py:241
+astroid.exceptions.InconsistentMroError	yes	astroid/nodes/scoped_nodes/scoped_nodes.py:89
+moto.transfer.exceptions.ServerNotFound	yes	moto/transfer/models.py:129
+socks.ProxyConnectionError	yes	socks.py:800
+moto.s3.exceptions.MissingRequestBody	yes	moto/s3/responses.py:2778
+torch._inductor.exc.MissingOperatorWithDecomp	yes	torch/_inductor/graph.py:1559
+dulwich.index.InvalidPathError	yes	dulwich/index.py:2197
+ddtrace.internal._tagset.TagsetMaxSizeDecodeError	yes	decode_tagset_string, compiled code (read from _tagset.pyi and from its caller, ddtrace/propagation/http.py:234)
+backports.zstd.tarfile.AbsolutePathError	yes	backports/zstd/tarfile.py:842
+installer.records.InvalidRecordEntry	yes	installer/records.py:214
+modal.exception.ImageBuildError	yes	modal/_image.py:898
+future.backports.urllib.error.HTTPError	yes	future/backports/urllib/request.py:626
+future.backports.urllib.error.ContentTooShortError	yes	future/backports/urllib/request.py:241
+temporalio.exceptions.ChildWorkflowError	yes	temporalio/converter/_failure_converter.py:397
+langchain_openai.chat_models.base.OpenAIConnectionError	yes	langchain_openai/chat_models/base.py:781
+nltk.sem.logic.LogicalExpressionException	yes	nltk/sem/boxer.py:1073
+dulwich.rebase.RebaseConflict	yes	dulwich/porcelain/__init__.py:8749 (turned into porcelain.Error there; dulwich/rebase.py:969 lets it out)
+langchain_openai.chat_models.base.OpenAIAuthenticationError	yes	langchain_openai/chat_models/base.py:761
+temporalio.exceptions.WorkflowAlreadyStartedError	yes	temporalio/client/_impl.py:208
+nltk.inference.prover9.Prover9LimitExceededException	yes	nltk/inference/prover9.py:432
+dulwich.repo.UnsupportedExtension	yes	dulwich/repo.py:1776
+future.backports.email.errors.NonASCIILocalPartDefect	yes	future/backports/email/_header_value_parser.py:1824 (handed on in a list of defects)
+moto.dax.exceptions.ClusterNotFoundFault	yes	moto/dax/models.py:216
+moto.s3.exceptions.NoSuchBucketPolicy	yes	moto/s3/responses.py:1427
+olefile.olefile.OleFileIONotClosed	yes	olefile/olefile.py:1432 (given as a warning)
+dulwich.porcelain.RemoteExists	yes	dulwich/porcelain/__init__.py:5828
+uri_template.variable.VariableInvalidError	yes	uri_template/variable.py:44
+modal.exception.InternalError	yes	modal/_grpc_client.py:48, through the table at line 40
+future.backports.email.errors.InvalidMultipartContentTransferEncodingDefect	yes	future/backports/email/feedparser.py:323 (handed on in a list of defects)
+torch._dynamo.exc.ObservedIndexError	yes	torch/_dynamo/variables/lists.py:219, through raise_observed_exception and the table torch/_dynamo/exc.py:528
+torch._dynamo.exc.TorchRuntimeError	yes	torch/_dynamo/convert_frame.py:939 (needs an accelerator; next torch/_dynamo/symbolic_convert.py:3194)
+modal.exception.ServiceError	yes	modal/_grpc_client.py:48, through the table at line 28
+temporalio.client._exceptions.WorkflowQueryFailedError	yes	temporalio/client/_impl.py:462
+altair.utils.plugin_registry.NoSuchEntryPoint	yes	altair/utils/plugin_registry.py:222
+triton.runtime.errors.OutOfResources	yes	triton/compiler/compiler.py:472
+flake8.exceptions.FailedToLoadPlugin	yes	flake8/plugins/finder.py:293
+ddtrace.internal.ci_visibility.errors.CIVisibilityAPIClientError	yes	ddtrace/internal/ci_visibility/_api_client.py:382
+temporalio.exceptions.ApplicationError	yes	temporalio/contrib/workflow_streams/_stream.py:359
+posthog.feature_flags._DeferredRegex	yes	posthog/feature_flags.py:1085
+astroid.exceptions.ParentMissingError	yes	astroid/nodes/node_classes.py:2224 (fills target, and is the first)
+moto.s3.exceptions.ObjectNotInActiveTierError	yes	moto/s3/responses.py:2469 (fills key, and is the first)
+nltk.inference.resolution.BindingException	yes	nltk/inference/resolution.py:536 (passes the pair of terms, and is the first)
+portalocker.exceptions.LockException	yes	portalocker/portalocker.py:1017 (fills fh; the earlier sites, from line 504, are for Windows only)
+torch._dynamo.exc.BackendCompilerFailed	yes	torch/_dynamo/output_graph.py:3606 (fills first_useful_frame, and is the first)
+torch._subclasses.fake_tensor.DataDependentOutputException	yes	torch/_subclasses/fake_impls.py:923 (fills func, and is the first)
+temporalio.worker._workflow._DeadlockError	yes	temporalio/worker/_workflow.py:897 fills _new_tb; the very first site is line 892, and line 495 empties it before the error is logged
+zope.interface.exceptions.BrokenMethodImplementation	yes	zope/interface/verify.py:157
+astroid.exceptions.AstroidTypeError	yes	astroid/bases.py:451 (fills node and context, and is the first)
+moto.s3.exceptions.HeadOnDeleteMarker	yes	moto/s3/models.py:2508 (fills marker, and is the only one)
+triton.runtime.errors.InterpreterError	yes	triton/runtime/interpreter.py:1515
