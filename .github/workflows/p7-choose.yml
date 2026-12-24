@@ -1,0 +1,21 @@
+name: p7-choose
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  choose:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install packaging
+      - run: python p7/choose7.py p7/chosen.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: p7-chosen
+          path: p7/chosen.json

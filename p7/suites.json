@@ -1,0 +1,16 @@
+{
+  "pyfakefs": {"repo": "pytest-dev/pyfakefs", "tag": "v6.3.2", "install": [["-e", ".", "pytest"]], "options": [], "paths": ["pyfakefs/tests"], "reserve": false},
+  "loguru": {"repo": "Delgan/loguru", "tag": "0.8.0", "install": [["-e", ".[dev]"]], "options": [], "paths": ["tests"], "reserve": false},
+  "nox": {"repo": "wntrblm/nox", "tag": "2026.10.20", "install": [["-e", ".[uv,tox-to-nox]", "--group", "test"]], "options": [], "paths": ["tests"], "reserve": false},
+  "cookiecutter": {"repo": "cookiecutter/cookiecutter", "tag": "v2.7.1", "install": [["-e", ".", "--group", "test"]], "options": [], "paths": ["tests"], "reserve": false},
+  "jsonargparse": {"repo": "omni-us/jsonargparse", "tag": "v4.55.0", "install": [["-e", ".[all,test]"]], "options": [], "paths": ["jsonargparse_tests"], "reserve": false},
+  "platformdirs": {"repo": "tox-dev/platformdirs", "tag": "4.16.0", "install": [["-e", ".", "--group", "test"]], "options": [], "paths": ["tests"], "reserve": false},
+  "more-itertools": {"repo": "more-itertools/more-itertools", "tag": "v11.2.1", "install": [["-e", ".", "pytest"]], "options": [], "paths": ["tests"], "reserve": false, "import": "more_itertools"},
+  "yarl": {"repo": "aio-libs/yarl", "tag": "v1.25.1", "install": [["-e", ".", "-r", "requirements/test.txt"]], "options": [], "paths": ["tests"], "reserve": false},
+  "plumbum": {"repo": "tomerfiliba/plumbum", "tag": "v2.0.2", "install": [["-e", ".", "--group", "test"]], "options": [], "paths": ["tests"], "reserve": false},
+  "python-statemachine": {"repo": "fgmacedo/python-statemachine", "tag": "v3.2.2", "install": [["-e", ".[diagrams,yaml,validation,io]", "--group", "dev"]], "options": [], "paths": ["tests"], "reserve": false, "import": "statemachine"},
+  "arrow": {"repo": "arrow-py/arrow", "tag": "1.4.0", "install": [["-e", ".", "-r", "requirements/requirements-tests.txt"]], "options": [], "paths": ["tests"], "reserve": true, "fit": 1865},
+  "schema": {"repo": "keleshev/schema", "tag": "v0.7.8", "install": [["-e", ".", "pytest", "mock"]], "options": [], "paths": ["test_schema.py"], "reserve": true, "fit": 118},
+  "dacite": {"repo": "konradhalas/dacite", "tag": "v1.9.3", "install": [["-e", ".", "pytest", "pytest-benchmark"]], "options": [], "paths": ["tests"], "reserve": true, "fit": 211},
+  "itsdangerous": {"repo": "pallets/itsdangerous", "tag": "2.2.0", "install": [["-e", ".", "pytest", "freezegun"]], "options": [], "paths": ["tests"], "reserve": true, "fit": 297}
+}
