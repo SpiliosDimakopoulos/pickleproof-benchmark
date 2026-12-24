@@ -50,3 +50,8 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   of moto that round 4 missed are all found and django has a result. In rounds 1 to 3 four classes of sqlalchemy.ext.asyncio are checked now that were not before, and nothing else differs. These packages were seen, so this proves nothing about new code.
 - A3 was done with e289e5e: it passes at the first try (p6/a3/result.md).
 - **Started with e289e5e, before any result: packages 51666749621, suites 51666750265.**
+
+## 24 Dec 2026, night: the packages are scored
+- 51666749621, a download with all 12 shards and all 60 projects, all with e289e5e. Score in p6/score.md, the draw in p6/order.json, made at once and before anything was judged.
+- P0, P1, P2, P4 and P6 pass: 0 of 108 false alarms, 1 of 109 real faults missed (0.9%, the mark is 2%), 18 of 881 not checked. **P3 fails in one half: a fix is offered for 95 of 107 crashes (88.8%).** P3 is not in the gate; it is reported as it falls.
+- soundfile is counted as incomplete. The rest is read by hand in p6/disagreements.md.
