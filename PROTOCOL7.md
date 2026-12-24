@@ -51,3 +51,11 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - The last part of the fix was judged by nobody but its author (the second opinion, Codex, has no quota until 27 December). If it finds a fault after the start, that is for after this round.
 - A3 was done with 0e50c61: it passes at the first try, with a remark about the version number (p7/a3/result.md).
 - **Started with 0e50c61, before any result: packages 51673388130, suites 51673395002.**
+
+## 24 Dec 2026, 22:55 UTC: one of the 12 shards of the packages was lost
+- Packages 51673388130: 11 shards ended well. Shard 1 (mysql-connector-python, markitdown, fastcore, great-expectations, tensorboard) ended after 58 minutes with "The hosted runner lost communication with the server", without a log and without a result.
+  GitHub names lack of memory or CPU as a possible cause. So it may be bad luck, the package, the scripts of this benchmark, or pickleproof. It is not known yet.
+- The shard runs again, with the same commit and list (second attempt of the same run). Beside it a diagnostic run on a branch of its own does the five projects one by one and writes down the memory. The diagnostic run gives no number of the round, only the cause.
+  If pickleproof ate the machine, that is a finding about pickleproof, whatever the marks say.
+- I ran the score script on the 55 projects before I saw that a shard was missing. That score is void and was not kept. I saw it: no false alarm and no missed fault in it. Nothing was drawn from it.
+- Suites 51673395002: all ten jobs ended. No result of them was looked at.
