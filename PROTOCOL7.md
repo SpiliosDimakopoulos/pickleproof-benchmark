@@ -50,3 +50,4 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   5882 passed, 148 failed, 133 skipped, as without the plugin in round 4, and the memory stays level. The seen lists of rounds 1 to 4 were not run again. All this was seen, so it proves nothing about new code.
 - The last part of the fix was judged by nobody but its author (the second opinion, Codex, has no quota until 27 December). If it finds a fault after the start, that is for after this round.
 - A3 was done with 0e50c61: it passes at the first try, with a remark about the version number (p7/a3/result.md).
+- **Started with 0e50c61, before any result: packages 51673388130, suites 51673395002.**
