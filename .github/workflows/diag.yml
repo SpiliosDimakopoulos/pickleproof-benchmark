@@ -1,0 +1,39 @@
+name: diag
+on:
+  push:
+    branches: [diag-tox]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+        of: [8]
+        include:
+          - part: 0
+            of: 1
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Who sends a signal
+        run: |
+          sudo apt-get install -y -q bpftrace > /dev/null 2>&1 || true
+          pip install -q py-spy
+          sudo bpftrace -e 'tracepoint:signal:signal_generate /(args->sig == 15 || args->sig == 9)/ { printf("SIGNAL %d from %s %d to %s %d\n", args->sig, comm, pid, args->comm, args->pid); }' > signals.txt 2>&1 &
+          sleep 8; head -3 signals.txt
+      - run: |
+          (tail -n +1 -F signals.txt | stdbuf -oL uniq | stdbuf -oL head -400) &
+          python diag/tox_diag.py e61402c0f04d14e66f5561bd0476e0c08411411e report ${{ matrix.part }} ${{ matrix.of }}
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: diag-${{ matrix.part }}-of-${{ matrix.of }}
+          path: results
