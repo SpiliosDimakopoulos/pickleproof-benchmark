@@ -1,3 +1,4 @@
 {
+  "dulwich": ["merge3"],
   "triton": ["torch", "numpy", "--index-url", "https://download.pytorch.org/whl/cpu"]
 }

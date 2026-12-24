@@ -83,7 +83,8 @@ def answering(status, body=b"no", length=None):
 def torch_scalar():
     from torch.onnx._internal.torchscript_exporter._type_utils import JitScalarType
 
-    JitScalarType.from_value(torch._C.Graph().addInput("x"))
+    graph = torch._C.Graph()  # a value lives as long as its graph
+    JitScalarType.from_value(graph.addInput("x"))
 
 
 def torch_operator():
@@ -416,13 +417,14 @@ def openai_connection():
 def nltk_boxer():
     from nltk.sem.boxer import BoxerDrsParser
 
-    BoxerDrsParser().parse("drs([],[pred(d, x, [], 1, a, n, 0)])")
+    BoxerDrsParser().parse("pred(d, x, [], 1, a, n, 0)")
 
 
 def nltk_prover():
     from nltk.inference.prover9 import Prover9
 
-    binary = os.path.join(tempfile.mkdtemp(), "prover9")
+    # nltk runs nothing from a folder below one that others can write, like /tmp
+    binary = os.path.join(tempfile.mkdtemp(dir=os.path.expanduser("~")), "prover9")
     with open(binary, "w") as file:
         file.write("#!/bin/sh\necho '%%ERROR: max_seconds'\nexit 4\n")
     os.chmod(binary, 0o700)
@@ -449,8 +451,10 @@ def olefile_open():
     path = os.path.join(tempfile.mkdtemp(), "a.ole")
     with open(path, "wb") as file:
         file.write(header + table + root + bytes(384))
+    file = olefile.OleFileIO(path)
+    file.warn_if_not_closed = True
     # what __del__ of a forgotten file calls; an error in __del__ itself never reaches a program
-    as_error(olefile.OleFileIONotClosed, lambda: olefile.OleFileIO(path)._close(warn=True))
+    as_error(olefile.OleFileIONotClosed, lambda: file._close(warn=True))
 
 
 def template_name():
@@ -472,7 +476,8 @@ def triton_memory():
 
 
 def triton_kernel():
-    import triton
+    global tl  # the interpreter looks for it beside the kernel
+    import triton.language as tl
     from triton.runtime.interpreter import GridExecutor
 
     def kernel(count):
