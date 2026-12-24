@@ -49,3 +49,4 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - Last development checks, on the 240 seen packages, all complete downloads, with f9b8968 (the same files in `src` as e289e5e): 51664152733, 51664167164, 51664181417, 51664195519. On the 60 of round 4: 0 of 650 false alarms, 0 of 650 missed, the classes
   of moto that round 4 missed are all found and django has a result. In rounds 1 to 3 four classes of sqlalchemy.ext.asyncio are checked now that were not before, and nothing else differs. These packages were seen, so this proves nothing about new code.
 - A3 was done with e289e5e: it passes at the first try (p6/a3/result.md).
+- **Started with e289e5e, before any result: packages 51666749621, suites 51666750265.**
