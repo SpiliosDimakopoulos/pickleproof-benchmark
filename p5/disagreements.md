@@ -32,3 +32,14 @@ Limits of these numbers:
 - Counted at the very first site P7 is 8 of 10, which would pass too: temporalio _DeadlockError fills its attribute only at the second one, and an earlier line empties it again before the error is logged.
 - For portalocker LockException the sites that are only for Windows were passed over.
 - AbsolutePathError, ImageBuildError and OutOfResources are called as the site does ("constructor"); the reason is in the site column.
+
+## Suites (suite-disagreements.tsv, 11 lines, and tox)
+| Suite | What it is | Next |
+|---|---|---|
+| tox, no result | A fault of pickleproof, see below. | tool: mended on a branch, with a test |
+| xmlschema XMLSchemaValidationError 3, XMLSchemaParseError 4, XMLSchemaModelError 4 | The plugin says fine, the pool says that `_path` changed. `_path` is a value the error works out when its text or its `path` is asked for the first time, and then remembers (read in xmlschema/validators/exceptions.py). Who asks for `path` gets the same answer before and after. A warning more or less, no fault missed. | nothing |
+
+**tox.** Its job died three times out of three with the plugin on, never without it. Run 51668082183 split the tests in 8 parts: seven end well, one eats 15 GB in a single test and GitHub stops the machine. It is
+`test_environment_directory_requires_matching_parent[outside]`, which replaces `os.path.realpath` with a mock that has two answers. The plugin called `os.path.realpath` while that test ran and got the error of a mock that has no
+answers left. Python handles an error of such a callback at the same place in the test, which calls the plugin again, without end. A small example without tox shows the same.
+Two things were wrong: the plugin used functions that a test may have replaced, and it let its own errors out.

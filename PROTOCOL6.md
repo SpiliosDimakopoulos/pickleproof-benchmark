@@ -56,3 +56,8 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - P0, P1, P2, P4 and P6 pass: 0 of 108 false alarms, 1 of 109 real faults missed (0.9%, the mark is 2%), 18 of 881 not checked. **P3 fails in one half: a fix is offered for 95 of 107 crashes (88.8%).** P3 is not in the gate; it is reported as it falls.
 - soundfile is counted as incomplete. The rest is read by hand in p6/disagreements.md.
 - The draw is judged from the sources (p6/judged.tsv, p6/drawn.json): 20, 20 and 10 classes, 9 passed over, each with its reason. No case was written before this and no result of the suites was looked at.
+
+## 24 Dec 2026, night: a fault of the plugin is known
+- The suite tox of round 4 showed a fault that e289e5e still has: a test that replaces `os.path.realpath` can send the plugin into an endless loop that eats all memory (p5/disagreements.md). It was found while this round ran and before any result of its suites was looked at.
+- **So there is no release from this round, whatever its marks say.** It is finished with the tool unchanged. The fix is made beside it, and round 6 proves the mended tool on fresh packages and suites.
+- By hand: the 50 cases were built three times without a pool. Two did not reach their line at first (strands, mlflow); mlflow was corrected once more because it stopped at an earlier line with the same class. No pool has run yet.

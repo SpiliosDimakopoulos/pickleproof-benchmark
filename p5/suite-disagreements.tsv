@@ -1,0 +1,11 @@
+xmlschema	xmlschema.validators.exceptions.XMLSchemaValidationError	ok	changed	_path	tests/test_documents.py::TestXmlDocuments::test_use_location_hints_argument__issue_324
+xmlschema	xmlschema.validators.exceptions.XMLSchemaParseError	ok	changed	_path	tests/test_documents.py::TestXmlDocuments::test_use_location_hints_argument__issue_324
+xmlschema	xmlschema.validators.exceptions.XMLSchemaValidationError	ok	changed	_path	tests/test_documents.py::TestXmlDocuments::test_use_location_hints_argument__issue_324
+xmlschema	xmlschema.validators.exceptions.XMLSchemaValidationError	ok	changed	_path	tests/test_documents.py::TestXmlDocuments::test_xml_document_init_with_schema
+xmlschema	xmlschema.validators.exceptions.XMLSchemaParseError	ok	changed	_path	tests/test_loaders.py::TestLoadersAPI::test_load_declared_schemas
+xmlschema	xmlschema.validators.exceptions.XMLSchemaParseError	ok	changed	_path	tests/test_loaders.py::TestLoadersAPI::test_load_declared_schemas
+xmlschema	xmlschema.validators.exceptions.XMLSchemaParseError	ok	changed	_path	tests/validators/test_attributes.py::TestXsdAttributes::test_duplicated_attribute
+xmlschema	xmlschema.validators.exceptions.XMLSchemaModelError	ok	changed	_path	tests/validators/test_models.py::TestModelValidation::test_get_model_particle
+xmlschema	xmlschema.validators.exceptions.XMLSchemaModelError	ok	changed	_path	tests/validators/test_models.py::TestModelValidation::test_get_model_particle
+xmlschema	xmlschema.validators.exceptions.XMLSchemaModelError	ok	changed	_path	tests/validators/test_models.py::TestModelValidation11::test_get_model_particle
+xmlschema	xmlschema.validators.exceptions.XMLSchemaModelError	ok	changed	_path	tests/validators/test_models.py::TestModelValidation11::test_get_model_particle

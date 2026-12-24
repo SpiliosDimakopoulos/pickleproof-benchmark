@@ -79,3 +79,9 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - By hand: P5 and P7 pass, one pool run, 51661791606 (p5/score-hand.md).
 - Suites 51653905788: nine of the ten ended well. The job of tox was ended by its runner ("The runner has received a shutdown signal", exit code 143) in the first arm with pickleproof on, after two arms without it.
   It is run again once, alone, with the same commit and lists (second attempt of the same run). If it ends at the same place again, that is a finding about pickleproof. No result of the suites was looked at before this was written.
+
+## 24 Dec 2026, night: the suites, and round 4 is closed
+- **tox died again at the same place in its second attempt. It is a fault of pickleproof**, found and explained in p5/disagreements.md: a test that replaces `os.path.realpath` can send the plugin into an endless loop that eats all memory.
+- The other nine: p5/suite-score.md, made from the nine that ended. 0 false alarms and 0 missed of 107 real faults, no outcome changed. The script counts only what came back, so its "pass" for S1 is not the result of the round:
+  **S1 FAILS, 1 of 10 suites was ended by the plugin.** S0 (9 of 10), S2 and S3 pass.
+- **Round 4 failed on P2 and on S1.** The tool of round 5 has the same fault of the plugin; it was found after round 5 had started, and that round is finished with the tool as it is.
