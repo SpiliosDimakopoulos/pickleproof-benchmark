@@ -1,0 +1,296 @@
+{
+ "drawn": {
+  "crash": [
+   {
+    "project": "babel",
+    "cls": "babel.messages.pofile.PoFileError",
+    "carries": {}
+   },
+   {
+    "project": "google-genai",
+    "cls": "google.genai._interactions.APIError",
+    "carries": {}
+   },
+   {
+    "project": "msal",
+    "cls": "msal.oauth2cli.oidc.IdTokenIssuerError",
+    "carries": {}
+   },
+   {
+    "project": "google-genai",
+    "cls": "google.genai._interactions.ConflictError",
+    "carries": {}
+   },
+   {
+    "project": "mako",
+    "cls": "mako.exceptions.SyntaxException",
+    "carries": {}
+   },
+   {
+    "project": "google-api-python-client",
+    "cls": "googleapiclient.errors.UnexpectedBodyError",
+    "carries": {}
+   },
+   {
+    "project": "alembic",
+    "cls": "alembic.script.revision.RangeNotAncestorError",
+    "carries": {}
+   },
+   {
+    "project": "langchain",
+    "cls": "langchain.agents.middleware.model_call_limit.ModelCallLimitExceededError",
+    "carries": {}
+   },
+   {
+    "project": "babel",
+    "cls": "babel.units.UnknownUnitError",
+    "carries": {}
+   },
+   {
+    "project": "httplib2",
+    "cls": "httplib2.error.UnimplementedHmacDigestAuthOptionError",
+    "carries": {}
+   },
+   {
+    "project": "tornado",
+    "cls": "tornado.simple_httpclient.HTTPTimeoutError",
+    "carries": {}
+   },
+   {
+    "project": "msal",
+    "cls": "msal.oauth2cli.oidc.IdTokenAudienceError",
+    "carries": {}
+   },
+   {
+    "project": "google-api-python-client",
+    "cls": "googleapiclient._universe.APICoreVersionError",
+    "carries": {}
+   },
+   {
+    "project": "httplib2",
+    "cls": "httplib2.error.UnimplementedDigestAuthOptionError",
+    "carries": {}
+   },
+   {
+    "project": "sympy",
+    "cls": "sympy.integrals.transforms.IntegralTransformError",
+    "carries": {}
+   },
+   {
+    "project": "tornado",
+    "cls": "tornado.simple_httpclient.HTTPStreamClosedError",
+    "carries": {}
+   },
+   {
+    "project": "pyopenssl",
+    "cls": "OpenSSL.crypto.X509StoreContextError",
+    "carries": {}
+   },
+   {
+    "project": "h2",
+    "cls": "h2.exceptions.InvalidSettingsValueError",
+    "carries": {}
+   },
+   {
+    "project": "scikit-learn",
+    "cls": "sklearn.exceptions.InconsistentVersionWarning",
+    "carries": {}
+   },
+   {
+    "project": "sympy",
+    "cls": "sympy.physics.vector.vector.VectorTypeError",
+    "carries": {}
+   }
+  ],
+  "fine": [
+   {
+    "project": "gunicorn",
+    "cls": "gunicorn.http.errors.ChunkMissingTerminator",
+    "carries": {}
+   },
+   {
+    "project": "gunicorn",
+    "cls": "gunicorn.errors.HaltServer",
+    "carries": {}
+   },
+   {
+    "project": "sympy",
+    "cls": "sympy.utilities.exceptions.SymPyDeprecationWarning",
+    "carries": {}
+   },
+   {
+    "project": "scikit-learn",
+    "cls": "sklearn.externals._arff.BadDataFormat",
+    "carries": {}
+   },
+   {
+    "project": "playwright",
+    "cls": "playwright._impl._errors.TargetClosedError",
+    "carries": {}
+   },
+   {
+    "project": "google-genai",
+    "cls": "google.genai._interactions_errors.APIWebSocketError",
+    "carries": {}
+   },
+   {
+    "project": "tornado",
+    "cls": "tornado.http1connection._QuietException",
+    "carries": {}
+   },
+   {
+    "project": "google-genai",
+    "cls": "google.genai._gaos.errors.deleteinteraction.DeleteInteractionClientError",
+    "carries": {}
+   },
+   {
+    "project": "scikit-learn",
+    "cls": "sklearn.externals._arff.BadRelationFormat",
+    "carries": {}
+   },
+   {
+    "project": "executing",
+    "cls": "executing.executing.NotOneValueFound",
+    "carries": {}
+   },
+   {
+    "project": "ruamel-yaml",
+    "cls": "ruamel.yaml.constructor.DuplicateKeyFutureWarning",
+    "carries": {}
+   },
+   {
+    "project": "kiwisolver",
+    "cls": "kiwisolver.exceptions.UnknownEditVariable",
+    "carries": {}
+   },
+   {
+    "project": "tornado",
+    "cls": "tornado.iostream.StreamClosedError",
+    "carries": {}
+   },
+   {
+    "project": "kiwisolver",
+    "cls": "kiwisolver.exceptions.UnsatisfiableConstraint",
+    "carries": {}
+   },
+   {
+    "project": "ruamel-yaml",
+    "cls": "ruamel.yaml.reader.ReaderError",
+    "carries": {}
+   },
+   {
+    "project": "authlib",
+    "cls": "authlib.jose.errors.BadSignatureError",
+    "carries": {}
+   },
+   {
+    "project": "playwright",
+    "cls": "playwright._impl._errors.Error",
+    "carries": {}
+   },
+   {
+    "project": "gitpython",
+    "cls": "git.exc.GitCommandNotFound",
+    "carries": {}
+   },
+   {
+    "project": "h2",
+    "cls": "h2.exceptions.InvalidBodyLengthError",
+    "carries": {}
+   },
+   {
+    "project": "jeepney",
+    "cls": "jeepney.auth.FDNegotiationError",
+    "carries": {}
+   }
+  ],
+  "carries": [
+   {
+    "project": "sympy",
+    "cls": "sympy.holonomic.holonomicerrors.NotHyperSeriesError",
+    "carries": {
+     "holonomic": "the HolonomicFunction itself"
+    }
+   },
+   {
+    "project": "flask",
+    "cls": "flask.debughelpers.DebugFilesKeyError",
+    "carries": {
+     "args (request)": "of type Request"
+    }
+   },
+   {
+    "project": "authlib",
+    "cls": "authlib.oidc.backchannel.errors.LogoutTokenError",
+    "carries": {
+     "client": "of type ClientMixin"
+    }
+   },
+   {
+    "project": "sympy",
+    "cls": "sympy.core.facts.InconsistentAssumptions",
+    "carries": {
+     "args": "the FactKB itself"
+    }
+   },
+   {
+    "project": "jsonpatch",
+    "cls": "jsonpatch.InvalidJsonPatch",
+    "carries": {
+     "kwargs": "the PatchOperation itself",
+     "op": "the MoveOperation itself, set in jsonpatch"
+    }
+   },
+   {
+    "project": "execnet",
+    "cls": "execnet.gateway_base.GatewayReceivedTerminate",
+    "carries": {
+     "args": "of type BaseGateway"
+    }
+   },
+   {
+    "project": "docutils",
+    "cls": "docutils.utils.math.MathError",
+    "carries": {
+     "details": "of type paragraph"
+    }
+   },
+   {
+    "project": "flask",
+    "cls": "flask.cli.NoAppException",
+    "carries": {
+     "ctx": "of type Context"
+    }
+   },
+   {
+    "project": "tornado",
+    "cls": "tornado.httpclient.HTTPClientError",
+    "carries": {
+     "response": "of type HTTPResponse"
+    }
+   },
+   {
+    "project": "gitpython",
+    "cls": "git.exc.WorkTreeRepositoryUnsupported",
+    "carries": {
+     "args": "of type PathLike"
+    }
+   }
+  ]
+ },
+ "passed over": {
+  "crash": [
+   "httplib2.error.HttpLib2ErrorWithResponse"
+  ],
+  "fine": [
+   "sklearn.externals._arff.BadNominalFormatting",
+   "sklearn.externals._arff.BadStringValue",
+   "ruamel.yaml.error.MarkedYAMLFutureWarning",
+   "authlib.oauth2.rfc6749.errors.ForbiddenError"
+  ],
+  "carries": [
+   "authlib.oidc.backchannel.errors.BackchannelLogoutError",
+   "jsonpatch.JsonPatchException"
+  ]
+ }
+}

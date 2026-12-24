@@ -1,0 +1,16 @@
+{
+  "pendulum": {"repo": "python-pendulum/pendulum", "tag": "3.3.0", "install": [["-e", ".[test]", "pytest", "pytest-benchmark"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 1874},
+  "cerberus": {"repo": "pyeve/cerberus", "tag": "1.3.8", "install": [["-e", ".", "pytest"]], "options": [], "paths": ["cerberus/tests"], "reserve": false, "fit": 247},
+  "djangorestframework": {"repo": "encode/django-rest-framework", "tag": "3.18.3", "install": [["-e", ".", "--group", "test", "--group", "optional"]], "options": [], "paths": ["tests"], "reserve": false, "import": "rest_framework", "fit": 1664},
+  "pint": {"repo": "hgrecco/pint", "tag": "0.26.2", "install": [["-e", ".[test,numpy,uncertainties,babel]"]], "options": [], "paths": ["pint/testsuite"], "reserve": false, "fit": 3216},
+  "responses": {"repo": "getsentry/responses", "tag": "0.26.3", "install": [["-e", ".[tests]"]], "options": ["--asyncio-mode=auto"], "paths": ["responses/tests"], "reserve": false, "fit": 233},
+  "graphql-core": {"repo": "graphql-python/graphql-core", "tag": "v3.3.2", "install": [["-e", ".", "--group", "test"]], "options": [], "paths": ["tests"], "reserve": false, "import": "graphql", "fit": 3839},
+  "poetry-core": {"repo": "python-poetry/poetry-core", "tag": "2.5.0", "install": [["-e", ".", "pytest>=9.0", "pytest-mock", "build", "setuptools", "tomli-w", "virtualenv", "trove-classifiers"]], "options": [], "paths": ["tests"], "reserve": false, "import": "poetry", "fit": 2957},
+  "glom": {"repo": "mahmoud/glom", "tag": "v25.12.0", "install": [["-e", ".", "pytest", "PyYAML"]], "options": [], "paths": ["glom/test"], "reserve": false, "fit": 200},
+  "omegaconf": {"repo": "omry/omegaconf", "tag": "v2.4.0", "install": [["-e", ".", "-r", "requirements/dev.txt", "setuptools"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 9415},
+  "construct": {"repo": "construct/construct", "tag": "v2.10.70", "install": [["-e", ".[extras]", "pytest", "pytest-benchmark"]], "options": ["--benchmark-disable"], "paths": ["tests"], "reserve": false, "fit": 484},
+  "arrow": {"repo": "arrow-py/arrow", "tag": "1.4.0", "install": [["-e", ".", "-r", "requirements/requirements-tests.txt"]], "options": [], "paths": ["tests"], "reserve": true, "fit": 1865},
+  "schema": {"repo": "keleshev/schema", "tag": "v0.7.8", "install": [["-e", ".", "pytest", "mock"]], "options": [], "paths": ["test_schema.py"], "reserve": true, "fit": 118},
+  "bottle": {"repo": "bottlepy/bottle", "tag": "0.13.5", "install": [["-e", ".", "pytest", "Mako", "jinja2"]], "options": [], "paths": ["test"], "reserve": true, "fit": 377},
+  "aiosqlite": {"repo": "omnilib/aiosqlite", "tag": "v0.22.1", "install": [["-e", ".", "pytest"]], "options": [], "paths": ["aiosqlite/tests/smoke.py", "aiosqlite/tests/perf.py"], "reserve": true, "fit": 40}
+}

@@ -1,0 +1,42 @@
+name: p3-hand
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [build, pool]
+        default: build
+      commit:
+        description: full commit of pickleproof
+        required: true
+      round:
+        description: folder with the lists of the round
+        default: p3
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python p3/hand3.py "$MODE" results "$SHARD" 4 "$COMMIT"
+        env:
+          ROUND: ${{ inputs.round }}
+          MODE: ${{ inputs.mode }}
+          SHARD: ${{ matrix.shard }}
+          COMMIT: ${{ inputs.commit }}
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: p3-hand-${{ inputs.mode }}-${{ matrix.shard }}
+          path: results

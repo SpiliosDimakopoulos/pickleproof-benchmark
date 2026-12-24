@@ -1,0 +1,18 @@
+name: CI
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[test]"
+      - run: pytest
+      # Fails on a new exception class that cannot get back from a worker process.
+      # pickleproof.txt lists the ones we already had. Pinned: a newer version may find more.
+      - run: pip install pickleproof==0.1.1
+      - run: pickleproof ordersync --strict --baseline pickleproof.txt

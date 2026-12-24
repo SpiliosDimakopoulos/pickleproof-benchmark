@@ -1,0 +1,56 @@
+awscli.customizations.cloudformation.exceptions.CloudFormationCommandError	no	only the base class of the others in exceptions.py
+litellm.llms.openai.common_utils.OpenAIRejectedResendError	yes	litellm/llms/openai/common_utils.py:752
+litellm.llms.azure.audio_transcription.transformation.AzureSpeechAudioTranscriptionException	yes	litellm/llms/azure/audio_transcription/transformation.py:77
+key_value.aio.errors.key_value.ValueTooLargeError	yes	key_value/aio/stores/keyring/store.py:125
+awscli.customizations.cloudtrail.validation.DigestSignatureError	yes	awscli/customizations/cloudtrail/validation.py:413
+duckdb.experimental.spark.errors.exceptions.base.PySparkException	no	only the base class of the others in base.py
+duckdb.experimental.spark.errors.exceptions.base.PySparkValueError	yes	duckdb/experimental/spark/sql/column.py:668
+parso.parser.InternalParseError	yes	parso/parser.py:137
+langsmith._exceptions.ConflictError	yes	langsmith/_client.py:466
+cyclopts.exceptions.TokenizationError	yes	cyclopts/bind.py:61
+cyclopts.exceptions.RequiresEqualsError	yes	cyclopts/bind.py:964
+langsmith._response.MissingStreamClassError	yes	langsmith/_response.py:172
+antlr4.error.Errors.NoViableAltException	yes	antlr4/atn/ParserATNSimulator.py:1537
+polars.io.iceberg._utils.UnconvertiblePredicateError	yes	polars/io/iceberg/_utils.py:1479
+databricks.sdk.mixins.files._RetryableException	yes	databricks/sdk/mixins/files.py:621
+antlr4.error.Errors.InputMismatchException	yes	antlr4/error/ErrorStrategy.py:231
+debugpy.common.messaging.JsonIOError	yes	debugpy/common/messaging.py:328
+langgraph_sdk.errors.UnprocessableEntityError	yes	langgraph_sdk/errors.py:201
+nbconvert.exporters.pdf.LatexFailed	yes	nbconvert/exporters/pdf.py:203
+numba.core.errors.UntypedAttributeError	yes	numba/core/typeinfer.py:718
+beartype.roar._roarexc.BeartypeCallException	no	only the base class of two others, _roarexc.py:426 and :440
+antlr4.error.Errors.IllegalStateException	yes	antlr4/BufferedTokenStream.py:98
+awscli.botocore.exceptions.InvalidExpressionError	yes	awscli/botocore/utils.py:328
+fastmcp.exceptions.PromptError	yes	fastmcp/prompts/function_prompt.py:356
+beartype.roar._roarexc.BeartypeConfParamException	yes	beartype/_conf/_confoverrides.py:74
+awscli.botocore.exceptions.InvalidDefaultsMode	yes	awscli/botocore/session.py:1083
+key_value.aio.errors.wrappers.CorruptedDataError	yes	key_value/aio/wrappers/encryption/base.py:91
+databricks.sdk.errors.platform.TooManyRequests	yes	databricks/sdk/errors/mapper.py:27, through the table platform.py:97
+numba.core.errors.NumbaInvalidConfigWarning	yes	numba/core/codegen.py:207 (given as a warning)
+pymysql.err.DatabaseError	no	only the base class of the others; raise_mysql_exception falls back to InternalError and OperationalError
+zmq.error.Again	yes	zmq/_future.py:438
+key_value.aio.errors.store.KeyValueStoreError	no	only the base class of three others, store.py:10 to :18
+Cython.Plex.Errors.AmbiguousAction	no	only its definition, Cython/Plex/Errors.py:29
+typeguard.TypeCheckWarning	yes	typeguard/_functions.py:364 (given as a warning)
+typeguard.InstrumentationWarning	yes	typeguard/_decorators.py:235 (given as a warning)
+antlr4.error.Errors.ParseCancellationException	yes	antlr4/error/ErrorStrategy.py:697
+pyproject_hooks._impl.UnsupportedOperation	yes	pyproject_hooks/_impl.py:421
+fastmcp.exceptions.ValidationError	yes	fastmcp/prompts/function_prompt.py:348
+databricks.sdk.errors.platform.NotImplemented	yes	databricks/sdk/errors/mapper.py:27, through the table platform.py:100
+wsproto.frame_protocol.ParseFailed	yes	wsproto/frame_protocol.py:304
+numba.core.errors.NumbaExperimentalFeatureWarning	yes	numba/core/types/npytypes.py:238 (given as a warning); no site of the library gives a loc
+numba.core.errors.ForbiddenConstruct	yes	numba/core/pylowering.py:466 (fills loc, and is the first)
+typedload.exceptions.TypedloadAttributeError	yes	typedload/dataloader.py:466 (fills type_, and is the first)
+awscli.botocore.utils.BadIMDSRequestError	yes	awscli/botocore/utils.py:486 (fills request, and is the first)
+typedload.exceptions.TypedloadValueError	yes	typedload/datadumper.py:178 (fills type_, and is the first)
+invoke.exceptions.UnexpectedExit	yes	invoke/runners.py:536 (fills result, and is the first)
+wsproto.utilities.RemoteProtocolError	yes	wsproto/handshake.py:138 (fills event_hint, and is the first)
+py4j.protocol.Py4JNetworkError	yes	py4j/clientserver.py:530 (fills cause, and is the first)
+hypothesis.errors.FlakyReplay	yes	hypothesis/internal/conjecture/datatree.py:1180 (fills it, and is the first)
+invoke.exceptions.ParseError	yes	invoke/parser/parser.py:455 fills context; the very first site is completion/complete.py:121
+awscli.argprocess.ParamError	yes	awscli/argprocess.py:183
+duckdb.experimental.spark.errors.exceptions.base.PySparkNotImplementedError	yes	duckdb/experimental/spark/sql/dataframe.py:216
+beartype.roar._roarwarn.BeartypeConfShellVarWarning	yes	beartype/_conf/_confget.py:119 (given as a warning)
+hypothesis.errors.FlakyFailure	yes	hypothesis/core.py:1248
+key_value.aio.errors.wrappers.DecryptionError	yes	key_value/aio/wrappers/encryption/base.py:136
+numba.core.errors.VerificationError	yes	numba/core/ir.py:1346

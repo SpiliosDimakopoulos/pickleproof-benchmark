@@ -1,0 +1,6 @@
+{
+  "polars": ["pyiceberg", "pyarrow"],
+  "numba": ["graphviz"],
+  "fastmcp-slim": ["fastmcp-slim[server]==4.2.11"],
+  "py-key-value-aio": ["cachetools>=5.0.0", "cryptography"]
+}

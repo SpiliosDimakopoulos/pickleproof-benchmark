@@ -1,0 +1,2 @@
+pyramid	pyramid.exceptions.CyclicDependencyError	changed	equal		tests/test_util.py::TestTopologicalSorter::test_sorted_ordering_conflict_direct
+pyramid	pyramid.exceptions.CyclicDependencyError	changed	equal		tests/test_util.py::TestTopologicalSorter::test_sorted_ordering_conflict_indirect

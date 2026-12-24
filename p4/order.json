@@ -1,0 +1,3705 @@
+{
+ "crash": [
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.cloudformation.exceptions.CloudFormationCommandError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.openai.common_utils.OpenAIRejectedResendError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.azure.audio_transcription.transformation.AzureSpeechAudioTranscriptionException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.bedrock.count_tokens.handler.BedrockCountTokensCredentialsError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.minimax.text_to_speech.transformation.MinimaxException",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.key_value.ValueTooLargeError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.chatgpt.common_utils.GetDeviceCodeError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.gemini.empty_image_response.UnservedImageError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.cloudtrail.validation.DigestSignatureError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.fal_ai.chat.transformation.FalAIError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.langgraph.chat.transformation.LangGraphError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.PySparkException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.nlp_cloud.common_utils.NLPCloudError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.PySparkValueError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.argprocess.ParamError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.bedrock.base_aws_llm.AwsAuthError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.VectorStoreSearchError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.bedrock.common_utils.BedrockError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.PySparkNotImplementedError",
+   "carries": {}
+  },
+  {
+   "project": "parso",
+   "cls": "parso.parser.InternalParseError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith._exceptions.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.ollama.common_utils.OllamaError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.MissingServiceIdError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.DuplicateEmrFsConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.EmptyListError",
+   "carries": {}
+  },
+  {
+   "project": "cyclopts",
+   "cls": "cyclopts.exceptions.TokenizationError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.UnresolvablePreviousResponseError",
+   "carries": {}
+  },
+  {
+   "project": "cyclopts",
+   "cls": "cyclopts.exceptions.RequiresEqualsError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.predibase.common_utils.PredibaseError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.vertex_ai.context_caching.vertex_ai_context_caching._CachedContentsNotServedError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.LogUriError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.UnknownEncryptionTypeError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.cloudformation.exceptions.DeployBucketRequiredError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.InvalidS3LoggingLogTypeError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.gigachat.embedding.transformation.GigaChatEmbeddingError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.proxy.mcp_server.utils.MCPMissingUserEnvVarsError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.openai_like.common_utils.OpenAILikeError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.APIError",
+   "carries": {}
+  },
+  {
+   "project": "cyclopts",
+   "cls": "cyclopts.exceptions.RepeatArgumentError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.Timeout",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith._response.MissingStreamClassError",
+   "carries": {}
+  },
+  {
+   "project": "antlr4-python3-runtime",
+   "cls": "antlr4.error.Errors.NoViableAltException",
+   "carries": {}
+  },
+  {
+   "project": "polars",
+   "cls": "polars.io.iceberg._utils.UnconvertiblePredicateError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.voyage.embedding.transformation_multimodal.VoyageMultimodalEmbeddingError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.BadGatewayError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith._exceptions.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.ResolveServicePrincipalError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.UnknownCseProviderTypeError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.RequiredOptionsError",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.mixins.files._RetryableException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.ecs.exceptions.ServiceClientError",
+   "carries": {}
+  },
+  {
+   "project": "cyclopts",
+   "cls": "cyclopts.exceptions.UnknownCommandError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.microsoft_365_copilot.common_utils.Microsoft365CopilotError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.xai.batches.transformation.XAIBatchesError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.ecs.exceptions.InvalidPlatformError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.MissingBooleanOptionsError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.proxy.db.db_lookup_gate.DBLookupDeadlineExceeded",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.InvalidAmiVersionError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._exceptions.TunnelPortNotAllowedError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.ecs.exceptions.ECSError",
+   "carries": {}
+  },
+  {
+   "project": "antlr4-python3-runtime",
+   "cls": "antlr4.error.Errors.InputMismatchException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.MissingMessageRoleError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.integrations.custom_logger_v2.host.V2Outcome",
+   "carries": {}
+  },
+  {
+   "project": "debugpy",
+   "cls": "debugpy.common.messaging.JsonIOError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.errorhandler.BaseOperationError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith._exceptions.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.AnalysisException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.base_llm.auth.provider_oauth.OAuthTokenTimeout",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.ContextWindowExceededError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith._exceptions.APIError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.proxy.config_resolvers.settings_store.ConfigOwnedKeyError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.ParseException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.chatgpt.common_utils.ChatGPTAuthError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.ecs.exceptions.MissingPropertyError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.utils.LangSmithExceptionGroup",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-sdk",
+   "cls": "langgraph_sdk.errors.UnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.databricks.common_utils.DatabricksException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.openai.common_utils.CreatedOnSomeDeployments",
+   "carries": {}
+  },
+  {
+   "project": "antlr4-python3-runtime",
+   "cls": "antlr4.error.Errors.LexerNoViableAltException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.gemini.empty_image_response.ImageRefusalError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.cloudformation.exceptions.ExportFailedError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.UnsupportedEndpointError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.SparkUpgradeException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.ovhcloud.utils.OVHCloudException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.UnknownIamEndpointError",
+   "carries": {}
+  },
+  {
+   "project": "nbconvert",
+   "cls": "nbconvert.exporters.pdf.LatexFailed",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.gigachat.chat.transformation.GigaChatError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.codestral.completion.handler.TextCompletionCodestralError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.deprecated_providers.aleph_alpha.AlephAlphaError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.proxy.db.connection_budget.UnsplittableConnectionLimit",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.ecs.exceptions.InvalidProperyError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.minimax.videos.transformation.MinimaxVideoError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.errorhandler.ClientError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.UntypedAttributeError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.repositories.rust_database.NoDatabaseConnected",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.UnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "datasets",
+   "cls": "datasets.packaged_modules.tsfile.tsfile._MissingTableError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.bedrock_mantle.common_utils.BedrockMantleAuthError",
+   "carries": {}
+  },
+  {
+   "project": "invoke",
+   "cls": "invoke.exceptions.AuthFailure",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.MalformedRequestFieldError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.base_llm.chat.transformation.RelayOnlyBodyLLMException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.snowflake.utils.SnowflakeException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.s3transfer.bandwidth.RequestExceededException",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.PySparkTypeError",
+   "carries": {}
+  },
+  {
+   "project": "cython",
+   "cls": "Cython.Plex.Errors.InvalidToken",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.watsonx.common_utils.WatsonXAIError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.cloudtrail.validation.InvalidDigestFormat",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-sdk",
+   "cls": "langgraph_sdk.errors.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "transformers",
+   "cls": "transformers.integrations.integration_utils.NeptuneMissingConfiguration",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.MissingApplicationsError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.cloudformation.exceptions.InvalidForEachIntrinsicFunctionError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.BudgetExceededError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.InvalidEmrFsArgumentsError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.replicate.common_utils.ReplicateError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.InvalidRequestError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.EndpointNotSupportedByModelError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-sdk",
+   "cls": "langgraph_sdk.errors.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.IllegalArgumentException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.InstanceGroupsValidationError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.MissingRequiredInstanceGroupsError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.DocumentFetchError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.types.router.RouterRateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.S3LoggingConfigurationLogUriNotAllowedError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.xai.audio_transcription.transformation.XAIAudioTranscriptionError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.mistral.common_utils.MistralError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.openai.common_utils.OpenAIError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.a2a.common_utils.A2AError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.volcengine.common_utils.VolcEngineError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.cohere.chat.transformation.CohereError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.a2a_protocol.exceptions.A2ALocalhostURLError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.anthropic.common_utils.AnthropicError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.vllm.completion.handler.VLLMError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.cloudformation.exceptions.DeployFailedError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.eventstream.NoInitialResponseError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.errorhandler.ServerError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith._exceptions.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.DateTimeException",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.PySparkIndexError",
+   "carries": {}
+  },
+  {
+   "project": "griffelib",
+   "cls": "griffe._internal.exceptions.AliasResolutionError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.anthropic.messages.context_management.errors.AnthropicContextManagementError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.UnsupportedCommandWithReleaseError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.InvalidBooleanConfigError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.petals.common_utils.PetalsError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.BothSseAndEncryptionConfiguredError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.rust_bridge.failures.UpstreamFailure",
+   "carries": {}
+  },
+  {
+   "project": "plotly",
+   "cls": "_plotly_utils.exceptions.PlotlyDataTypeError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.s3uploader.NoSuchBucketError",
+   "carries": {}
+  },
+  {
+   "project": "fastmcp-slim",
+   "cls": "fastmcp.exceptions.MCPError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-sdk",
+   "cls": "langgraph_sdk.errors.APIError",
+   "carries": {}
+  },
+  {
+   "project": "debugpy",
+   "cls": "debugpy.adapter.components.ComponentNotAvailable",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith._exceptions.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "transformers",
+   "cls": "transformers.pipelines.base.PipelineException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.cloudformation.exceptions.InvalidTemplatePathError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.github_copilot.common_utils.GetDeviceCodeError",
+   "carries": {}
+  },
+  {
+   "project": "cython",
+   "cls": "Cython.Tempita._tempita.TemplateError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.SparkRuntimeException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.ClusterTerminatedError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-sdk",
+   "cls": "langgraph_sdk.errors.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.InternalTargetMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.ArrayIndexOutOfBoundsException",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-sdk",
+   "cls": "langgraph_sdk.errors.APIStatusError",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.mixins.files.FallbackToUploadUsingFilesApi",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.APIResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "cyclopts",
+   "cls": "cyclopts.exceptions.CycloptsError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.InvalidS3LoggingPersistentUiLogsPolicyError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.vertex_ai.vertex_ai_non_gemini.VertexAIError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.harness.errors.OutputInvalid",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.voyage.embedding.transformation.VoyageError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.StreamingQueryException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.MidStreamFallbackError",
+   "carries": {}
+  },
+  {
+   "project": "cyclopts",
+   "cls": "cyclopts.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.RejectedRequestError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-sdk",
+   "cls": "langgraph_sdk.errors.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.QueryExecutionException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.PaymentRequiredError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.maritalk.MaritalkError",
+   "carries": {}
+  },
+  {
+   "project": "debugpy",
+   "cls": "debugpy.common.messaging.NoMoreMessages",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.proxy._types.ModelAccessDeniedProxyException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.CallerCredentialRateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.UnknownPreviousResponseError",
+   "carries": {}
+  },
+  {
+   "project": "isort",
+   "cls": "isort.exceptions.MissingSection",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.shorthand.DuplicateKeyInObjectError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.integrations.batch_utils.BatchSendCancelled",
+   "carries": {}
+  },
+  {
+   "project": "invoke",
+   "cls": "invoke.exceptions.CommandTimedOut",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.sagemaker.common_utils.SagemakerError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.zoom_ai.common_utils.ZoomAIException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.WrongPuttyKeyError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.azure.common_utils.AzureOpenAIError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.voyage.embedding.transformation_contextual.VoyageError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith._exceptions.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.CallerCredentialAuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.WaiterError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.SyncRequestOverDeploymentTpmError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.chatgpt.common_utils.GetAccessTokenError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.cloudformation.exceptions.InvalidLocalPathError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.PySparkRuntimeError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.ecs.exceptions.InvalidServiceError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.bytez.common_utils.BytezError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.JSONSchemaValidationError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.cloudformation.exceptions.InvalidKeyValuePairArgumentError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.DeploymentCredentialAuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-sdk",
+   "cls": "langgraph_sdk.errors.APIResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.chatgpt.common_utils.RefreshAccessTokenError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.MissingAutoScalingRoleError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._exceptions.TunnelConnectionRefusedError",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.wrappers.EntryTooSmallError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.UnknownStepTypeError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.SubnetAndAzValidationError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.ecs.exceptions.FileLoadError",
+   "carries": {}
+  },
+  {
+   "project": "google-cloud-aiplatform",
+   "cls": "vertexai.generative_models._generative_models.ResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith._exceptions.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.volcengine.videos.transformation.VolcEngineVideoError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.eventstream.ChecksumMismatch",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith._exceptions.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.gemini.common_utils.GeminiError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.vllm.common_utils.VLLMError",
+   "carries": {}
+  },
+  {
+   "project": "build",
+   "cls": "build._exceptions.BuildBackendException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.base_llm.chat.transformation.BaseLLMException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.github_copilot.common_utils.GetAccessTokenError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.UnsupportedOperationException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.fal_ai.videos.transformation.FalAIVideoError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.ContentPolicyViolationError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.NumberFormatException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.ServiceUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.UnknownException",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.ArithmeticException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.InvalidS3LoggingPolicyError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.datapipeline.translator.PipelineDefinitionError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-sdk",
+   "cls": "langgraph_sdk.errors.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "jsonpath-ng",
+   "cls": "jsonpath_ng._ply.lex.LexError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.RequestOverDeploymentTpmError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith._exceptions.APIResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.cloudformation.exceptions.ChangeEmptyError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.vertex_ai.common_utils.VertexAIError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.vertex_ai.agent_engine.transformation.VertexAgentEngineError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.cohere.embed.handler.CohereError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.gradium.common_utils.GradiumException",
+   "carries": {}
+  },
+  {
+   "project": "cython",
+   "cls": "Cython.Compiler.Errors.CompileWarning",
+   "carries": {}
+  },
+  {
+   "project": "cyclopts",
+   "cls": "cyclopts.exceptions.CoercionError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.ClusterStatesFilterValidationError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.shorthand.ShorthandParseSyntaxError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.router_utils.dynamic_queue_router.DynamicQueueTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.black_forest_labs.common_utils.BlackForestLabsError",
+   "carries": {}
+  },
+  {
+   "project": "build",
+   "cls": "build._exceptions.FailedProcessError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.cohere.common_utils.CohereError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.PySparkAssertionError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.S3LoggingConfigurationLogUriRequiredError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.soniox.common_utils.SonioxException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.vertex_ai.vertex_ai_partner_models.main.VertexAIError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.ModifyResponseException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.compat.StdinMissingError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith._exceptions.UnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-sdk",
+   "cls": "langgraph_sdk.errors.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "cyclopts",
+   "cls": "cyclopts.exceptions.UnusedCliTokensError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.openrouter.common_utils.OpenRouterException",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.PythonException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.langflow.chat.transformation.LangFlowError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.deepgram.common_utils.DeepgramException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.runwayml.videos.transformation.RunwayMLError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.MissingResponsesMessageRoleError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.PySparkAttributeError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.azure_ai.agents.transformation.AzureAIAgentsError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.SessionNotSameException",
+   "carries": {}
+  },
+  {
+   "project": "cyclopts",
+   "cls": "cyclopts.exceptions.ConsumeMultipleError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith._exceptions.APIStatusError",
+   "carries": {}
+  },
+  {
+   "project": "google-cloud-aiplatform",
+   "cls": "vertexai.generative_models._generative_models.ResponseBlockedError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.s3.filegenerator.FileDecodingError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.servicecatalog.exceptions.InvalidParametersException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.sap.chat.handler.GenAIHubOrchestrationError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.MasterDNSNotAvailableError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-sdk",
+   "cls": "langgraph_sdk.errors.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.base_llm.base_model_iterator.UpstreamAbortError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.azure.common_utils.EntraRejectionError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.custom_llm.CustomLLMError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.integrations.s3_v2.S3BatchUploadError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.MissingParametersError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.litellm_core_utils.oauth_token_exchange.OAuthTokenExchangeError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.github_copilot.common_utils.GithubCopilotError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.base_llm.decisions.transformation.DecisionsResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.gigachat.authenticator.GigaChatAuthError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.MutualExclusiveOptionError",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.wrappers.EntryTooLargeError",
+   "carries": {}
+  },
+  {
+   "project": "antlr4-python3-runtime",
+   "cls": "antlr4.error.Errors.FailedPredicateException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.fireworks_ai.common_utils.FireworksAIException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.vertex_ai.vertex_ai_partner_models.anthropic.transformation.VertexAIError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.cloudformation.exceptions.InvalidTemplateUrlParameterError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.huggingface.common_utils.HuggingFaceError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith._response.StreamAlreadyConsumed",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.MissingClusterAttributesError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.proxy.db.request_error_tracking.RequestErrorCommitCancelled",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.openai.common_utils.RelayOnlyBodyOpenAIError",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.errors.exceptions.base.TempTableAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.SSHNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "snowflake-connector-python",
+   "cls": "snowflake.connector._internal.protobuf_gen.database_driver_v1_services.ProtoError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._sse_execute._Resume",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.MockException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.minimax.common_utils.MinimaxImageError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.proxy._types.ProxyException",
+   "carries": {}
+  },
+  {
+   "project": "faker",
+   "cls": "faker.exceptions.UnsupportedFeature",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.scaledown.chat.transformation.ScaleDownError",
+   "carries": {}
+  },
+  {
+   "project": "cyclopts",
+   "cls": "cyclopts.exceptions.CombinedShortOptionError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.SCPNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.servicecatalog.exceptions.ServiceCatalogCommandError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.customizations.emr.exceptions.EmrError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.SensitiveDataRouteException",
+   "carries": {}
+  },
+  {
+   "project": "azure-storage-blob",
+   "cls": "azure.storage.blob._shared.response_handlers.PartialBatchErrorException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.argprocess.ParamUnknownKeyError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.topaz.common_utils.TopazException",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-sdk",
+   "cls": "langgraph_sdk.errors.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.oobabooga.common_utils.OobaboogaError",
+   "carries": {}
+  },
+  {
+   "project": "invoke",
+   "cls": "invoke.exceptions.CollectionNotFound",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.nvidia_riva.common_utils.NvidiaRivaException",
+   "carries": {}
+  }
+ ],
+ "fine": [
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeCallException",
+   "carries": {}
+  },
+  {
+   "project": "antlr4-python3-runtime",
+   "cls": "antlr4.error.Errors.IllegalStateException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidExpressionError",
+   "carries": {}
+  },
+  {
+   "project": "fastmcp-slim",
+   "cls": "fastmcp.exceptions.PromptError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeConfParamException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidDefaultsMode",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeConfShellVarWarning",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.ResponseStreamingError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeClawImportException",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.wrappers.CorruptedDataError",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.TooManyRequests",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaInvalidConfigWarning",
+   "carries": {}
+  },
+  {
+   "project": "pymysql",
+   "cls": "pymysql.err.DatabaseError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeCallHintPep749ForwardRefObjectException",
+   "carries": {}
+  },
+  {
+   "project": "pyzmq",
+   "cls": "zmq.error.Again",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.store.KeyValueStoreError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeLibraryNumpyException",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeClawDecorWarning",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeClawImportlibWarning",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintException",
+   "carries": {}
+  },
+  {
+   "project": "cython",
+   "cls": "Cython.Plex.Errors.AmbiguousAction",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorWrappeeException",
+   "carries": {}
+  },
+  {
+   "project": "typeguard",
+   "cls": "typeguard.TypeCheckWarning",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeLibraryException",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintNonpepNumpyException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnknownSignatureVersionError",
+   "carries": {}
+  },
+  {
+   "project": "typeguard",
+   "cls": "typeguard.InstrumentationWarning",
+   "carries": {}
+  },
+  {
+   "project": "antlr4-python3-runtime",
+   "cls": "antlr4.error.Errors.ParseCancellationException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.RefreshWithMFAUnsupportedError",
+   "carries": {}
+  },
+  {
+   "project": "pyproject-hooks",
+   "cls": "pyproject_hooks._impl.UnsupportedOperation",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidMaxRetryAttemptsError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.LoginError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidConfigError",
+   "carries": {}
+  },
+  {
+   "project": "fastmcp-slim",
+   "cls": "fastmcp.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeValeValidationException",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorWrappeePep702Exception",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.NotImplemented",
+   "carries": {}
+  },
+  {
+   "project": "wsproto",
+   "cls": "wsproto.frame_protocol.ParseFailed",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.ResourceDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "hypothesis",
+   "cls": "hypothesis.errors.FlakyFailure",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeClawAstException",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypePep563Exception",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep484612646Exception",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.wrappers.DecryptionError",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.VerificationError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep612Exception",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeValeSubscriptionException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnsupportedS3ConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.InternalError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.ConfigParseError",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.BadRequest",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeCaveException",
+   "carries": {}
+  },
+  {
+   "project": "sqlglot",
+   "cls": "sqlglot.errors.ParseError",
+   "carries": {}
+  },
+  {
+   "project": "isort",
+   "cls": "isort.exceptions.UnsupportedEncoding",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep593Exception",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.ConfigNotFound",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDoorNonpepException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnknownEndpointResolutionBuiltInName",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDoorPepException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.exceptions.OpenAIError",
+   "carries": {}
+  },
+  {
+   "project": "debugpy",
+   "cls": "debugpy.common.messaging.MessageHandlingError",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.cuda.cudadrv.runtime.CudaRuntimeAPIError",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.compiler._EarlyPipelineCompletion",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.MetadataRetrievalError",
+   "carries": {}
+  },
+  {
+   "project": "pymysql",
+   "cls": "pymysql.err.IntegrityError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypePlugInstancecheckStrException",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypePlugException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.proxy.client.exceptions.UnauthorizedError",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.cuda.cudadrv.driver.CudaAPIError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.ConnectionClosedError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.RangeError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep749Exception",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.Cancelled",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeException",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._exceptions.ResourceNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._exceptions.ResourceInUseError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPepUnsupportedException",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.AliasConflictParameterError",
+   "carries": {}
+  },
+  {
+   "project": "fastmcp-slim",
+   "cls": "fastmcp.exceptions.AuthorizationError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDoorException",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintNonpepPanderaException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnknownEndpointError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPepSignException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.types.router.RouterRateLimitErrorBasic",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeValeWarning",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidIMDSEndpointModeError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.BotoCoreError",
+   "carries": {}
+  },
+  {
+   "project": "isort",
+   "cls": "isort.exceptions.ExistingSyntaxErrors",
+   "carries": {}
+  },
+  {
+   "project": "sqlglot",
+   "cls": "sqlglot.errors.TokenError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._exceptions.SandboxConnectTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.EndpointResolutionError",
+   "carries": {}
+  },
+  {
+   "project": "isort",
+   "cls": "isort.exceptions.LiteralSortTypeMismatch",
+   "carries": {}
+  },
+  {
+   "project": "hypothesis",
+   "cls": "hypothesis.errors.RewindRecursive",
+   "carries": {}
+  },
+  {
+   "project": "cython",
+   "cls": "Cython.Compiler.Errors.CompileError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeDecorHintPep585DeprecationWarning",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.LoginAuthorizationCodeError",
+   "carries": {}
+  },
+  {
+   "project": "invoke",
+   "cls": "invoke.exceptions.Exit",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.IncompleteReadError",
+   "carries": {}
+  },
+  {
+   "project": "isort",
+   "cls": "isort.exceptions.InvalidSettingsPath",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeClawHookUnpackagedException",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-sdk",
+   "cls": "langgraph_sdk.errors.APITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "ipython",
+   "cls": "IPython.terminal.pt_inputhooks.UnknownBackend",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.ClientError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep484ForwardRefStrException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidProxiesConfigError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeClawImportlibStandardFileFinderPathHookNotFoundWarning",
+   "carries": {}
+  },
+  {
+   "project": "debugpy",
+   "cls": "debugpy.common.messaging.InvalidMessageError",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaIndexError",
+   "carries": {}
+  },
+  {
+   "project": "hypothesis",
+   "cls": "hypothesis.errors.DeadlineExceeded",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnsupportedOutpostResourceError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeCallUnavailableTypeException",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeModuleUnimportableWarning",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeKindFrozenDictException",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.key_value.KeyValueOperationError",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.base.DatabricksError",
+   "carries": {}
+  },
+  {
+   "project": "fastmcp-slim",
+   "cls": "fastmcp.exceptions.ResourceError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep585Exception",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnsupportedServiceProtocolsError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeValeLambdaWarning",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.NotFound",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.DataLoss",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidS3UsEast1RegionalEndpointConfigError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidDNSNameError",
+   "carries": {}
+  },
+  {
+   "project": "jupyter-client",
+   "cls": "jupyter_client.kernelspec.NoSuchKernel",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep544Exception",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypePepException",
+   "carries": {}
+  },
+  {
+   "project": "polars",
+   "cls": "polars.io.iceberg._add_files._DuplicateFiles",
+   "carries": {}
+  },
+  {
+   "project": "isort",
+   "cls": "isort.exceptions.LiteralParsingFailure",
+   "carries": {}
+  },
+  {
+   "project": "snowflake-connector-python",
+   "cls": "snowflake.connector._internal.protobuf_gen.proto_exception.ProtoApplicationException",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeModuleAttributeNotFoundWarning",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnknownRegionError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnknownParameterError",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.oauth._TokenRequestError",
+   "carries": {}
+  },
+  {
+   "project": "hypothesis",
+   "cls": "hypothesis.errors.UnsatisfiedAssumption",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeKindException",
+   "carries": {}
+  },
+  {
+   "project": "pycryptodome",
+   "cls": "Crypto.SelfTest.SelfTestError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnseekableStreamError",
+   "carries": {}
+  },
+  {
+   "project": "pymysql",
+   "cls": "pymysql.err.InternalError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.EndpointProviderError",
+   "carries": {}
+  },
+  {
+   "project": "pyzmq",
+   "cls": "zmq.error.DraftFDWarning",
+   "carries": {}
+  },
+  {
+   "project": "pyzmq",
+   "cls": "zmq.error.ZMQError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintForwardRefException",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeModuleNotFoundWarning",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnknownClientMethodError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidRetryModeError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.repositories.accounting_delivery_repository.GroupLockTimeout",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.MissingDependencyException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.ApiVersionNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep646Exception",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeDecorHintNonpepWarning",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._exceptions.SandboxOperationError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.responses.streaming_iterator.ResponsesWsFrameRejection",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.store.StoreConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "py4j",
+   "cls": "py4j.protocol.Py4JAuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeClawImportlibException",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.router_utils.dynamic_queue_router.DynamicQueueFullError",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.InvalidParameterValue",
+   "carries": {}
+  },
+  {
+   "project": "pymysql",
+   "cls": "pymysql.err.Error",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.rust_bridge.host.routes.messages.RawTransportFailure",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeCallHintPep484ForwardRefStrException",
+   "carries": {}
+  },
+  {
+   "project": "pymysql",
+   "cls": "pymysql.err.ProgrammingError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.ReadTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnknownTokenProviderError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.MD5UnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NonexistentTargetError",
+   "carries": {}
+  },
+  {
+   "project": "typeguard",
+   "cls": "typeguard.TypeCheckError",
+   "carries": {}
+  },
+  {
+   "project": "hypothesis",
+   "cls": "hypothesis.errors.FlakyBackendFailure",
+   "carries": {}
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb.experimental.spark.sql.column._MissingColumnMethodError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.NoRegionError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnsupportedS3ArnError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnknownServiceStyle",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.ChecksumError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._models._StreamEndedBeforeStarted",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.AlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "isort",
+   "cls": "isort.exceptions.FormattingPluginDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDoorPepUnsupportedException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.TokenRetrievalError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.WaiterConfigError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.CredentialRetrievalError",
+   "carries": {}
+  },
+  {
+   "project": "isort",
+   "cls": "isort.exceptions.ProfileDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.ResourceExhausted",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeDecorHintParamDefaultForwardRefWarning",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep484TypeVarException",
+   "carries": {}
+  },
+  {
+   "project": "ipython",
+   "cls": "IPython.core.magics.code.InteractivelyDefined",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.private_link.PrivateLinkValidationError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidChecksumConfigError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeDecorHintPepDeprecationWarning",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidRetryConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep484585Exception",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.NoAuthTokenError",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaAssertionError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorWrapperException",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.DeadlineExceeded",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep3119Exception",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnauthorizedSSOTokenError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeValeException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.SSLError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.ProfileNotFound",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaKeyError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeModuleWarning",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnsupportedS3ControlArnError",
+   "carries": {}
+  },
+  {
+   "project": "cython",
+   "cls": "Cython.Compiler.ParseTreeTransforms.PostParseError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.PaginationError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeDoorWarning",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.OperationNotPageableError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.HTTPClientError",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.cuda.errors.CudaLoweringError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep646692Exception",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeCaveNoneTypeOrException",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep649Exception",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._exceptions.ResourceTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintNonpepException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidHostLabelError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeClawImportConfException",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeClawImportAstException",
+   "carries": {}
+  },
+  {
+   "project": "google-cloud-aiplatform",
+   "cls": "google.cloud.aiplatform.docker_utils.errors.Error",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.store.StoreSetupError",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.wrappers.EncryptionError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InfiniteLoopConfigError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.proxy.client.exceptions.StreamError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeConfShellVarException",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.retries.RetryError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep560Exception",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._exceptions.ResourceAlreadyExistsError",
+   "carries": {}
+  },
+  {
+   "project": "fastmcp-slim",
+   "cls": "fastmcp.exceptions.FastMCPError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnknownFIPSEndpointError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeConfException",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.Unauthenticated",
+   "carries": {}
+  },
+  {
+   "project": "pymysql",
+   "cls": "pymysql.err.OperationalError",
+   "carries": {}
+  },
+  {
+   "project": "pymysql",
+   "cls": "pymysql.err.InterfaceError",
+   "carries": {}
+  },
+  {
+   "project": "pyproject-hooks",
+   "cls": "pyproject_hooks._impl.HookMissing",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep673Exception",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.PartialCredentialsError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep586Exception",
+   "carries": {}
+  },
+  {
+   "project": "multiprocess",
+   "cls": "multiprocess.pool.RemoteTraceback",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.key_value.SerializationError",
+   "carries": {}
+  },
+  {
+   "project": "antlr4-python3-runtime",
+   "cls": "antlr4.error.Errors.CancellationException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.LoginTokenLoadError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.SSOTokenLoadError",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.ResourceAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.PermissionDenied",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnsupportedS3ControlConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep484Exception",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep591Exception",
+   "carries": {}
+  },
+  {
+   "project": "isort",
+   "cls": "isort.exceptions.AssignmentsFormatMismatch",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.ParamValidationError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeDoorInferHintRecursionWarning",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep647Exception",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep604Exception",
+   "carries": {}
+  },
+  {
+   "project": "isort",
+   "cls": "isort.exceptions.IntroducedSyntaxErrors",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.mixins.files.FallbackToDownloadUsingFilesApi",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._exceptions.QuotaExceededError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeWarning",
+   "carries": {}
+  },
+  {
+   "project": "google-cloud-aiplatform",
+   "cls": "google.cloud.aiplatform.docker_utils.errors.DockerError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeCaveNoneTypeOrKeyException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.CapacityNotAvailableError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidEndpointDiscoveryConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._exceptions.ResourceCreationError",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.base.BaseKeyValueError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeCallHintForwardRefException",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeDoorInferHintWarning",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeClawImportlibFileFinderPathHookInactiveWarning",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDoorPepArgsLenException",
+   "carries": {}
+  },
+  {
+   "project": "isort",
+   "cls": "isort.exceptions.FileSkipComment",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep742Exception",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.Unknown",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.StubAssertionError",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaRuntimeError",
+   "carries": {}
+  },
+  {
+   "project": "fastmcp-slim",
+   "cls": "fastmcp.exceptions.ToolError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.DataNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep692Exception",
+   "carries": {}
+  },
+  {
+   "project": "plotly",
+   "cls": "_plotly_utils.exceptions.PlotlyGraphObjectError",
+   "carries": {}
+  },
+  {
+   "project": "isort",
+   "cls": "isort.exceptions.FileSkipped",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDoorIsSubhintException",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaDebugInfoWarning",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeClawAstImportException",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._exceptions.SandboxRetryableConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeDecorHintPep613DeprecationWarning",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.Aborted",
+   "carries": {}
+  },
+  {
+   "project": "pymysql",
+   "cls": "pymysql.err.NotSupportedError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidSTSRegionalEndpointsConfigError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeClawWarning",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.LoginRefreshRequired",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidIMDSEndpointError",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.LiteralTypingError",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.mixins.files_utils._RequestFailed",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnknownServiceError",
+   "carries": {}
+  },
+  {
+   "project": "typedload",
+   "cls": "typedload.exceptions.TypedloadException",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.DeprecationError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnsupportedSignatureVersionError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeClawException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.NoCredentialsError",
+   "carries": {}
+  },
+  {
+   "project": "pyzmq",
+   "cls": "zmq.error.InterruptedSystemCall",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeClawHookException",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.key_value.InvalidKeyError",
+   "carries": {}
+  },
+  {
+   "project": "pyproject-hooks",
+   "cls": "pyproject_hooks._in_process._in_process.GotUnsupportedOperation",
+   "carries": {}
+  },
+  {
+   "project": "py4j",
+   "cls": "py4j.protocol.Py4JError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorParamNameException",
+   "carries": {}
+  },
+  {
+   "project": "pyproject-hooks",
+   "cls": "pyproject_hooks._in_process._in_process.HookMissing",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidS3AddressingStyleError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeConfWarning",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnsupportedS3AccesspointConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "isort",
+   "cls": "isort.exceptions.SortingFunctionDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "pyzmq",
+   "cls": "zmq.error.ZMQVersionError",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.TemporarilyUnavailable",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidRegionError",
+   "carries": {}
+  },
+  {
+   "project": "hypothesis",
+   "cls": "hypothesis.errors.BackendCannotProceed",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith._exceptions.APITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.ConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.BaseEndpointResolverError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.InvalidEndpointConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep557Exception",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.FlexibleChecksumError",
+   "carries": {}
+  },
+  {
+   "project": "pymysql",
+   "cls": "pymysql.err.DataError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeCallHintException",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._exceptions.CommandTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeDecorHintWarning",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.proxy.client.exceptions.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "pyproject-hooks",
+   "cls": "pyproject_hooks._in_process._in_process.BackendUnavailable",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep696Exception",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.wrappers.EncryptionVersionError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.AwsChunkedWrapperError",
+   "carries": {}
+  },
+  {
+   "project": "antlr4-python3-runtime",
+   "cls": "antlr4.error.Errors.UnsupportedOperationException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnStubbedResponseError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnknownKeyError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.UnknownCredentialError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintRecursionException",
+   "carries": {}
+  },
+  {
+   "project": "nbconvert",
+   "cls": "nbconvert.utils.pandoc.PandocMissing",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-sdk",
+   "cls": "langgraph_sdk.auth.exceptions.HTTPException",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.InvalidState",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarwarn.BeartypeDecorHintPepWarning",
+   "carries": {}
+  },
+  {
+   "project": "isort",
+   "cls": "isort.exceptions.FileSkipSetting",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.key_value.DeserializationError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorParamException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.SSOError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPepNumberedException",
+   "carries": {}
+  },
+  {
+   "project": "py-key-value-aio",
+   "cls": "key_value.aio.errors.store.PathSecurityError",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.RequestLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.EndpointConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.RedefinedError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.ServiceNotInRegionError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.EndpointVariantError",
+   "carries": {}
+  },
+  {
+   "project": "nbclient",
+   "cls": "nbclient.exceptions.CellExecutionError",
+   "carries": {}
+  },
+  {
+   "project": "pyzmq",
+   "cls": "zmq.error.ContextTerminated",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.ConnectTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.ByteCodeSupportError",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.ResourceConflict",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep695Exception",
+   "carries": {}
+  },
+  {
+   "project": "langsmith",
+   "cls": "langsmith.sandbox._exceptions.ResourceNameConflictError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.LoginInsufficientPermissions",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPepException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.ProxyConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "databricks-sdk",
+   "cls": "databricks.sdk.errors.platform.InternalError",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPepArgsLenException",
+   "carries": {}
+  },
+  {
+   "project": "beartype",
+   "cls": "beartype.roar._roarexc.BeartypeDecorHintPep749ForwardRefObjectException",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.StubResponseError",
+   "carries": {}
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.exceptions.MissingParametersError",
+   "carries": {}
+  },
+  {
+   "project": "litellm",
+   "cls": "litellm.llms.bedrock.count_tokens.handler.BedrockCountTokensRequestError",
+   "carries": {}
+  }
+ ],
+ "carries": [
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaExperimentalFeatureWarning",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.ForbiddenConstruct",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "typedload",
+   "cls": "typedload.exceptions.TypedloadAttributeError",
+   "carries": {
+    "type_": "an object, its .__args__ is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.UnsupportedError",
+   "carries": {
+    "loc": "of type Loc"
+   }
+  },
+  {
+   "project": "awscli",
+   "cls": "awscli.botocore.utils.BadIMDSRequestError",
+   "carries": {
+    "request": "an object, its .prepare is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaSystemWarning",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.TypingError",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaError",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "typedload",
+   "cls": "typedload.exceptions.TypedloadValueError",
+   "carries": {
+    "args": "an object, its .trace is used",
+    "type_": "an object, its .__forward_arg__ is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.IRError",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaPendingDeprecationWarning",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "invoke",
+   "cls": "invoke.exceptions.UnexpectedExit",
+   "carries": {
+    "result": "of type Result"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.UnsupportedParforsError",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "wsproto",
+   "cls": "wsproto.utilities.RemoteProtocolError",
+   "carries": {
+    "event_hint": "of type Event"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaAttributeError",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "py4j",
+   "cls": "py4j.protocol.Py4JNetworkError",
+   "carries": {
+    "cause": "an object, its .when is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NotDefinedError",
+   "carries": {
+    "loc": "an object, its .with_lineno is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.RequireLiteralValue",
+   "carries": {
+    "msg": "an object, its .literal_value is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.UnsupportedRewriteError",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "hypothesis",
+   "cls": "hypothesis.errors.FlakyReplay",
+   "carries": {
+    "_interesting_origins": "of type InterestingOrigin"
+   }
+  },
+  {
+   "project": "invoke",
+   "cls": "invoke.exceptions.ParseError",
+   "carries": {
+    "context": "of type ParserContext"
+   }
+  },
+  {
+   "project": "typedload",
+   "cls": "typedload.exceptions.TypedloadTypeError",
+   "carries": {
+    "args": "an object, its .trace is used",
+    "type_": "an object, its .__args__ is used"
+   }
+  },
+  {
+   "project": "jedi",
+   "cls": "jedi.api.helpers.OnErrorLeaf",
+   "carries": {
+    "args": "an object, its .start_pos is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaTypeError",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.CompilerError",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "polars",
+   "cls": "polars.io.iceberg._sink._AlreadyCommitted",
+   "carries": {
+    "table": "of type Table"
+   }
+  },
+  {
+   "project": "antlr4-python3-runtime",
+   "cls": "antlr4.error.Errors.RecognitionException",
+   "carries": {
+    "recognizer": "of type Recognizer",
+    "input": "of type InputStream"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaValueError",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "pdfminer-six",
+   "cls": "pdfminer.pdfexceptions.PDFTypeError",
+   "carries": {
+    "args": "of type PSLiteral"
+   }
+  },
+  {
+   "project": "invoke",
+   "cls": "invoke.exceptions.Failure",
+   "carries": {
+    "result": "of type Result"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaDeprecationWarning",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "parso",
+   "cls": "parso.parser.ParserSyntaxError",
+   "carries": {
+    "error_leaf": "of type ErrorLeaf"
+   }
+  },
+  {
+   "project": "antlr4-python3-runtime",
+   "cls": "antlr4.tree.ParseTreePatternMatcher.CannotInvokeStartRule",
+   "carries": {
+    "args (e)": "an object, its .cause is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.LoweringError",
+   "carries": {
+    "loc": "an object, its .line is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaWarning",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaPerformanceWarning",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.ForceLiteralArg",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaParallelSafetyWarning",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaTypeSafetyWarning",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "duckdb",
+   "cls": "duckdb._sources.nodes.Untranslatable",
+   "carries": {
+    "args": "an object, its .type is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.ConstantInferenceError",
+   "carries": {
+    "loc": "an object, its .strformat is used"
+   }
+  },
+  {
+   "project": "numba",
+   "cls": "numba.core.errors.NumbaNotImplementedError",
+   "carries": {
+    "msg": "an object, its .str is used"
+   }
+  }
+ ]
+}

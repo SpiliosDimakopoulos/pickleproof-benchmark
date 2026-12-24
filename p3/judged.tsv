@@ -1,0 +1,57 @@
+httplib2.error.HttpLib2ErrorWithResponse	no	httplib2/__init__.py:1766 only tests isinstance; five subclasses are raised, the class itself is never made
+sklearn.externals._arff.BadNominalFormatting	no	only its definition, sklearn/externals/_arff.py:377
+ruamel.yaml.error.MarkedYAMLFutureWarning	no	only imported and subclassed; constructor.py:279 and :303 make DuplicateKeyFutureWarning
+authlib.oauth2.rfc6749.errors.ForbiddenError	no	only the base class of MissingAuthorizationError, errors.py:218
+authlib.oidc.backchannel.errors.BackchannelLogoutError	no	only the base class of LogoutTokenError and LogoutDeliveryError
+sklearn.externals._arff.BadStringValue	no	only its definition in sklearn/externals/_arff.py
+jsonpatch.JsonPatchException	no	only the base class of InvalidJsonPatch and JsonPatchConflict
+babel.messages.pofile.PoFileError	yes	babel/messages/pofile.py:377
+google.genai._interactions.APIError	yes	google/genai/_interactions_errors.py:82 (generate, for a status without a class of its own)
+msal.oauth2cli.oidc.IdTokenIssuerError	yes	msal/oauth2cli/oidc.py:130
+google.genai._interactions.ConflictError	yes	google/genai/_interactions_errors.py:80 (generate, status 409)
+mako.exceptions.SyntaxException	yes	mako/lexer.py:125
+googleapiclient.errors.UnexpectedBodyError	yes	googleapiclient/http.py:1878
+httplib2.error.UnimplementedDigestAuthOptionError	yes	httplib2/__init__.py:574
+alembic.script.revision.RangeNotAncestorError	yes	alembic/script/revision.py:1415
+langchain.agents.middleware.model_call_limit.ModelCallLimitExceededError	yes	langchain/agents/middleware/model_call_limit.py:195
+babel.units.UnknownUnitError	yes	babel/units.py:55
+httplib2.error.UnimplementedHmacDigestAuthOptionError	yes	httplib2/__init__.py:650
+tornado.simple_httpclient.HTTPTimeoutError	yes	tornado/simple_httpclient.py:241 (handed on in the response)
+msal.oauth2cli.oidc.IdTokenAudienceError	yes	msal/oauth2cli/oidc.py:141
+googleapiclient._universe.APICoreVersionError	yes	googleapiclient/_universe.py:97
+sympy.integrals.transforms.IntegralTransformError	yes	sympy/integrals/transforms.py:116
+tornado.simple_httpclient.HTTPStreamClosedError	yes	tornado/simple_httpclient.py:553
+OpenSSL.crypto.X509StoreContextError	yes	OpenSSL/crypto.py:1572
+h2.exceptions.InvalidSettingsValueError	yes	h2/settings.py:149
+sklearn.exceptions.InconsistentVersionWarning	yes	sklearn/base.py:526 (given as a warning)
+sympy.physics.vector.vector.VectorTypeError	yes	sympy/physics/vector/frame.py:1575
+gunicorn.http.errors.ChunkMissingTerminator	yes	gunicorn/http/body.py:89
+gunicorn.errors.HaltServer	yes	gunicorn/arbiter.py:683
+sympy.utilities.exceptions.SymPyDeprecationWarning	yes	sympy/tensor/tensor.py:1076 and utilities/exceptions.py:204 (given as a warning)
+sklearn.externals._arff.BadDataFormat	yes	sklearn/externals/_arff.py:466
+playwright._impl._errors.TargetClosedError	yes	playwright/_impl/_greenlets.py:66
+google.genai._interactions_errors.APIWebSocketError	yes	google/genai/_interactions_websocket.py:53
+tornado.http1connection._QuietException	yes	tornado/http1connection.py:94
+google.genai._gaos.errors.deleteinteraction.DeleteInteractionClientError	yes	google/genai/_gaos/interactions.py:792
+sklearn.externals._arff.BadRelationFormat	yes	sklearn/externals/_arff.py:708
+executing.executing.NotOneValueFound	yes	executing/executing.py:96
+ruamel.yaml.constructor.DuplicateKeyFutureWarning	yes	ruamel/yaml/constructor.py:279 (given as a warning)
+kiwisolver.exceptions.UnknownEditVariable	yes	kiwisolver/_cext, compiled: it holds the names kiwisolver.exceptions and UnknownEditVariable and catches kiwi::UnknownEditVariable; Solver.removeEditVariable
+tornado.iostream.StreamClosedError	yes	tornado/http1connection.py:515
+kiwisolver.exceptions.UnsatisfiableConstraint	yes	kiwisolver/_cext, compiled: as above; Solver.addConstraint
+ruamel.yaml.reader.ReaderError	yes	ruamel/yaml/reader.py:221
+authlib.jose.errors.BadSignatureError	yes	authlib/jose/rfc7515/jws.py:119
+playwright._impl._errors.Error	yes	playwright/_impl/_driver.py:35
+git.exc.GitCommandNotFound	yes	git/cmd.py:953
+h2.exceptions.InvalidBodyLengthError	yes	h2/stream.py:1406
+jeepney.auth.FDNegotiationError	yes	jeepney/auth.py:113
+sympy.holonomic.holonomicerrors.NotHyperSeriesError	yes	sympy/holonomic/holonomic.py:1902
+flask.debughelpers.DebugFilesKeyError	yes	flask/debughelpers.py:98
+authlib.oidc.backchannel.errors.LogoutTokenError	yes	authlib/oidc/backchannel/sender.py:158
+sympy.core.facts.InconsistentAssumptions	yes	sympy/core/facts.py:591
+jsonpatch.InvalidJsonPatch	yes	jsonpatch.py:467
+execnet.gateway_base.GatewayReceivedTerminate	yes	execnet/gateway_base.py:615
+docutils.utils.math.MathError	yes	docutils/utils/math/latex2mathml.py:455
+flask.cli.NoAppException	yes	flask/cli.py:60
+tornado.httpclient.HTTPClientError	yes	tornado/httpclient.py:665 (HTTPResponse makes it, rethrow raises it)
+git.exc.WorkTreeRepositoryUnsupported	yes	git/objects/base.py:309

@@ -1,0 +1,294 @@
+{
+ "drawn": {
+  "crash": [
+   {
+    "project": "litellm",
+    "cls": "litellm.llms.openai.common_utils.OpenAIRejectedResendError",
+    "carries": {}
+   },
+   {
+    "project": "litellm",
+    "cls": "litellm.llms.azure.audio_transcription.transformation.AzureSpeechAudioTranscriptionException",
+    "carries": {}
+   },
+   {
+    "project": "py-key-value-aio",
+    "cls": "key_value.aio.errors.key_value.ValueTooLargeError",
+    "carries": {}
+   },
+   {
+    "project": "awscli",
+    "cls": "awscli.customizations.cloudtrail.validation.DigestSignatureError",
+    "carries": {}
+   },
+   {
+    "project": "duckdb",
+    "cls": "duckdb.experimental.spark.errors.exceptions.base.PySparkValueError",
+    "carries": {}
+   },
+   {
+    "project": "awscli",
+    "cls": "awscli.argprocess.ParamError",
+    "carries": {}
+   },
+   {
+    "project": "duckdb",
+    "cls": "duckdb.experimental.spark.errors.exceptions.base.PySparkNotImplementedError",
+    "carries": {}
+   },
+   {
+    "project": "parso",
+    "cls": "parso.parser.InternalParseError",
+    "carries": {}
+   },
+   {
+    "project": "langsmith",
+    "cls": "langsmith._exceptions.ConflictError",
+    "carries": {}
+   },
+   {
+    "project": "cyclopts",
+    "cls": "cyclopts.exceptions.TokenizationError",
+    "carries": {}
+   },
+   {
+    "project": "cyclopts",
+    "cls": "cyclopts.exceptions.RequiresEqualsError",
+    "carries": {}
+   },
+   {
+    "project": "langsmith",
+    "cls": "langsmith._response.MissingStreamClassError",
+    "carries": {}
+   },
+   {
+    "project": "antlr4-python3-runtime",
+    "cls": "antlr4.error.Errors.NoViableAltException",
+    "carries": {}
+   },
+   {
+    "project": "polars",
+    "cls": "polars.io.iceberg._utils.UnconvertiblePredicateError",
+    "carries": {}
+   },
+   {
+    "project": "databricks-sdk",
+    "cls": "databricks.sdk.mixins.files._RetryableException",
+    "carries": {}
+   },
+   {
+    "project": "antlr4-python3-runtime",
+    "cls": "antlr4.error.Errors.InputMismatchException",
+    "carries": {}
+   },
+   {
+    "project": "debugpy",
+    "cls": "debugpy.common.messaging.JsonIOError",
+    "carries": {}
+   },
+   {
+    "project": "langgraph-sdk",
+    "cls": "langgraph_sdk.errors.UnprocessableEntityError",
+    "carries": {}
+   },
+   {
+    "project": "nbconvert",
+    "cls": "nbconvert.exporters.pdf.LatexFailed",
+    "carries": {}
+   },
+   {
+    "project": "numba",
+    "cls": "numba.core.errors.UntypedAttributeError",
+    "carries": {}
+   }
+  ],
+  "fine": [
+   {
+    "project": "antlr4-python3-runtime",
+    "cls": "antlr4.error.Errors.IllegalStateException",
+    "carries": {}
+   },
+   {
+    "project": "awscli",
+    "cls": "awscli.botocore.exceptions.InvalidExpressionError",
+    "carries": {}
+   },
+   {
+    "project": "fastmcp-slim",
+    "cls": "fastmcp.exceptions.PromptError",
+    "carries": {}
+   },
+   {
+    "project": "beartype",
+    "cls": "beartype.roar._roarexc.BeartypeConfParamException",
+    "carries": {}
+   },
+   {
+    "project": "awscli",
+    "cls": "awscli.botocore.exceptions.InvalidDefaultsMode",
+    "carries": {}
+   },
+   {
+    "project": "beartype",
+    "cls": "beartype.roar._roarwarn.BeartypeConfShellVarWarning",
+    "carries": {}
+   },
+   {
+    "project": "py-key-value-aio",
+    "cls": "key_value.aio.errors.wrappers.CorruptedDataError",
+    "carries": {}
+   },
+   {
+    "project": "databricks-sdk",
+    "cls": "databricks.sdk.errors.platform.TooManyRequests",
+    "carries": {}
+   },
+   {
+    "project": "numba",
+    "cls": "numba.core.errors.NumbaInvalidConfigWarning",
+    "carries": {}
+   },
+   {
+    "project": "pyzmq",
+    "cls": "zmq.error.Again",
+    "carries": {}
+   },
+   {
+    "project": "typeguard",
+    "cls": "typeguard.TypeCheckWarning",
+    "carries": {}
+   },
+   {
+    "project": "typeguard",
+    "cls": "typeguard.InstrumentationWarning",
+    "carries": {}
+   },
+   {
+    "project": "antlr4-python3-runtime",
+    "cls": "antlr4.error.Errors.ParseCancellationException",
+    "carries": {}
+   },
+   {
+    "project": "pyproject-hooks",
+    "cls": "pyproject_hooks._impl.UnsupportedOperation",
+    "carries": {}
+   },
+   {
+    "project": "fastmcp-slim",
+    "cls": "fastmcp.exceptions.ValidationError",
+    "carries": {}
+   },
+   {
+    "project": "databricks-sdk",
+    "cls": "databricks.sdk.errors.platform.NotImplemented",
+    "carries": {}
+   },
+   {
+    "project": "wsproto",
+    "cls": "wsproto.frame_protocol.ParseFailed",
+    "carries": {}
+   },
+   {
+    "project": "hypothesis",
+    "cls": "hypothesis.errors.FlakyFailure",
+    "carries": {}
+   },
+   {
+    "project": "py-key-value-aio",
+    "cls": "key_value.aio.errors.wrappers.DecryptionError",
+    "carries": {}
+   },
+   {
+    "project": "numba",
+    "cls": "numba.core.errors.VerificationError",
+    "carries": {}
+   }
+  ],
+  "carries": [
+   {
+    "project": "numba",
+    "cls": "numba.core.errors.NumbaExperimentalFeatureWarning",
+    "carries": {
+     "loc": "an object, its .strformat is used"
+    }
+   },
+   {
+    "project": "numba",
+    "cls": "numba.core.errors.ForbiddenConstruct",
+    "carries": {
+     "loc": "an object, its .strformat is used"
+    }
+   },
+   {
+    "project": "typedload",
+    "cls": "typedload.exceptions.TypedloadAttributeError",
+    "carries": {
+     "type_": "an object, its .__args__ is used"
+    }
+   },
+   {
+    "project": "awscli",
+    "cls": "awscli.botocore.utils.BadIMDSRequestError",
+    "carries": {
+     "request": "an object, its .prepare is used"
+    }
+   },
+   {
+    "project": "typedload",
+    "cls": "typedload.exceptions.TypedloadValueError",
+    "carries": {
+     "args": "an object, its .trace is used",
+     "type_": "an object, its .__forward_arg__ is used"
+    }
+   },
+   {
+    "project": "invoke",
+    "cls": "invoke.exceptions.UnexpectedExit",
+    "carries": {
+     "result": "of type Result"
+    }
+   },
+   {
+    "project": "wsproto",
+    "cls": "wsproto.utilities.RemoteProtocolError",
+    "carries": {
+     "event_hint": "of type Event"
+    }
+   },
+   {
+    "project": "py4j",
+    "cls": "py4j.protocol.Py4JNetworkError",
+    "carries": {
+     "cause": "an object, its .when is used"
+    }
+   },
+   {
+    "project": "hypothesis",
+    "cls": "hypothesis.errors.FlakyReplay",
+    "carries": {
+     "_interesting_origins": "of type InterestingOrigin"
+    }
+   },
+   {
+    "project": "invoke",
+    "cls": "invoke.exceptions.ParseError",
+    "carries": {
+     "context": "of type ParserContext"
+    }
+   }
+  ]
+ },
+ "passed over": {
+  "crash": [
+   "awscli.customizations.cloudformation.exceptions.CloudFormationCommandError",
+   "duckdb.experimental.spark.errors.exceptions.base.PySparkException"
+  ],
+  "fine": [
+   "beartype.roar._roarexc.BeartypeCallException",
+   "pymysql.err.DatabaseError",
+   "key_value.aio.errors.store.KeyValueStoreError",
+   "Cython.Plex.Errors.AmbiguousAction"
+  ],
+  "carries": []
+ }
+}

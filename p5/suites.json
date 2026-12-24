@@ -1,0 +1,16 @@
+{
+  "wtforms": {"repo": "wtforms/wtforms", "tag": "3.3.2", "install": [["-e", ".[email]", "pytest", "babel"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 562},
+  "bitstring": {"repo": "scott-griffiths/bitstring", "tag": "bitstring-4.3.1", "install": [["-e", ".", "pytest", "hypothesis", "gfloat", "pytest-benchmark"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 837},
+  "xmlschema": {"repo": "sissaschool/xmlschema", "tag": "v4.3.2", "install": [["-e", ".", "pytest", "lxml", "jinja2"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 1542},
+  "eth-abi": {"repo": "ethereum/eth-abi", "tag": "v5.2.0", "install": [["-e", ".[test]"]], "options": [], "paths": ["tests"], "reserve": false, "import": "eth_abi", "fit": 1206},
+  "zeep": {"repo": "mvantellingen/python-zeep", "tag": "4.3.3", "install": [["-e", ".[async,xmlsec]", "pytest", "freezegun", "pretend", "pytest-httpx", "pytest-asyncio", "requests_mock"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 493},
+  "pymodbus": {"repo": "pymodbus-dev/pymodbus", "tag": "v3.17.0", "install": [["-e", ".[serial,simulator]", "pytest", "pytest-asyncio", "pytest-aiohttp", "pytest-timeout", "pytest-xdist", "pytest-cov"]], "options": [], "paths": ["test"], "reserve": false, "fit": 2771},
+  "icalendar": {"repo": "collective/icalendar", "tag": "v7.3.3", "install": [["-e", ".", "pytest", "hypothesis", "pytz"]], "options": [], "paths": ["src/icalendar/tests"], "reserve": false, "fit": 18738},
+  "tox": {"repo": "tox-dev/tox", "tag": "4.71.1", "install": [["-e", ".[completion]", "--group", "test"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 6163},
+  "pyrsistent": {"repo": "tobgu/pyrsistent", "tag": "v0.21.0", "install": [["-e", ".", "pytest", "hypothesis", "typing_extensions"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 638},
+  "mongomock": {"repo": "mongomock/mongomock", "tag": "4.3.0", "install": [["-e", ".", "pytest", "pymongo<5", "pytz", "pyexecjs", "packaging"]], "env": {"NO_LOCAL_MONGO": "1"}, "options": [], "paths": ["tests"], "reserve": false, "fit": 888},
+  "arrow": {"repo": "arrow-py/arrow", "tag": "1.4.0", "install": [["-e", ".", "-r", "requirements/requirements-tests.txt"]], "options": [], "paths": ["tests"], "reserve": true, "fit": 1865},
+  "schema": {"repo": "keleshev/schema", "tag": "v0.7.8", "install": [["-e", ".", "pytest", "mock"]], "options": [], "paths": ["test_schema.py"], "reserve": true, "fit": 118},
+  "transitions": {"repo": "pytransitions/transitions", "tag": "0.9.3", "install": [["-e", ".", "pytest", "mock", "dill", "pycodestyle"]], "options": [], "paths": ["tests"], "reserve": true, "fit": 3143},
+  "boltons": {"repo": "mahmoud/boltons", "tag": "26.2.0", "install": [["-e", ".", "pytest"]], "options": [], "paths": ["tests"], "reserve": true, "fit": 519}
+}

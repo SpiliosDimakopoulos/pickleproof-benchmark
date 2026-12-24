@@ -1,0 +1,258 @@
+"""Scores the suites against the marks S0 to S3 of PROTOCOL3.md. From a2/score.py.
+
+    python p3/suite_score3.py RESULTS score.md disagreements.tsv
+
+RESULTS has one folder per suite, as suites.py writes it. Prints counts. Every checked exception where the
+tool and the pool do not agree, and every test that differed, goes to the tsv to be read by hand.
+"""
+
+import json
+import os
+import sys
+from collections import Counter
+from pathlib import Path
+from statistics import median
+
+from suites import AGAIN, SURE, chance, said_differs
+
+ALARM = ("crash", "unsendable", "replaced")
+FAULT = ("breaks", "replaced")
+SAME = {"ok": "equal", "changed": "changed"}
+ENOUGH = 10  # checked exceptions that a suite needs for S3
+QUIET = 5  # tests that differed and did not come back, or stayed open, over all suites
+MODULES = {"peewee": {"peewee", "playhouse"}, "smoke": {"smokepkg"}, "smoke-x": {"smokepkg"}}
+MODULES |= {"djangorestframework": {"rest_framework"}, "graphql-core": {"graphql"}, "poetry-core": {"poetry"}}
+DATA = Path(__file__).resolve().parents[1] / os.environ.get("ROUND", "p3")  # the folder with the lists of the round
+SUITES = json.loads((DATA / "suites.json").read_text("utf-8"))
+LOADED = {"none": [False, False], "off": [True, False], "report": [True, True], "fail": [True, True]}
+
+
+def share(part, whole):
+    return f"{part} of {whole}" + (f" ({100 * part / whole:.1f}%)" if whole else "")
+
+
+def problems(result):
+    """Why the suite did not run in all arms; empty if it did."""
+    runs, out = result.get("runs", []), []
+    if len(runs) != 7 or "fail" not in result:
+        return ["not all runs were made"]
+    for run in [*runs, result["fail"]]:
+        if run["exit"] not in (0, 1):
+            out.append(f"{run['label']}: exit {run['exit']}")
+        if run["loaded"] != LOADED[run["arm"]]:
+            out.append(f"{run['label']}: plugin {run['loaded']}")
+        if not run["tests"]:
+            out.append(f"{run['label']}: no tests")
+        fit = SUITES[result["suite"]]["fit"]  # what ran when pickleproof was not there yet
+        if abs(sum(run["tests"].values()) - fit) > 0.02 * fit:
+            out.append(f"{run['label']}: {sum(run['tests'].values())} tests, not {fit}")
+    if result.get("same_packages") is False:
+        out.append("packages changed")
+    return out
+
+
+def verdict(test, arm, result):
+    """One test that differed only with the plugin: what the repeats say about one arm.
+
+    "Odd" is a run whose outcome is not the usual one of the runs without the plugin.
+    """
+    usual = next(v for k, v in result["differing"][test].items() if k == "warm")
+    row = result.get("again", {}).get(f"{arm} {test.partition('::')[0]}")
+    if row is None or row["rounds"] < AGAIN:
+        return "not repeated 10 times"
+    odd, runs, odd_plain, runs_plain = said_differs(row["tests"][test], usual)
+    where = f"{odd} of {runs} with, {odd_plain} of {runs_plain} without"
+    if odd + odd_plain == 0:
+        whole = result.get("whole", {}).get(arm)
+        if whole is None or test not in whole["tests"] or whole["rounds"] < 3:
+            return "not repeated 3 times in the whole suite"
+        odd, runs, odd_plain, runs_plain = said_differs(whole["tests"][test], usual)
+        where = f"whole suite: {odd} of {runs} with, {odd_plain} of {runs_plain} without"
+        if odd == runs and not odd_plain:  # three of three cannot be surer
+            return f"fault of the plugin ({where})"
+    elif odd > odd_plain and chance(odd, runs, odd_plain, runs_plain) < SURE:
+        return f"fault of the plugin ({where})"
+    if odd_plain and odd_plain >= odd:
+        return f"also without it ({where})"
+    return f"open ({where})" if odd + odd_plain else f"did not come back ({where})"
+
+
+def ledger(folder):
+    rows = [
+        json.loads(line)
+        for path in sorted(folder.glob("cross.*.jsonl"))
+        for line in path.read_text("utf-8").splitlines()
+    ]
+    return (
+        [r for r in rows if "check" in r],
+        Counter(r["event"] for r in rows if r.get("event", "").startswith("not looked")),
+        [r for r in rows if r.get("event") == "finish"],
+    )
+
+
+def fail_run(name, result, checked, finish):
+    """Problems with the promise of `fail`: 0 becomes 1 exactly when a class of the project has a fault."""
+    if len(finish) != 1:
+        return [f"{len(finish)} finish rows"]
+    end, out = finish[0], []
+    mine = MODULES.get(name, {SUITES.get(name, {}).get("import", name)})
+    alarms = [r for r in checked if r["check"] in ALARM and not r["hidden"]]
+    for r in checked:
+        if (r["owner"] == "project") != (r["cls"].partition(".")[0] in mine):
+            out.append(f"owner of {r['cls']}: {r['owner']}")
+    due = any(r["owner"] == "project" for r in alarms)
+    wanted = 1 if end["before"] == 0 and due else end["before"]
+    if end["after"] != wanted:
+        out.append(f"status {end['before']} became {end['after']}, not {wanted}")
+    if result["fail"]["exit"] != end["after"]:
+        out.append(f"process ended with {result['fail']['exit']}, not {end['after']}")
+    if end["baseline"] or end["mode"] != "fail":
+        out.append("baseline or mode")
+    told = {f[3] for f in end["found"]}
+    known = {r["key"] for r in checked if r["check"] not in ("ok", "error") and not r["hidden"]}
+    if told != known:
+        out.append(f"{len(told ^ known)} findings differ between the ledger and the plugin")
+    return sorted(set(out))
+
+
+def table(lines, heads):
+    out = ["| " + " | ".join(heads) + " |", "|" + "---|" * len(heads)]
+    return "\n".join([*out, *("| " + " | ".join(map(str, line)) + " |" for line in lines)])
+
+
+def main():
+    names = sorted(p.parent.name for p in Path(sys.argv[1]).glob("*/result.json"))
+    suites, tests, checks, lost, per_class = [], [], [], [], {}
+    ran = s1_bad = quiet = left = enough = 0
+    ratios, slow = [], []
+    skipped, promises = Counter(), []
+    for name in names:
+        folder = Path(sys.argv[1]) / name
+        result = json.loads((folder / "result.json").read_text("utf-8"))
+        wrong = problems(result)
+        if wrong:
+            lost.append((name, "; ".join(wrong)))
+            s1_bad += 1  # a mark with an incomplete sample is not passed
+        ran += not wrong
+        runs = result.get("runs", [])
+        bad = Counter()
+        for test, arms in result.get("arms", {}).items():
+            for arm in arms:
+                says = verdict(test, arm, result)
+                bad[{"also": "explained", "open": "quiet", "did ": "quiet"}.get(says[:4], "not")] += 1
+                tests.append((name, test, arm, says))
+        exits = {arm: sorted({str(r["exit"]) for r in runs if r["arm"] == arm}) for arm in LOADED}
+        # Another exit code needs a test that differs, or nothing explains it.
+        moved = any(exits[a] != exits["none"] for a in ("off", "report"))
+        if moved and not bad and not result.get("left_out"):
+            bad["not"] += 1
+            tests.append((name, "exit code", "", str(exits)))
+        s1_bad += bool(bad["not"])
+        quiet += bad["quiet"]
+        left += len(result.get("left_out", {}))
+        times = {arm: [r["seconds"] for r in runs if r["arm"] == arm] for arm in LOADED}
+        ratio = "", ""
+        if not wrong:
+            base = median(times["none"])
+            ratio = tuple(median(times[a]) / base - 1 for a in ("report", "off"))
+            ratios.append(ratio[0])
+            if base > 20:
+                slow.append(ratio[0])
+        checked, events, finish = ledger(folder)
+        enough += not wrong and len(checked) >= ENOUGH
+        skipped.update(events)
+        if "fail" in result:
+            promises += [(name, p) for p in fail_run(name, result, checked, finish)]
+        checks += [{**r, "suite": name} for r in checked]
+        suites.append((
+            name,
+            sum(runs[0]["tests"].values()) if runs else 0,
+            *(" ".join(exits[a]) for a in ("none", "off", "report")),
+            *("/".join(f"{t:.1f}" for t in times[a]) for a in ("none", "off", "report")),
+            *(f"{100 * r:+.1f}%" if r != "" else "" for r in ratio),
+            len(result.get("left_out", {})),
+            bad["explained"],
+            bad["quiet"],
+            bad["not"],
+            len(checked),
+        ))  # fmt: skip
+
+    alarms = [r for r in checks if r["check"] in ALARM]
+    sure = [r for r in alarms if r["pool"] != "unclear"]
+    false = [r for r in sure if r["pool"] not in FAULT]
+    faults = [r for r in checks if r["pool"] in FAULT]
+    missed = [r for r in faults if r["check"] not in ALARM]
+    wrong_changed = [r for r in checks if r["check"] in SAME and r["pool"] in SAME.values()
+                     and SAME[r["check"]] != r["pool"]]  # fmt: skip
+    ok = {True: "pass", False: "FAIL"}
+    marks = [
+        ("S0", "suites that ran in all arms", share(ran, len(names)), ok[ran >= 8]),
+        ("S1", "suites with a fault of the plugin, or incomplete",
+         share(s1_bad, len(names)), ok[bool(names) and not s1_bad]),
+        ("S1", "tests that did not come back or stayed open", quiet, ok[bool(names) and quiet <= QUIET]),
+        ("S2", "extra time of report, median suite",
+         f"{100 * median(ratios):+.1f}%" if ratios else "", ok[bool(ratios) and median(ratios) <= 0.10]),
+        ("S2", "extra time of report, worst suite over 20 s",
+         f"{100 * max(slow):+.1f}%" if slow else "", ok[bool(slow) and max(slow) <= 0.25]),
+        ("S3", f"suites with at least {ENOUGH} exceptions checked", enough, ok[enough >= 8]),
+        ("S3", "false crash or cannot-be-sent", share(len(false), len(sure)), ok[bool(sure) and not false]),
+        ("S3", "missed real faults", share(len(missed), len(faults)),
+         ok[bool(faults) and len(missed) <= 0.02 * len(faults)]),
+        ("S3", "`fail` breaks its promise", len(promises), ok[bool(names) and not promises]),
+    ]  # fmt: skip
+    beside = [
+        ("exceptions checked", len(checks)),
+        ("tests left out, not the same without the plugin", left),
+        ("alarms the pool could not answer", share(len(alarms) - len(sure), len(alarms))),
+        ("all exceptions the pool could not answer",
+         share(sum(r["pool"] == "unclear" for r in checks), len(checks))),
+        ("alarms hidden as a mock", sum(bool(r.get("hidden")) for r in checks)),
+        ("of these, real in the pool", sum(bool(r.get("hidden")) and r["pool"] in FAULT for r in checks)),
+        ("errors of the check itself", sum(r["check"] == "error" for r in checks)),
+        ("changed against equal, either way", len(wrong_changed)),
+        *sorted(skipped.items()),
+    ]  # fmt: skip
+    for r in checks:
+        key = r["suite"], r["cls"], r["owner"]
+        per_class.setdefault(key, Counter())[f"{r['check']}/{r['pool']}"] += 1
+    found = [
+        (*key, ", ".join(f"{k} {n}" for k, n in sorted(count.items())))
+        for key, count in sorted(per_class.items())
+        if any(not k.startswith("ok/equal") for k in count)
+    ]
+    by_owner = Counter(
+        (suite, owner, what)
+        for (suite, _, owner), count in per_class.items()
+        for what in {k.partition("/")[0] for k in count} - {"ok"}
+    )
+    text = "\n\n".join([
+        "# Score of the suites, S0 to S3 (made by p3/suite_score3.py; unit of S3 = one checked exception)",
+        table(marks, ["Mark", "What", "Number", "Result"]),
+        table(beside, ["Beside the marks", "Number"]),
+        "Not run in all arms: " + ("; ".join(f"{n}: {w}" for n, w in lost) or "none"),
+        "Promise of `fail`: " + ("; ".join(f"{n}: {w}" for n, w in promises) or "kept everywhere"),
+        table(suites, ["Suite", "Tests", "Exit none", "off", "report", "Seconds none", "off", "report",
+                       "Extra report", "Extra off", "Left out", "Differ, also without", "quiet", "fault", "Checked"]),
+        "Classes with a finding, by suite and owner",
+        table([(*k, n) for k, n in sorted(by_owner.items())], ["Suite", "Owner", "Finding", "Classes"]),
+        "By class: check/pool and number of exceptions, without the classes that are fine everywhere",
+        table(found, ["Suite", "Class", "Owner", "Check/pool"]),
+    ])  # fmt: skip
+    Path(sys.argv[2]).write_text(text + "\n", "utf-8")
+    bad_rows = {id(r): r for r in [*false, *missed, *wrong_changed]}
+    bad_rows.update({id(r): r for r in checks if r["pool"] == "unclear" or r["check"] == "error"})
+    lines = [
+        "\t".join(map(str, (r["suite"], r["cls"], r["check"], r["pool"], r["detail"], r["test"])))
+        for r in bad_rows.values()
+    ]
+    lines += ["\t".join(("test", *row)) for row in tests]
+    Path(sys.argv[3]).write_text("\n".join(lines) + "\n", "utf-8")
+    for row in marks:
+        print(*row, sep=" | ")
+    for row in beside:
+        print(*row, sep=": ")
+    print(f"{len(lost)} incomplete, {len(tests)} test/arm rows differ, {len(lines)} rows to read")
+
+
+if __name__ == "__main__":
+    main()

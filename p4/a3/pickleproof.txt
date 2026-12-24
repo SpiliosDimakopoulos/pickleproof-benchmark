@@ -1,0 +1,3 @@
+# Known failures of pickleproof. Delete a line once its class is fixed.
+ordersync.errors.PaymentRejected crash TypeError
+ordersync.parser.ParseError crash TypeError

@@ -1,0 +1,44 @@
+name: p3-suites
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: fit, dev or run
+        required: true
+      suites:
+        description: JSON list of names in p3/suites.json
+        required: true
+      commit:
+        description: full commit of pickleproof
+        default: ""
+      round:
+        description: folder with the lists of the round
+        default: p3
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        suite: ${{ fromJSON(inputs.suites) }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python p3/suites.py "$MODE" "$SUITE" results $COMMIT
+        env:
+          ROUND: ${{ inputs.round }}
+          MODE: ${{ inputs.mode }}
+          SUITE: ${{ matrix.suite }}
+          COMMIT: ${{ inputs.commit }}
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: p3-${{ inputs.mode }}-${{ matrix.suite }}
+          path: results

@@ -1,0 +1,16 @@
+# How pickleproof is tested
+
+[pickleproof](https://github.com/SpiliosDimakopoulos/pickleproof) finds Python exceptions that cannot get back from a worker process. This repository checks it on packages it has never seen.
+
+Each round has a protocol, written before the first run: which packages, how they are chosen, what is counted, and the marks it must reach. After a round the tool may be fixed, and the next round takes new packages.
+
+| Round | Packages | Result |
+|---|---|---|
+| 1, [PROTOCOL2.md](PROTOCOL2.md) | 60 | failed |
+| 2, [PROTOCOL3.md](PROTOCOL3.md) | 60 | failed |
+| 3, [PROTOCOL4.md](PROTOCOL4.md) | 60 | failed: 29 of 389 real faults missed |
+| 4, [PROTOCOL5.md](PROTOCOL5.md) | 60 | not run yet |
+
+The packages are installed and run only on GitHub's runners (`.github/workflows`). `a1` holds the scripts for packages, `p3` those for test suites and for the cases written by hand. The lists and scores of rounds 2, 3 and 4 are in `p3`, `p4` and `p5`.
+
+Rounds 1 to 3 were run in a private repository, so the run numbers in the protocols and notes cannot be opened from here.

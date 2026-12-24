@@ -1,0 +1,2951 @@
+{
+ "chosen": [
+  {
+   "rank": 269,
+   "project": "griffelib",
+   "version": "2.5.0",
+   "names": [
+    "griffe"
+   ],
+   "wheel": "griffelib-2.5.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ca/32/3d23054a0c8d96fec75a3dfb5a9c3483ba227d9a3fc757b84afc2b6cc443/griffelib-2.5.0-py3-none-any.whl",
+   "sha256": "585fde796d3766998962a7cf9b7f8c4764087b54d53d40a1100611456552c1c8",
+   "counted": 13,
+   "unread": []
+  },
+  {
+   "rank": 274,
+   "project": "pyzmq",
+   "version": "27.3.0",
+   "names": [
+    "zmq"
+   ],
+   "wheel": "pyzmq-27.3.0-cp312-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/2c/62/e4721d8b8b9de685323717489a408521067a786cabc2b73ccd91aa9b9077/pyzmq-27.3.0-cp312-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl",
+   "sha256": "858fe25231e0fd8612da142efde019faa5ef63fa150a821a27870e791b38c798",
+   "counted": 13,
+   "unread": []
+  },
+  {
+   "rank": 276,
+   "project": "transformers",
+   "version": "5.27.1",
+   "names": [
+    "transformers"
+   ],
+   "wheel": "transformers-5.27.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/07/b3/ddfec4c96dec0665e71b5d3df9137959e934888d392fa491532b90e8ba12/transformers-5.27.1-py3-none-any.whl",
+   "sha256": "fa82934c056b7cbec8f5db14b2a9ed6ea80ca9e61594f35e434ce208ed5f3ca8",
+   "counted": 11,
+   "unread": []
+  },
+  {
+   "rank": 278,
+   "project": "ipython",
+   "version": "9.19.1",
+   "names": [
+    "IPython"
+   ],
+   "wheel": "ipython-9.19.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/06/1f/e56e6060d8607af0ef806d026914dd8e9ba77c8abd633eef94ce6d9eb529/ipython-9.19.1-py3-none-any.whl",
+   "sha256": "06158707d8bb83f0bb0f03cc358de185dcf2fe99187bbce03e9971c22616a7c5",
+   "counted": 24,
+   "unread": []
+  },
+  {
+   "rank": 279,
+   "project": "jedi",
+   "version": "0.20.2",
+   "names": [
+    "jedi"
+   ],
+   "wheel": "jedi-0.20.2-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/23/e3/9128c281649c71379718df4f3bf56ab9963a328a51ced875182047fb3e92/jedi-0.20.2-py2.py3-none-any.whl",
+   "sha256": "cd9f187fc3e25f7ebe0f512b436369db1f9d8b7c242a0b23159a7c0fd012fb1b",
+   "counted": 12,
+   "unread": []
+  },
+  {
+   "rank": 280,
+   "project": "parso",
+   "version": "0.8.8",
+   "names": [
+    "parso"
+   ],
+   "wheel": "parso-0.8.8-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/3f/fc/0a927d03596f10033d4c46170e06428475e2c805dcd374c1ddb605c561cf/parso-0.8.8-py2.py3-none-any.whl",
+   "sha256": "240c5454e1bd2bcde472260640c1bd2ca64ca208f9e774296275fe9ee231b98c",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 289,
+   "project": "watchdog",
+   "version": "7.1.1",
+   "names": [
+    "watchdog"
+   ],
+   "wheel": "watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/2a/71/982ce908118adf7c876b0946099a0cbff5cd4e22cf7ddd96ca22290df632/watchdog-7.1.1-py3-none-manylinux_2_17_x86_64.whl",
+   "sha256": "32b4c6b7fa0700782756b9faf868071c2a95249bbce48df5c3e0840b98fe8af5",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 290,
+   "project": "azure-storage-blob",
+   "version": "12.31.1",
+   "names": [
+    "azure.storage.blob"
+   ],
+   "wheel": "azure_storage_blob-12.31.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1a/93/b9f0dc477827887aef64012946bdba65e9aad67084ad38044661a72fe47d/azure_storage_blob-12.31.1-py3-none-any.whl",
+   "sha256": "9e012d5f4ab658b7cb8a4581329d7a7aa2bf5f39b4d63baeefaae7f9e90fe6f0",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 292,
+   "project": "reportlab",
+   "version": "5.2.0",
+   "names": [
+    "reportlab"
+   ],
+   "wheel": "reportlab-5.2.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/41/aa/4816e6962bf88ec5c73185a5bd2b5185cfe76c1768c26ab2977e46950064/reportlab-5.2.0-py3-none-any.whl",
+   "sha256": "f4a845887546f3df3fe67b5efc48742daa3bf5540a756921e1e3253f0cd70629",
+   "counted": 9,
+   "unread": []
+  },
+  {
+   "rank": 293,
+   "project": "snowflake-connector-python",
+   "version": "5.4.0",
+   "names": [
+    "snowflake.connector"
+   ],
+   "wheel": "snowflake_connector_python-5.4.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/0b/bb/1c125dc2250e83d547663637bb1f4ebea32abc9424f306f173dff8e18c0e/snowflake_connector_python-5.4.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+   "sha256": "f8795d0506095b36ac4321867df0cddbb94625306df8f06200cc3f57317f6071",
+   "counted": 36,
+   "unread": []
+  },
+  {
+   "rank": 294,
+   "project": "litellm",
+   "version": "1.115.0",
+   "names": [
+    "litellm",
+    "litellm_cli"
+   ],
+   "wheel": "litellm-1.115.0-cp310-abi3-manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/0d/1d/963a6284e2f19ab68992904dfc5b4bff272f09911e090173ba4b56311c16/litellm-1.115.0-cp310-abi3-manylinux_2_28_x86_64.whl",
+   "sha256": "04cc3a73f1194d2daf4b9997b8f46e798b2c90fbb27970eb4c7207000551474b",
+   "counted": 367,
+   "unread": []
+  },
+  {
+   "rank": 297,
+   "project": "beartype",
+   "version": "0.23.1",
+   "names": [
+    "beartype"
+   ],
+   "wheel": "beartype-0.23.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1c/cb/2f6aa982e2860c1156830db3da7f823b71784ed7d533ca289ea9b6c6347a/beartype-0.23.1-py3-none-any.whl",
+   "sha256": "4461b4dc57e3fdd6c8a8464b22cf118002eea107c33e9fef651c69068ab3cce3",
+   "counted": 148,
+   "unread": []
+  },
+  {
+   "rank": 301,
+   "project": "pyproject-hooks",
+   "version": "1.3.3",
+   "names": [
+    "pyproject_hooks"
+   ],
+   "wheel": "pyproject_hooks-1.3.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/85/11/044d1ae1b4ec0d7af88ee5bc91e081be1022533032b906a7bdabdbb60977/pyproject_hooks-1.3.3-py3-none-any.whl",
+   "sha256": "5fc53fdac9f7bd63fbcdc868fb5f90b4784d78a53a3d3388cd738b807441a20b",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 302,
+   "project": "cyclopts",
+   "version": "5.9.0",
+   "names": [
+    "cyclopts"
+   ],
+   "wheel": "cyclopts-5.9.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/a2/0e/75ecb4581c45adcec138a5a7e34e39f71c400e002d0d2af01ba25aa77838/cyclopts-5.9.0-py3-none-any.whl",
+   "sha256": "93ffd06566f431fa1bb2b7f1f67f2cc9177b3f41878aa03c857696324acf0a3f",
+   "counted": 22,
+   "unread": []
+  },
+  {
+   "rank": 303,
+   "project": "build",
+   "version": "1.6.1",
+   "names": [
+    "build"
+   ],
+   "wheel": "build-1.6.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ad/9b/9fb3585dabcd73a1b2a6267f63f62649347c9e6d072c9fde365b105abb2c/build-1.6.1-py3-none-any.whl",
+   "sha256": "ecd351a4be9d35a9eaaba244a7687143c9c7d4aea6ac964e7e7ddab20cbcf4e7",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 307,
+   "project": "nbformat",
+   "version": "5.11.1",
+   "names": [
+    "nbformat"
+   ],
+   "wheel": "nbformat-5.11.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1a/69/ee613f74085ca7103f79cd08d579c4f3177d1d26e5d3d9528d2d6536a707/nbformat-5.11.1-py3-none-any.whl",
+   "sha256": "cc6698fa75f4fab8755ead786317815f13a6fee3b53311c0abb1a8b51d52f7ec",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 308,
+   "project": "debugpy",
+   "version": "1.8.23",
+   "names": [
+    "debugpy"
+   ],
+   "wheel": "debugpy-1.8.23-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/04/90/727107de3bd0293183e511ef2dd89b2997b115593dfb8b0f58307f2ef11c/debugpy-1.8.23-py2.py3-none-any.whl",
+   "sha256": "3de923cdca73124a59f380cef34fbfd7c04d1b9640128247551959f85a9c9813",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 309,
+   "project": "cython",
+   "version": "3.3.2",
+   "names": [
+    "Cython",
+    "cython",
+    "pyximport"
+   ],
+   "wheel": "cython-3.3.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/27/c1/b51acd1bb1f807c6a8b7ac3b2f1cd9b65bdea8a54daa4423e4bd4060c66d/cython-3.3.2-py3-none-any.whl",
+   "sha256": "93ebae3f7d1cd0ce5e49cdc8df2e83c54596fe2f1971767738efb78f43e4032b",
+   "counted": 29,
+   "unread": []
+  },
+  {
+   "rank": 310,
+   "project": "sqlglot",
+   "version": "30.41.0",
+   "names": [
+    "sqlglot"
+   ],
+   "wheel": "sqlglot-30.41.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/f2/22/c0e526d34dfbc370daf1813558f023c412b71b0d088a6fee375cb58b289d/sqlglot-30.41.0-py3-none-any.whl",
+   "sha256": "fe974bf4560d68a748c2defe14eba2873af6308a16fb43aa482d7539d86ae502",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 312,
+   "project": "croniter",
+   "version": "8.0.1",
+   "names": [
+    "croniter"
+   ],
+   "wheel": "croniter-8.0.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/2f/a4/0762e60c2ea29bb5bc1e10aad800c3d9c025c9456ccf26e3e7303c966ce2/croniter-8.0.1-py3-none-any.whl",
+   "sha256": "cabb366b6f8b60d6951de25c0acfc66bb77055c38118de652f34d8c2093c6ae6",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 315,
+   "project": "langsmith",
+   "version": "0.18.3",
+   "names": [
+    "langsmith"
+   ],
+   "wheel": "langsmith-0.18.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/3d/3c/11c945389ba11d23ca0911ba7949e1c5042ad189b535581b40a3cc34c493/langsmith-0.18.3-py3-none-any.whl",
+   "sha256": "fd99931696dc588e0272f9fe71d50af503b6da11ad8cb8f1b75f7a3b791149a2",
+   "counted": 59,
+   "unread": []
+  },
+  {
+   "rank": 316,
+   "project": "pyperclip",
+   "version": "1.11.0",
+   "names": [
+    "pyperclip"
+   ],
+   "wheel": "pyperclip-1.11.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/df/80/fc9d01d5ed37ba4c42ca2b55b4339ae6e200b456be3a1aaddf4a9fa99b8c/pyperclip-1.11.0-py3-none-any.whl",
+   "sha256": "299403e9ff44581cb9ba2ffeed69c7aa96a008622ad0c46cb575ca75b5b84273",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 317,
+   "project": "duckdb",
+   "version": "2.0.1",
+   "names": [
+    "_duckdb",
+    "adbc_driver_duckdb",
+    "duckdb"
+   ],
+   "wheel": "duckdb-2.0.1-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/0d/3e/da0560077b09e964a42c9e4ec735610aaf24e8f010aa46d33c3ef62760e1/duckdb-2.0.1-cp312-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "sha256": "39ffeb136abed770a496e5592a464f18a07b1543e7ddb1ff6453215e179f1647",
+   "counted": 28,
+   "unread": []
+  },
+  {
+   "rank": 319,
+   "project": "isort",
+   "version": "9.0.2",
+   "names": [
+    "isort"
+   ],
+   "wheel": "isort-9.0.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/8b/c9/0849e74b868ef10312eecfc24278710e97dd14bc49c1df629d7df142d318/isort-9.0.2-py3-none-any.whl",
+   "sha256": "6c29deeb39698a8717823b7f75b2ac58c5e8ab8dcf6cf31205a72a6617fb454e",
+   "counted": 14,
+   "unread": []
+  },
+  {
+   "rank": 323,
+   "project": "jupyter-client",
+   "version": "8.10.0",
+   "names": [
+    "jupyter_client"
+   ],
+   "wheel": "jupyter_client-8.10.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0f/88/7c548de1f6c2ade7c931a3282da73f9274fa6a1531091be682f89c85efb9/jupyter_client-8.10.0-py3-none-any.whl",
+   "sha256": "5f73f24f22fa25192cfff6b23c051932a2473a797b05734aff495b392103e14e",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 327,
+   "project": "py-key-value-aio",
+   "version": "0.5.0",
+   "names": [
+    "key_value"
+   ],
+   "wheel": "py_key_value_aio-0.5.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/55/3e/1bf1b3cf3966304aec991bb6152e295493c77fad68a08694346d95290650/py_key_value_aio-0.5.0-py3-none-any.whl",
+   "sha256": "14268b72d1e2b94268c5b457a9bb065e9ee031c6617fa9c5adac795a776ccbfa",
+   "counted": 19,
+   "unread": []
+  },
+  {
+   "rank": 330,
+   "project": "databricks-sdk",
+   "version": "0.180.0",
+   "names": [
+    "databricks"
+   ],
+   "wheel": "databricks_sdk-0.180.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/f2/02/bcb9ab0f0299531fec5bc1b35c5f53aef0486916ea3417b821bdf8b9c136/databricks_sdk-0.180.0-py3-none-any.whl",
+   "sha256": "6d4912af666e165e647fb70941fc078b58f6d57120828f6c6c89a0b3b5f0a459",
+   "counted": 26,
+   "unread": []
+  },
+  {
+   "rank": 331,
+   "project": "xlrd",
+   "version": "2.0.2",
+   "names": [
+    "xlrd"
+   ],
+   "wheel": "xlrd-2.0.2-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1a/62/c8d562e7766786ba6587d09c5a8ba9f718ed3fa8af7f4553e8f91c36f302/xlrd-2.0.2-py2.py3-none-any.whl",
+   "sha256": "ea762c3d29f4cca48d82df517b6d89fbce4db3107f9d78713e48cd321d5c9aa9",
+   "counted": 9,
+   "unread": []
+  },
+  {
+   "rank": 334,
+   "project": "google-cloud-aiplatform",
+   "version": "2.13.0",
+   "names": [
+    "agentplatform",
+    "google.cloud.aiplatform",
+    "google.cloud.aiplatform_v1",
+    "google.cloud.aiplatform_v1beta1",
+    "vertex_ray",
+    "vertexai"
+   ],
+   "wheel": "google_cloud_aiplatform-2.13.0-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/67/9f/804b47fbc1408d1b258552314312610617d89f4d0a4c03a490dff5fa6cb5/google_cloud_aiplatform-2.13.0-py2.py3-none-any.whl",
+   "sha256": "bacb34cf01d6e9b6f38d2e4a9846d4d7c31ab2b163c21dd0e43c5c08ed817114",
+   "counted": 13,
+   "unread": []
+  },
+  {
+   "rank": 335,
+   "project": "pycryptodome",
+   "version": "4.8.0",
+   "names": [
+    "Crypto"
+   ],
+   "wheel": "pycryptodome-4.8.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/d0/03/2573163d7d9f89d573791672c5f2b7bd46cf39300e8f3e88599d4b8e2a7b/pycryptodome-4.8.0-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+   "sha256": "5e9e11bd78cd597c1b1c77097f5538c769de9fe3197619a83d089042359ba7d4",
+   "counted": 11,
+   "unread": []
+  },
+  {
+   "rank": 337,
+   "project": "awscli",
+   "version": "1.46.3",
+   "names": [
+    "awscli"
+   ],
+   "wheel": "awscli-1.46.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e4/2d/adc2674fcb983720e77f5bfd76d89c0577a566dd89b2d29d298af11ea351/awscli-1.46.3-py3-none-any.whl",
+   "sha256": "94c561c1b1b2cf0978ec8d87d956c26c807555438593eec29ea90602b9518cfb",
+   "counted": 223,
+   "unread": []
+  },
+  {
+   "rank": 341,
+   "project": "awswrangler",
+   "version": "3.19.0",
+   "names": [
+    "awswrangler"
+   ],
+   "wheel": "awswrangler-3.19.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/48/2b/e35ad1c0ede6623bed46817beb2b5b7b5f291c8749b48acc55e0a6a7abaf/awswrangler-3.19.0-py3-none-any.whl",
+   "sha256": "1a6b02f1413f6ec6249fe79e4e10a2641e3f0a0559dc9f376bcfe0958f07613a",
+   "counted": 43,
+   "unread": []
+  },
+  {
+   "rank": 343,
+   "project": "pdfminer-six",
+   "version": "20260107",
+   "names": [
+    "pdfminer"
+   ],
+   "wheel": "pdfminer_six-20260107-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/20/8b/28c4eaec9d6b036a52cb44720408f26b1a143ca9bce76cc19e8f5de00ab4/pdfminer_six-20260107-py3-none-any.whl",
+   "sha256": "366585ba97e80dffa8f00cebe303d2f381884d8637af4ce422f1df3ef38111a9",
+   "counted": 36,
+   "unread": []
+  },
+  {
+   "rank": 344,
+   "project": "multiprocess",
+   "version": "0.70.19",
+   "names": [
+    "_multiprocess",
+    "multiprocess"
+   ],
+   "wheel": "multiprocess-0.70.19-py312-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/71/70/38998b950a97ea279e6bd657575d22d1a2047256caf707d9a10fbce4f065/multiprocess-0.70.19-py312-none-any.whl",
+   "sha256": "3a56c0e85dd5025161bac5ce138dcac1e49174c7d8e74596537e729fd5c53c28",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 345,
+   "project": "pymysql",
+   "version": "1.2.4",
+   "names": [
+    "pymysql"
+   ],
+   "wheel": "pymysql-1.2.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/a3/60/acffa1e7261fdc68fadf6f196b66058e03dcb3df239f2c0acbfd11165845/pymysql-1.2.4-py3-none-any.whl",
+   "sha256": "e169bed906168fffd0088925f45b3df024c2775c6fd128da0df773d47c458840",
+   "counted": 11,
+   "unread": []
+  },
+  {
+   "rank": 346,
+   "project": "argon2-cffi",
+   "version": "25.1.0",
+   "names": [
+    "argon2"
+   ],
+   "wheel": "argon2_cffi-25.1.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/4f/d3/a8b22fa575b297cd6e3e3b0155c7e25db170edf1c74783d6a31a2490b8d9/argon2_cffi-25.1.0-py3-none-any.whl",
+   "sha256": "fdc8b074db390fccb6eb4a3604ae7231f219aa669a2652e0f20e16ba513d5741",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 351,
+   "project": "fastmcp-slim",
+   "version": "4.2.11",
+   "names": [
+    "fastmcp"
+   ],
+   "wheel": "fastmcp_slim-4.2.11-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/24/9a/136f034a821ce1382911ebae93a5a5f27407a36da4b5760db5824afdacc7/fastmcp_slim-4.2.11-py3-none-any.whl",
+   "sha256": "a7ca6d08c609a645ffb8931c37b4a5c7efbabdc8a965871f9ae3885c658e3649",
+   "counted": 40,
+   "unread": []
+  },
+  {
+   "rank": 358,
+   "project": "pytokens",
+   "version": "0.4.1",
+   "names": [
+    "pytokens"
+   ],
+   "wheel": "pytokens-0.4.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/c6/78/397db326746f0a342855b81216ae1f0a32965deccfd7c830a2dbc66d2483/pytokens-0.4.1-py3-none-any.whl",
+   "sha256": "26cef14744a8385f35d0e095dc8b3a7583f6c953c2e3d269c7f82484bf5ad2de",
+   "counted": 9,
+   "unread": []
+  },
+  {
+   "rank": 360,
+   "project": "typedload",
+   "version": "2.41",
+   "names": [
+    "typedload"
+   ],
+   "wheel": "typedload-2.41-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/32/a7/910bdaf944e2e68226082c2aad75716c3331f6a93743c1c3f38b533711fa/typedload-2.41-py3-none-any.whl",
+   "sha256": "6d29ab64918ac30a756e1cf383e4fd122ce058a240a48cd323a46ae82c3f44b6",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 366,
+   "project": "shapely",
+   "version": "2.2.0",
+   "names": [
+    "shapely"
+   ],
+   "wheel": "shapely-2.2.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/ad/87/6842e4c996914a47b6bfd3ef14a543e67e993f86a9ea5679c34efc9314ab/shapely-2.2.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+   "sha256": "650a5f4d8a8e3c96982079d8c99b6ddbe6602bbd1e34c75c2b95dbc0d28ac997",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 370,
+   "project": "vcs-versioning",
+   "version": "2.6.0",
+   "names": [
+    "vcs_versioning"
+   ],
+   "wheel": "vcs_versioning-2.6.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/73/1d/ad4064bf12f4503bf61e65d74c93c523672776d25ee0a06aaf42ae09ef3f/vcs_versioning-2.6.0-py3-none-any.whl",
+   "sha256": "f8bebd1302ebc12e67ceb30fc7dd698ec969414b6fa43b30c3f14ac9b1e72c41",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 371,
+   "project": "faker",
+   "version": "40.83.0",
+   "names": [
+    "faker"
+   ],
+   "wheel": "faker-40.83.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ed/5f/9400d7011cb65f18de9fd74fe47596bf03a2b2a91e5df25f64d649b6960a/faker-40.83.0-py3-none-any.whl",
+   "sha256": "0e801b48607cb527c5b8758fb69f07fd5e627ac022e86882fbfb97e7db4273dc",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 372,
+   "project": "hypothesis",
+   "version": "6.177.3",
+   "names": [
+    "_hypothesis_ftz_detector",
+    "_hypothesis_globals",
+    "_hypothesis_pytestplugin",
+    "hypothesis"
+   ],
+   "wheel": "hypothesis-6.177.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/0b/08/c39c716549fce66c7ad7d53af7a775d2a6113bb5aebd4f1e19b750019e96/hypothesis-6.177.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+   "sha256": "babe030658475069aedea12a01902130fb8c831850bd939c3798b08ee2ce41a4",
+   "counted": 33,
+   "unread": []
+  },
+  {
+   "rank": 376,
+   "project": "pdfplumber",
+   "version": "0.11.11",
+   "names": [
+    "pdfplumber"
+   ],
+   "wheel": "pdfplumber-0.11.11-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/25/27/0b40cb094fe566445fef76ff5c458b63031baf17c246b40b116d472ce2ac/pdfplumber-0.11.11-py3-none-any.whl",
+   "sha256": "81fd7c493ac69a0645a68da49320e4e2cace05d99824439accc7b5b3d955f3bc",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 378,
+   "project": "invoke",
+   "version": "3.0.3",
+   "names": [
+    "invoke"
+   ],
+   "wheel": "invoke-3.0.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/5a/de/bbc12563bbf979618d17625a4e753ff7a078523e28d870d3626daa97261a/invoke-3.0.3-py3-none-any.whl",
+   "sha256": "f11327165e5cbb89b2ad1d88d3292b5113332c43b8553b494da435d6ec6f5053",
+   "counted": 14,
+   "unread": []
+  },
+  {
+   "rank": 380,
+   "project": "numba",
+   "version": "0.68.1",
+   "names": [
+    "numba"
+   ],
+   "wheel": "numba-0.68.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/43/23/0813ab091f60403c33cb741392ae77db13324587748df6f52167bf3a2404/numba-0.68.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+   "sha256": "8b33fee239194b9b6cb9b176f3c2563b94e5882fd846748ad0cf960daeee5406",
+   "counted": 69,
+   "unread": []
+  },
+  {
+   "rank": 383,
+   "project": "polars",
+   "version": "2.2.0",
+   "names": [
+    "polars"
+   ],
+   "wheel": "polars-2.2.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/03/bd/f7e92f928be51649fb5ab5b230a5a1ff86c43402836b8989d16c6491fe75/polars-2.2.0-py3-none-any.whl",
+   "sha256": "892770de126ceb0233e7dee9084c69bd49dd3c8939f90c4a53eb7b5dc735d60f",
+   "counted": 38,
+   "unread": []
+  },
+  {
+   "rank": 385,
+   "project": "wsproto",
+   "version": "1.3.2",
+   "names": [
+    "wsproto"
+   ],
+   "wheel": "wsproto-1.3.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/a4/f5/10b68b7b1544245097b2a1b8238f66f2fc6dcaeb24ba5d917f52bd2eed4f/wsproto-1.3.2-py3-none-any.whl",
+   "sha256": "61eea322cdf56e8cc904bd3ad7573359a242ba65688716b0710a5eb12beab584",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 394,
+   "project": "antlr4-python3-runtime",
+   "version": "4.13.2",
+   "names": [
+    "antlr4"
+   ],
+   "wheel": "antlr4_python3_runtime-4.13.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/89/03/a851e84fcbb85214dc637b6378121ef9a0dd61b4c65264675d8a5c9b1ae7/antlr4_python3_runtime-4.13.2-py3-none-any.whl",
+   "sha256": "fe3835eb8d33daece0e799090eda89719dbccee7aa39ef94eed3818cafa5a7e8",
+   "counted": 11,
+   "unread": []
+  },
+  {
+   "rank": 399,
+   "project": "typeguard",
+   "version": "4.7.0",
+   "names": [
+    "typeguard"
+   ],
+   "wheel": "typeguard-4.7.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d3/1e/c766744774d5cdf7733f183b52941ca80e201e9f523900aceb00d832bdb1/typeguard-4.7.0-py3-none-any.whl",
+   "sha256": "18464521f97ed12123218be0feaa0ede5ec4e55c09ee30ebe3ada7b2266d5674",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 402,
+   "project": "psycopg-pool",
+   "version": "3.3.4",
+   "names": [
+    "psycopg_pool"
+   ],
+   "wheel": "psycopg_pool-3.3.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/f5/e4/1f7849571176e45c606c1ee06d9a47963a21ec32bf6e1d9e1bbddcb2fc29/psycopg_pool-3.3.4-py3-none-any.whl",
+   "sha256": "be97c68ac0bf7c9eb95cd9640a5844e0eff3c5151df8805894d8873f30a8cecd",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 408,
+   "project": "datasets",
+   "version": "5.2.0",
+   "names": [
+    "datasets"
+   ],
+   "wheel": "datasets-5.2.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ae/22/c92c96de701dd7441f553adaaa480801ff3d37575486ef82df651a45f0ec/datasets-5.2.0-py3-none-any.whl",
+   "sha256": "4be9e2882caaf5db13eadc39e93f3da2a995187b99acebac1595bf6c58dfa927",
+   "counted": 36,
+   "unread": []
+  },
+  {
+   "rank": 411,
+   "project": "py4j",
+   "version": "0.10.9.9",
+   "names": [
+    "py4j"
+   ],
+   "wheel": "py4j-0.10.9.9-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/bd/db/ea0203e495be491c85af87b66e37acfd3bf756fd985f87e46fc5e3bf022c/py4j-0.10.9.9-py2.py3-none-any.whl",
+   "sha256": "c7c26e4158defb37b0bb124933163641a2ff6e3a3913f7811b0ddbe07ed61533",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 412,
+   "project": "nbclient",
+   "version": "0.11.0",
+   "names": [
+    "nbclient"
+   ],
+   "wheel": "nbclient-0.11.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/36/c9/94d73e5a01c5b926c3fa2496e97d7a8dc28ed5a77c0b2ed712f1a62e6694/nbclient-0.11.0-py3-none-any.whl",
+   "sha256": "ef7fa0d59d6e1d41103933d8a445a18d5de860ca6b613b87b8574accdb3c2895",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 416,
+   "project": "plotly",
+   "version": "7.3.0",
+   "names": [
+    "_plotly_utils",
+    "plotly"
+   ],
+   "wheel": "plotly-7.3.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e1/b3/1bb7b65d04080486c19069a2011dbb0efac4e6e427bb3b8d3f26e2d36626/plotly-7.3.0-py3-none-any.whl",
+   "sha256": "b8f1723ead232c788fd26f1d49d2635d99f0040fc3b4a2544c4d90c490af6e95",
+   "counted": 13,
+   "unread": []
+  },
+  {
+   "rank": 417,
+   "project": "nbconvert",
+   "version": "7.18.0",
+   "names": [
+    "nbconvert"
+   ],
+   "wheel": "nbconvert-7.18.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/5c/3d/cb2692e9c8a7ea4207586c71ab62077365ca0a4db4d7da989b2db899a7fc/nbconvert-7.18.0-py3-none-any.whl",
+   "sha256": "c4162cfa558ac93d9db35accbb5cf0519ec535e68815330a0953223fea8ed46d",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 420,
+   "project": "deepdiff",
+   "version": "9.3.0",
+   "names": [
+    "deepdiff"
+   ],
+   "wheel": "deepdiff-9.3.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/9b/b5/a9e24b8fa2dca63d7afc93fa35bb662f2f5f8cc3164b641e5268426d8701/deepdiff-9.3.0-py3-none-any.whl",
+   "sha256": "076ad16c55adeb15b37daa7d6091733d9311a6c857dcdedec5d9d4f019860fce",
+   "counted": 10,
+   "unread": []
+  },
+  {
+   "rank": 422,
+   "project": "wcmatch",
+   "version": "13.0.2",
+   "names": [
+    "wcmatch"
+   ],
+   "wheel": "wcmatch-13.0.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/53/7c/f87a69260483dc5a871cc95fbd2f07feb0e65ece3901d2daf2c9a88e882c/wcmatch-13.0.2-py3-none-any.whl",
+   "sha256": "e1ec0c2dd63ac766fdc8cedcc20786cb76593bdb7f6051665e756a07ef6d5cf9",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 423,
+   "project": "jsonpath-ng",
+   "version": "1.18.0",
+   "names": [
+    "jsonpath_ng"
+   ],
+   "wheel": "jsonpath_ng-1.18.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d6/77/626489efc6c6773bea612b93f9b8b4e817789c47251ec43a140948bb44f5/jsonpath_ng-1.18.0-py3-none-any.whl",
+   "sha256": "9ac6c390bb4119d82504c047d430fb8785cb135458e5a1c2874a4246fa900f6a",
+   "counted": 9,
+   "unread": []
+  },
+  {
+   "rank": 430,
+   "project": "langgraph-sdk",
+   "version": "0.4.17",
+   "names": [
+    "langgraph_sdk"
+   ],
+   "wheel": "langgraph_sdk-0.4.17-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/a1/68/bb3ff8ecfc4160a74f4c1da911881f015f9a91dce53d63b224c9c585da8e/langgraph_sdk-0.4.17-py3-none-any.whl",
+   "sha256": "e73b9e9bc5724fd721a39cfe7e4cb8f2d9660595e2c6eb59bb878d271e725561",
+   "counted": 17,
+   "unread": []
+  }
+ ],
+ "log": [
+  {
+   "rank": 1,
+   "project": "boto3",
+   "result": "among the 51"
+  },
+  {
+   "rank": 2,
+   "project": "packaging",
+   "result": "among the 51"
+  },
+  {
+   "rank": 3,
+   "project": "typing-extensions",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 4,
+   "project": "certifi",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 5,
+   "project": "idna",
+   "result": "among the 51"
+  },
+  {
+   "rank": 6,
+   "project": "urllib3",
+   "result": "among the 51"
+  },
+  {
+   "rank": 7,
+   "project": "charset-normalizer",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 8,
+   "project": "requests",
+   "result": "among the 51"
+  },
+  {
+   "rank": 9,
+   "project": "cryptography",
+   "result": "among the 51"
+  },
+  {
+   "rank": 10,
+   "project": "pyyaml",
+   "result": "among the 51"
+  },
+  {
+   "rank": 11,
+   "project": "pluggy",
+   "result": "among the 51"
+  },
+  {
+   "rank": 12,
+   "project": "cffi",
+   "result": "among the 51"
+  },
+  {
+   "rank": 13,
+   "project": "python-dateutil",
+   "result": "among the 51"
+  },
+  {
+   "rank": 14,
+   "project": "pycparser",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 15,
+   "project": "pygments",
+   "result": "among the 51"
+  },
+  {
+   "rank": 16,
+   "project": "pydantic",
+   "result": "among the 51"
+  },
+  {
+   "rank": 17,
+   "project": "pydantic-core",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 18,
+   "project": "numpy",
+   "result": "among the 51"
+  },
+  {
+   "rank": 19,
+   "project": "click",
+   "result": "among the 51"
+  },
+  {
+   "rank": 20,
+   "project": "setuptools",
+   "result": "among the 51"
+  },
+  {
+   "rank": 21,
+   "project": "anyio",
+   "result": "among the 51"
+  },
+  {
+   "rank": 22,
+   "project": "typing-inspection",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 23,
+   "project": "annotated-types",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 24,
+   "project": "pytest",
+   "result": "among the 51"
+  },
+  {
+   "rank": 25,
+   "project": "h11",
+   "result": "among the 51"
+  },
+  {
+   "rank": 26,
+   "project": "iniconfig",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 27,
+   "project": "botocore",
+   "result": "among the 51"
+  },
+  {
+   "rank": 28,
+   "project": "six",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 29,
+   "project": "attrs",
+   "result": "among the 51"
+  },
+  {
+   "rank": 30,
+   "project": "markupsafe",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 31,
+   "project": "httpx",
+   "result": "among the 51"
+  },
+  {
+   "rank": 32,
+   "project": "httpcore",
+   "result": "among the 51"
+  },
+  {
+   "rank": 33,
+   "project": "protobuf",
+   "result": "among the 51"
+  },
+  {
+   "rank": 34,
+   "project": "python-dotenv",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 35,
+   "project": "pyjwt",
+   "result": "among the 51"
+  },
+  {
+   "rank": 36,
+   "project": "s3transfer",
+   "result": "among the 51"
+  },
+  {
+   "rank": 37,
+   "project": "opentelemetry-api",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 38,
+   "project": "tzdata",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 39,
+   "project": "starlette",
+   "result": "among the 51"
+  },
+  {
+   "rank": 40,
+   "project": "pandas",
+   "result": "among the 51"
+  },
+  {
+   "rank": 41,
+   "project": "pillow",
+   "result": "among the 51"
+  },
+  {
+   "rank": 42,
+   "project": "jinja2",
+   "result": "among the 51"
+  },
+  {
+   "rank": 43,
+   "project": "uvicorn",
+   "result": "among the 51"
+  },
+  {
+   "rank": 44,
+   "project": "rpds-py",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 45,
+   "project": "jsonschema",
+   "result": "among the 51"
+  },
+  {
+   "rank": 46,
+   "project": "platformdirs",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 47,
+   "project": "referencing",
+   "result": "among the 51"
+  },
+  {
+   "rank": 48,
+   "project": "jsonschema-specifications",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 49,
+   "project": "pathspec",
+   "result": "among the 51"
+  },
+  {
+   "rank": 50,
+   "project": "filelock",
+   "result": "among the 51"
+  },
+  {
+   "rank": 51,
+   "project": "jmespath",
+   "result": "among the 51"
+  },
+  {
+   "rank": 52,
+   "project": "markdown-it-py",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 53,
+   "project": "pip",
+   "result": "among the 51"
+  },
+  {
+   "rank": 54,
+   "project": "tomlkit",
+   "result": "among the 51"
+  },
+  {
+   "rank": 55,
+   "project": "rich",
+   "result": "among the 51"
+  },
+  {
+   "rank": 56,
+   "project": "fsspec",
+   "result": "among the 51"
+  },
+  {
+   "rank": 57,
+   "project": "mdurl",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 58,
+   "project": "annotated-doc",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 59,
+   "project": "multidict",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 60,
+   "project": "aiobotocore",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 61,
+   "project": "yarl",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 62,
+   "project": "aiohttp",
+   "result": "among the 51"
+  },
+  {
+   "rank": 63,
+   "project": "fastapi",
+   "result": "among the 51"
+  },
+  {
+   "rank": 64,
+   "project": "websockets",
+   "result": "among the 51"
+  },
+  {
+   "rank": 65,
+   "project": "propcache",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 66,
+   "project": "python-multipart",
+   "result": "among the 51"
+  },
+  {
+   "rank": 67,
+   "project": "frozenlist",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 68,
+   "project": "sniffio",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 69,
+   "project": "pydantic-settings",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 70,
+   "project": "aiosignal",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 71,
+   "project": "aiohappyeyeballs",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 72,
+   "project": "googleapis-common-protos",
+   "result": "no import name"
+  },
+  {
+   "rank": 73,
+   "project": "tqdm",
+   "result": "among the 51"
+  },
+  {
+   "rank": 74,
+   "project": "pyasn1",
+   "result": "among the 51"
+  },
+  {
+   "rank": 75,
+   "project": "pytz",
+   "result": "among the 51"
+  },
+  {
+   "rank": 76,
+   "project": "httpx2",
+   "result": "among the 51"
+  },
+  {
+   "rank": 77,
+   "project": "truststore",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 78,
+   "project": "httpcore2",
+   "result": "among the 51"
+  },
+  {
+   "rank": 79,
+   "project": "wrapt",
+   "result": "among the 51"
+  },
+  {
+   "rank": 80,
+   "project": "ruff",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 81,
+   "project": "google-auth",
+   "result": "among the 51"
+  },
+  {
+   "rank": 82,
+   "project": "lxml",
+   "result": "among the 51"
+  },
+  {
+   "rank": 83,
+   "project": "trove-classifiers",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 84,
+   "project": "jiter",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 85,
+   "project": "sqlalchemy",
+   "result": "among the 51"
+  },
+  {
+   "rank": 86,
+   "project": "scipy",
+   "result": "among the 51"
+  },
+  {
+   "rank": 87,
+   "project": "tenacity",
+   "result": "among the 51"
+  },
+  {
+   "rank": 88,
+   "project": "hatchling",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 89,
+   "project": "pyarrow",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 90,
+   "project": "greenlet",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 91,
+   "project": "regex",
+   "result": "among the 51"
+  },
+  {
+   "rank": 92,
+   "project": "pyparsing",
+   "result": "among the 51"
+  },
+  {
+   "rank": 93,
+   "project": "psutil",
+   "result": "among the 51"
+  },
+  {
+   "rank": 94,
+   "project": "pyasn1-modules",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 95,
+   "project": "zipp",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 96,
+   "project": "openai",
+   "result": "among the 51"
+  },
+  {
+   "rank": 97,
+   "project": "watchfiles",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 98,
+   "project": "grpcio-status",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 99,
+   "project": "importlib-metadata",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 100,
+   "project": "grpcio",
+   "result": "among the 51"
+  },
+  {
+   "rank": 101,
+   "project": "openpyxl",
+   "result": "among the 51"
+  },
+  {
+   "rank": 102,
+   "project": "et-xmlfile",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 103,
+   "project": "wheel",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 104,
+   "project": "soupsieve",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 105,
+   "project": "sse-starlette",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 106,
+   "project": "opentelemetry-semantic-conventions",
+   "result": "no release"
+  },
+  {
+   "rank": 107,
+   "project": "coverage",
+   "result": "among the 51"
+  },
+  {
+   "rank": 108,
+   "project": "opentelemetry-sdk",
+   "result": "among the 51"
+  },
+  {
+   "rank": 109,
+   "project": "google-api-core",
+   "result": "among the 51"
+  },
+  {
+   "rank": 110,
+   "project": "mcp",
+   "result": "among the 51"
+  },
+  {
+   "rank": 111,
+   "project": "distro",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 112,
+   "project": "beautifulsoup4",
+   "result": "among the 51"
+  },
+  {
+   "rank": 113,
+   "project": "shellingham",
+   "result": "among the 51"
+  },
+  {
+   "rank": 114,
+   "project": "mypy-extensions",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 115,
+   "project": "typer",
+   "result": "among the 51"
+  },
+  {
+   "rank": 116,
+   "project": "docstring-parser",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 117,
+   "project": "dnspython",
+   "result": "among the 51"
+  },
+  {
+   "rank": 118,
+   "project": "huggingface-hub",
+   "result": "among the 51"
+  },
+  {
+   "rank": 119,
+   "project": "wcwidth",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 120,
+   "project": "defusedxml",
+   "result": "among the 51"
+  },
+  {
+   "rank": 121,
+   "project": "editables",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 122,
+   "project": "networkx",
+   "result": "among the 51"
+  },
+  {
+   "rank": 123,
+   "project": "colorama",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 124,
+   "project": "uvloop",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 125,
+   "project": "cachetools",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 126,
+   "project": "opentelemetry-proto",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 127,
+   "project": "pytest-asyncio",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 128,
+   "project": "proto-plus",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 129,
+   "project": "httptools",
+   "result": "among the 51"
+  },
+  {
+   "rank": 130,
+   "project": "fonttools",
+   "result": "among the 51"
+  },
+  {
+   "rank": 131,
+   "project": "requests-oauthlib",
+   "result": "among the 51"
+  },
+  {
+   "rank": 132,
+   "project": "oauthlib",
+   "result": "among the 51"
+  },
+  {
+   "rank": 133,
+   "project": "opentelemetry-exporter-otlp-proto-common",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 134,
+   "project": "more-itertools",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 135,
+   "project": "pytest-cov",
+   "result": "among the 51"
+  },
+  {
+   "rank": 136,
+   "project": "tomli",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 137,
+   "project": "werkzeug",
+   "result": "among the 51"
+  },
+  {
+   "rank": 138,
+   "project": "redis",
+   "result": "among the 51"
+  },
+  {
+   "rank": 139,
+   "project": "hf-xet",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 140,
+   "project": "virtualenv",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 141,
+   "project": "sortedcontainers",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 142,
+   "project": "s3fs",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 143,
+   "project": "exceptiongroup",
+   "result": "among the 51"
+  },
+  {
+   "rank": 144,
+   "project": "mako",
+   "result": "among the 51"
+  },
+  {
+   "rank": 145,
+   "project": "alembic",
+   "result": "among the 51"
+  },
+  {
+   "rank": 146,
+   "project": "msgpack",
+   "result": "among the 51"
+  },
+  {
+   "rank": 147,
+   "project": "opentelemetry-exporter-otlp-proto-http",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 148,
+   "project": "psycopg2-binary",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 149,
+   "project": "cloudpickle",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 150,
+   "project": "distlib",
+   "result": "among the 51"
+  },
+  {
+   "rank": 151,
+   "project": "psycopg",
+   "result": "among the 51"
+  },
+  {
+   "rank": 152,
+   "project": "tiktoken",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 153,
+   "project": "threadpoolctl",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 154,
+   "project": "tabulate",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 155,
+   "project": "orjson",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 156,
+   "project": "tokenizers",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 157,
+   "project": "psycopg-binary",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 158,
+   "project": "scikit-learn",
+   "result": "among the 51"
+  },
+  {
+   "rank": 159,
+   "project": "execnet",
+   "result": "among the 51"
+  },
+  {
+   "rank": 160,
+   "project": "pytest-xdist",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 161,
+   "project": "prompt-toolkit",
+   "result": "among the 51"
+  },
+  {
+   "rank": 162,
+   "project": "pypdf",
+   "result": "among the 51"
+  },
+  {
+   "rank": 163,
+   "project": "itsdangerous",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 164,
+   "project": "email-validator",
+   "result": "among the 51"
+  },
+  {
+   "rank": 165,
+   "project": "requests-toolbelt",
+   "result": "among the 51"
+  },
+  {
+   "rank": 166,
+   "project": "anthropic",
+   "result": "among the 51"
+  },
+  {
+   "rank": 167,
+   "project": "joblib",
+   "result": "among the 51"
+  },
+  {
+   "rank": 168,
+   "project": "httpx-sse",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 169,
+   "project": "uv",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 170,
+   "project": "matplotlib",
+   "result": "among the 51"
+  },
+  {
+   "rank": 171,
+   "project": "mypy",
+   "result": "among the 51"
+  },
+  {
+   "rank": 172,
+   "project": "hpack",
+   "result": "among the 51"
+  },
+  {
+   "rank": 173,
+   "project": "h2",
+   "result": "among the 51"
+  },
+  {
+   "rank": 174,
+   "project": "isodate",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 175,
+   "project": "hyperframe",
+   "result": "among the 51"
+  },
+  {
+   "rank": 176,
+   "project": "python-discovery",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 177,
+   "project": "zstandard",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 178,
+   "project": "kiwisolver",
+   "result": "among the 51"
+  },
+  {
+   "rank": 179,
+   "project": "nodeenv",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 180,
+   "project": "tzlocal",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 181,
+   "project": "pymupdf",
+   "result": "among the 51"
+  },
+  {
+   "rank": 182,
+   "project": "xlsxwriter",
+   "result": "among the 51"
+  },
+  {
+   "rank": 183,
+   "project": "rsa",
+   "result": "among the 51"
+  },
+  {
+   "rank": 184,
+   "project": "contourpy",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 185,
+   "project": "azure-core",
+   "result": "among the 51"
+  },
+  {
+   "rank": 186,
+   "project": "flask",
+   "result": "among the 51"
+  },
+  {
+   "rank": 187,
+   "project": "opentelemetry-instrumentation",
+   "result": "no release"
+  },
+  {
+   "rank": 188,
+   "project": "google-cloud-core",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 189,
+   "project": "cycler",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 190,
+   "project": "ruamel-yaml",
+   "result": "among the 51"
+  },
+  {
+   "rank": 191,
+   "project": "pyopenssl",
+   "result": "among the 51"
+  },
+  {
+   "rank": 192,
+   "project": "blinker",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 193,
+   "project": "sympy",
+   "result": "among the 51"
+  },
+  {
+   "rank": 194,
+   "project": "websocket-client",
+   "result": "among the 51"
+  },
+  {
+   "rank": 195,
+   "project": "msal",
+   "result": "among the 51"
+  },
+  {
+   "rank": 196,
+   "project": "mpmath",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 197,
+   "project": "prometheus-client",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 198,
+   "project": "librt",
+   "result": "no import name"
+  },
+  {
+   "rank": 199,
+   "project": "bcrypt",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 200,
+   "project": "google-crc32c",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 201,
+   "project": "pynacl",
+   "result": "among the 51"
+  },
+  {
+   "rank": 202,
+   "project": "jsonpointer",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 203,
+   "project": "google-genai",
+   "result": "among the 51"
+  },
+  {
+   "rank": 204,
+   "project": "google-cloud-storage",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 205,
+   "project": "narwhals",
+   "result": "among the 51"
+  },
+  {
+   "rank": 206,
+   "project": "chardet",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 207,
+   "project": "google-cloud-bigquery",
+   "result": "among the 51"
+  },
+  {
+   "rank": 208,
+   "project": "jaraco-functools",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 209,
+   "project": "google-resumable-media",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 210,
+   "project": "keyring",
+   "result": "among the 51"
+  },
+  {
+   "rank": 211,
+   "project": "onnxruntime",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 212,
+   "project": "xxhash",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 213,
+   "project": "flatbuffers",
+   "result": "among the 51"
+  },
+  {
+   "rank": 214,
+   "project": "langchain-core",
+   "result": "among the 51"
+  },
+  {
+   "rank": 215,
+   "project": "jaraco-classes",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 216,
+   "project": "langchain",
+   "result": "among the 51"
+  },
+  {
+   "rank": 217,
+   "project": "docker",
+   "result": "among the 51"
+  },
+  {
+   "rank": 218,
+   "project": "authlib",
+   "result": "among the 51"
+  },
+  {
+   "rank": 219,
+   "project": "jeepney",
+   "result": "among the 51"
+  },
+  {
+   "rank": 220,
+   "project": "asgiref",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 221,
+   "project": "dill",
+   "result": "among the 51"
+  },
+  {
+   "rank": 222,
+   "project": "identify",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 223,
+   "project": "decorator",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 224,
+   "project": "secretstorage",
+   "result": "among the 51"
+  },
+  {
+   "rank": 225,
+   "project": "jaraco-context",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 226,
+   "project": "pre-commit",
+   "result": "among the 51"
+  },
+  {
+   "rank": 227,
+   "project": "sentry-sdk",
+   "result": "among the 51"
+  },
+  {
+   "rank": 228,
+   "project": "asyncpg",
+   "result": "among the 51"
+  },
+  {
+   "rank": 229,
+   "project": "grpcio-tools",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 230,
+   "project": "cfgv",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 231,
+   "project": "mcp-types",
+   "result": "among the 51"
+  },
+  {
+   "rank": 232,
+   "project": "webencodings",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 233,
+   "project": "deprecated",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 234,
+   "project": "joserfc",
+   "result": "among the 51"
+  },
+  {
+   "rank": 235,
+   "project": "python-docx",
+   "result": "among the 51"
+  },
+  {
+   "rank": 236,
+   "project": "traitlets",
+   "result": "among the 51"
+  },
+  {
+   "rank": 237,
+   "project": "toml",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 238,
+   "project": "backoff",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 239,
+   "project": "opentelemetry-util-http",
+   "result": "no release"
+  },
+  {
+   "rank": 240,
+   "project": "gitpython",
+   "result": "among the 51"
+  },
+  {
+   "rank": 241,
+   "project": "azure-identity",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 242,
+   "project": "rapidfuzz",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 243,
+   "project": "ptyprocess",
+   "result": "among the 51"
+  },
+  {
+   "rank": 244,
+   "project": "playwright",
+   "result": "among the 51"
+  },
+  {
+   "rank": 245,
+   "project": "docutils",
+   "result": "among the 51"
+  },
+  {
+   "rank": 246,
+   "project": "uritemplate",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 247,
+   "project": "asn1crypto",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 248,
+   "project": "jsonpatch",
+   "result": "among the 51"
+  },
+  {
+   "rank": 249,
+   "project": "smmap",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 250,
+   "project": "msal-extensions",
+   "result": "among the 51"
+  },
+  {
+   "rank": 251,
+   "project": "aiofiles",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 252,
+   "project": "gitdb",
+   "result": "among the 51"
+  },
+  {
+   "rank": 253,
+   "project": "pexpect",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 254,
+   "project": "pypdfium2",
+   "result": "among the 51"
+  },
+  {
+   "rank": 255,
+   "project": "pytest-timeout",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 256,
+   "project": "opentelemetry-exporter-otlp-common",
+   "result": "no release"
+  },
+  {
+   "rank": 257,
+   "project": "python-pptx",
+   "result": "among the 51"
+  },
+  {
+   "rank": 258,
+   "project": "google-api-python-client",
+   "result": "among the 51"
+  },
+  {
+   "rank": 259,
+   "project": "structlog",
+   "result": "among the 51"
+  },
+  {
+   "rank": 260,
+   "project": "executing",
+   "result": "among the 51"
+  },
+  {
+   "rank": 261,
+   "project": "sqlparse",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 262,
+   "project": "httplib2",
+   "result": "among the 51"
+  },
+  {
+   "rank": 263,
+   "project": "fastjsonschema",
+   "result": "among the 51"
+  },
+  {
+   "rank": 264,
+   "project": "gunicorn",
+   "result": "among the 51"
+  },
+  {
+   "rank": 265,
+   "project": "google-auth-httplib2",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 266,
+   "project": "babel",
+   "result": "among the 51"
+  },
+  {
+   "rank": 267,
+   "project": "tornado",
+   "result": "among the 51"
+  },
+  {
+   "rank": 268,
+   "project": "markdown",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 269,
+   "project": "griffelib",
+   "result": "chosen"
+  },
+  {
+   "rank": 270,
+   "project": "opentelemetry-exporter-otlp-proto-grpc",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 271,
+   "project": "brotli",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 272,
+   "project": "pytest-json-ctrf",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 273,
+   "project": "tinycss2",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 274,
+   "project": "pyzmq",
+   "result": "chosen"
+  },
+  {
+   "rank": 275,
+   "project": "grpc-google-iam-v1",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 276,
+   "project": "transformers",
+   "result": "chosen"
+  },
+  {
+   "rank": 277,
+   "project": "google-auth-oauthlib",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 278,
+   "project": "ipython",
+   "result": "chosen"
+  },
+  {
+   "rank": 279,
+   "project": "jedi",
+   "result": "chosen"
+  },
+  {
+   "rank": 280,
+   "project": "parso",
+   "result": "chosen"
+  },
+  {
+   "rank": 281,
+   "project": "opentelemetry-exporter-http-transport",
+   "result": "no release"
+  },
+  {
+   "rank": 282,
+   "project": "xmltodict",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 283,
+   "project": "asttokens",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 284,
+   "project": "async-timeout",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 285,
+   "project": "ast-serialize",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 286,
+   "project": "matplotlib-inline",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 287,
+   "project": "paramiko",
+   "result": "among the 51"
+  },
+  {
+   "rank": 288,
+   "project": "black",
+   "result": "among the 51"
+  },
+  {
+   "rank": 289,
+   "project": "watchdog",
+   "result": "chosen"
+  },
+  {
+   "rank": 290,
+   "project": "azure-storage-blob",
+   "result": "chosen"
+  },
+  {
+   "rank": 291,
+   "project": "pure-eval",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 292,
+   "project": "reportlab",
+   "result": "chosen"
+  },
+  {
+   "rank": 293,
+   "project": "snowflake-connector-python",
+   "result": "chosen"
+  },
+  {
+   "rank": 294,
+   "project": "litellm",
+   "result": "chosen"
+  },
+  {
+   "rank": 295,
+   "project": "cachecontrol",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 296,
+   "project": "stack-data",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 297,
+   "project": "beartype",
+   "result": "chosen"
+  },
+  {
+   "rank": 298,
+   "project": "aioitertools",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 299,
+   "project": "pyee",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 300,
+   "project": "python-json-logger",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 301,
+   "project": "pyproject-hooks",
+   "result": "chosen"
+  },
+  {
+   "rank": 302,
+   "project": "cyclopts",
+   "result": "chosen"
+  },
+  {
+   "rank": 303,
+   "project": "build",
+   "result": "chosen"
+  },
+  {
+   "rank": 304,
+   "project": "jupyter-core",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 305,
+   "project": "pathable",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 306,
+   "project": "jsonschema-path",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 307,
+   "project": "nbformat",
+   "result": "chosen"
+  },
+  {
+   "rank": 308,
+   "project": "debugpy",
+   "result": "chosen"
+  },
+  {
+   "rank": 309,
+   "project": "cython",
+   "result": "chosen"
+  },
+  {
+   "rank": 310,
+   "project": "sqlglot",
+   "result": "chosen"
+  },
+  {
+   "rank": 311,
+   "project": "jsonref",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 312,
+   "project": "croniter",
+   "result": "chosen"
+  },
+  {
+   "rank": 313,
+   "project": "types-pyyaml",
+   "result": "no import name"
+  },
+  {
+   "rank": 314,
+   "project": "lark",
+   "result": "among the 51"
+  },
+  {
+   "rank": 315,
+   "project": "langsmith",
+   "result": "chosen"
+  },
+  {
+   "rank": 316,
+   "project": "pyperclip",
+   "result": "chosen"
+  },
+  {
+   "rank": 317,
+   "project": "duckdb",
+   "result": "chosen"
+  },
+  {
+   "rank": 318,
+   "project": "safetensors",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 319,
+   "project": "isort",
+   "result": "chosen"
+  },
+  {
+   "rank": 320,
+   "project": "rich-rst",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 321,
+   "project": "fastuuid",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 322,
+   "project": "slack-sdk",
+   "result": "among the 51"
+  },
+  {
+   "rank": 323,
+   "project": "jupyter-client",
+   "result": "chosen"
+  },
+  {
+   "rank": 324,
+   "project": "uuid-utils",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 325,
+   "project": "loguru",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 326,
+   "project": "marshmallow",
+   "result": "among the 51"
+  },
+  {
+   "rank": 327,
+   "project": "py-key-value-aio",
+   "result": "chosen"
+  },
+  {
+   "rank": 328,
+   "project": "pytest-mock",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 329,
+   "project": "opentelemetry-instrumentation-asgi",
+   "result": "no release"
+  },
+  {
+   "rank": 330,
+   "project": "databricks-sdk",
+   "result": "chosen"
+  },
+  {
+   "rank": 331,
+   "project": "xlrd",
+   "result": "chosen"
+  },
+  {
+   "rank": 332,
+   "project": "nest-asyncio",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 333,
+   "project": "uncalled-for",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 334,
+   "project": "google-cloud-aiplatform",
+   "result": "chosen"
+  },
+  {
+   "rank": 335,
+   "project": "pycryptodome",
+   "result": "chosen"
+  },
+  {
+   "rank": 336,
+   "project": "argon2-cffi-bindings",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 337,
+   "project": "awscli",
+   "result": "chosen"
+  },
+  {
+   "rank": 338,
+   "project": "opentelemetry-instrumentation-fastapi",
+   "result": "no release"
+  },
+  {
+   "rank": 339,
+   "project": "fastmcp",
+   "result": "no import name"
+  },
+  {
+   "rank": 340,
+   "project": "lz4",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 341,
+   "project": "awswrangler",
+   "result": "chosen"
+  },
+  {
+   "rank": 342,
+   "project": "tomli-w",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 343,
+   "project": "pdfminer-six",
+   "result": "chosen"
+  },
+  {
+   "rank": 344,
+   "project": "multiprocess",
+   "result": "chosen"
+  },
+  {
+   "rank": 345,
+   "project": "pymysql",
+   "result": "chosen"
+  },
+  {
+   "rank": 346,
+   "project": "argon2-cffi",
+   "result": "chosen"
+  },
+  {
+   "rank": 347,
+   "project": "setuptools-scm",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 348,
+   "project": "caio",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 349,
+   "project": "poetry-core",
+   "result": "among the 51"
+  },
+  {
+   "rank": 350,
+   "project": "rfc3339-validator",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 351,
+   "project": "fastmcp-slim",
+   "result": "chosen"
+  },
+  {
+   "rank": 352,
+   "project": "kubernetes",
+   "result": "among the 51"
+  },
+  {
+   "rank": 353,
+   "project": "text-unidecode",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 354,
+   "project": "openapi-pydantic",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 355,
+   "project": "graphql-core",
+   "result": "among the 51"
+  },
+  {
+   "rank": 356,
+   "project": "python-slugify",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 357,
+   "project": "aiofile",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 358,
+   "project": "pytokens",
+   "result": "chosen"
+  },
+  {
+   "rank": 359,
+   "project": "types-requests",
+   "result": "no import name"
+  },
+  {
+   "rank": 360,
+   "project": "typedload",
+   "result": "chosen"
+  },
+  {
+   "rank": 361,
+   "project": "aiosqlite",
+   "result": "among the 51"
+  },
+  {
+   "rank": 362,
+   "project": "semver",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 363,
+   "project": "pymupdf4llm",
+   "result": "no import name"
+  },
+  {
+   "rank": 364,
+   "project": "deprecation",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 365,
+   "project": "ipython-pygments-lexers",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 366,
+   "project": "shapely",
+   "result": "chosen"
+  },
+  {
+   "rank": 367,
+   "project": "termcolor",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 368,
+   "project": "opentelemetry-instrumentation-requests",
+   "result": "no release"
+  },
+  {
+   "rank": 369,
+   "project": "cbor2",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 370,
+   "project": "vcs-versioning",
+   "result": "chosen"
+  },
+  {
+   "rank": 371,
+   "project": "faker",
+   "result": "chosen"
+  },
+  {
+   "rank": 372,
+   "project": "hypothesis",
+   "result": "chosen"
+  },
+  {
+   "rank": 373,
+   "project": "pymupdf-layout",
+   "result": "no import name"
+  },
+  {
+   "rank": 374,
+   "project": "mdit-py-plugins",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 375,
+   "project": "pymongo",
+   "result": "among the 51"
+  },
+  {
+   "rank": 376,
+   "project": "pdfplumber",
+   "result": "chosen"
+  },
+  {
+   "rank": 377,
+   "project": "bleach",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 378,
+   "project": "invoke",
+   "result": "chosen"
+  },
+  {
+   "rank": 379,
+   "project": "typing-inspect",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 380,
+   "project": "numba",
+   "result": "chosen"
+  },
+  {
+   "rank": 381,
+   "project": "llvmlite",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 382,
+   "project": "mistune",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 383,
+   "project": "polars",
+   "result": "chosen"
+  },
+  {
+   "rank": 384,
+   "project": "opencv-python-headless",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 385,
+   "project": "wsproto",
+   "result": "chosen"
+  },
+  {
+   "rank": 386,
+   "project": "types-protobuf",
+   "result": "no import name"
+  },
+  {
+   "rank": 387,
+   "project": "requests-file",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 388,
+   "project": "responses",
+   "result": "among the 51"
+  },
+  {
+   "rank": 389,
+   "project": "comm",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 390,
+   "project": "arrow",
+   "result": "among the 51"
+  },
+  {
+   "rank": 391,
+   "project": "mccabe",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 392,
+   "project": "langchain-protocol",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 393,
+   "project": "opentelemetry-instrumentation-httpx",
+   "result": "no release"
+  },
+  {
+   "rank": 394,
+   "project": "antlr4-python3-runtime",
+   "result": "chosen"
+  },
+  {
+   "rank": 395,
+   "project": "ruamel-yaml-clib",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 396,
+   "project": "toolz",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 397,
+   "project": "mmh3",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 398,
+   "project": "ipykernel",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 399,
+   "project": "typeguard",
+   "result": "chosen"
+  },
+  {
+   "rank": 400,
+   "project": "linkify-it-py",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 401,
+   "project": "polars-runtime-32",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 402,
+   "project": "psycopg-pool",
+   "result": "chosen"
+  },
+  {
+   "rank": 403,
+   "project": "durationpy",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 404,
+   "project": "scramp",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 405,
+   "project": "argcomplete",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 406,
+   "project": "importlib-resources",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 407,
+   "project": "opentelemetry-exporter-otlp",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 408,
+   "project": "datasets",
+   "result": "chosen"
+  },
+  {
+   "rank": 409,
+   "project": "markdownify",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 410,
+   "project": "botocore-stubs",
+   "result": "no import name"
+  },
+  {
+   "rank": 411,
+   "project": "py4j",
+   "result": "chosen"
+  },
+  {
+   "rank": 412,
+   "project": "nbclient",
+   "result": "chosen"
+  },
+  {
+   "rank": 413,
+   "project": "bracex",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 414,
+   "project": "cssselect2",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 415,
+   "project": "pydantic-extra-types",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 416,
+   "project": "plotly",
+   "result": "chosen"
+  },
+  {
+   "rank": 417,
+   "project": "nbconvert",
+   "result": "chosen"
+  },
+  {
+   "rank": 418,
+   "project": "psycopg2",
+   "result": "no wheel for Linux on 3.12"
+  },
+  {
+   "rank": 419,
+   "project": "langgraph",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 420,
+   "project": "deepdiff",
+   "result": "chosen"
+  },
+  {
+   "rank": 421,
+   "project": "smart-open",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 422,
+   "project": "wcmatch",
+   "result": "chosen"
+  },
+  {
+   "rank": 423,
+   "project": "jsonpath-ng",
+   "result": "chosen"
+  },
+  {
+   "rank": 424,
+   "project": "types-s3transfer",
+   "result": "no import name"
+  },
+  {
+   "rank": 425,
+   "project": "pandocfilters",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 426,
+   "project": "pycodestyle",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 427,
+   "project": "jupyterlab-pygments",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 428,
+   "project": "google-cloud-secret-manager",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 429,
+   "project": "ormsgpack",
+   "result": "fewer than 3 exception classes"
+  },
+  {
+   "rank": 430,
+   "project": "langgraph-sdk",
+   "result": "chosen"
+  }
+ ]
+}
