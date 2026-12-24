@@ -59,3 +59,7 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   Nothing ran, so no result exists and none was seen. They are started again, with the same lists, when the minutes come back (1 January 2027) or the budget is opened.
 - A3 does not need GitHub and was done now: it passes (p5/a3/result.md).
 - Until the first look at a result the tool may still be changed by what the second opinion (Codex, 27 December) finds. Then the new commit is written here before the run, the seen packages are run again first, and A3 is repeated.
+
+## 24 Dec 2026, evening: round 4 runs in the public repository
+- With the owner's yes, the protocols, scripts, lists and scores are public in github.com/SpiliosDimakopoulos/pickleproof-benchmark, where Actions minutes are free. Scripts and lists are the same files as in the private repository.
+- **Started there with e61402c, before any result: packages 51652991520, suites 51653052567.** The refused runs above stay void. The Codex review (27 December) now comes after the first look, so what it finds is for after this round.
