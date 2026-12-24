@@ -34,7 +34,13 @@ def locate(name):
     parts, why = name.split("."), ""
     for cut in range(len(parts) - 1, 0, -1):
         try:
-            target = importlib.import_module(".".join(parts[:cut]))
+            try:
+                target = importlib.import_module(".".join(parts[:cut]))
+            except Exception:
+                target = sys.modules.get(".".join(parts[:cut]))
+                if target is None:
+                    raise
+                # It loaded; only the package around it failed after that.
             for part in parts[cut:]:
                 target = getattr(target, part)
             return target

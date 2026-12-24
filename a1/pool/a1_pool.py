@@ -29,8 +29,14 @@ kept = []  # in the worker: the exception to raise next
 def locate(name):
     parts = name.split(".")
     for cut in range(len(parts) - 1, 0, -1):
+        module = ".".join(parts[:cut])
         try:
-            target = importlib.import_module(".".join(parts[:cut]))
+            try:
+                target = importlib.import_module(module)
+            except Exception:
+                if module not in sys.modules:
+                    raise
+                target = sys.modules[module]  # it loaded, only its package failed after that
             for part in parts[cut:]:
                 target = getattr(target, part)
             return target
