@@ -74,3 +74,8 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - **P2 FAILS: 15 of 625 real faults missed (2.4%, the mark is 2%). By the gate there is no release from this round.** P0, P1, P3, P4 and P6 pass (0 of 610 false alarms). The remaining parts are run and reported all the same.
 - All 15 are classes of moto that the tool calls "not checked": 14 in moto.glue, 1 in moto.cloudformation. These two do not import, because the optional pyparsing and openapi_spec_validator are not installed. The mark counts "not checked" as missed, and that stays.
 - django has no result: the command stopped at one of its modules and ended with exit code 2.
+
+## 24 Dec 2026, night: by hand, and the suites
+- By hand: P5 and P7 pass, one pool run, 51661791606 (p5/score-hand.md).
+- Suites 51653905788: nine of the ten ended well. The job of tox was ended by its runner ("The runner has received a shutdown signal", exit code 143) in the first arm with pickleproof on, after two arms without it.
+  It is run again once, alone, with the same commit and lists (second attempt of the same run). If it ends at the same place again, that is a finding about pickleproof. No result of the suites was looked at before this was written.
