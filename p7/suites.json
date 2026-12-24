@@ -7,7 +7,7 @@
   "platformdirs": {"repo": "tox-dev/platformdirs", "tag": "4.16.0", "install": [["-e", ".", "--group", "test"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 2991},
   "more-itertools": {"repo": "more-itertools/more-itertools", "tag": "v11.2.1", "install": [["-e", ".", "pytest"]], "options": [], "paths": ["tests"], "reserve": false, "import": "more_itertools", "fit": 765},
   "yarl": {"repo": "aio-libs/yarl", "tag": "v1.25.1", "install": [["-e", ".", "-r", "requirements/test.txt"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 2021},
-  "plumbum": {"repo": "tomerfiliba/plumbum", "tag": "v2.0.2", "install": [["-e", ".", "--group", "test", "pytest<9"]], "options": [], "paths": ["tests"], "reserve": false},
+  "plumbum": {"repo": "tomerfiliba/plumbum", "tag": "v2.0.2", "install": [["-e", ".", "--group", "test", "pytest<9"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 589},
   "python-statemachine": {"repo": "fgmacedo/python-statemachine", "tag": "v3.2.2", "install": [["-e", ".[diagrams,yaml,validation,io]", "--group", "dev"]], "options": [], "paths": ["tests"], "reserve": false, "import": "statemachine", "fit": 2801},
   "arrow": {"repo": "arrow-py/arrow", "tag": "1.4.0", "install": [["-e", ".", "-r", "requirements/requirements-tests.txt"]], "options": [], "paths": ["tests"], "reserve": true, "fit": 1865},
   "schema": {"repo": "keleshev/schema", "tag": "v0.7.8", "install": [["-e", ".", "pytest", "mock"]], "options": [], "paths": ["test_schema.py"], "reserve": true, "fit": 118},

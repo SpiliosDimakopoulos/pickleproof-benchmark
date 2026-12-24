@@ -39,3 +39,14 @@ Gate: P0, P1(a), P2, P4, P5, P6, P7, S0, S1, S3, A3. P1(b), P3 and S2 are report
 If a mark of the gate fails: no release, we say so, fix, and prove again on fresh packages and suites.
 
 # Notes (nothing above is changed)
+
+## 24 Dec 2026, before any run with pickleproof on the packages or the ten suites
+- `fit` (no pickleproof), 51672357769: nine of the ten ran at once. plumbum stopped at a warning of the newest pytest, which its own settings turn into an error; with `pytest<9` it runs (51672958205). No reserve is needed: the ten stand as written above.
+- Tests that fail without pickleproof, counted by their outcome like all others: nox 6 (five of them about version specifiers), plumbum 1 (it wants to lie in a folder named plumbum). The other eight have none.
+  The number of tests of each suite is in p7/suites.json, this time before the run.
+- p7/chosen.json is the untouched result of p7-choose (51672351080, no pickleproof in it): 60 projects. Checked: no project and no import name of it is in the lists of rounds 1 to 5 or among the suites of any round.
+- **The tool of this round is 0e50c61009c6bc69558ceb6025fcba1e3081e71a** of main.
+- Last development checks with 0e50c61: the 60 seen packages of round 5 (51672364110, all 12 shards): the same answer for all 881 classes as with e289e5e. The seen suite tox, all in one job and in eight parts (51671017060, with 4c69916, which has the same files in `src`):
+  5882 passed, 148 failed, 133 skipped, as without the plugin in round 4, and the memory stays level. The seen lists of rounds 1 to 4 were not run again. All this was seen, so it proves nothing about new code.
+- The last part of the fix was judged by nobody but its author (the second opinion, Codex, has no quota until 27 December). If it finds a fault after the start, that is for after this round.
+- A3 was done with 0e50c61: it passes at the first try, with a remark about the version number (p7/a3/result.md).
