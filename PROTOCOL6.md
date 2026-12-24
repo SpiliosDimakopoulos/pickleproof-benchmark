@@ -38,3 +38,14 @@ Gate: P0, P1(a), P2, P4, P5, P6, P7, S0, S1, S3, A3. P1(b), P3 and S2 are report
 If a mark of the gate fails: no release, we say so, fix, and prove again on fresh packages and suites.
 
 # Notes (nothing above is changed)
+
+## 24 Dec 2026, before any run with pickleproof on the packages or the ten suites
+- `fit` (no pickleproof), 51665533441: eight of the ten and the reserves dacite and itsdangerous ran at once. Mended after that: python-jose had another tag (51665994342), dynaconf has one test file that wants a library which is
+  not on PyPI, left out with `--ignore` (51665994342, then 51666288450), textx has two test files that import memory_profiler (51666545297). No reserve is needed: the ten stand as written above.
+- Tests that fail without pickleproof, counted by their outcome like all others: asyncssh 8 (aiofiles and ifaddr are not installed), python-jose 1, webargs 1, textx 27 (among them those of commands that its own
+  test projects would add). mashumaro, python-box, cbor2, dynaconf, transitions and boltons have none.
+- p6/chosen.json is the untouched result of p6-choose (51665528468, no pickleproof in it): 60 projects, 913 classes. Checked: no project and no import name of it is in the lists of rounds 1 to 4 or among the suites of any round.
+- **The tool of this round is e289e5ef781e82dcc90d40484c356db81ed88cf5** of main.
+- Last development checks, on the 240 seen packages, all complete downloads, with f9b8968 (the same files in `src` as e289e5e): 51664152733, 51664167164, 51664181417, 51664195519. On the 60 of round 4: 0 of 650 false alarms, 0 of 650 missed, the classes
+  of moto that round 4 missed are all found and django has a result. In rounds 1 to 3 four classes of sqlalchemy.ext.asyncio are checked now that were not before, and nothing else differs. These packages were seen, so this proves nothing about new code.
+- A3 was done with e289e5e: it passes at the first try (p6/a3/result.md).
