@@ -1,0 +1,7101 @@
+{
+ "crash": [
+  {
+   "project": "moto",
+   "cls": "moto.osis.exceptions.OpensearchIngestionExceptions",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch.onnx.errors.SymbolicValueError",
+   "carries": {}
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.InconsistentMroError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.transfer.exceptions.ServerNotFound",
+   "carries": {}
+  },
+  {
+   "project": "pysocks",
+   "cls": "socks.ProxyConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.MissingRequestBody",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.fsx.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesis.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.EntityTooSmall",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dax.exceptions.InvalidParameterValueException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._inductor.exc.MissingOperatorWithDecomp",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.index.InvalidPathError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.backup.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidDependantParameterError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidPermissionDuplicateError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.InvalidDeliveryFrequency",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.internal._tagset.TagsetMaxSizeDecodeError",
+   "carries": {}
+  },
+  {
+   "project": "backports-zstd",
+   "cls": "backports.zstd.tarfile.AbsolutePathError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.databrew.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appsync.exceptions.AppSyncExceptions",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.databrew.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "installer",
+   "cls": "installer.records.InvalidRecordEntry",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.efs.exceptions.FileSystemAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appmesh.exceptions.VirtualNodeNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.InvalidDBInstanceEngine",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecs.exceptions.TaskDefinitionNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.budgets.exceptions.DuplicateRecordException",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.exception.ImageBuildError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch.fx.experimental.symbolic_shapes.GuardOnDataDependentSymNode",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.amp.exceptions.RuleGroupNamespaceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.scheduler.exceptions.ScheduleNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.InvalidConditionExpression",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.swf.exceptions.SWFTypeAlreadyExistsFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.core.exceptions.JsonRESTError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codecommit.exceptions.RepositoryNameExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.directconnect.exceptions.ConnectionNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.clouddirectory.exceptions.SchemaAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.UpdateHashRangeKeyException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appmesh.exceptions.MeshError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.InvalidResourceId",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.urllib.error.HTTPError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.efs.exceptions.AccessPointNotFound",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.urllib.error.ContentTooShortError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.databrew.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.swf.exceptions.SWFTypeDeprecatedFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appmesh.exceptions.RouteNameAlreadyTakenError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidLaunchTemplateNameAlreadyExistsError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mediapackage.exceptions.MediaPackageClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.databrew.exceptions.RulesetNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.exceptions.ChildWorkflowError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cleanrooms.exceptions.CleanRoomsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidLaunchTemplateNameNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidVolumeAttachmentError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.timestreaminfluxdb.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.MroError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._inductor.exc.MissingOperatorWithoutDecomp",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.emrserverless.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.FlowLogAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.PriorityInUseError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidFlowLogIdError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.ListenerOrBalancerMissingError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.greengrass.exceptions.IdNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.timestreamwrite.exceptions.ResourceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.SourceTableNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "langchain-openai",
+   "cls": "langchain_openai.chat_models.base.OpenAIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.ConditionAttributeIsReservedKeyword",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.resiliencehub.exceptions.ResourceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53resolver.exceptions.InvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codecommit.exceptions.RepositoryDoesNotExistException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.AccountNotRegisteredException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrockagent.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.redshiftdata.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.MockValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.vpclattice.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "nltk",
+   "cls": "nltk.sem.logic.LogicalExpressionException",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.rebase.RebaseConflict",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.connectcampaigns.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.scheduler.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.InvalidProjectionExpression",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mediastoredata.exceptions.MediaStoreDataClientError",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.xmlrpc.client.ProtocolError",
+   "carries": {}
+  },
+  {
+   "project": "langchain-openai",
+   "cls": "langchain_openai.chat_models.base.OpenAIAuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "langchain-openai",
+   "cls": "langchain_openai.chat_models.base.OpenAIAPIError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.OperationNotPermitted5",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kafka.exceptions.BadRequestException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesis.exceptions.InvalidIncreaseRetention",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.apigatewayv2.exceptions.ApiNotFound",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.exceptions.WorkflowAlreadyStartedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.comprehend.exceptions.DetectPIIValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dms.exceptions.DmsClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.DuplicateTagKeys",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.SubnetNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrockagent.exceptions.AgentsforBedrockClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.CopyObjectMustChangeSomething",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.transfer.exceptions.PublicKeyNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudfront.exceptions.NoSuchOriginAccessControl",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appmesh.exceptions.MeshNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._inductor.exc.LoweringException",
+   "carries": {}
+  },
+  {
+   "project": "nltk",
+   "cls": "nltk.inference.prover9.Prover9LimitExceededException",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal._stream.IdempotencyConflict",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.DefaultVpcAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "textual",
+   "cls": "textual.css.errors.DeclarationError",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.object_store.MaxTreeDepthExceeded",
+   "carries": {}
+  },
+  {
+   "project": "limits",
+   "cls": "limits.errors.ConcurrentUpdateError",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.errors.NotTagError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appmesh.exceptions.GatewayRouteNameAlreadyTakenError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidNotificationDestination",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.redshift.exceptions.ClusterAlreadyExistsFaultError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3vectors.exceptions.VectorWrongDimension",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.DeletionProtectedException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.awslambda.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kafka.exceptions.NotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mediapackage.exceptions.ClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecr.exceptions.RepositoryPolicyNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "backports-zstd",
+   "cls": "backports.zstd.tarfile.LinkOutsideDestinationError",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.contrib.aws.secrets_manager._telemetry.LambdaExtensionStatusError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.apigatewayv2.exceptions.ModelNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.timestreaminfluxdb.exceptions.TimestreamInfluxDBException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.LockNotEnabled",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53resolver.exceptions.TagValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appmesh.exceptions.VirtualGatewayNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.OrganizationNotEmptyException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3tables.exceptions.InvalidTableName",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appmesh.exceptions.ResourceNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.asl.eval.callback.callback.CallbackNotifyConsumerError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.KeyIsEmptyStringException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.backup.exceptions.InvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.osis.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "backports-zstd",
+   "cls": "backports.zstd.tarfile.OutsideDestinationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidVpnGatewayAttachmentError",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.client._exceptions.WorkflowUpdateRPCTimeoutOrCancelledError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._inductor.select_algorithm.ErrorFromChoice",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.errors.ChecksumMismatch",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.MalformedXML",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.InvalidExpressionAttributeNameKey",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.lakeformation.exceptions.AlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "pysocks",
+   "cls": "socks.HTTPError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.macie2.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.pinpoint.exceptions.PinpointExceptions",
+   "carries": {}
+  },
+  {
+   "project": "textual",
+   "cls": "textual.css.errors.UnresolvedVariableError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch.distributed.elastic.multiprocessing.api.SignalException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.NoSystemTags",
+   "carries": {}
+  },
+  {
+   "project": "langchain-openai",
+   "cls": "langchain_openai.chat_models.base.OpenAIStreamServerError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.databrew.exceptions.AlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "pkginfo",
+   "cls": "pkginfo.sdist.InvalidUnpackedSDist",
+   "carries": {}
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.SuperError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.ResourceRecordAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.apigatewayv2.exceptions.RouteNotFound",
+   "carries": {}
+  },
+  {
+   "project": "triton",
+   "cls": "triton._filecheck.MatchError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.TagLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.macie2.exceptions.MacieException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elb.exceptions.EmptyListenersError",
+   "carries": {}
+  },
+  {
+   "project": "google-cloud-pubsub",
+   "cls": "google.cloud.pubsub_v1.subscriber.exceptions.AcknowledgeError",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.client.HTTPUnauthorized",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.managedblockchain.exceptions.BadRequestException",
+   "carries": {}
+  },
+  {
+   "project": "nltk",
+   "cls": "nltk.sem.logic.IllegalTypeException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.OperationNotPermitted3",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.osis.exceptions.SubnetNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidContinuationToken",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidRange",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.opensearchserverless.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.logs.exceptions.LogsClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.apigatewayv2.exceptions.APIGatewayV2Error",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.clouddirectory.exceptions.SchemaAlreadyPublishedException",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.merge.MergeConflict",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch.onnx.errors.UnsupportedOperatorError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elb.exceptions.DuplicateListenerError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.securityhub.exceptions.InvalidInputException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrock.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.DuplicateBasesError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.transfer.exceptions.ConnectorNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.quicksight.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidDependantParameterTypeError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iot.exceptions.VersionConflictException",
+   "carries": {}
+  },
+  {
+   "project": "datadog",
+   "cls": "datadog.api.exceptions.ProxyError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecr.exceptions.UploadNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.logs.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.efs.exceptions.SecurityGroupLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appsync.exceptions.BadRequestException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.AuthFailureRestricted",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.SnapshotQuotaExceededFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dms.exceptions.InvalidResourceStateFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.VolumeInUseError",
+   "carries": {}
+  },
+  {
+   "project": "langchain-openai",
+   "cls": "langchain_openai.chat_models.base.OpenAIRateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.S3AclAndGrantError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidBucketName",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.EmptyListenersError",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.internal.service.ServiceStatusError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.es.exceptions.InvalidDomainName",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appsync.exceptions.GraphQLSchemaException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.amp.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.ParameterAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53resolver.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53resolver.exceptions.InvalidParameterException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.PublicZoneVPCAssociation",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.osis.exceptions.PipelineNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.greengrass.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecr.exceptions.ImageNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "pkginfo",
+   "cls": "pkginfo.sdist.InvalidPkgInfo",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.DBProxyQuotaExceededFault",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.client._exceptions.ActivityFailureError",
+   "carries": {}
+  },
+  {
+   "project": "backports-zstd",
+   "cls": "backports.zstd.tarfile.AbsoluteLinkError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ram.exceptions.UnknownResourceException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.transfer.exceptions.TransferError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.DuplicateOrganizationalUnitException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appsync.exceptions.GraphqlAPICacheNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elb.exceptions.BadHealthCheckDefinition",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.efs.exceptions.FileSystemNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.opensearch.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidLocationConstraintException",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.debugging._expressions.DDExpressionEvaluationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appsync.exceptions.GraphqlAPINotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.S3AccessDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "langchain-openai",
+   "cls": "langchain_openai.chat_models.base.OpenAIPermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecr.exceptions.ImageAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.MissingInventoryConfig",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53resolver.exceptions.ResourceInUseException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.asl.eval.variable_store.IllegalOuterScopeWrite",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.NoLoadBalancersProvided",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mediastore.exceptions.MediaStoreClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.AccountAlreadyRegisteredException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.osis.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "nltk",
+   "cls": "nltk.inference.prover9.Prover9FatalException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.InvalidVPCId",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.DynamodbException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appsync.exceptions.AWSValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.clouddirectory.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appmesh.exceptions.MeshOwnerDoesNotMatchError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.greengrass.exceptions.InvalidContainerDefinitionException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.quicksight.exceptions.SchemaException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mediastoredata.exceptions.ClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.DuplicateUpdateExpression",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.pipes.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.IncorrectOperandType",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidPermissionNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.greengrass.exceptions.VersionNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.InvalidProtocolValue",
+   "carries": {}
+  },
+  {
+   "project": "posthog",
+   "cls": "posthog.emails.EmailError",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.llmobs.types.PromptConflictError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.clouddirectory.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "pysocks",
+   "cls": "socks.SOCKS5AuthError",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.exceptions.InvalidVersioningOverrideError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.greengrass.exceptions.GreengrassClientError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._inductor.runtime.caching.exceptions.FileLockTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dms.exceptions.InvalidParameterCombinationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.pipes.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dms.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appmesh.exceptions.VirtualRouterNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.PointInTimeRecoveryUnavailable",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.personalize.exceptions.PersonalizeException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.greengrass.exceptions.MissingCoreException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._inductor.codegen.simd.CantSplit",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.LastEniDetachError",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.debugging._expressions.DDExpressionCompilationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mq.exceptions.ConfigurationInUse",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrock.exceptions.TooManyTagsException",
+   "carries": {}
+  },
+  {
+   "project": "pyright",
+   "cls": "pyright.errors.BinaryNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.TargetNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dms.exceptions.ResourceAlreadyExistsFault",
+   "carries": {}
+  },
+  {
+   "project": "pysocks",
+   "cls": "socks.ProxyError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.greengrass.exceptions.InvalidInputException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidNotificationARN",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.QueryLoggingConfigAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidMaxPartArgument",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.efs.exceptions.MountTargetNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.BackupNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.amp.exceptions.AmpException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudfront.exceptions.DomainNameNotAnS3Bucket",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3vectors.exceptions.VectorBucketNotEmpty",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidParameterDependency",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kafka.exceptions.KafkaException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.AccountNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.llmobs.types.PromptAPIError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.wafv2.exceptions.WAFv2ClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.fis.exceptions.FISException",
+   "carries": {}
+  },
+  {
+   "project": "nltk",
+   "cls": "nltk.inference.resolution.UnificationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.guardduty.exceptions.GuardDutyException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.directconnect.exceptions.MacSecKeyNotFound",
+   "carries": {}
+  },
+  {
+   "project": "langchain-openai",
+   "cls": "langchain_openai.chat_models._client_utils.StreamChunkTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.asl.eval.variable_store.NoSuchVariable",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecs.exceptions.TaskSetNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecs.exceptions.ClusterNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.quicksight.exceptions.ParamValidationError",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.client.HTTPProxyUnauthorized",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.errors.MissingCommitError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appsync.exceptions.ApiKeyValidityOutOfBoundsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.NotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dms.exceptions.ResourceNotFoundFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidPublicAccessBlockConfiguration",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesisvideo.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch.distributed.elastic.rendezvous._etcd_stub.EtcdStubError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.emrserverless.exceptions.AccessDeniedException",
+   "carries": {}
+  },
+  {
+   "project": "langchain-openai",
+   "cls": "langchain_openai.chat_models.base.OpenAIAPIContextOverflowError",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.internal._tagset.TagsetMaxSizeEncodeError",
+   "carries": {}
+  },
+  {
+   "project": "msrest",
+   "cls": "msrest.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.MaxNumberOfConfigRulesExceededException",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.llmobs.types.PromptServerError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.IllegalLocationConstraintException",
+   "carries": {}
+  },
+  {
+   "project": "apscheduler",
+   "cls": "apscheduler.executors.base.MaxInstancesReachedError",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.llmobs.types.PromptNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elb.exceptions.TooManyTagsError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.InvalidResourceType",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch.jit._trace.TracingCheckError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecs.exceptions.UnknownAccountSettingException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.ListenerNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dsql.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.S3InvalidTokenError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesis.exceptions.InvalidDecreaseRetention",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.InvalidAttributeTypeError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.InvalidDBInstanceStateError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidRouteError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesis.exceptions.InvalidArgumentError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appmesh.exceptions.VirtualGatewayNameAlreadyTakenError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.asl.jsonata.jsonata.IllegalJSONataVariableReference",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.PolicyTypeAlreadyEnabledException",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.service.RPCError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.backup.exceptions.BackupClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.timestreaminfluxdb.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ivs.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.scheduler.exceptions.ScheduleGroupNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrock.exceptions.ResourceInUseException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cleanrooms.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elb.exceptions.CertificateNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.scheduler.exceptions.ScheduleExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.resiliencehub.exceptions.AppNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.connect.exceptions.InvalidParameterException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.managedblockchain.exceptions.ManagedBlockchainClientError",
+   "carries": {}
+  },
+  {
+   "project": "claude-agent-sdk",
+   "cls": "claude_agent_sdk._errors.CLIJSONDecodeError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.transfer.exceptions.UserNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudfront.exceptions.NoSuchInvalidation",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.NoSuchCloudWatchLogsLogGroup",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53resolver.exceptions.ResourceExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesis.exceptions.RecordSizeExceedsLimit",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidAvailabilityZoneError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.awslambda.exceptions.InvalidRoleFormat",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3vectors.exceptions.VectorBucketAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.networkmanager.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.awslambda.exceptions.PreconditionFailedException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mediaconnect.exceptions.NotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "installer",
+   "cls": "installer.sources._WheelFileBadDistInfo",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidAMIAttributeItemValueError",
+   "carries": {}
+  },
+  {
+   "project": "textual",
+   "cls": "textual.css.tokenizer.TokenError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.SerializationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.NoSuchQueryLoggingConfig",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.fsx.exceptions.FileSystemNotFound",
+   "carries": {}
+  },
+  {
+   "project": "msrest",
+   "cls": "msrest.exceptions.HttpOperationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.efs.exceptions.EFSError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.MalformedACLError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.managedblockchain.exceptions.ResourceLimitExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.VPCIdNotSpecifiedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elb.exceptions.PolicyNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.connectcampaigns.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.client._exceptions.WorkflowFailureError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.apigatewayv2.exceptions.IntegrationResponseNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.ExpressionAttributeNameNotDefined",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.errors.ObjectMissing",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.llmobs._experiment.RemoteEvaluatorError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.InvalidPaginationToken",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.TargetGroupNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "backports-zstd",
+   "cls": "backports.zstd.tarfile.LinkFallbackError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.awslambda.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.awslambda.exceptions.UnknownFunctionException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecs.exceptions.RevisionNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "posthog",
+   "cls": "posthog.capture_send.CaptureError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._inductor.runtime.caching.exceptions.LockTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.efs.exceptions.FileSystemInUse",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3vectors.exceptions.VectorBucketInvalidChars",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.DBClusterToBeDeletedHasActiveMembers",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.worker._workflow_instance._ContinueAsNewError",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.aiguard._api_client.AIGuardAbortError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.amp.exceptions.AlertManagerDefinitionAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "posthog",
+   "cls": "posthog.ai.evaluations._errors.EvaluationAPIError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._export.error.ExportError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.apigatewayv2.exceptions.VpcLinkNotFound",
+   "carries": {}
+  },
+  {
+   "project": "backports-zstd",
+   "cls": "backports.zstd.tarfile.SpecialFileError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.osis.exceptions.PipelineInvalidStateException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.directconnect.exceptions.LAGNotFound",
+   "carries": {}
+  },
+  {
+   "project": "datadog",
+   "cls": "datadog.api.exceptions.ClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appmesh.exceptions.GatewayRouteNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudfront.exceptions.NoSuchDistribution",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.opensearch.exceptions.EngineTypeNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.BaselineDoesNotExistException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elasticache.exceptions.UserAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._subclasses.fake_tensor.FakeTensorDeviceMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudfront.exceptions.InvalidIfMatchVersion",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.exceptions.FailureError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.TableNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.pipes.exceptions.ServiceQuotaExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidPart",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.apigatewayv2.exceptions.BadRequestException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sqs.exceptions.QueueDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.apigatewayv2.exceptions.AuthorizerNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iot.exceptions.DeleteConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elb.exceptions.InvalidSecurityGroupError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.AccountAlreadyClosedException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidNamespaceHeaderException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.quicksight.exceptions.InvalidParameterValueException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.paymentcryptography.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.securityhub.exceptions._InvalidOperationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.TooManyAccountSources",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.pipes.exceptions.ThrottlingException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.UnknownKeyType",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iotdata.exceptions.IoTDataPlaneClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.emrserverless.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.InvalidUpdateExpression",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.ObjectLockConfigurationNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.GenericInvalidParameterValueError",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.am.AmConflict",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.DefaultSubnetAlreadyExistsInAvailabilityZoneError",
+   "carries": {}
+  },
+  {
+   "project": "textual",
+   "cls": "textual.css.tokenizer.UnexpectedEnd",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iot.exceptions.ThingStillAttached",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesis.exceptions.ResourceInUseError",
+   "carries": {}
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.AstroidSyntaxError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.pipes.exceptions.InternalException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iot.exceptions.ResourceAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.CidrLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.AWSOrganizationsNotInUseException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.DBInstanceAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.amp.exceptions.WorkspaceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53resolver.exceptions.LimitExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrock.exceptions.BedrockClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.UnsupportedCharacter",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.osis.exceptions.InvalidVPCOptionsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.efs.exceptions.BadRequest",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrock.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.InvalidCloudWatchArn",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.amp.exceptions.AlertManagerDefinitionNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecs.exceptions.ServiceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.InvalidIndexNameError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.ExpressionAttributeValueNotDefined",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.fsx.exceptions.BadRequest",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.databrew.exceptions.DataBrewClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iot.exceptions.VersionsLimitExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.personalize.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.GatewayNotAttachedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecr.exceptions.RepositoryNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "pip-audit",
+   "cls": "pip_audit._subprocess.CalledProcessError",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.client._exceptions.ScheduleAlreadyRunningError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.osis.exceptions.SecurityGroupNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "google-cloud-pubsub",
+   "cls": "google.cloud.pubsub_v1.publisher.exceptions.PublishToPausedOrderingKeyException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.networkmanager.exceptions.ResourceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.exceptions.NexusOperationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.efs.exceptions.SecurityGroupNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.efs.exceptions.SubnetNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.timestreamquery.exceptions.ResourceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.clouddirectory.exceptions.InvalidArnException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesis.exceptions.ConsumerNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.OperationNotPermitted2",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iotdata.exceptions.InvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._subclasses.fake_tensor._BypassDispatchCache",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.es.exceptions.DomainNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.awslambda.exceptions.LambdaClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.connect.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.resourcegroups.exceptions.BadRequestException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.RootNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.pipes.exceptions.NotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appmesh.exceptions.MissingRequiredFieldError",
+   "carries": {}
+  },
+  {
+   "project": "langchain-openai",
+   "cls": "langchain_openai.chat_models.base.OpenAIInvalidRequestError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3vectors.exceptions.VectorBucketPolicyNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.fsx.exceptions.StorageVirtualMachineNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appmesh.exceptions.VirtualNodeNameAlreadyTakenError",
+   "carries": {}
+  },
+  {
+   "project": "triton",
+   "cls": "triton.language.semantic.IncompatibleTypeErrorImpl",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3control.exceptions.InvalidNextTokenException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidArgumentError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.resiliencehub.exceptions.ResiliencyPolicyNotFound",
+   "carries": {}
+  },
+  {
+   "project": "pysocks",
+   "cls": "socks.SOCKS5Error",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.InvalidModifyRuleArgumentsError",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.client._nexus.NexusOperationFailureError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.es.exceptions.ElasticSearchError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sqs.exceptions.ReceiptHandleIsInvalid",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.macie2.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.S3InvalidAccessKeyIdError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.PolicyNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.fsx.exceptions.VolumeNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.comparisons.IncorrectOperandType",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesis.exceptions.ShardNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.timestreaminfluxdb.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.PolicyTypeNotEnabledException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.DuplicatePolicyException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.InvalidResourceTypeException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.vpclattice.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidPartNumber",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.WrongPublicAccessBlockAccountIdError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.backup.exceptions.InvalidParameterValueException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecr.exceptions.RepositoryNotEmptyException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.awslambda.exceptions.UnknownAliasException",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.errors.NotCommitError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesis.exceptions.ResourceNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.LastVPCAssociation",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.efs.exceptions.MountTargetConflict",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ram.exceptions.MalformedArnException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3tables.exceptions.BadRequestException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.core.exceptions.AccessDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.fis.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidVolumeDetachmentError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._inductor.pattern_matcher.FailedMatch",
+   "carries": {}
+  },
+  {
+   "project": "pysocks",
+   "cls": "socks.GeneralProxyError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.apigatewayv2.exceptions.IntegrationNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.MissingUploadObjectWithObjectLockHeaders",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3tables.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ram.exceptions.InvalidParameterException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesis.exceptions.StreamCannotBeUpdatedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.opensearchserverless.exceptions.BackupClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.HostedZoneNotEmpty",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iam.access_control.CreateAccessKeyFailure",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesis.exceptions.StreamNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.EmptyTagSpecError",
+   "carries": {}
+  },
+  {
+   "project": "datadog",
+   "cls": "datadog.api.exceptions.HttpTimeout",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.opensearchserverless.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "pysocks",
+   "cls": "socks.SOCKS4Error",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.AccessDeniedByLock",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.InvalidActionTypeError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.awslambda.exceptions.UnknownEventConfig",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.llmobs.types.PromptAuthError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecr.exceptions.InvalidLayerPartException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidSnapshotIdError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.macie2.exceptions.AccessDeniedException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.acm.exceptions.CertificateNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iot.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.SharedSnapshotQuotaExceeded",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appsync.exceptions.EventsAPINotFound",
+   "carries": {}
+  },
+  {
+   "project": "langchain-openai",
+   "cls": "langchain_openai.chat_models.base.OpenAIModelNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesis.exceptions.InvalidRetentionPeriod",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.applicationautoscaling.exceptions.AWSValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.osis.exceptions.PipelineAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch.package.package_exporter.PackagingError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudfront.exceptions.EntityNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.core.exceptions._RESTError",
+   "carries": {}
+  },
+  {
+   "project": "nltk",
+   "cls": "nltk.inference.prover9.Prover9Exception",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.client._exceptions.WorkflowUpdateFailedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.DefaultVpcDoesNotExistError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecr.exceptions.ScanNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.managedblockchain.exceptions.ResourceAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.xmlrpc.client.Fault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidRequest",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.logs.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.es.exceptions.ResourceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iot.exceptions.CertificateStateException",
+   "carries": {}
+  },
+  {
+   "project": "posthog",
+   "cls": "posthog._feature_flags_v2._Rejected",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.UpdateExprSyntaxError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ce.exceptions.CostCategoryNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.resiliencehub.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.TableAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.InvalidDBSnapshotIdentifier",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.errors.NotTreeError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.FilterNotImplementedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.efs.exceptions.PolicyNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.awslambda.exceptions.UnknownLayerVersionException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.ConflictingDomainExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ds.exceptions.InvalidNextTokenException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrockagent.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.TooManyClauses",
+   "carries": {}
+  },
+  {
+   "project": "nltk",
+   "cls": "nltk.sem.linearlogic.UnificationException",
+   "carries": {}
+  },
+  {
+   "project": "posthog",
+   "cls": "posthog.request.APIError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudfront.exceptions.OriginDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.contrib.aws.secrets_manager._cache.SecretFetchError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3control.exceptions.NoSuchPublicAccessBlockConfiguration",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidPartOrder",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.budgets.exceptions.NotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.InvalidProtocol",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3vectors.exceptions.ResourceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.fsx.exceptions.MissingVolumeConfiguration",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.NameTooLongException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.quicksight.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "langchain-openai",
+   "cls": "langchain_openai.chat_models.base.OpenAITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.account.exceptions.UnknownContactType",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.errors.HangupException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrockagent.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.CrossLocationLoggingProhibited",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidKeyPairFormatError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecr.exceptions.RepositoryAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iot.exceptions.IoTClientError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch.cuda.CudaError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.AttributeIsReservedKeyword",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.llmobs.types.PromptValidationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.backup.exceptions.AlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.AlreadyInOrganizationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.InvalidTokenException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3vectors.exceptions.VectorBucketNotFound",
+   "carries": {}
+  },
+  {
+   "project": "ijson",
+   "cls": "ijson.backends.python.UnexpectedSymbol",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.databrew.exceptions.EntityNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecr.exceptions.LifecyclePolicyNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dsql.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.InvalidChangeBatch",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.opensearchserverless.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidSnapshotInUse",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.errors.NotBlobError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.wafv2.exceptions.WAFV2InsufficientInformationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.S3SignatureDoesNotMatchError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.NotAnIntegerException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.managedblockchain.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.managedblockchain.exceptions.InvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.InvalidDBInstanceIdentifier",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.awslambda.exceptions.FunctionAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "nltk",
+   "cls": "nltk.sem.logic.TypeResolutionException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.BucketNeedsToBeNew",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appmesh.exceptions.RouteNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.lakeformation.exceptions.InvalidInput",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.exceptions.ActivityAlreadyStartedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.RulesPerSecurityGroupLimitExceededError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3vectors.exceptions.IndexNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3tables.exceptions.NotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iotdata.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.awslambda.exceptions.InvalidParameterValueException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.paymentcryptography.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidParameterValueErrorPeeringAttachment",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidParameterValueErrorTagNull",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appmesh.exceptions.VirtualRouterNameAlreadyTakenError",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.internal.openfeature._source_selection.MissingApiKeyError",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.exceptions.TimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.ResourceNotDiscoveredException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sqs.exceptions.InvalidBatchEntryId",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.apigatewayv2.exceptions.RouteResponseNotFound",
+   "carries": {}
+  },
+  {
+   "project": "langchain-openai",
+   "cls": "langchain_openai.chat_models.base.OpenAIContextOverflowError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.NoSuchPublicAccessBlockConfiguration",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.DnsNameInvalidForZone",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.osis.exceptions.PipelineValidationException",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.exceptions.ActivityError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.InvalidResourceType",
+   "carries": {}
+  }
+ ],
+ "fine": [
+  {
+   "project": "dulwich",
+   "cls": "dulwich.repo.UnsupportedExtension",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.NonASCIILocalPartDefect",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dax.exceptions.ClusterNotFoundFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.NoSuchBucketPolicy",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.memorydb.exceptions.InvalidParameterValueException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.BucketAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.VersioningNotEnabledForReplication",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appconfig.exceptions.AppNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.ActivityAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "olefile",
+   "cls": "olefile.olefile.OleFileIONotClosed",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.directconnect.exceptions.DXConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.InvalidTargetGroupNameError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iam.exceptions.IAMException",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.porcelain.RemoteExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.StateMachineDeleting",
+   "carries": {}
+  },
+  {
+   "project": "uri-template",
+   "cls": "uri_template.variable.VariableInvalidError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.ConstraintViolationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.apigatewayv2.exceptions.StageNotFound",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.exception.InternalError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.forecast.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.InvalidInput",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.MissingParameter",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.InvalidMultipartContentTransferEncodingDefect",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.ObservedIndexError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.InvalidParameterCombination",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.TorchRuntimeError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.workspaces.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.FirstHeaderLineIsContinuationDefect",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.logs.exceptions.LimitExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mq.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.apigatewayv2.exceptions.ApiMappingNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.asl.eval.variable_store.VariableStoreError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.textract.exceptions.InvalidJobIdException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.secretsmanager.exceptions.SecretStageVersionMismatchException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch.multiprocessing.spawn.ProcessException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53domains.exceptions.DuplicateRequestException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.firehose.exceptions.FirehoseException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3tables.exceptions.InvalidContinuationToken",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.exception.ServiceError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.shield.exceptions.InvalidParameterException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.NoAvailableDeliveryChannelException",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.client._exceptions.WorkflowQueryFailedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.firehose.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch.multiprocessing.spawn.ProcessExitedException",
+   "carries": {}
+  },
+  {
+   "project": "altair",
+   "cls": "altair.utils.plugin_registry.NoSuchEntryPoint",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicediscovery.exceptions.ConflictingDomainExists",
+   "carries": {}
+  },
+  {
+   "project": "triton",
+   "cls": "triton.runtime.errors.OutOfResources",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.swf.exceptions.SWFClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sns.exceptions.InternalError",
+   "carries": {}
+  },
+  {
+   "project": "pyright",
+   "cls": "pyright.errors.PyrightError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.account.exceptions.UnspecifiedContactType",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.workspaces.exceptions.ResourceAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kms.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iam.exceptions.DeleteConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elasticbeanstalk.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidParameterCombination",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.InvalidConditionValueError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elasticache.exceptions.PasswordTooShort",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kms.exceptions.InvalidAliasNameException",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.sandbox._impl_persistent._ExecNotSentError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._inductor.exc.CUDACompileError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.DuplicateDocumentVersionName",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.ExecutionNotRedrivable",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.BucketAlreadyOwnedByYou",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sagemaker.exceptions.SagemakerClientError",
+   "carries": {}
+  },
+  {
+   "project": "flake8",
+   "cls": "flake8.exceptions.FailedToLoadPlugin",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.wafv2.exceptions.WAFOptimisticLockException",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.internal.ci_visibility.errors.CIVisibilityAPIClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicediscovery.exceptions.InstanceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.EmptyKeyAttributeException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.FakeTensorObservedException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sagemaker.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.MethodNotAllowed",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.MissingRequiredParameter",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.RestartAnalysis",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidVersion",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.InvalidUpdateExpressionInvalidDocumentPath",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.logs.exceptions.ResourceAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.refs.SymrefLoop",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.UnknownPropertiesDuringBackwardTrace",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3control.exceptions.AccessPointPolicyNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.exceptions.ExecutionDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.memorydb.exceptions.TagNotFoundFault",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.exceptions.ApplicationError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.ResumePrologueTracingError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.UserError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sts.exceptions.STSValidationError",
+   "carries": {}
+  },
+  {
+   "project": "posthog",
+   "cls": "posthog.feature_flags._DeferredRegex",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.logs.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.ReplicationConfigurationNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codebuild.exceptions.CodeBuildException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.polly.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.core.exceptions.InvalidNextTokenException",
+   "carries": {}
+  },
+  {
+   "project": "msrest",
+   "cls": "msrest.exceptions.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.directconnect.exceptions.ConnectionIdMissing",
+   "carries": {}
+  },
+  {
+   "project": "triton",
+   "cls": "triton.runtime.errors.InterpreterError",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal._utils.function_utils.LocalFunctionError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.awslambda.exceptions.CrossAccountNotAllowed",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.InvalidDocumentVersion",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.batch.exceptions.ClientException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.RangeKeyTooLong",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elasticache.exceptions.InvalidParameterValueException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.CondOpArgsMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.worker._workflow_instance._ActivityDoBackoffError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iam.exceptions.LimitExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sns.exceptions.SNSException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.secretsmanager.exceptions.SecretHasNoValueException",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.pack.UnresolvedDeltas",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudtrail.exceptions.TrailNameTooShort",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codecommit.exceptions.InvalidRepositoryNameException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._inductor.exc.XPUCompileError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.DuplicateListenerError",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.HeaderMissingRequiredValue",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ram.exceptions.OperationNotPermittedException",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.html.parser.HTMLParseError",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.NoBoundaryInMultipartDefect",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.RuleSetDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.exception.ResourceExhaustedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.InvalidDocumentOperation",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.NoSuchWebsiteConfiguration",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.TooManyTagsError",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.index.UnsupportedIndexFormat",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.BucketInvalidAccessKeyIdError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.InvalidOutput",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.exception.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.emrcontainers.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.InvalidParameterValue",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.workspaces.exceptions.WorkSpacesException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.polly.exceptions.PollyException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.RecompileError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.NoSuchTagSet",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.InvalidLambdaFunctionException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.InvalidInputException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.comprehend.exceptions.ComprehendException",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.exception.UnimplementedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidStorageClass",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.core.exceptions.ServiceException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.RDSClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3tables.exceptions.DestinationNamespaceDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.memorydb.exceptions.SnapshotAlreadyExistsFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.emr.exceptions.InvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal._grpc_client.WrappedGRPCError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codebuild.exceptions.InvalidInputException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.InvalidLoadBalancerActionException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.OperationNotPermitted",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.KmsAccessDeniedException",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.CloseBoundaryNotFoundDefect",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.ServiceQuotaExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iam.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codedeploy.exceptions.ApplicationNameRequiredException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.shield.exceptions.ResourceAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.repo.UnsupportedVersion",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.InvalidDefinition",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal._stream._Transient",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.HashKeyTooLong",
+   "carries": {}
+  },
+  {
+   "project": "triton",
+   "cls": "triton.runtime.errors.PTXASError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.guardduty.exceptions.DetectorNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecs.exceptions.ECSException",
+   "carries": {}
+  },
+  {
+   "project": "confluent-kafka",
+   "cls": "confluent_kafka.error.ProduceError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kms.exceptions.KMSException",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.errors.GitProtocolError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ds.exceptions.TagLimitExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.emr.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "nltk",
+   "cls": "nltk.internals.ReadError",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.exceptions.ServerError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.EC2ClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sns.exceptions.BatchEntryIdsNotDistinct",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.acm.exceptions.ACMException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ds.exceptions.ClientException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.exceptions.StateMachineDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.ObservedTypeError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.ConfigurationSetDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.KmsInvalidStateException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iam.exceptions.InvalidInput",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.InvalidBackend",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.ObservedRuntimeError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.identitystore.exceptions.IdentityStoreError",
+   "carries": {}
+  },
+  {
+   "project": "uri-template",
+   "cls": "uri_template.uritemplate.ExpansionInvalidError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3tables.exceptions.VersionTokenMismatch",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.StateMachineDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.StateMachineTypeNotSupported",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.InvalidName",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.InvalidNextTokenException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.StateMachineAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicediscovery.exceptions.InvalidInput",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iam.exceptions.NotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.memorydb.exceptions.ClusterAlreadyExistsFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codedeploy.exceptions.CodeDeployException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sqs.exceptions.QueueAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.TensorifyScalarRestartAnalysis",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.resourcegroupstaggingapi.exceptions.ResourceGroupsTaggingAPIError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.NoSuchUpload",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.DocumentPermissionLimit",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.StateMachineLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.acmpca.exceptions.ACMPCAException",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.MessageDefect",
+   "carries": {}
+  },
+  {
+   "project": "pyright",
+   "cls": "pyright.errors.NodeError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.awslambda.exceptions.UnknownLayerException",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.workflow._exceptions.ReadOnlyContextError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrockagentcore.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.exceptions.InvalidEncryptionConfiguration",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.polly.exceptions.MissingParameter",
+   "carries": {}
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.AstroidError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.polly.exceptions.InvalidParameterValue",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.devopsagent.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.resiliencehub.exceptions.AppVersionNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.redshift.exceptions.RedshiftClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.InvalidS3KeyPrefixException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elasticache.exceptions.InvalidParameterCombinationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iot.exceptions.InvalidStateTransitionException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.BucketSignatureDoesNotMatchError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.identitystore.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "textual",
+   "cls": "textual.color.ColorParseError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssoadmin.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codedeploy.exceptions.DeploymentGroupDoesNotExistException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.acmpca.exceptions.InvalidPolicyException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.TransactWriteSingleOpException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.ObservedException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidParameter",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sdb.exceptions.InvalidParameterError",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.InvalidHeaderDefect",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudtrail.exceptions.InvalidParameterCombinationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codedeploy.exceptions.DeploymentGroupNameRequiredException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.acm.exceptions.AWSResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.ActivityWorkerLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudtrail.exceptions.TrailNameInvalidChars",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53domains.exceptions.Route53DomainsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.exceptions.InvalidExecutionInput",
+   "carries": {}
+  },
+  {
+   "project": "posthog",
+   "cls": "posthog.request.QuotaLimitError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.ActivityDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.AstroidBuildingError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kms.exceptions.AlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.ObservedAttributeError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.RuleDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.ResourceInUseException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sdb.exceptions.UnknownDomainName",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.UnsafeScriptObjectError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3tables.exceptions.TableAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.core.exceptions.SignatureDoesNotMatchError",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.HeaderDefect",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-checkpoint",
+   "cls": "langgraph.checkpoint.serde.jsonplus.InvalidModuleError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudwatch.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.ObservedNotImplementedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.databrew.exceptions.ServiceQuotaExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.DocumentAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.shield.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.TooManyTags",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidInputError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.acm.exceptions.AWSValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.polly.exceptions.TextLengthExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidFilterRuleName",
+   "carries": {}
+  },
+  {
+   "project": "confluent-kafka",
+   "cls": "confluent_kafka.error.ConsumeError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.DependencyViolationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrockagentcore.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.exception.DataLossError",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.MisplacedEnvelopeHeaderDefect",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.ItemSizeTooLarge",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.LoadBalancerNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.events.exceptions.ResourceAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.identitystore.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.apigatewayv2.exceptions.DomainNameAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "posthog",
+   "cls": "posthog.feature_flags.RequiresServerEvaluation",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.InvalidBase64PaddingDefect",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.exceptions.ActivityDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.swf.exceptions.SWFValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3tables.exceptions.InvalidTableBucketName",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.http.client.IncompleteRead",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.memorydb.exceptions.MemoryDBClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.textract.exceptions.TextractException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.BucketAccessDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.InvalidSnsTopicException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.athena.exceptions.MetadataException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.events.exceptions.EventsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.InvalidS3KmsKeyArnException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elasticache.exceptions.PasswordRequired",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.InvalidTargetError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudwatch.exceptions.DashboardInvalidInputError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.swf.exceptions.SWFWorkflowExecutionAlreadyStartedFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.NoSuchLifecycleConfiguration",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iam.exceptions.MalformedPolicyDocument",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sns.exceptions.SNSInvalidParameter",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.exception.AuthError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3control.exceptions.MultiRegionAccessPointPolicyNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.InvalidRenderingParameterException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.acm.exceptions.InvalidDomainValidationOptionsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codepipeline.exceptions.PipelineExecutionNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.secretsmanager.exceptions.InvalidParameterException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.MissingRequiredConfigRuleParameterException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elasticbeanstalk.exceptions.ElasticBeanstalkException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3vectors.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dsql.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.InvalidParameterValue",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrockagentcorecontrol.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ds.exceptions.UnsupportedOperationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.textract.exceptions.InvalidS3ObjectException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sqs.exceptions.MessageAttributesInvalid",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.exceptions.NexusOperationAlreadyStartedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iam.exceptions.ReportNotPresentException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sns.exceptions.TagLimitExceededError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.workspaces.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sns.exceptions.SnsEndpointDisabled",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudtrail.exceptions.CloudTrailException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.InfiniteGeneratorError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.networkfirewall.exceptions.NetworkFirewallException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.redshift.exceptions.UnknownSnapshotCopyRegionFaultError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.Route53ClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.BadHealthCheckDefinition",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.InvalidPermissionType",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.EventDestinationAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidBucketState",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.wafv2.exceptions.WAFNonexistentItemException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ds.exceptions.EntityDoesNotExistException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sagemaker.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "limits",
+   "cls": "limits.errors.StorageError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.ResetRequired",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kms.exceptions.InvalidCiphertextException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.TooManyCertificatesError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.ResourceInUseError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.secretsmanager.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.NoSuchCORSConfiguration",
+   "carries": {}
+  },
+  {
+   "project": "pyright",
+   "cls": "pyright._mureq.HTTPErrorStatus",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.InvalidConfigurationRequest",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidMaxPartNumberArgument",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.acmpca.exceptions.LockoutPreventedException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.DuplicateTags",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.guardduty.exceptions.IPSetNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.swf.exceptions.SWFDomainDeprecatedFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mediapackagev2.exceptions.ChannelNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elasticbeanstalk.exceptions.InvalidParameterValueError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudwatch.exceptions.CloudWatchException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.MissingBucket",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kms.exceptions.KMSInvalidMacException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.redshift.exceptions.InvalidParameterCombinationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicediscovery.exceptions.CustomHealthNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.DuplicateDocumentContent",
+   "carries": {}
+  },
+  {
+   "project": "nltk",
+   "cls": "nltk.sem.logic.TypeException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.batch.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.InvalidToken",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.RuleNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.ObservedLookupError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesisvideo.exceptions.ResourceInUseException",
+   "carries": {}
+  },
+  {
+   "project": "pip-requirements-parser",
+   "cls": "pip_requirements_parser.OptionParsingError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.ObservedKeyError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sagemaker.exceptions.AWSValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.DBClusterRoleAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mq.exceptions.BadRequestException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidUserDataError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codedeploy.exceptions.ApplicationDoesNotExistException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.CannotDelete",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicecatalog.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.ExecutionAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.eks.exceptions.InvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.events.exceptions.IllegalStatusException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codebuild.exceptions.ResourceAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesis.exceptions.TooManyRecords",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codedeploy.exceptions.DeploymentGroupAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.transcribe.exceptions.BadRequestException",
+   "carries": {}
+  },
+  {
+   "project": "flake8",
+   "cls": "flake8.exceptions.PluginRequestedUnknownParameters",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ds.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.athena.exceptions.QueryStillRunning",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudtrail.exceptions.TrailNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.wafv2.exceptions.WAFV2DuplicateItemException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.NoAvailableConfigurationRecorderException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._inductor.exc.CppCompileError",
+   "carries": {}
+  },
+  {
+   "project": "triton",
+   "cls": "triton.runtime.errors.AutotunerError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.pinpoint.exceptions.ApplicationNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.InvalidDescribeRulesRequest",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.autoscaling.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ds.exceptions.DirectoryServiceException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.StreamAlreadyEnabledException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecr.exceptions.InvalidParameterException",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.aiguard._api_client.AIGuardClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.InvalidArn",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.forecast.exceptions.ResourceInUseException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.S3ClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.memorydb.exceptions.SubnetGroupNotFoundFault",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.UnspecializeRestartAnalysis",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sns.exceptions.InvalidParameterValue",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.ExpressionAttributeValuesEmpty",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kms.exceptions.NotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.polly.exceptions.SsmlMarksNotSupportedForTextTypeException",
+   "carries": {}
+  },
+  {
+   "project": "uri-template",
+   "cls": "uri_template.expansions.ExpansionFailedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidObjectState",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iam.exceptions.EntityAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.forecast.exceptions.ForecastException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.AccessForbidden",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch.cuda._sanitizer.CUDASanitizerErrors",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.ConditionalCheckFailed",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.PackageError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.InvalidConversion",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace._monkey.IncompatibleModuleException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.acmpca.exceptions.RequestInProgressException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.athena.exceptions.QueryExecutionNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidTargetBucketForLogging",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrockruntime.exceptions.BedrockRuntimeError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.MissingKey",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.TaskDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudhsmv2.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.ConfigurationSetAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.InvalidParameterValue",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrockagentcorecontrol.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.PreconditionFailed",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.porcelain.CheckoutError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sns.exceptions.TooManyEntriesInBatchRequest",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codedeploy.exceptions.InvalidTimeRangeException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicecatalog.exceptions.InvalidParametersException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.secretsmanager.exceptions.InvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.InvalidResultTokenException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.ResourceInUseException",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal._stream._Fenced",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.forecast.exceptions.ResourceAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.TooManyTransactionsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.secretsmanager.exceptions.OperationNotPermittedOnReplica",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.events.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.TemplateNameAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.DuplicateTargetGroupName",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.batch.exceptions.InvalidParameterValueException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudtrail.exceptions.TrailNameTooLong",
+   "carries": {}
+  },
+  {
+   "project": "absl-py",
+   "cls": "absl.app.UsageError",
+   "carries": {}
+  },
+  {
+   "project": "portalocker",
+   "cls": "portalocker.exceptions.FileToLarge",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.textract.exceptions.InvalidParameterException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.eks.exceptions.EKSError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.SesError",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.objects.SubmoduleEncountered",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.InvalidDBClusterStateFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.IncorrectDataType",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cognitoidentity.exceptions.InvalidNameException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.memorydb.exceptions.UserNotFoundFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ds.exceptions.EntityAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.BucketNotEmpty",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.ExecutionDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sqs.exceptions.SQSException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.swf.exceptions.SWFDefaultUndefinedFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.InvalidFilterKey",
+   "carries": {}
+  },
+  {
+   "project": "claude-agent-sdk",
+   "cls": "claude_agent_sdk._errors.CLINotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sagemaker.exceptions.ResourceInUseException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.InvalidTagError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.InvalidStatusCodeActionTypeError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecr.exceptions.LimitExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.ResourceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.awslambda.exceptions.GenericResourcNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicecatalog.exceptions.ServiceCatalogException",
+   "carries": {}
+  },
+  {
+   "project": "confluent-kafka",
+   "cls": "confluent_kafka.error._KafkaClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.AccessDeniedException",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.signature.BadSignature",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.firehose.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.internal.ci_visibility.errors.CIVisibilityAPIServerError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.comprehend.exceptions.InvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mediastore.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "msrest",
+   "cls": "msrest.exceptions.ClientException",
+   "carries": {}
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.AstroidImportError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._subclasses.fake_tensor.UnsupportedMutationAliasingException",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.file.FileLocked",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.InternalTorchDynamoError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.autoscaling.exceptions.AutoscalingClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.shield.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.InsufficientPermissionsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudtrail.exceptions.TrailNameNotEndingCorrectly",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "grimp",
+   "cls": "grimp.exceptions.SourceSyntaxError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.secretsmanager.exceptions.ResourceExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.resourcegroups.exceptions.NotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicediscovery.exceptions.ServiceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.exception._GRPCErrorWrapper",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iotdata.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.porcelain.DivergedBranches",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._subclasses.fake_tensor.MetadataMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.polly.exceptions.InvalidSampleRateException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.secretsmanager.exceptions.SecretNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.workflow._exceptions._NotInWorkflowEventLoopError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.shield.exceptions.InvalidResourceException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch.multiprocessing.spawn.ProcessRaisedException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.TaskTimedOut",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch.utils.hipify.hipify_python.InputError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudtrail.exceptions.TrailNameNotStartingCorrectly",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.secretsmanager.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.swf.exceptions.SWFDomainAlreadyExistsFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.transcribe.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicediscovery.exceptions.ServiceDiscoveryException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codepipeline.exceptions.InvalidStructureException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.firehose.exceptions.LimitExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sdb.exceptions.SDBError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.ConfigException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sts.exceptions.STSClientError",
+   "carries": {}
+  },
+  {
+   "project": "claude-agent-sdk",
+   "cls": "claude_agent_sdk._errors.ProcessError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.InvalidTracingConfiguration",
+   "carries": {}
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.internal.ci_visibility.errors.CIVisibilityAPIError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.forecast.exceptions.InvalidInputException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.devopsagent.exceptions.DevOpsAgentClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicecatalogappregistry.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ds.exceptions.DirectoryLimitExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codepipeline.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._higher_order_ops.utils.UnsupportedAliasMutationException",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.exception._CliUserExecutionError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.ObservedGeneratorExit",
+   "carries": {}
+  },
+  {
+   "project": "posthog",
+   "cls": "posthog.ai.prompts.PromptFetchError",
+   "carries": {}
+  },
+  {
+   "project": "billiard",
+   "cls": "billiard.einfo.RemoteTraceback",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.PolicyNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.exceptions.ExecutionAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.exception.FunctionCallError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicediscovery.exceptions.OperationNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iot.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.eks.exceptions.InvalidParameterException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.guardduty.exceptions.FilterNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kms.exceptions.AccessDeniedException",
+   "carries": {}
+  },
+  {
+   "project": "portalocker",
+   "cls": "portalocker.exceptions.LockLostError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mediapackagev2.exceptions.ChannelGroupNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.redshiftdata.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3control.exceptions.MultiRegionAccessPointOperationNotFound",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.client._exceptions.WorkflowContinuedAsNewError",
+   "carries": {}
+  },
+  {
+   "project": "msrest",
+   "cls": "msrest.exceptions.ClientRequestError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.logs.exceptions.InvalidParameterException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.ServerSideEncryptionConfigurationNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.NoSuchBucketException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudhsmv2.exceptions.CloudHSMv2ClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.ActivityLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.client.StrangeHostname",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.OwnershipControlsNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cognitoidentity.exceptions.ResourceNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.firehose.exceptions.InvalidArgumentException",
+   "carries": {}
+  },
+  {
+   "project": "flake8",
+   "cls": "flake8.exceptions.PluginExecutionFailed",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.events.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.memorydb.exceptions.ClusterNotFoundFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ds.exceptions.InvalidParameterException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.DuplicateLoadBalancerName",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codedeploy.exceptions.DeploymentDoesNotExistException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sqs.exceptions.MaxVisibilityTimeout",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudhsmv2.exceptions.InvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.polly.exceptions.MarksNotSupportedForFormatException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudfront.exceptions.CloudFrontException",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.porcelain.Error",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mediastore.exceptions.ContainerNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.SpeculationRestartAnalysis",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.forecast.exceptions.LimitExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elb.exceptions.ELBClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iot.exceptions.InvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.exception.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53.exceptions.NoSuchDelegationSet",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc._SerializedException",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.UndecodableBytesDefect",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.comprehend.exceptions.ResourceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.secretsmanager.exceptions.ClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.AttributeDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.InvalidBase64CharactersDefect",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.StartBoundaryNotFoundDefect",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3tables.exceptions.TableDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.http.client.UnknownProtocol",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.InvalidDBInstanceStateFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.InvalidFilterValue",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.http.client.BadStatusLine",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.ItemSizeToUpdateTooLarge",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.securityhub.exceptions.SecurityHubClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.lakeformation.exceptions.EntityNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.InvalidFilterOption",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.eks.exceptions.ResourceInUseException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.InvalidSNSTopicARNException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.MultipleTransactionsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.DBInstanceRoleAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudwatch.exceptions.InvalidParameterValue",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.acmpca.exceptions.MalformedCertificateAuthorityException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.exceptions.InvalidArn",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.InvalidParameterValueException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sns.exceptions.TopicNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.BucketInvalidTokenError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iam.exceptions.NoSuchEntity",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3control.exceptions.S3ControlError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.workspaces.exceptions.InvalidParameterValuesException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.CompileCollectiveRestartAnalysis",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssoadmin.exceptions.ServiceQuotaExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.datasync.exceptions.InvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.RequiresGradRestartAnalysis",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrockagentcorecontrol.exceptions.BedrockAgentCoreControlClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.KmsThrottlingException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.ELBClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.memorydb.exceptions.UserAlreadyExistsFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3control.exceptions.AccessPointNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudwatch.exceptions.ResourceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.InvalidDocument",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sns.exceptions.SNSNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mediastore.exceptions.PolicyNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elasticache.exceptions.ElastiCacheException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.emr.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3control.exceptions.InvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "msrest",
+   "cls": "msrest.exceptions.TokenExpiredError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.AutogradGradRestartAnalysis",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.TemplateDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "uri-template",
+   "cls": "uri_template.uritemplate.ExpansionReservedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.ParameterNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.BucketError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mediapackagev2.exceptions.ChannelGroupNotEmpty",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.ParameterMaxVersionLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.polly.exceptions.LexiconNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._subclasses.fake_tensor.UnsupportedFakeTensorException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicequotas.exceptions.NoSuchResource",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3tables.exceptions.InvalidNamespaceName",
+   "carries": {}
+  },
+  {
+   "project": "posthog",
+   "cls": "posthog.feature_flags.InconclusiveMatchError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudwatch.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicediscovery.exceptions.ServiceAttributesLimitExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.firehose.exceptions.ResourceInUseException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.StepUnsupported",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.workflow._exceptions.NondeterminismError",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.repo.InvalidUserIdentity",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.exceptions.TerminatedError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.CompileOnOneRankUnsupported",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicediscovery.exceptions.NamespaceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3tables.exceptions.NamespaceDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.TooManyResourceIds",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.MissingVersion",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.core.exceptions.InvalidClientTokenIdError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.InvalidS3ConfigurationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cognitoidentity.exceptions.CognitoIdentityException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecr.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.TorchDynamoException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sagemaker.exceptions.ResourceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.exceptions.ActivityAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.AlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicecatalogappregistry.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.exceptions.InvalidName",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.RangeNotSatisfiable",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._export.error.InternalError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.exceptions.StepFunctionsException",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.UncapturedHigherOrderOpError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.DryRunClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.mq.exceptions.NotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codepipeline.exceptions.InvalidTagsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sqs.exceptions.InvalidParameterValue",
+   "carries": {}
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.TooManyLevelsError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.ObservedUserStopIteration",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53resolver.exceptions.InvalidNextTokenException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesisvideo.exceptions.KinesisvideoClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.apigatewayv2.exceptions.DomainNameNotFound",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.exceptions.CancelledError",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.signature.UntrustedSignature",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.BadRequest",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudwatch.exceptions.InvalidParameterCombination",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.exception.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.ParameterVersionLabelLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.cli.run.NoParserAvailable",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.exception.InvalidError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.awslambda.exceptions.UnknownPolicyException",
+   "carries": {}
+  },
+  {
+   "project": "claude-agent-sdk",
+   "cls": "claude_agent_sdk._errors.MessageParseError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.NoSuchOrganizationConformancePackException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.ParameterVersionNotFound",
+   "carries": {}
+  },
+  {
+   "project": "altair",
+   "cls": "altair.utils.data.MaxRowsError",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.guards._GuardSourceLookupError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.InvalidEncryptionConfiguration",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appconfig.exceptions.ConfigurationVersionNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.databrew.exceptions.RulesetAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.ObsoleteHeaderDefect",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.errors.ApplyDeltaError",
+   "carries": {}
+  },
+  {
+   "project": "synchronicity",
+   "cls": "synchronicity.exceptions.UserCodeException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.appconfig.exceptions.ConfigurationProfileNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sns.exceptions.ResourceNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.memorydb.exceptions.SnapshotNotFoundFault",
+   "carries": {}
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.SkipFrame",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.rds.exceptions.InvalidDBClusterSnapshotStateFault",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.MultipartInvariantViolationDefect",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.errors.NotGitRepository",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.route53domains.exceptions.DomainLimitExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.devopsagent.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.errors.SendPackError",
+   "carries": {}
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.client._exceptions.AsyncActivityCancelledError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codedeploy.exceptions.ApplicationAlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.acm.exceptions.LimitExceededException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.InvalidResourceParameters",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.pack.DeltaCycle",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.batch.exceptions.BatchException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.budgets.exceptions.BudgetMissingLimit",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.core.exceptions.AuthFailureError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.organizations.exceptions.OrganizationsClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3tables.exceptions.InvalidMetadataLocation",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.transcribe.exceptions.TranscribeException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.forecast.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.InvalidDocumentContent",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kinesis.exceptions.TotalRecordsSizeExceedsLimit",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudtrail.exceptions.InvalidTrailNameException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.athena.exceptions.AthenaException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.autoscaling.exceptions.ResourceContentionError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.SSMException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.athena.exceptions.InvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.servicequotas.exceptions.ServiceQuotasException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssoadmin.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.datasync.exceptions.DataSyncClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudtrail.exceptions.InsufficientSnsTopicPolicyException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.elbv2.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.acmpca.exceptions.ConcurrentModificationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ses.exceptions.MessageRejectedError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codebuild.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ssm.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.bedrockagentcore.exceptions.BedrockAgentCoreClientError",
+   "carries": {}
+  },
+  {
+   "project": "grpclib",
+   "cls": "grpclib.exceptions.GRPCError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudwatch.exceptions.InvalidFormat",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.MissingHeaderBodySeparatorDefect",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.apigatewayv2.exceptions.UnknownProtocol",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.shield.exceptions.ShieldException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.InvalidLoggingConfiguration",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.ExecutionLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ec2.exceptions.MissingInputError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.sns.exceptions.DuplicateSnsEndpointError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.api.InvalidExecutionInput",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.pinpoint.exceptions.EventStreamNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.eks.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3tables.exceptions.NothingToRename",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.identitystore.exceptions.ResourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "future",
+   "cls": "future.backports.email.errors.NonPrintableDefect",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.iam.exceptions.DuplicateTags",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.asl.jsonata.jsonata.JSONataException",
+   "carries": {}
+  },
+  {
+   "project": "modal",
+   "cls": "modal.exception.AlreadyExistsError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.kms.exceptions.InvalidKeyUsageException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.cloudtrail.exceptions.S3BucketDoesNotExistException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.config.exceptions.InvalidRecordingGroupException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.dynamodb.exceptions.ProvidedKeyDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.firehose.exceptions.ConcurrentModificationException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecs.exceptions.InvalidParameterException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.ecs.exceptions.EcsClientException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.devopsagent.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "pyright",
+   "cls": "pyright.errors.VersionCheckFailed",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.redshift.exceptions.InvalidParameterValueError",
+   "carries": {}
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.porcelain.TimezoneFormatError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.acm.exceptions.AWSTooManyTagsException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.memorydb.exceptions.SubnetGroupAlreadyExistsFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.secretsmanager.exceptions.SecretsManagerClientError",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3control.exceptions.MultiRegionAccessPointNotFound",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.events.exceptions.InvalidParameterValue",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codepipeline.exceptions.CodePipelineException",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.emrcontainers.exceptions.EMRContainersException",
+   "carries": {}
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.InferenceOverwriteError",
+   "carries": {}
+  },
+  {
+   "project": "posthog",
+   "cls": "posthog._feature_flags_v2._Halt",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.memorydb.exceptions.SubnetGroupInUseFault",
+   "carries": {}
+  },
+  {
+   "project": "moto",
+   "cls": "moto.codepipeline.exceptions.PipelineNotFoundException",
+   "carries": {}
+  }
+ ],
+ "carries": [
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.ParentMissingError",
+   "carries": {
+    "target": "of type NodeNG"
+   }
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.ObjectNotInActiveTierError",
+   "carries": {
+    "key": "an object, its .version_id is used"
+   }
+  },
+  {
+   "project": "nltk",
+   "cls": "nltk.inference.resolution.BindingException",
+   "carries": {
+    "args (arg)": "an object, its .term is used"
+   }
+  },
+  {
+   "project": "portalocker",
+   "cls": "portalocker.exceptions.LockException",
+   "carries": {
+    "args": "an object, its .fh is used",
+    "fh": "of type IO"
+   }
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.BackendCompilerFailed",
+   "carries": {
+    "first_useful_frame": "of type frame"
+   }
+  },
+  {
+   "project": "torch",
+   "cls": "torch._subclasses.fake_tensor.DataDependentOutputException",
+   "carries": {
+    "func": "of type OpOverload"
+   }
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.worker._workflow._DeadlockError",
+   "carries": {
+    "_new_tb": "of type traceback"
+   }
+  },
+  {
+   "project": "zope-interface",
+   "cls": "zope.interface.exceptions.BrokenMethodImplementation",
+   "carries": {
+    "args": "an object, its .__func__ is used"
+   }
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.AstroidTypeError",
+   "carries": {
+    "node": "of type Instance",
+    "index": "of type Subscript",
+    "context": "of type InferenceContext"
+   }
+  },
+  {
+   "project": "moto",
+   "cls": "moto.s3.exceptions.HeadOnDeleteMarker",
+   "carries": {
+    "marker": "of type FakeDeleteMarker"
+   }
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.AstroidValueError",
+   "carries": {
+    "context": "of type InferenceContext"
+   }
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.objectspec.AmbiguousShortId",
+   "carries": {
+    "options": "of type ShaFile"
+   }
+  },
+  {
+   "project": "torch",
+   "cls": "torch._subclasses.fake_tensor.UnsupportedOperatorException",
+   "carries": {
+    "func": "of type OpOverload"
+   }
+  },
+  {
+   "project": "ddtrace",
+   "cls": "ddtrace.internal._exceptions.BlockingException",
+   "carries": {
+    "args": "of type Block_config"
+   }
+  },
+  {
+   "project": "claude-agent-sdk",
+   "cls": "claude_agent_sdk._errors.ResultError",
+   "carries": {
+    "__cause__": "an object, its .exit_code is used, set in claude_agent_sdk._internal.query"
+   }
+  },
+  {
+   "project": "torch",
+   "cls": "torch.autograd.gradcheck.GradcheckError",
+   "carries": {
+    "args": "an object, its .requires_grad is used"
+   }
+  },
+  {
+   "project": "torch",
+   "cls": "torch._inductor.exc.TritonMissing",
+   "carries": {
+    "first_useful_frame": "of type FrameType"
+   }
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.NameInferenceError",
+   "carries": {
+    "scope": "of type LocalsDictNodeNG"
+   }
+  },
+  {
+   "project": "zope-interface",
+   "cls": "zope.interface.exceptions.MultipleInvalid",
+   "carries": {
+    "args (interface)": "an object, its .implementedBy is used"
+   }
+  },
+  {
+   "project": "zope-interface",
+   "cls": "zope.interface.exceptions.DoesNotImplement",
+   "carries": {
+    "args": "an object, its .implementedBy is used"
+   }
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.ResolveError",
+   "carries": {
+    "context": "of type InferenceContext"
+   }
+  },
+  {
+   "project": "torch",
+   "cls": "torch._inductor.exc.InductorError",
+   "carries": {
+    "first_useful_frame": "of type FrameType"
+   }
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.repro.aoti.AOTIMinifierError",
+   "carries": {
+    "original_exception": "an object, its .error_type is used"
+   }
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.NoDefault",
+   "carries": {
+    "func": "of type FunctionDef"
+   }
+  },
+  {
+   "project": "zope-interface",
+   "cls": "zope.interface.exceptions.BrokenImplementation",
+   "carries": {
+    "args": "an object, its .getSignatureInfo is used"
+   }
+  },
+  {
+   "project": "torch",
+   "cls": "torch._inductor.exc.GPUTooOldForTriton",
+   "carries": {
+    "first_useful_frame": "of type FrameType"
+   }
+  },
+  {
+   "project": "portalocker",
+   "cls": "portalocker.exceptions.AlreadyLocked",
+   "carries": {
+    "fh": "of type IO"
+   }
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.variables.base.AsPythonConstantNotImplementedError",
+   "carries": {
+    "vt": "of type VariableTracker"
+   }
+  },
+  {
+   "project": "moto",
+   "cls": "moto.stepfunctions.parser.asl.eval.callback.callback.CallbackOutcomeFailureError",
+   "carries": {
+    "callback_outcome_failure": "of type CallbackOutcomeFailure"
+   }
+  },
+  {
+   "project": "dulwich",
+   "cls": "dulwich.pack.PackFileDisappeared",
+   "carries": {
+    "obj": "of type FilePackIndex"
+   }
+  },
+  {
+   "project": "textual",
+   "cls": "textual.css.errors.StyleValueError",
+   "carries": {
+    "help_text": "of type HelpText"
+   }
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.InferenceError",
+   "carries": {
+    "node": "of type InferenceResult",
+    "target": "of type InferenceResult",
+    "targets": "of type InferenceResult",
+    "unknown": "of type InferenceResult",
+    "caller": "of type SuccessfulInferenceResult",
+    "stmts": "of type InferenceResult",
+    "frame": "of type InferenceResult",
+    "call_site": "of type CallSite",
+    "func": "of type InferenceResult",
+    "stmt": "an object, its .target is used"
+   }
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.ShortenTraceback",
+   "carries": {
+    "first_useful_frame": "of type frame"
+   }
+  },
+  {
+   "project": "temporalio",
+   "cls": "temporalio.client._exceptions.WorkflowQueryRejectedError",
+   "carries": {
+    "_status": "of type WorkflowExecutionStatus"
+   }
+  },
+  {
+   "project": "installer",
+   "cls": "installer.exceptions.InvalidWheelSource",
+   "carries": {
+    "args": "of type WheelSource"
+   }
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.AttributeInferenceError",
+   "carries": {
+    "target": "of type BaseInstance",
+    "mros": "of type ClassDef",
+    "super_": "of type ClassDef",
+    "cls": "of type ClassDef"
+   }
+  },
+  {
+   "project": "pycryptodomex",
+   "cls": "Cryptodome.SelfTest.SelfTestError",
+   "carries": {
+    "result": "an object, its .wasSuccessful is used"
+   }
+  },
+  {
+   "project": "langchain-openai",
+   "cls": "langchain_openai.chat_models.base.OpenAIRefusalError",
+   "carries": {
+    "raw_message": "of type BaseMessage"
+   }
+  },
+  {
+   "project": "textual",
+   "cls": "textual.css.stylesheet.StylesheetParseError",
+   "carries": {
+    "errors": "of type StylesheetErrors"
+   }
+  },
+  {
+   "project": "torch",
+   "cls": "torch._dynamo.exc.Unsupported",
+   "carries": {
+    "frame_exec_strategy": "of type _FrameExecStrategy, set in torch._dynamo.convert_frame"
+   }
+  },
+  {
+   "project": "portalocker",
+   "cls": "portalocker.exceptions.BaseLockException",
+   "carries": {
+    "fh": "of type IO"
+   }
+  },
+  {
+   "project": "torch",
+   "cls": "torch._subclasses.fake_tensor.DynamicOutputShapeException",
+   "carries": {
+    "func": "of type OpOverload"
+   }
+  },
+  {
+   "project": "astroid",
+   "cls": "astroid.exceptions.AstroidIndexError",
+   "carries": {
+    "node": "of type Instance",
+    "index": "of type Subscript",
+    "context": "of type InferenceContext"
+   }
+  }
+ ]
+}
