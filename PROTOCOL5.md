@@ -68,3 +68,9 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - When the scripts were copied to the public repository, the folder a1/pool was left out. Every one of the 60 packages and of the ten suites stopped at the missing file (`a1/pool/probe.py`, `a1/pool/a1b_pool.py`),
   before pickleproof was called: read in the logs of all 22 jobs of 51652991520 and 51653052567. So no result exists and none was seen. The folder is added, unchanged, and both are started again with the same lists and the same commit e61402c.
 - **Started again, before any result: packages 51653899963, suites 51653905788.**
+
+## 24 Dec 2026, night: the packages are scored
+- 51653899963, a download with all 12 shards and all 60 projects, all with e61402c. Score in p5/score.md, the draw in p5/order.json, made at once and before anything was judged.
+- **P2 FAILS: 15 of 625 real faults missed (2.4%, the mark is 2%). By the gate there is no release from this round.** P0, P1, P3, P4 and P6 pass (0 of 610 false alarms). The remaining parts are run and reported all the same.
+- All 15 are classes of moto that the tool calls "not checked": 14 in moto.glue, 1 in moto.cloudformation. These two do not import, because the optional pyparsing and openapi_spec_validator are not installed. The mark counts "not checked" as missed, and that stays.
+- django has no result: the command stopped at one of its modules and ended with exit code 2.

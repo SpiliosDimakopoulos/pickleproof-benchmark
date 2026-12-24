@@ -9,7 +9,7 @@ Each round has a protocol, written before the first run: which packages, how the
 | 1, [PROTOCOL2.md](PROTOCOL2.md) | 60 | failed |
 | 2, [PROTOCOL3.md](PROTOCOL3.md) | 60 | failed |
 | 3, [PROTOCOL4.md](PROTOCOL4.md) | 60 | failed: 29 of 389 real faults missed |
-| 4, [PROTOCOL5.md](PROTOCOL5.md) | 60 | running |
+| 4, [PROTOCOL5.md](PROTOCOL5.md) | 60 | failed: 15 of 625 real faults missed; the other parts are still running |
 
 The packages are installed and run only on GitHub's runners (`.github/workflows`). `a1` holds the scripts for packages, `p3` those for test suites and for the cases written by hand. The lists and scores of rounds 2, 3 and 4 are in `p3`, `p4` and `p5`.
 
