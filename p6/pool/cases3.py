@@ -141,7 +141,9 @@ def mlflow_project():
     import os
     import tempfile
 
-    folder = tempfile.mkdtemp()  # a project is any folder
+    folder = tempfile.mkdtemp()
+    with open(os.path.join(folder, "MLproject"), "w") as file:
+        file.write("name: a\nentry_points:\n  main:\n    command: echo a\n")
     os.environ["MLFLOW_ALLOW_FILE_STORE"] = "true"
     os.environ["MLFLOW_TRACKING_URI"] = "file://" + tempfile.mkdtemp()
     from mlflow.projects import _run
