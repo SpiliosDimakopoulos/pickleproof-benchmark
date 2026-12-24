@@ -63,3 +63,7 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 ## 24 Dec 2026, evening: round 4 runs in the public repository
 - With the owner's yes, the protocols, scripts, lists and scores are public in github.com/SpiliosDimakopoulos/pickleproof-benchmark, where Actions minutes are free. Scripts and lists are the same files as in the private repository.
 - **Started there with e61402c, before any result: packages 51652991520, suites 51653052567.** The refused runs above stay void. The Codex review (27 December) now comes after the first look, so what it finds is for after this round.
+
+## 24 Dec 2026, night: both runs are void, the public copy lacked a1/pool
+- When the scripts were copied to the public repository, the folder a1/pool was left out. Every one of the 60 packages and of the ten suites stopped at the missing file (`a1/pool/probe.py`, `a1/pool/a1b_pool.py`),
+  before pickleproof was called: read in the logs of all 22 jobs of 51652991520 and 51653052567. So no result exists and none was seen. The folder is added, unchanged, and both are started again with the same lists and the same commit e61402c.
