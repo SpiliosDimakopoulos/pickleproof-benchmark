@@ -5,7 +5,7 @@
   "asyncssh": {"repo": "ronf/asyncssh", "tag": "v2.25.0", "install": [["-e", ".[bcrypt,pyOpenSSL]", "pytest"]], "options": [], "paths": ["tests"], "reserve": false},
   "dynaconf": {"repo": "dynaconf/dynaconf", "tag": "3.3.5", "install": [["-e", ".", "boto3", "commentjson", "configobj", "django", "flask", "hvac", "pytest", "pytest-mock", "pytest-asyncio", "python-dotenv", "redis", "toml", "radon", "ipython"]], "options": ["-m", "not integration", "--ignore=tests/test_release_utility.py"], "paths": ["tests"], "reserve": false},
   "python-jose": {"repo": "mpdavis/python-jose", "tag": "3.5.0", "install": [["-e", ".[cryptography]", "pytest"]], "options": [], "paths": ["tests"], "reserve": false, "import": "jose"},
-  "textx": {"repo": "textX/textX", "tag": "4.4.0", "install": [["-e", ".[cli]", "pytest", "jinja2", "html5lib", "click"]], "options": [], "paths": ["tests"], "reserve": false},
+  "textx": {"repo": "textX/textX", "tag": "4.4.0", "install": [["-e", ".[cli]", "pytest", "jinja2", "html5lib", "click", "memory_profiler"]], "options": [], "paths": ["tests"], "reserve": false},
   "webargs": {"repo": "marshmallow-code/webargs", "tag": "8.7.1", "install": [["-e", ".[tests]"]], "options": [], "paths": ["tests"], "reserve": false},
   "transitions": {"repo": "pytransitions/transitions", "tag": "0.9.3", "install": [["-e", ".", "pytest", "mock", "dill", "pycodestyle"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 3143},
   "boltons": {"repo": "mahmoud/boltons", "tag": "26.2.0", "install": [["-e", ".", "pytest"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 519},
