@@ -145,7 +145,7 @@ def mlflow_project():
     with open(os.path.join(folder, "MLproject"), "w") as file:
         file.write("name: a\nentry_points:\n  main:\n    command: echo a\n")
     os.environ["MLFLOW_ALLOW_FILE_STORE"] = "true"
-    os.environ["MLFLOW_TRACKING_URI"] = "file://" + tempfile.mkdtemp()
+    os.environ["MLFLOW_TRACKING_URI"] = "file://" + os.path.join(tempfile.mkdtemp(), "new")  # it makes experiment 0 in a new folder only
     from mlflow.projects import _run
 
     _run(folder, "0", "main", None, {}, None, "no-such-backend", {}, None, "local", True, None, False, None)
