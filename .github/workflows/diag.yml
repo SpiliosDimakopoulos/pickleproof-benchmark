@@ -31,7 +31,7 @@ jobs:
           sleep 8; head -3 signals.txt
       - run: |
           (tail -n +1 -F signals.txt | stdbuf -oL uniq | stdbuf -oL head -400) &
-          python diag/tox_diag.py e61402c0f04d14e66f5561bd0476e0c08411411e report ${{ matrix.part }} ${{ matrix.of }}
+          python diag/tox_diag.py 4c69916e6220282705d153612dd974195ad4e6e8 report ${{ matrix.part }} ${{ matrix.of }}
       - uses: actions/upload-artifact@v7
         if: always()
         with:
