@@ -67,3 +67,4 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 ## 24 Dec 2026, night: both runs are void, the public copy lacked a1/pool
 - When the scripts were copied to the public repository, the folder a1/pool was left out. Every one of the 60 packages and of the ten suites stopped at the missing file (`a1/pool/probe.py`, `a1/pool/a1b_pool.py`),
   before pickleproof was called: read in the logs of all 22 jobs of 51652991520 and 51653052567. So no result exists and none was seen. The folder is added, unchanged, and both are started again with the same lists and the same commit e61402c.
+- **Started again, before any result: packages 51653899963, suites 51653905788.**
