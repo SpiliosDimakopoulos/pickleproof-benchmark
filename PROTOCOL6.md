@@ -61,3 +61,10 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - The suite tox of round 4 showed a fault that e289e5e still has: a test that replaces `os.path.realpath` can send the plugin into an endless loop that eats all memory (p5/disagreements.md). It was found while this round ran and before any result of its suites was looked at.
 - **So there is no release from this round, whatever its marks say.** It is finished with the tool unchanged. The fix is made beside it, and round 6 proves the mended tool on fresh packages and suites.
 - By hand: the 50 cases were built three times without a pool. Two did not reach their line at first (strands, mlflow); mlflow was corrected once more because it stopped at an earlier line with the same class. No pool has run yet.
+
+## 24 Dec 2026, night: round 5 is over
+- By hand: a fourth build was needed for mlflow (51670816371, read before the pool: all 50 stop at their own line). Then one pool run, 51671059594. **P5 passes (20 of 20, 0 of 20), P7 passes at its limit (8 of 10; 7 of 10 at the very first site).**
+- Suites, 51666750265: S0, S1, S2 and S3 pass. 0 false alarms and 0 missed of 149 real faults, no outcome changed, 2.9% extra time in the median.
+- The number of tests of each suite (`fit` in p6/suites.json) was filled in after the run: it had been forgotten, and the score script asks for it. The numbers are those of the `fit` runs named above, made before the first run with pickleproof.
+- Every disagreement is read in p6/disagreements.md.
+- **Every mark of the gate passes, and there is still no release from this round**, because of the fault of the plugin named above. The mended plugin ends the part of tox that ate all memory (51671017060). Round 6 proves it on fresh packages and suites.

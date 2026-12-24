@@ -1,16 +1,16 @@
 {
-  "mashumaro": {"repo": "Fatal1ty/mashumaro", "tag": "v3.23", "install": [["-e", ".", "pytest", "pytest-mock", "msgpack", "pyyaml", "tomli-w", "orjson", "ciso8601", "pendulum"]], "options": [], "paths": ["tests"], "reserve": false},
-  "python-box": {"repo": "cdgriffith/Box", "tag": "8.3.0", "install": [["-e", ".", "--group", "test"]], "options": [], "paths": ["test"], "reserve": false, "import": "box"},
-  "cbor2": {"repo": "agronholm/cbor2", "tag": "6.3.0", "install": [[".", "--group", "test"]], "options": [], "paths": ["tests"], "reserve": false},
-  "asyncssh": {"repo": "ronf/asyncssh", "tag": "v2.25.0", "install": [["-e", ".[bcrypt,pyOpenSSL]", "pytest"]], "options": [], "paths": ["tests"], "reserve": false},
-  "dynaconf": {"repo": "dynaconf/dynaconf", "tag": "3.3.5", "install": [["-e", ".", "boto3", "commentjson", "configobj", "django", "flask", "hvac", "pytest", "pytest-mock", "pytest-asyncio", "python-dotenv", "redis", "toml", "radon", "ipython"]], "options": ["-m", "not integration", "--ignore=tests/test_release_utility.py"], "paths": ["tests"], "reserve": false},
-  "python-jose": {"repo": "mpdavis/python-jose", "tag": "3.5.0", "install": [["-e", ".[cryptography]", "pytest"]], "options": [], "paths": ["tests"], "reserve": false, "import": "jose"},
-  "textx": {"repo": "textX/textX", "tag": "4.4.0", "install": [["-e", ".[cli]", "pytest", "jinja2", "html5lib", "click", "memory_profiler"]], "options": [], "paths": ["tests"], "reserve": false},
-  "webargs": {"repo": "marshmallow-code/webargs", "tag": "8.7.1", "install": [["-e", ".[tests]"]], "options": [], "paths": ["tests"], "reserve": false},
+  "mashumaro": {"repo": "Fatal1ty/mashumaro", "tag": "v3.23", "install": [["-e", ".", "pytest", "pytest-mock", "msgpack", "pyyaml", "tomli-w", "orjson", "ciso8601", "pendulum"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 32822},
+  "python-box": {"repo": "cdgriffith/Box", "tag": "8.3.0", "install": [["-e", ".", "--group", "test"]], "options": [], "paths": ["test"], "reserve": false, "fit": 1533, "import": "box"},
+  "cbor2": {"repo": "agronholm/cbor2", "tag": "6.3.0", "install": [[".", "--group", "test"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 605},
+  "asyncssh": {"repo": "ronf/asyncssh", "tag": "v2.25.0", "install": [["-e", ".[bcrypt,pyOpenSSL]", "pytest"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 1935},
+  "dynaconf": {"repo": "dynaconf/dynaconf", "tag": "3.3.5", "install": [["-e", ".", "boto3", "commentjson", "configobj", "django", "flask", "hvac", "pytest", "pytest-mock", "pytest-asyncio", "python-dotenv", "redis", "toml", "radon", "ipython"]], "options": ["-m", "not integration", "--ignore=tests/test_release_utility.py"], "paths": ["tests"], "reserve": false, "fit": 734},
+  "python-jose": {"repo": "mpdavis/python-jose", "tag": "3.5.0", "install": [["-e", ".[cryptography]", "pytest"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 470, "import": "jose"},
+  "textx": {"repo": "textX/textX", "tag": "4.4.0", "install": [["-e", ".[cli]", "pytest", "jinja2", "html5lib", "click", "memory_profiler"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 340},
+  "webargs": {"repo": "marshmallow-code/webargs", "tag": "8.7.1", "install": [["-e", ".[tests]"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 507},
   "transitions": {"repo": "pytransitions/transitions", "tag": "0.9.3", "install": [["-e", ".", "pytest", "mock", "dill", "pycodestyle"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 3143},
   "boltons": {"repo": "mahmoud/boltons", "tag": "26.2.0", "install": [["-e", ".", "pytest"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 519},
   "arrow": {"repo": "arrow-py/arrow", "tag": "1.4.0", "install": [["-e", ".", "-r", "requirements/requirements-tests.txt"]], "options": [], "paths": ["tests"], "reserve": true, "fit": 1865},
   "schema": {"repo": "keleshev/schema", "tag": "v0.7.8", "install": [["-e", ".", "pytest", "mock"]], "options": [], "paths": ["test_schema.py"], "reserve": true, "fit": 118},
-  "dacite": {"repo": "konradhalas/dacite", "tag": "v1.9.3", "install": [["-e", ".", "pytest", "pytest-benchmark"]], "options": [], "paths": ["tests"], "reserve": true},
-  "itsdangerous": {"repo": "pallets/itsdangerous", "tag": "2.2.0", "install": [["-e", ".", "pytest", "freezegun"]], "options": [], "paths": ["tests"], "reserve": true}
+  "dacite": {"repo": "konradhalas/dacite", "tag": "v1.9.3", "install": [["-e", ".", "pytest", "pytest-benchmark"]], "options": [], "paths": ["tests"], "reserve": true, "fit": 211},
+  "itsdangerous": {"repo": "pallets/itsdangerous", "tag": "2.2.0", "install": [["-e", ".", "pytest", "freezegun"]], "options": [], "paths": ["tests"], "reserve": true, "fit": 297}
 }
