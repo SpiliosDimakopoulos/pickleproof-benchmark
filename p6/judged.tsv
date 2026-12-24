@@ -1,0 +1,59 @@
+pytesseract.pytesseract.TesseractNotFoundError	yes	pytesseract/pytesseract.py:280
+bandit.core.utils.ProfileNotFound	yes	bandit/cli/main.py:117
+pylint.utils.pragma_parser.InvalidPragmaError	yes	pylint/utils/pragma_parser.py:63
+langfuse.api.organization_models.errors.organization_models_access_denied_error.OrganizationModelsAccessDeniedError	yes	langfuse/api/organization_models/raw_client.py:123
+azure.common.AzureConflictHttpError	no	made only by the constructor of AzureHttpError, which this package never raises, azure/common/__init__.py:26
+langfuse.api.organization_models.errors.organization_models_unauthorized_error.OrganizationModelsUnauthorizedError	yes	langfuse/api/organization_models/raw_client.py:112
+supabase_auth.errors.AuthApiError	yes	supabase_auth/helpers.py:174
+supabase_functions.errors.FunctionsError	no	only the base class of FunctionsHttpError and FunctionsRelayError, supabase_functions/errors.py:15
+mlflow.tracking.registry.UnsupportedModelRegistryStoreURIException	yes	mlflow/tracking/registry.py:84
+mlflow.genai.judges.adapters.utils.ChatCompletionError	yes	mlflow/genai/judges/adapters/utils.py:282
+dbt_common.exceptions.macros.UndefinedCompilationError	yes	dbt_common/clients/jinja.py:541
+supabase_auth.errors.UserDoesntExist	yes	supabase_auth/_async/gotrue_client.py:756
+pydantic_ai.tool_manager._ToolUnavailable	yes	pydantic_ai/tool_manager.py:1093
+azure.common.AzureHttpError	no	only its definition, azure/common/__init__.py:16
+bandit.core.utils.ConfigError	yes	bandit/core/config.py:42
+acp.contrib.permissions.MissingPermissionOptionsError	yes	acp/contrib/permissions.py:92
+gevent._socketcommon.cancel_wait_ex	yes	gevent/_socketcommon.py:514, thrown into the greenlet that waits
+awscrt.exceptions.AwsCrtError	yes	awscrt/exceptions.py:26
+dbt_common.exceptions.macros.CaughtMacroErrorWithNodeError	yes	dbt_common/clients/jinja.py:420
+pylint.config.exceptions._UnrecognizedOptionError	yes	pylint/config/arguments_manager.py:217
+pydantic_ai.tool_manager._ToolWithdrawn	yes	pydantic_ai/tool_manager.py:1136
+passlib.exc.PasswordTruncateError	yes	passlib/utils/handlers.py:489
+acp.exceptions.RequestError	yes	acp/_jsonrpc.py:14
+dbt.adapters.exceptions.cache.NewNameAlreadyInCacheError	yes	dbt/adapters/cache.py:143
+dbt_common.exceptions.base.DbtInternalError	yes	dbt_common/behavior_flags.py:71
+dbt.adapters.exceptions.compilation.InvalidRelationConfigError	no	only its definition, dbt/adapters/exceptions/compilation.py:260
+pydantic_ai.exceptions.ConcurrencyLimitExceeded	yes	pydantic_ai/concurrency.py:224
+passlib.exc.TokenError	no	only the base class of the token errors, passlib/exc.py
+langfuse.api.feedback.errors.feedback_not_configured_error.FeedbackNotConfiguredError	yes	langfuse/api/feedback/raw_client.py:91
+strands.sandbox.errors.SandboxAbortError	yes	strands/sandbox/stream_process.py:88
+langchain_community.utilities.cassandra_database.DatabaseError	yes	langchain_community/utilities/cassandra_database.py:192
+pydantic_ai.exceptions.ModelContextWindowExceededError	no	only its subclass _HTTPModelContextWindowExceededError is raised, pydantic_ai/exceptions.py:1538
+dbt_common.exceptions.macros.MacroReturn	no	only caught here, dbt_common/clients/jinja.py:396; dbt itself raises it
+libcst._exceptions.ParserSyntaxError	yes	libcst/_parser/base_parser.py:114
+strands.bidi.models.model.ConnectionTimeoutError	yes	strands/bidi/models/bedrock.py:463
+dbt.adapters.exceptions.compilation.SnapshotTargetNotSnapshotTableError	yes	dbt/adapters/base/impl.py:1002
+strictyaml.ruamel.scanner.ScannerError	yes	strictyaml/ruamel/scanner.py:324
+pydantic_ai.toolsets._deferred_capability_loader._GatedInSession	yes	pydantic_ai/toolsets/_deferred_capability_loader.py:281
+mlflow.exceptions.ExecutionException	yes	mlflow/projects/__init__.py:204
+curl_cffi.requests.websockets.WebSocketError	yes	curl_cffi/requests/websockets.py:259
+curl_cffi.requests.exceptions.ImpersonateError	yes	curl_cffi/requests/utils.py:255
+dbt_common.exceptions.base.DbtRuntimeError	yes	dbt_common/clients/agate_helper.py:193
+langfuse.api.health.errors.service_unavailable_error.ServiceUnavailableError	yes	langfuse/api/health/raw_client.py:55
+oauth2client.client.HttpAccessTokenRefreshError	yes	oauth2client/client.py:819
+mlflow.models.evaluation.validation.ModelValidationFailedException	yes	mlflow/models/evaluation/validation.py:440
+storage3.exceptions.VectorBucketException	yes	storage3/_async/vectors.py:169
+passlib.exc.InvalidTokenError	yes	passlib/totp.py:1246
+pydantic_ai.exceptions.ToolRetryError	yes	pydantic_ai/_agent_graph.py:7685
+face.errors.DuplicateFlag	yes	face/parser.py:36
+pydantic_ai.exceptions._ModelResponseError	no	only a base class, pydantic_ai/exceptions.py
+dbt.adapters.exceptions.compilation.ApproximateMatchError	yes	dbt/adapters/base/relation.py:193
+curl_cffi.requests.exceptions.HTTPError	yes	curl_cffi/requests/models.py:226
+strictyaml.ruamel.constructor.ConstructorError	yes	strictyaml/parser.py:40
+dbt_common.exceptions.base.DbtDatabaseError	no	not raised in this package, dbt_common/exceptions/base.py
+pydantic_ai.exceptions.ContentFilterError	yes	pydantic_ai/_agent_graph.py:7622; __cause__ is first filled at pydantic_ai/images/cloudflare.py:133
+inflect.BadUserDefinedPatternError	yes	inflect/__init__.py:2216
+face.errors.UnknownFlag	yes	face/parser.py:816
+gevent.exceptions.LoopExit	yes	gevent/hub.py:681
+openapi_spec_validator.schemas.backend.jsonschema_rs.JsonschemaRsValidatorError	yes	openapi_spec_validator/schemas/backend/jsonschema_rs.py:92

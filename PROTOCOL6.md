@@ -55,3 +55,4 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - 51666749621, a download with all 12 shards and all 60 projects, all with e289e5e. Score in p6/score.md, the draw in p6/order.json, made at once and before anything was judged.
 - P0, P1, P2, P4 and P6 pass: 0 of 108 false alarms, 1 of 109 real faults missed (0.9%, the mark is 2%), 18 of 881 not checked. **P3 fails in one half: a fix is offered for 95 of 107 crashes (88.8%).** P3 is not in the gate; it is reported as it falls.
 - soundfile is counted as incomplete. The rest is read by hand in p6/disagreements.md.
+- The draw is judged from the sources (p6/judged.tsv, p6/drawn.json): 20, 20 and 10 classes, 9 passed over, each with its reason. No case was written before this and no result of the suites was looked at.

@@ -1,0 +1,299 @@
+{
+ "drawn": {
+  "crash": [
+   {
+    "project": "pytesseract",
+    "cls": "pytesseract.pytesseract.TesseractNotFoundError",
+    "carries": {}
+   },
+   {
+    "project": "bandit",
+    "cls": "bandit.core.utils.ProfileNotFound",
+    "carries": {}
+   },
+   {
+    "project": "pylint",
+    "cls": "pylint.utils.pragma_parser.InvalidPragmaError",
+    "carries": {}
+   },
+   {
+    "project": "langfuse",
+    "cls": "langfuse.api.organization_models.errors.organization_models_access_denied_error.OrganizationModelsAccessDeniedError",
+    "carries": {}
+   },
+   {
+    "project": "langfuse",
+    "cls": "langfuse.api.organization_models.errors.organization_models_unauthorized_error.OrganizationModelsUnauthorizedError",
+    "carries": {}
+   },
+   {
+    "project": "supabase-auth",
+    "cls": "supabase_auth.errors.AuthApiError",
+    "carries": {}
+   },
+   {
+    "project": "mlflow-skinny",
+    "cls": "mlflow.tracking.registry.UnsupportedModelRegistryStoreURIException",
+    "carries": {}
+   },
+   {
+    "project": "mlflow-skinny",
+    "cls": "mlflow.genai.judges.adapters.utils.ChatCompletionError",
+    "carries": {}
+   },
+   {
+    "project": "dbt-common",
+    "cls": "dbt_common.exceptions.macros.UndefinedCompilationError",
+    "carries": {}
+   },
+   {
+    "project": "supabase-auth",
+    "cls": "supabase_auth.errors.UserDoesntExist",
+    "carries": {}
+   },
+   {
+    "project": "pydantic-ai-slim",
+    "cls": "pydantic_ai.tool_manager._ToolUnavailable",
+    "carries": {}
+   },
+   {
+    "project": "bandit",
+    "cls": "bandit.core.utils.ConfigError",
+    "carries": {}
+   },
+   {
+    "project": "agent-client-protocol",
+    "cls": "acp.contrib.permissions.MissingPermissionOptionsError",
+    "carries": {}
+   },
+   {
+    "project": "gevent",
+    "cls": "gevent._socketcommon.cancel_wait_ex",
+    "carries": {}
+   },
+   {
+    "project": "awscrt",
+    "cls": "awscrt.exceptions.AwsCrtError",
+    "carries": {}
+   },
+   {
+    "project": "dbt-common",
+    "cls": "dbt_common.exceptions.macros.CaughtMacroErrorWithNodeError",
+    "carries": {}
+   },
+   {
+    "project": "pylint",
+    "cls": "pylint.config.exceptions._UnrecognizedOptionError",
+    "carries": {}
+   },
+   {
+    "project": "pydantic-ai-slim",
+    "cls": "pydantic_ai.tool_manager._ToolWithdrawn",
+    "carries": {}
+   },
+   {
+    "project": "passlib",
+    "cls": "passlib.exc.PasswordTruncateError",
+    "carries": {}
+   },
+   {
+    "project": "agent-client-protocol",
+    "cls": "acp.exceptions.RequestError",
+    "carries": {}
+   }
+  ],
+  "fine": [
+   {
+    "project": "dbt-adapters",
+    "cls": "dbt.adapters.exceptions.cache.NewNameAlreadyInCacheError",
+    "carries": {}
+   },
+   {
+    "project": "dbt-common",
+    "cls": "dbt_common.exceptions.base.DbtInternalError",
+    "carries": {}
+   },
+   {
+    "project": "pydantic-ai-slim",
+    "cls": "pydantic_ai.exceptions.ConcurrencyLimitExceeded",
+    "carries": {}
+   },
+   {
+    "project": "langfuse",
+    "cls": "langfuse.api.feedback.errors.feedback_not_configured_error.FeedbackNotConfiguredError",
+    "carries": {}
+   },
+   {
+    "project": "strands-agents",
+    "cls": "strands.sandbox.errors.SandboxAbortError",
+    "carries": {}
+   },
+   {
+    "project": "langchain-community",
+    "cls": "langchain_community.utilities.cassandra_database.DatabaseError",
+    "carries": {}
+   },
+   {
+    "project": "libcst",
+    "cls": "libcst._exceptions.ParserSyntaxError",
+    "carries": {}
+   },
+   {
+    "project": "strands-agents",
+    "cls": "strands.bidi.models.model.ConnectionTimeoutError",
+    "carries": {}
+   },
+   {
+    "project": "dbt-adapters",
+    "cls": "dbt.adapters.exceptions.compilation.SnapshotTargetNotSnapshotTableError",
+    "carries": {}
+   },
+   {
+    "project": "strictyaml",
+    "cls": "strictyaml.ruamel.scanner.ScannerError",
+    "carries": {}
+   },
+   {
+    "project": "pydantic-ai-slim",
+    "cls": "pydantic_ai.toolsets._deferred_capability_loader._GatedInSession",
+    "carries": {}
+   },
+   {
+    "project": "mlflow-skinny",
+    "cls": "mlflow.exceptions.ExecutionException",
+    "carries": {}
+   },
+   {
+    "project": "curl-cffi",
+    "cls": "curl_cffi.requests.websockets.WebSocketError",
+    "carries": {}
+   },
+   {
+    "project": "curl-cffi",
+    "cls": "curl_cffi.requests.exceptions.ImpersonateError",
+    "carries": {}
+   },
+   {
+    "project": "dbt-common",
+    "cls": "dbt_common.exceptions.base.DbtRuntimeError",
+    "carries": {}
+   },
+   {
+    "project": "langfuse",
+    "cls": "langfuse.api.health.errors.service_unavailable_error.ServiceUnavailableError",
+    "carries": {}
+   },
+   {
+    "project": "oauth2client",
+    "cls": "oauth2client.client.HttpAccessTokenRefreshError",
+    "carries": {}
+   },
+   {
+    "project": "mlflow-skinny",
+    "cls": "mlflow.models.evaluation.validation.ModelValidationFailedException",
+    "carries": {}
+   },
+   {
+    "project": "storage3",
+    "cls": "storage3.exceptions.VectorBucketException",
+    "carries": {}
+   },
+   {
+    "project": "passlib",
+    "cls": "passlib.exc.InvalidTokenError",
+    "carries": {}
+   }
+  ],
+  "carries": [
+   {
+    "project": "pydantic-ai-slim",
+    "cls": "pydantic_ai.exceptions.ToolRetryError",
+    "carries": {
+     "tool_retry": "of type RetryFeedbackPart"
+    }
+   },
+   {
+    "project": "face",
+    "cls": "face.errors.DuplicateFlag",
+    "carries": {
+     "prs_res": "of type CommandParseResult, set in face.parser"
+    }
+   },
+   {
+    "project": "dbt-adapters",
+    "cls": "dbt.adapters.exceptions.compilation.ApproximateMatchError",
+    "carries": {
+     "relation": "the BaseRelation itself"
+    }
+   },
+   {
+    "project": "curl-cffi",
+    "cls": "curl_cffi.requests.exceptions.HTTPError",
+    "carries": {
+     "response": "the Response itself"
+    }
+   },
+   {
+    "project": "strictyaml",
+    "cls": "strictyaml.ruamel.constructor.ConstructorError",
+    "carries": {
+     "context_mark": "an object, its .column is used",
+     "problem_mark": "an object, its .column is used"
+    }
+   },
+   {
+    "project": "pydantic-ai-slim",
+    "cls": "pydantic_ai.exceptions.ContentFilterError",
+    "carries": {
+     "__cause__": "an object, its .max_retries is used, set in pydantic_ai._tool_execution"
+    }
+   },
+   {
+    "project": "inflect",
+    "cls": "inflect.BadUserDefinedPatternError",
+    "carries": {
+     "args": "of type Word"
+    }
+   },
+   {
+    "project": "face",
+    "cls": "face.errors.UnknownFlag",
+    "carries": {
+     "prs_res": "of type CommandParseResult, set in face.parser"
+    }
+   },
+   {
+    "project": "gevent",
+    "cls": "gevent.exceptions.LoopExit",
+    "carries": {
+     "args": "the Hub itself"
+    }
+   },
+   {
+    "project": "openapi-spec-validator",
+    "cls": "openapi_spec_validator.schemas.backend.jsonschema_rs.JsonschemaRsValidatorError",
+    "carries": {
+     "instance": "of type Unset",
+     "schema": "of type Unset"
+    }
+   }
+  ]
+ },
+ "passed over": {
+  "crash": [
+   "azure.common.AzureConflictHttpError",
+   "supabase_functions.errors.FunctionsError",
+   "azure.common.AzureHttpError"
+  ],
+  "fine": [
+   "dbt.adapters.exceptions.compilation.InvalidRelationConfigError",
+   "passlib.exc.TokenError",
+   "pydantic_ai.exceptions.ModelContextWindowExceededError",
+   "dbt_common.exceptions.macros.MacroReturn"
+  ],
+  "carries": [
+   "pydantic_ai.exceptions._ModelResponseError",
+   "dbt_common.exceptions.base.DbtDatabaseError"
+  ]
+ }
+}
