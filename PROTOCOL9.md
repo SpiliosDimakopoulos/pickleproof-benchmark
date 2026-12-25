@@ -71,3 +71,13 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   The class of reductoai itself was not raised in a pool. **The mark is not moved and the number stands.**
 - pickleproof has a fault here too: its own proof in a real pool also took the public class ("arrives as UnsupportedOnProviderError"), so its report contradicts its own alarm, and the name that it prints is not where the class is.
 - The cold parent: 306 modules asked, 306 came back, none was named. Nothing in these 60 projects needs the main thread, so this round says nothing about how well the new warning finds such modules, only that it raised none that is wrong.
+
+## 25 Dec 2026: the suites are scored, and S1 and one line of S3 fail by litestar. The round is closed
+- 51713224932, all ten suites (p9/suite-score.md). Nine ran in all arms and pass everything. 617 exceptions were compared with the pool: 21 real faults, all found, no false alarm. No test changed its outcome in `report` or `off`.
+- **litestar did not end in the `fail` arm.** It stood still at tests/unit/test_stores.py::test_expires_in[memory_store], test 4880 of 5563, until the limit of 6000 s. In the other seven runs, two of them with `report`, the whole suite took 102 to 131 s.
+  So S1 fails (1 of 10), and so does the promise of `fail`, of which nothing could be seen. By the rule above this counts as a finding about pickleproof until something else is shown.
+- What we know of the cause, by reading only: this arm also loads a plugin of this benchmark (p3/help/crosscheck.py), which starts a process pool for each exception, and that test freezes the clock. In pickleproof `fail` differs from `report` only at the end of the session.
+  That points to the benchmark. It has not been shown by a run, so the marks stand.
+- By hand was left out, as in round 7: it cannot change the answer.
+- The other 49 lines of p9/disagreements.tsv are classes that pickleproof could not build and says so ("not checked"), mostly of astropy and python-xlib.
+- Since then the tool tells two classes of the same name apart, and the benchmark raises the class at the place where it was found. Both belong to round 9 and change nothing here.
