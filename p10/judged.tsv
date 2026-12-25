@@ -6,7 +6,7 @@ parallel.NotFoundError	yes	parallel/_client.py:571
 parallel.InternalServerError	yes	parallel/_client.py:583
 xhtml2pdf.w3c.cssParser.CSSParseError	yes	xhtml2pdf/w3c/css.py:608
 prime_sandboxes.exceptions.VolumeSyncFailedError	yes	prime_sandboxes/volumes.py:292
-python_on_whales.exceptions.DockerException	yes	python_on_whales/components/image/cli_wrapper.py:451
+python_on_whales.exceptions.DockerException	yes	python_on_whales/utils.py:198, chosen by get_docker_exception_type; the site first drawn, components/image/cli_wrapper.py:451, always ends in a TypeError of its own
 python_on_whales.exceptions.NoSuchContainer	yes	python_on_whales/utils.py:198, chosen by get_docker_exception_type
 mssql_python._native_fetch._InstallRollbackError	yes	mssql_python/_native_fetch.py:424
 plaid.errors.too_many_requests_error.TooManyRequestsError	yes	plaid/accounts/raw_client.py:111
@@ -43,7 +43,7 @@ pystache.parser.ParsingError	yes	pystache/parser.py:342
 inspect_ai._util.compression.DecompressedSizeError	yes	inspect_ai/_util/async_zip.py:537
 pytest_bdd.exceptions.BackgroundError	yes	pytest_bdd/gherkin_parser.py:339, by its table of patterns
 inspect_ai._control.log_dir.samples.SampleUnsupportedError	yes	inspect_ai/_control/log_dir/samples.py:169
-sagemaker.core.exceptions.UnexpectedStatusException	yes	sagemaker/core/common_utils.py:2600
+sagemaker.core.exceptions.UnexpectedStatusException	yes	sagemaker/core/remote_function/job.py:2074; the site first drawn, common_utils.py:2600, always ends in an AttributeError of its own
 prime_sandboxes.exceptions.VolumeSyncSupersededError	yes	prime_sandboxes/volumes.py:77
 apache_beam.io.azure.blobstorageio.BlobStorageError	yes	apache_beam/io/azure/blobstorageio.py:186
 inspect_ai._eval.evalset.PrunedTaskMissing	yes	inspect_ai/_eval/evalset.py:1911

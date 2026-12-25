@@ -80,3 +80,8 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 ## 25 Dec 2026: the draw is judged
 - From the sources alone (p10/judged.tsv, p10/drawn.json): 20, 20 and 10 classes, 3 passed over, each with its reason: only base classes. No case was written before this and no result of the suites was looked at.
 - The two modules that hung in the cold parent: asked alone, both come back in 1 to 6 seconds, also four at a time (51735099773, branch cold-hangs). So the import is not slow and does not hang each time. All modules of the two projects are asked many times now, as in the run (51735822259).
+- They were asked 5,209 times in 8 jobs (51735822259). None hung. The longest took 19.8 seconds, and cold.py stops waiting after 25. So a busy runner may have been enough, but that is not shown: the cause was not found.
+
+## 25 Dec 2026: the cases are built
+- Two sites of judged.tsv were changed after the first build (51737296047) and before any pool run. At both, the library fails with an error of its own before it can raise the drawn class:
+  python-on-whales joins a path as if it were text, and sagemaker-core takes `exceptions` from botocore. Each class is now raised at another place of the same library that does raise it. The classes stay the drawn ones.

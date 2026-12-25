@@ -209,7 +209,7 @@ def whale(says):
 
 
 def whale_load():
-    whale("true").image.load(iter([b"not an image"]))
+    whale('echo "permission denied while trying to connect to the Docker daemon socket" >&2').container.stop("web")
 
 
 def whale_container():
@@ -265,7 +265,7 @@ def gcovr_hits():
 
 
 def sagemaker_failed():
-    from sagemaker.core.common_utils import _check_job_status
+    from sagemaker.core.remote_function.job import _check_job_status
 
     answer = {"TrainingJobStatus": "Failed", "FailureReason": "AlgorithmError: exit code 1"}
     _check_job_status("train-1", answer, "TrainingJobStatus")
@@ -511,7 +511,7 @@ CASES = {
     "xhtml2pdf.w3c.cssParser.CSSParseError": ("xhtml2pdf/w3c/css.py:608", xhtml_nth),
     "parallel.InternalServerError": ("parallel/_client.py:583", lambda: parallel_status(500)),
     "prime_sandboxes.exceptions.VolumeSyncFailedError": ("prime_sandboxes/volumes.py:292", prime_failed),
-    "python_on_whales.exceptions.DockerException": ("python_on_whales/components/image/cli_wrapper.py:451", whale_load),
+    "python_on_whales.exceptions.DockerException": ("python_on_whales/utils.py:198, chosen by get_docker_exception_type; the site first drawn, components/image/cli_wrapper.py:451, always ends in a TypeError of its own", whale_load),
     "mssql_python._native_fetch._InstallRollbackError": ("mssql_python/_native_fetch.py:424", mssql_rollback),
     "plaid.errors.too_many_requests_error.TooManyRequestsError": ("plaid/accounts/raw_client.py:111", lambda: plaid_accounts(429)),
     "pytest_bdd.exceptions.StepError": ("pytest_bdd/parser.py:391", bdd_step),
@@ -519,7 +519,7 @@ CASES = {
     "robot.running.bodyrunner.LimitExceeded": ("robot/running/bodyrunner.py:887", robot_limit),
     "python_on_whales.exceptions.NoSuchContainer": ("python_on_whales/utils.py:198, chosen by get_docker_exception_type", whale_container),
     "gcovr.formats.gcov.parser.common.NegativeHitsError": ("gcovr/formats/gcov/parser/common.py, end of raise_if_not_ignored", gcovr_hits),
-    "sagemaker.core.exceptions.UnexpectedStatusException": ("sagemaker/core/common_utils.py:2600", sagemaker_failed),
+    "sagemaker.core.exceptions.UnexpectedStatusException": ("sagemaker/core/remote_function/job.py:2074; the site first drawn, common_utils.py:2600, always ends in an AttributeError of its own", sagemaker_failed),
     "prime_sandboxes.exceptions.VolumeSyncSupersededError": ("prime_sandboxes/volumes.py:77", prime_superseded),
     "scapy.layers.inet.BadFragments": ("scapy/layers/inet.py:1465; it is caught there, the one that leaves is made at 1496", scapy_fragments),
     "intelhex.EmptyIntelHexError": ("intelhex/__init__.py:295", intelhex_empty),
