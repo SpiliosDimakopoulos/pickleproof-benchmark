@@ -1,0 +1,17 @@
+{
+  "litestar": {"repo": "litestar-org/litestar", "tag": "v2.25.0", "install": [["-e", ".[full]", "--group", "dev", "--group", "test"]], "options": ["-n", "0"], "paths": ["tests/unit"], "reserve": false},
+  "pyjwt": {"repo": "jpadilla/pyjwt", "tag": "2.15.1", "install": [["-e", ".[crypto,tests]", "zope.interface"]], "options": [], "paths": ["tests"], "reserve": false, "import": "jwt"},
+  "fs": {"repo": "PyFilesystem/pyfilesystem2", "tag": "2.4.16", "install": [["-e", ".", "pytest", "setuptools<81", "pyftpdlib~=1.5", "pyasyncore", "pyasynchat", "psutil~=5.0", "parameterized~=0.8"]], "options": [], "paths": ["tests"], "reserve": false},
+  "fido2": {"repo": "Yubico/python-fido2", "tag": "2.3.0", "install": [["-e", ".", "pytest>=9.0,<10"]], "options": [], "paths": ["tests"], "reserve": false},
+  "cmd2": {"repo": "python-cmd2/cmd2", "tag": "4.5.0", "install": [["-e", ".", "--group", "test"]], "options": ["-n", "0", "--no-cov"], "paths": ["tests"], "reserve": false},
+  "pymemcache": {"repo": "pinterest/pymemcache", "tag": "v4.0.0", "install": [["-e", ".", "Faker==15.1.0", "pytest==7.1.1", "pytest-cov==4.0.0", "gevent", "setuptools<81"]], "options": ["--no-cov"], "paths": ["pymemcache/test"], "reserve": false},
+  "cement": {"repo": "datafolklabs/cement", "tag": "3.0.16", "install": [["-e", ".[colorlog,jinja2,mustache,generate,redis,memcached,yaml,watchdog]", "pytest>=9.0.3", "pytest-cov>=7.1.0", "mock>=5.1.0", "pypng", "requests"]], "options": ["--no-cov"], "paths": ["tests"], "reserve": false},
+  "pykwalify": {"repo": "Grokzen/pykwalify", "tag": "1.8.0", "install": [["-e", ".", "pytest", "testfixtures"]], "options": [], "paths": ["tests"], "reserve": false},
+  "aiortc": {"repo": "aiortc/aiortc", "tag": "1.18.0", "install": [["-e", ".", "pytest", "numpy"]], "options": [], "paths": ["tests"], "reserve": false},
+  "docopt-ng": {"repo": "jazzband/docopt-ng", "tag": "0.9.0", "install": [["-e", ".", "pytest"]], "options": [], "paths": ["tests"], "reserve": false, "import": "docopt"},
+  "canopen": {"repo": "canopen-python/canopen", "tag": "v2.4.1", "install": [["-e", ".[db_export]", "pytest"]], "options": [], "paths": ["test"], "reserve": true},
+  "injector": {"repo": "python-injector/injector", "tag": "0.24.0", "install": [["-e", ".", "pytest", "pytest-cov"]], "options": [], "paths": ["injector_test.py"], "reserve": true, "fit": 134},
+  "dacite": {"repo": "konradhalas/dacite", "tag": "v1.9.3", "install": [["-e", ".", "pytest", "pytest-benchmark"]], "options": [], "paths": ["tests"], "reserve": true, "fit": 211},
+  "itsdangerous": {"repo": "pallets/itsdangerous", "tag": "2.2.0", "install": [["-e", ".", "pytest", "freezegun"]], "options": [], "paths": ["tests"], "reserve": true, "fit": 297},
+  "apispec": {"repo": "marshmallow-code/apispec", "tag": "6.10.1", "install": [["-e", ".[yaml,marshmallow]", "--group", "tests"]], "options": [], "paths": ["tests"], "reserve": true, "fit": 642}
+}
