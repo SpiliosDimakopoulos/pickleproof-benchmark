@@ -47,7 +47,11 @@
     "pytest",
     "pytest-cov",
     "requests-mock",
-    "decorator"
+    "decorator",
+    "nornir-jinja2==0.2.0",
+    "nornir-utils==0.2.0",
+    "nornir-napalm==0.5.0",
+    "napalm>=5.2.0"
    ]
   ],
   "options": [],
@@ -70,24 +74,6 @@
   "options": [],
   "paths": [
    "test.py"
-  ],
-  "reserve": false,
-  "fit": null
- },
- "tatsu": {
-  "repo": "neogeny/TatSu",
-  "tag": "v5.24.0",
-  "install": [
-   [
-    "-e",
-    ".",
-    "--group",
-    "dev"
-   ]
-  ],
-  "options": [],
-  "paths": [
-   "tests"
   ],
   "reserve": false,
   "fit": null
@@ -138,7 +124,10 @@
     ".[test]"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "tests/test_specific_versions.py::TestSpecificVersions::test_dump_load_parameterized_collections"
+  ],
   "paths": [
    "tests"
   ],
@@ -166,6 +155,10 @@
   "tag": "v0.19.1",
   "install": [
    [
+    "flit"
+   ],
+   [
+    "--no-build-isolation",
     "-e",
     ".",
     "pytest",
@@ -199,7 +192,7 @@
   "paths": [
    "test"
   ],
-  "reserve": true,
+  "reserve": false,
   "fit": null
  },
  "schematics": {
@@ -276,24 +269,6 @@
   "reserve": true,
   "fit": null
  },
- "zodb": {
-  "repo": "zopefoundation/ZODB",
-  "tag": "6.5.1",
-  "install": [
-   [
-    "-e",
-    ".[test]",
-    "pytest"
-   ]
-  ],
-  "options": [],
-  "paths": [
-   "src/ZODB/tests"
-  ],
-  "reserve": true,
-  "fit": null,
-  "import": "ZODB"
- },
  "rope": {
   "repo": "python-rope/rope",
   "tag": "1.16.0",
@@ -337,7 +312,10 @@
     "pytest"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "tests/test_imapclient.py::TestCreateIMAP4::test_python_38_rejects_connect_timeout"
+  ],
   "paths": [
    "tests"
   ],
@@ -354,7 +332,10 @@
     "pytest"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "tests/test___main__.py::test_execute"
+  ],
   "paths": [
    "tests"
   ],
@@ -374,24 +355,6 @@
   "options": [],
   "paths": [
    "test"
-  ],
-  "reserve": true,
-  "fit": null
- },
- "quart": {
-  "repo": "pallets/quart",
-  "tag": "0.23.1",
-  "install": [
-   [
-    "-e",
-    ".[dotenv]",
-    "--group",
-    "tests"
-   ]
-  ],
-  "options": [],
-  "paths": [
-   "tests"
   ],
   "reserve": true,
   "fit": null

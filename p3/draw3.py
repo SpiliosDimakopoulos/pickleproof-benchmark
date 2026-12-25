@@ -19,7 +19,7 @@ DATA = HERE.parent / os.environ.get("ROUND", "p3")  # the folder with the lists 
 sys.path.insert(0, str(HERE.parent / "a1"))
 from facts import classes, load  # noqa: E402
 
-SEED = {"p3": 20261225, "p4": 20261226, "p5": 20261227, "p6": 20261228, "p7": 20261229, "p8": 20261230, "p9": 20261231, "p10": 20270101}[DATA.name]
+SEED = {"p3": 20261225, "p4": 20261226, "p5": 20261227, "p6": 20261228, "p7": 20261229, "p8": 20261230, "p9": 20261231, "p10": 20270101, "p11": 20270102}[DATA.name]
 WANTED = {"crash": 20, "fine": 20, "carries": 10}
 MOST = 2  # of one project, in each group
 

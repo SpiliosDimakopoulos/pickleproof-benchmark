@@ -24,6 +24,7 @@ SUITES = {
     for file in ("a2/suites.json", "p3/suites.json", "p4/suites.json", "p5/suites.json", "p6/suites.json", "p7/suites.json", "p8/suites.json", "p9/suites.json", "p10/suites.json", "p11/suites.json")
     for name, facts in json.loads((ROOT / file).read_text("utf-8")).items()
 }
+SUITES |= {"tatsu", "quart", "ZODB"}  # tried for this round, without pickleproof, and not taken
 
 if __name__ == "__main__":
     choose.KNOWN += [*SEEN, *sorted(SUITES)]  # the log calls all of them "among the 51"
