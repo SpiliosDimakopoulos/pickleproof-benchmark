@@ -15,7 +15,7 @@
    "tests/unit"
   ],
   "reserve": false,
-  "fit": null
+  "fit": 519
  },
  "sqlite-utils": {
   "repo": "simonw/sqlite-utils",
@@ -34,7 +34,7 @@
    "tests"
   ],
   "reserve": false,
-  "fit": null,
+  "fit": 1905,
   "import": "sqlite_utils"
  },
  "nornir": {
@@ -64,7 +64,7 @@
    "tests"
   ],
   "reserve": false,
-  "fit": null
+  "fit": 130
  },
  "chess": {
   "repo": "niklasf/python-chess",
@@ -81,7 +81,7 @@
    "test.py"
   ],
   "reserve": false,
-  "fit": null
+  "fit": 289
  },
  "schwifty": {
   "repo": "mdomke/schwifty",
@@ -99,7 +99,7 @@
    "tests"
   ],
   "reserve": false,
-  "fit": null
+  "fit": 1516
  },
  "sismic": {
   "repo": "AlexandreDecan/sismic",
@@ -118,7 +118,7 @@
    "tests"
   ],
   "reserve": false,
-  "fit": null
+  "fit": 350
  },
  "jsons": {
   "repo": "ramonhagenaars/jsons",
@@ -137,7 +137,7 @@
    "tests"
   ],
   "reserve": false,
-  "fit": null
+  "fit": 238
  },
  "eliot": {
   "repo": "itamarst/eliot",
@@ -153,7 +153,7 @@
    "eliot"
   ],
   "reserve": false,
-  "fit": null
+  "fit": 445
  },
  "lagom": {
   "repo": "meadsteve/lagom",
@@ -181,7 +181,7 @@
    "tests"
   ],
   "reserve": false,
-  "fit": null
+  "fit": 241
  },
  "ncclient": {
   "repo": "ncclient/ncclient",
@@ -197,7 +197,7 @@
    "test"
   ],
   "reserve": false,
-  "fit": null
+  "fit": 316
  },
  "schematics": {
   "repo": "schematics/schematics",
@@ -215,7 +215,7 @@
    "tests"
   ],
   "reserve": true,
-  "fit": null
+  "fit": 503
  },
  "rodi": {
   "repo": "Neoteroi/rodi",
@@ -234,7 +234,7 @@
    "tests"
   ],
   "reserve": true,
-  "fit": null
+  "fit": 196
  },
  "petl": {
   "repo": "petl-developers/petl",
@@ -252,7 +252,7 @@
    "petl/test"
   ],
   "reserve": true,
-  "fit": null
+  "fit": 1889
  },
  "wireup": {
   "repo": "maldoinc/wireup",
@@ -271,7 +271,7 @@
    "test/unit"
   ],
   "reserve": true,
-  "fit": null
+  "fit": 455
  },
  "rope": {
   "repo": "python-rope/rope",
@@ -287,7 +287,7 @@
    "ropetest"
   ],
   "reserve": true,
-  "fit": null
+  "fit": 2196
  },
  "textfsm": {
   "repo": "google/textfsm",
@@ -304,7 +304,7 @@
    "tests"
   ],
   "reserve": true,
-  "fit": null
+  "fit": 113
  },
  "imapclient": {
   "repo": "mjs/imapclient",
@@ -324,7 +324,7 @@
    "tests"
   ],
   "reserve": true,
-  "fit": null
+  "fit": 296
  },
  "doit": {
   "repo": "pydoit/doit",
@@ -344,7 +344,7 @@
    "tests"
   ],
   "reserve": true,
-  "fit": null
+  "fit": 890
  },
  "confuse": {
   "repo": "beetbox/confuse",
@@ -361,7 +361,7 @@
    "test"
   ],
   "reserve": true,
-  "fit": null
+  "fit": 306
  },
  "ofxtools": {
   "repo": "csingley/ofxtools",
@@ -379,6 +379,6 @@
    "tests"
   ],
   "reserve": true,
-  "fit": null
+  "fit": 4053
  }
 }
