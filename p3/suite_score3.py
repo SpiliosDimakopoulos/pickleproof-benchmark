@@ -158,7 +158,6 @@ def main():
         wrong = problems(result)
         if wrong:
             lost.append((name, "; ".join(wrong)))
-            s1_bad += 1  # a mark with an incomplete sample is not passed
         ran += not wrong
         runs = result.get("runs", [])
         bad = Counter()
@@ -173,7 +172,7 @@ def main():
         if moved and not bad and not result.get("left_out"):
             bad["not"] += 1
             tests.append((name, "exit code", "", str(exits)))
-        s1_bad += bool(bad["not"])
+        s1_bad += bool(wrong or bad["not"])  # a mark with an incomplete sample is not passed
         quiet += bad["quiet"]
         left += len(result.get("left_out", {}))
         times = {arm: [r["seconds"] for r in runs if r["arm"] == arm] for arm in LOADED}

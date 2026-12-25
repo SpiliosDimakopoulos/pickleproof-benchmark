@@ -234,7 +234,13 @@ def still_open(sides, usual):
     return counts[0] > counts[2] and chance(*counts) >= SURE
 
 
-def repeat(suite, ids, usual, keep):
+def patience(runs):
+    """The limit of one repeat. A run that stands still may not use up the time of the others, as pexpect did in round 9."""
+    ended = [r["seconds"] for r in runs if r["exit"] != "timeout"]
+    return min(LIMIT["none"], max(120, 1.5 * max(ended))) if ended else LIMIT["none"]
+
+
+def repeat(suite, ids, usual, keep, limit):
     """Each file with a differing test, for each arm that differed: 10 times with and 10 without, 30 if open."""
     again, started = {}, time.monotonic()
     todo = defaultdict(list)
@@ -252,7 +258,7 @@ def repeat(suite, ids, usual, keep):
                 break
             for side, which in (("with", arm), ("without", "none")):
                 slug = f"{arm}-{file.replace('/', '_')}"
-                done = suite.pytest(which, f"again-{slug}-{number}-{side}", [file])
+                done = suite.pytest(which, f"again-{slug}-{number}-{side}", [file], limit)
                 for i in mine:
                     counts[i][side][said(done, i)] += 1
             row["rounds"] = number + 1
@@ -271,7 +277,7 @@ def repeat(suite, ids, usual, keep):
             if time.monotonic() - started > AGAIN_BUDGET:
                 break
             for side, which in (("with", arm), ("without", "none")):
-                done = suite.pytest(which, f"whole-{arm}-{number}-{side}")
+                done = suite.pytest(which, f"whole-{arm}-{number}-{side}", limit=limit)
                 for i in mine:
                     counts[i][side][said(done, i)] += 1
             whole[arm]["rounds"] = number + 1
@@ -318,7 +324,7 @@ def main():
         print(f"  {i[:200]} {arms} {seen[i]}", flush=True)
     keep(fail=short(suite.pytest("fail", "fail")))
     first = next(r for r in runs if r["arm"] == "none")
-    complete = mode == "dev" or repeat(suite, differ, {i: said(first, i) for i in differ}, keep)
+    complete = mode == "dev" or repeat(suite, differ, {i: said(first, i) for i in differ}, keep, patience(runs))
     same = suite.freeze("freeze-after.txt") == (out / "freeze.txt").read_text("utf-8")
     keep(done=complete, repeats_complete=complete, same_packages=same)
     for path in out.glob("cross.*.jsonl"):
