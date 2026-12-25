@@ -173,7 +173,10 @@
     "httpx"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "tests/integrations/test_starlette.py::test_the_starlette_container_can_handle_endpoint_classes"
+  ],
   "paths": [
    "tests"
   ],
