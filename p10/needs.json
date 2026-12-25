@@ -1,0 +1,4 @@
+{
+  "apache-beam": ["azure-storage-blob", "azure-identity"],
+  "fiona": ["setuptools"]
+}
