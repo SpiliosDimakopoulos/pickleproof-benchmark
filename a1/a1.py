@@ -128,10 +128,11 @@ def cold(python, pool, classes, work, out, folder):
     """One class of each module, in a parent that has not imported it. Beside the marks."""
     came = {r["cls"]: r["how"] for r in reversed(pool) if not r["fix"] and r["pool"] in ("equal", "changed")}
     modules = {c["cls"] if c["listed"] else c.get("name"): c["module"] for c in classes}
+    places = {c["cls"]: f"{c['module']}.{c['qualname']}" for c in classes if c["listed"]}
     first = {}
     for name in sorted(came):  # also classes that pickleproof did not list
         module = modules.get(name) or name.rpartition(".")[0]
-        first.setdefault(module, {"module": module, "cls": name, "how": came[name]})
+        first.setdefault(module, {"module": module, "cls": name, "at": places.get(name, name), "how": came[name]})
     (work / "cold.json").write_text(json.dumps(list(first.values())), "utf-8")
     target = out / "cold.jsonl"
     run([python, work / "cold.py", work / "cold.json", target], out / "cold.log", 1200, folder)
@@ -174,6 +175,8 @@ def one(project, out, commit):
         for row in rows.values():
             module = row.get("module") or row["cls"].rpartition(".")[0]
             qualname = row["cls"][len(module) + 1 :]
+            if row.get("at"):  # its name leads to another class or to nothing
+                module, qualname = row["at"]
             ask[module, qualname] = {"cls": row["cls"], "listed": True}
         for row in counted:
             if not row["skipped"] and "<locals>" not in row["qualname"]:
@@ -200,6 +203,7 @@ def one(project, out, commit):
         found = read_lines(target)
         facts["pool done"] = bool(found and found[-1].get("done"))
         facts["pool"] = [r for r in found if "cls" in r]
+        facts["names"] = [r for r in found if "named" in r]  # classes whose name is not their own
         facts["parent"] = [r for r in found if "parent" in r]  # what the parent could not import
         keep()
         if commit:

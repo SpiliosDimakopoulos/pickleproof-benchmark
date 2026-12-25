@@ -137,6 +137,22 @@ class Pool:
             self.pool = None
 
 
+def at(row):
+    """Where the class is. Its name may lead to another class (reductoai in round 8)."""
+    return row.get("found_as") or row["cls"]
+
+
+def leads(row):
+    """What to write down about the name of a class that is not where its name leads, or None."""
+    cls, named = locate(at(row)), row.get("calls_itself") or row["cls"]
+    own = f"{cls.__module__}.{cls.__qualname__}"
+    if known(named) is cls and own == named:
+        return None
+    there = known(named)
+    where = "itself" if there is cls else "another class" if there else "nothing"
+    return {"named": named, "at": at(row), "own name": own, "leads to": where}
+
+
 def known(name):
     try:
         return locate(name)
@@ -169,8 +185,10 @@ def trip(pool, name, how, fix_on=None, fix_kind="reduce"):
         else:
             got = describe(err)
             # The class itself, not its name: beartype renames its classes in __init__, so one class can
-            # have two names here and there (round 3 counted 9 of them as replaced).
-            same = got[0] == sent[0] or type(err) is known(name)
+            # have two names here and there (round 3 counted 9 of them as replaced), and two classes can
+            # have the same name (round 8).
+            there = known(name)
+            same = type(err) is there if there else got[0] == sent[0]
             if same and got[1:] == sent[1:]:
                 outcome = "equal"
             elif same:
@@ -220,7 +238,7 @@ def main():
         pool = Pool()
         for row in chunk:
             for how in [*ways(row), "by keyword"]:
-                outcome, detail = sure_trip(pool, row["cls"], how)
+                outcome, detail = sure_trip(pool, at(row), how)
                 save(cls=row["cls"], how=how, fix=False, pool=outcome, detail=detail)
         pool.drop()
 
@@ -229,7 +247,7 @@ def main():
         for row in chunk:
             fix = row["fix_on"], row.get("fix_kind") or "reduce"
             for how in ways(row):
-                outcome, detail = sure_trip(pool, row["cls"], how, *fix)
+                outcome, detail = sure_trip(pool, at(row), how, *fix)
                 save(cls=row["cls"], how=how, fix=True, pool=outcome, detail=detail)
         pool.drop()
 
@@ -241,7 +259,9 @@ def main():
     # at once or where it refuses to be (pex in round 7). This is the main thread and there is no other yet.
     for row in rows:
         try:
-            locate(row["cls"])
+            other = leads(row)
+            if other:
+                save(**other)
         except BaseException as err:
             save(parent=row["cls"], why=f"{type(err).__name__}: {err}"[:200])
     fixable = [r for r in rows if r.get("fix_on") and r["outcome"] in ("crash", "unsendable", "replaced")]

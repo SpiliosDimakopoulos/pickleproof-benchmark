@@ -56,7 +56,7 @@ def one(name, how):
 
 
 def child(row):
-    command = [sys.executable, __file__, "one", row["cls"], row["how"]]
+    command = [sys.executable, __file__, "one", row["at"], row["how"]]
     # Not a pipe: a worker that lives longer than its parent keeps it open, and we would wait for that.
     said = tempfile.TemporaryFile("w+")
     process = subprocess.Popen(
