@@ -1,0 +1,34 @@
+name: dev-hunt-18
+on:
+  push:
+    branches: [dev-hunt-18]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: |
+          python -m venv /tmp/spy && /tmp/spy/bin/pip install -q py-spy
+          python diag/watch.py /tmp/spy/bin/py-spy > watch.txt 2>&1 &
+          (while sleep 240; do date; ps -eo pid,ppid,etimes,time,rss,args --sort=-etimes | grep -v grep | grep -E "/tmp/tmp" | cut -c1-200 | head -15; for p in $(pgrep -f "/tmp/tmp" | tail -4); do sudo timeout 20 /tmp/spy/bin/py-spy dump --pid $p | head -40; done; done) 2>&1 | tee stacks.txt &
+          timeout 5000 python a1/a1.py dev/four.json results "$SHARD" 4 d89eed5c2261aa75ce9431d31994775e3f3f80a8
+          mkdir -p results; cp watch.txt "results/watch-$SHARD.txt"; cp stacks.txt "results/stacks-$SHARD.txt" || true
+        env:
+          SHARD: ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: results-${{ matrix.shard }}
+          path: results
