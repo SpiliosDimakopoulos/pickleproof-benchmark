@@ -76,3 +76,7 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - With 03d3dba and the mended cross-check it ends in every arm (51730999002): 107 s with `fail`. 200 exceptions compared with the pool, 17 real faults, all found, no false alarm.
 - One test fails in the `fail` arm only: test_routing_cache_does_not_prevent_garbage_collection. The file was run alone (51733830434): it passes without pickleproof and with `--pickleproof=fail`; it fails with `report` and the cross-check of this benchmark.
   The fourth way, `fail` with the cross-check, was lost when the clone of litestar failed. The cross-check keeps the caught exception until the end of the test, and with its traceback the objects of the test. pickleproof keeps a copy without it. The cross-check is left as it is.
+
+## 25 Dec 2026: the draw is judged
+- From the sources alone (p10/judged.tsv, p10/drawn.json): 20, 20 and 10 classes, 3 passed over, each with its reason: only base classes. No case was written before this and no result of the suites was looked at.
+- The two modules that hung in the cold parent: asked alone, both come back in 1 to 6 seconds, also four at a time (51735099773, branch cold-hangs). So the import is not slow and does not hang each time. All modules of the two projects are asked many times now, as in the run (51735822259).

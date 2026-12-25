@@ -1,0 +1,2854 @@
+{
+ "crash": [
+  {
+   "project": "tableauserverclient",
+   "cls": "tableauserverclient.server.endpoint.exceptions.XMLError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.LLMContextWindowTooSmallError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.marketplace.registry.AmbiguousPluginError",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.errors.client_request_error.ClientRequestError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._util.compression.DecompressedSizeError",
+   "carries": {}
+  },
+  {
+   "project": "pytest-bdd",
+   "cls": "pytest_bdd.exceptions.BackgroundError",
+   "carries": {}
+  },
+  {
+   "project": "parallel-web",
+   "cls": "parallel.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._control.log_dir.samples.SampleUnsupportedError",
+   "carries": {}
+  },
+  {
+   "project": "xhtml2pdf",
+   "cls": "xhtml2pdf.w3c.cssParser.CSSParseError",
+   "carries": {}
+  },
+  {
+   "project": "parallel-web",
+   "cls": "parallel.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._util.exception.TaskRetryAbandonedError",
+   "carries": {}
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.exceptions.VolumeSyncFailedError",
+   "carries": {}
+  },
+  {
+   "project": "python-on-whales",
+   "cls": "python_on_whales.exceptions.DockerException",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.plugin.strict_fetch.PluginSourceError",
+   "carries": {}
+  },
+  {
+   "project": "mssql-python",
+   "cls": "mssql_python._native_fetch._InstallRollbackError",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.errors.too_many_requests_error.TooManyRequestsError",
+   "carries": {}
+  },
+  {
+   "project": "pytest-bdd",
+   "cls": "pytest_bdd.exceptions.StepError",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.ContinueLoop",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.utils.exceptions.SageMakerCoreError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.util._limit.LimitExceededError",
+   "carries": {}
+  },
+  {
+   "project": "parallel-web",
+   "cls": "parallel.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.running.bodyrunner.LimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "python-on-whales",
+   "cls": "python_on_whales.exceptions.NoSuchContainer",
+   "carries": {}
+  },
+  {
+   "project": "gcovr",
+   "cls": "gcovr.formats.gcov.parser.common.NegativeHitsError",
+   "carries": {}
+  },
+  {
+   "project": "parallel-web",
+   "cls": "parallel.UnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.errors.unauthorized_error.UnauthorizedError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.conversation.exceptions.ConversationRunError",
+   "carries": {}
+  },
+  {
+   "project": "python-on-whales",
+   "cls": "python_on_whales.exceptions.NoSuchPod",
+   "carries": {}
+  },
+  {
+   "project": "parallel-web",
+   "cls": "parallel.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "python-on-whales",
+   "cls": "python_on_whales.exceptions.NoSuchVolume",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.log._shards._errors.ShardSelectionError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.exceptions.UnexpectedStatusException",
+   "carries": {}
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.exceptions.VolumeSyncSupersededError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.model._model.ModelRefusalError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._control.log_dir.consistency.LogChangedError",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.errors.server_error.ServerError",
+   "carries": {}
+  },
+  {
+   "project": "python-on-whales",
+   "cls": "python_on_whales.exceptions.NoSuchNetwork",
+   "carries": {}
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.exceptions.UploadTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "tableauserverclient",
+   "cls": "tableauserverclient.server.endpoint.exceptions.ServerResponseError",
+   "carries": {}
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.errors.RecipeNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "proxy-py",
+   "cls": "proxy.http.exception.proxy_auth_failed.ProxyAuthenticationFailed",
+   "carries": {}
+  },
+  {
+   "project": "deepgram-sdk",
+   "cls": "deepgram.errors.bad_request_error.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.jumpstart.exceptions.VulnerableJumpStartModelError",
+   "carries": {}
+  },
+  {
+   "project": "parallel-web",
+   "cls": "parallel._response.StreamAlreadyConsumed",
+   "carries": {}
+  },
+  {
+   "project": "proxy-py",
+   "cls": "proxy.http.exception.proxy_conn_failed.ProxyConnectionFailed",
+   "carries": {}
+  },
+  {
+   "project": "parallel-web",
+   "cls": "parallel.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.ExtraParameterProblem",
+   "carries": {}
+  },
+  {
+   "project": "parallel-web",
+   "cls": "parallel.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._sentinel._sidecar._endpoint.SidecarCallError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-tools",
+   "cls": "openhands.tools.file_editor.exceptions.FileValidationError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._util.azure.AzureAuthError",
+   "carries": {}
+  },
+  {
+   "project": "parallel-web",
+   "cls": "parallel.APIStatusError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._util.asyncfiles.ObjectChangedError",
+   "carries": {}
+  },
+  {
+   "project": "parallel-web",
+   "cls": "parallel.APIResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "tableauserverclient",
+   "cls": "tableauserverclient.server.endpoint.exceptions.FailedSignInError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.model._model.CompactionNotApplied",
+   "carries": {}
+  },
+  {
+   "project": "python-on-whales",
+   "cls": "python_on_whales.exceptions.NoSuchService",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-providers-databricks",
+   "cls": "airflow.providers.databricks.exceptions.DatabricksDataQualityRefreshFailedError",
+   "carries": {}
+  },
+  {
+   "project": "pytest-bdd",
+   "cls": "pytest_bdd.exceptions.TokenError",
+   "carries": {}
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.exceptions.DownloadTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.automaton.ATMT.NewStateRequested",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.exceptions.AsyncInferenceError",
+   "carries": {}
+  },
+  {
+   "project": "apache-beam",
+   "cls": "apache_beam.cli.main._CliError",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.BreakLoop",
+   "carries": {}
+  },
+  {
+   "project": "pytest-bdd",
+   "cls": "pytest_bdd.exceptions.RuleError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.security.types.TokenVerificationError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._eval.task.enqueue.SampleAbandonedError",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.ExecutionFailures",
+   "carries": {}
+  },
+  {
+   "project": "pytest-bdd",
+   "cls": "pytest_bdd.exceptions.GherkinParseError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.log._shards._errors.ShardSetIncomplete",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._control.log_dir.consistency.LogUnparseableError",
+   "carries": {}
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.exceptions.CommandTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "pytest-bdd",
+   "cls": "pytest_bdd.exceptions.FeatureError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.util._sandbox.limits.OutputLimitExceededError",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.OAuthScopeProblem",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.exceptions.ObjectNotExistedError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.model._model.CompactionResponseUnusable",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.exceptions.PollingTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.conversation.state.InvalidExecutionStatusTransitionError",
+   "carries": {}
+  },
+  {
+   "project": "mcap",
+   "cls": "mcap.exceptions.RecordLengthLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.errors.bad_request_error.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.git.exceptions.GitCommandError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.agent.parallel_executor._ToolBatchCancelled",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.conversation.exceptions.RemoteConversationValueError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.launch.errors.UnresolvedProfileReferences",
+   "carries": {}
+  },
+  {
+   "project": "python-on-whales",
+   "cls": "python_on_whales.exceptions.NoSuchImage",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.errors.internal_server_error.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "python-on-whales",
+   "cls": "python_on_whales.exceptions.NotASwarmManager",
+   "carries": {}
+  },
+  {
+   "project": "parallel-web",
+   "cls": "parallel.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.mcp.exceptions.MCPTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "mcap",
+   "cls": "mcap.stream_reader.CRCValidationError",
+   "carries": {}
+  },
+  {
+   "project": "parallel-web",
+   "cls": "parallel.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "apache-beam",
+   "cls": "apache_beam.runners.dataflow.dataflow_runner.DataflowRuntimeException",
+   "carries": {}
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.exceptions.ReadFileTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "parallel-web",
+   "cls": "parallel.APIError",
+   "carries": {}
+  },
+  {
+   "project": "gcovr",
+   "cls": "gcovr.formats.gcov.parser.common.SuspiciousHitsError",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.validation.request.exceptions.ParametersError",
+   "carries": {}
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.errors.PackageNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._eval.task.enqueue.TaskEndedError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.exceptions.AutoMLStepInvalidModeError",
+   "carries": {}
+  },
+  {
+   "project": "tuf",
+   "cls": "tuf.api.exceptions.DownloadHTTPError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.exceptions.CapacityError",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.validation.response.exceptions.HeadersError",
+   "carries": {}
+  },
+  {
+   "project": "apache-beam",
+   "cls": "apache_beam.cli.sql.SqlError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.jumpstart.exceptions.DeprecatedJumpStartModelError",
+   "carries": {}
+  },
+  {
+   "project": "parallel-web",
+   "cls": "parallel._response.MissingStreamClassError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._cli.log_merge_shards._MergeFailure",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.conversation.exceptions.WebSocketConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.mcp.exceptions.MCPServerStartError",
+   "carries": {}
+  },
+  {
+   "project": "pytest-bdd",
+   "cls": "pytest_bdd.exceptions.ScenarioError",
+   "carries": {}
+  },
+  {
+   "project": "behave",
+   "cls": "behave.parser.ParserError",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.UserKeywordExecutionFailed",
+   "carries": {}
+  }
+ ],
+ "fine": [
+  {
+   "project": "scapy",
+   "cls": "scapy.layers.inet.BadFragments",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.EmptyIntelHexError",
+   "carries": {}
+  },
+  {
+   "project": "python-keycloak",
+   "cls": "keycloak.exceptions.KeycloakPostError",
+   "carries": {}
+  },
+  {
+   "project": "apache-beam",
+   "cls": "apache_beam.io.azure.blobstorageio.BlobStorageError",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.legacy.exceptions.ApiTypeError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-providers-amazon",
+   "cls": "airflow.providers.amazon.aws.exceptions.EcsOperatorError",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.EOFRecordError",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.templating.paths.exceptions.ServerNotFound",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.automaton.Automaton.ErrorState",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._eval.evalset.PrunedTaskMissing",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.IntelHexError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.createadminportallinktokenop.CreateAdminPortalLinkTokenAdminPortalLinkTokensResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.LLMRateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "mssql-python",
+   "cls": "mssql_python.exceptions.InterfaceError",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_AWSSignatureDoesNotMatchError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.BumpCommitFailedError",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_HttpResponseError",
+   "carries": {}
+  },
+  {
+   "project": "safety",
+   "cls": "safety.errors.RequestTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.getapikeyop.GetAPIKeyAPIKeysResponseResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.JsonRpcInvalidParams",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.ConfigFileIsEmpty",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-providers-databricks",
+   "cls": "airflow.providers.databricks.exceptions.DatabricksApiError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.NoAnswersError",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.templating.media_types.exceptions.MediaTypeNotFound",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.util._sandbox.environment.SandboxTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.RobotError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.InvalidManualVersion",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.getm2mtokensop.GetM2MTokensM2mResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.remote_function.errors.SerializationError",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_IllegalArgError",
+   "carries": {}
+  },
+  {
+   "project": "python-keycloak",
+   "cls": "keycloak.exceptions.KeycloakAuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.LspReservedErrorRangeStart",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.cbor.cborcodec.CBOR_Codec_Decoding_Error",
+   "carries": {}
+  },
+  {
+   "project": "mssql-python",
+   "cls": "mssql_python.exceptions.ProgrammingError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.NoPatternMapError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.clerkerrors.ClerkErrors",
+   "carries": {}
+  },
+  {
+   "project": "knack",
+   "cls": "knack.util.CtxTypeError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.InvalidCommitMessageError",
+   "carries": {}
+  },
+  {
+   "project": "gcovr",
+   "cls": "gcovr.formats.gcov.parser.text.UnknownLineTypeError",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.validation.request.exceptions.MissingRequiredParameter",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.templating.paths.exceptions.OperationNotFound",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.JsonRpcServerNotInitialized",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.middleware.security.MissingSecurityOperation",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.NotFound",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.getm2mtokensop.GetM2MTokensM2mResponse404ResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.utils.retries.TemporaryError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.responsevalidationerror.ResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.ConfigFileNotFound",
+   "carries": {}
+  },
+  {
+   "project": "assemblyai",
+   "cls": "assemblyai.types.AssemblyAIError",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.automaton.Automaton.Breakpoint",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.validation.response.exceptions.MissingRequiredHeader",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.contrib.sdnv.SDNVValueError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.verifyapikeyop.VerifyAPIKeyAPIKeysResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.JsonRpcContentModified",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.TimeoutExceeded",
+   "carries": {}
+  },
+  {
+   "project": "mssql-python",
+   "cls": "mssql_python.exceptions.NotSupportedError",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.ClientProblem",
+   "carries": {}
+  },
+  {
+   "project": "mssql-python",
+   "cls": "mssql_python.exceptions.IntegrityError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.verifyapikeyop.VerifyAPIKeyAPIKeysResponseResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.remote_function.errors.RemoteFunctionError",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.unmarshalling.schemas.exceptions.FormatterNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "pdfrw",
+   "cls": "pdfrw.errors.PdfOutputError",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.Information",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._util.exception.TerminateSampleError",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.cbor.cborcodec.CBOR_Codec_Encoding_Error",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.FionaCPLError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.createm2mtokenop.CreateM2MTokenM2mResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_UserInterruptError",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.ResolverProblem",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.core.api_error.ApiError",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.VariableError",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.deserializing.styles.exceptions.EmptyQueryParameterValue",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.api.exceptions.ContinuableFailure",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-providers-amazon",
+   "cls": "airflow.providers.amazon.aws.exceptions.WaiterTerminalFailure",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.HexRecordError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._util.registry.DisallowedRegistryArg",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.legacy.exceptions.ServiceException",
+   "carries": {}
+  },
+  {
+   "project": "mssql-python",
+   "cls": "mssql_python.exceptions.ConnectionStringParseError",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_OpenFailedError",
+   "carries": {}
+  },
+  {
+   "project": "sigstore",
+   "cls": "sigstore.errors.TUFError",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_NoWriteAccessError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-providers-databricks",
+   "cls": "airflow.providers.databricks.exceptions.DatabricksUnityMCPError",
+   "carries": {}
+  },
+  {
+   "project": "mssql-python",
+   "cls": "mssql_python.exceptions.Exception",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.deserializing.styles.exceptions.ParameterDeserializeError",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.casting.schemas.exceptions.CastError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.revokem2mtokenop.RevokeM2MTokenM2mResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.CommitError",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.asn1.ber.BER_BadTag_Decoding_Error",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.AddressOverlapError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.skills.exceptions.SkillValidationError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.BumpTagFailedError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.Conflict",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.LLMNoActionError",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.RecordTypeError",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.NonConformingResponse",
+   "carries": {}
+  },
+  {
+   "project": "python-keycloak",
+   "cls": "keycloak.exceptions.KeycloakGetError",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.OAuthProblem",
+   "carries": {}
+  },
+  {
+   "project": "python-keycloak",
+   "cls": "keycloak.exceptions.KeycloakError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.sdkerror.SDKError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.getm2mtokensop.GetM2MTokensM2mResponseResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.CurrentVersionNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.remote_function.errors.ServiceError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.FunctionCallValidationError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.getapikeysecretop.GetAPIKeySecretAPIKeysResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.NoCommandFoundError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.TooLarge",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.JsonRpcInvalidRequest",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.LLMResponseError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.NoCommitsFoundError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._sentinel._context.SentinelFailure",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.VersionSchemeUnknown",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.FeatureAlreadyRegisteredError",
+   "carries": {}
+  },
+  {
+   "project": "python-keycloak",
+   "cls": "keycloak.exceptions.KeycloakRPTNotFound",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.DryRunExit",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.templating.responses.exceptions.ResponseNotFound",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.OperationFailed",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.updateapikeyop.UpdateAPIKeyAPIKeysResponseResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_AWSError",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.RecordChecksumError",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.validation.response.exceptions.MissingData",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.InitFailedError",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.legacy.exceptions.ForbiddenException",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.ServerError",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.CommandAlreadyRegisteredError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.exceptions.InternalStreamFailure",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.InvalidConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.remote_function.runtime_environment.runtime_environment_manager.RuntimeEnvironmentError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.UserCancelledError",
+   "carries": {}
+  },
+  {
+   "project": "assemblyai",
+   "cls": "assemblyai.dictation.v1.models.DictationError",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.JsonRpcParseError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.CustomError",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.validation.request.exceptions.MissingParameter",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.revokeadminportallinktokenop.RevokeAdminPortalLinkTokenAdminPortalLinkTokensResponse404ResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "openfga-sdk",
+   "cls": "openfga_sdk.exceptions.UnauthorizedException",
+   "carries": {}
+  },
+  {
+   "project": "prime-tunnel",
+   "cls": "prime_tunnel.exceptions.TunnelConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.Forbidden",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.OAuthResponseProblem",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_NotSupportedError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.LLMNoResponseError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.verifym2mtokenop.VerifyM2MTokenM2mResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "mssql-python",
+   "cls": "mssql_python.exceptions.InternalError",
+   "carries": {}
+  },
+  {
+   "project": "assemblyai",
+   "cls": "assemblyai.diarization.v1.models.DiarizationError",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.automaton.Automaton.InterceptionPoint",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.JsonRpcMethodNotFound",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.NothingToCommitError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-providers-databricks",
+   "cls": "airflow.providers.databricks.exceptions.DatabricksUnityMCPTransportError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.LLMMalformedActionError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.Misdirected",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.templating.paths.exceptions.PathsNotFound",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.api.exceptions.FatalError",
+   "carries": {}
+  },
+  {
+   "project": "openfga-sdk",
+   "cls": "openfga_sdk.client._model_cache_base.TokenRequestError",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.FionaNullPointerError",
+   "carries": {}
+  },
+  {
+   "project": "cuda-tile",
+   "cls": "cuda.tile._ir.op_impl.OverloadNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "behave",
+   "cls": "behave.matchers.StepParseError",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.legacy.exceptions.ApiAttributeError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.LLMTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._util.registry.RegistryNameNotFound",
+   "carries": {}
+  },
+  {
+   "project": "python-keycloak",
+   "cls": "keycloak.exceptions.KeycloakConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_AssertionFailedError",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_OutOfMemoryError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.UpstreamTimeout",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_AppDefinedError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._util.exception.SampleRefusedError",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.ExtendedSegmentAddressRecordError",
+   "carries": {}
+  },
+  {
+   "project": "reactivex",
+   "cls": "reactivex.internal.exceptions.ReEntracyException",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.core.parse_error.ParsingError",
+   "carries": {}
+  },
+  {
+   "project": "assemblyai",
+   "cls": "assemblyai.types.TranscriptError",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.NonConformingResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.RecordLengthError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.getapikeyop.GetAPIKeyAPIKeysResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-providers-amazon",
+   "cls": "airflow.providers.amazon.aws.exceptions.EcsTaskFailToStart",
+   "carries": {}
+  },
+  {
+   "project": "prime-tunnel",
+   "cls": "prime_tunnel.exceptions.TunnelGoneError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.Unprocessable",
+   "carries": {}
+  },
+  {
+   "project": "tableauserverclient",
+   "cls": "tableauserverclient.server.endpoint.exceptions.GraphQLError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._cli.ctl._failure._CtlFailure",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.DomainError",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_AWSInvalidCredentialsError",
+   "carries": {}
+  },
+  {
+   "project": "reactivex",
+   "cls": "reactivex.internal.exceptions.DisposedException",
+   "carries": {}
+  },
+  {
+   "project": "mssql-python",
+   "cls": "mssql_python.exceptions.OperationalError",
+   "carries": {}
+  },
+  {
+   "project": "pystack",
+   "cls": "pystack.errors.EngineError",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_AWSObjectNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.provider_connection_store.ProviderConnectionNotFound",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.no_response_error.NoResponseError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._util.exception.TerminateTaskError",
+   "carries": {}
+  },
+  {
+   "project": "mssql-python",
+   "cls": "mssql_python.exceptions.DatabaseError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.createapikeyop.CreateAPIKeyAPIKeysResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.git.exceptions.GitRepositoryError",
+   "carries": {}
+  },
+  {
+   "project": "safety",
+   "cls": "safety.errors.SafetyError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.jumpstart.exceptions.JumpStartHyperparametersError",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.validation.request.exceptions.MissingRequestBody",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.StartSegmentAddressRecordError",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.RemoteError",
+   "carries": {}
+  },
+  {
+   "project": "openfga-sdk",
+   "cls": "openfga_sdk.exceptions.ServiceException",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.automaton.Automaton.AutomatonStopped",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.RateLimited",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.FrameworkError",
+   "carries": {}
+  },
+  {
+   "project": "safety",
+   "cls": "safety.errors.EnrollmentError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.CharacterSetDecodeError",
+   "carries": {}
+  },
+  {
+   "project": "deepgram-sdk",
+   "cls": "deepgram.core.api_error.ApiError",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.BadRequestProblem",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.NoCommitBackupError",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.automaton.Automaton.Stuck",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.automaton.Automaton.AutomatonException",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.UpstreamFailed",
+   "carries": {}
+  },
+  {
+   "project": "safety",
+   "cls": "safety.errors.InvalidProvidedReportError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.LLMContextWindowExceedError",
+   "carries": {}
+  },
+  {
+   "project": "assemblyai",
+   "cls": "assemblyai.tts.v1.models.TTSError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.Unavailable",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.NoRevisionError",
+   "carries": {}
+  },
+  {
+   "project": "deepgram-sdk",
+   "cls": "deepgram.core.parse_error.ParsingError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.revokeadminportallinktokenop.RevokeAdminPortalLinkTokenAdminPortalLinkTokensResponse403ResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "pdm-backend",
+   "cls": "pdm.backend.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "python-keycloak",
+   "cls": "keycloak.exceptions.KeycloakDeprecationError",
+   "carries": {}
+  },
+  {
+   "project": "openfga-sdk",
+   "cls": "openfga_sdk.exceptions.ApiKeyError",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.validation.request.exceptions.MissingParameterError",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.Forbidden",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.ProblemException",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.revokeadminportallinktokenop.RevokeAdminPortalLinkTokenAdminPortalLinkTokensResponseResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.ExpectedExit",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.getapikeysecretop.GetAPIKeySecretAPIKeysResponseResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "safety",
+   "cls": "safety.errors.NotVerifiedEmailError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.tool._sandbox_tools_utils.sandbox.SandboxInjectionError",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.TypeValidationError",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.api.exceptions.Error",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.revokeapikeyop.RevokeAPIKeyAPIKeysResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.NotSupported",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.OperationCancelled",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.createadminportallinktokenop.CreateAdminPortalLinkTokenAdminPortalLinkTokensResponse409ResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.CommitMessageLengthExceededError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.revokeadminportallinktokenop.RevokeAdminPortalLinkTokenAdminPortalLinkTokensResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.createapikeyop.CreateAPIKeyAPIKeysResponseResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "python-keycloak",
+   "cls": "keycloak.exceptions.KeycloakInvalidTokenError",
+   "carries": {}
+  },
+  {
+   "project": "reactivex",
+   "cls": "reactivex.internal.exceptions.CompletedException",
+   "carries": {}
+  },
+  {
+   "project": "safety",
+   "cls": "safety.errors.SSLCertificateError",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.automaton.Automaton.Singlestep",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.remote_function.errors.DeserializationError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.tool._tools._skill.read.SkillParsingError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.Unauthenticated",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.VersionProviderUnknown",
+   "carries": {}
+  },
+  {
+   "project": "pdfrw",
+   "cls": "pdfrw.errors.PdfError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.tool._tool.ToolApprovalError",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.LspReservedErrorRangeEnd",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-providers-amazon",
+   "cls": "airflow.providers.amazon.aws.exceptions.AthenaQueryNotSucceededError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.LLMMalformedConversationHistoryError",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.DuplicateStartAddressRecordError",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.asn1.ber.BER_Decoding_Error",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.ExtendedAddressRecordError",
+   "carries": {}
+  },
+  {
+   "project": "openfga-sdk",
+   "cls": "openfga_sdk.exceptions.FgaValidationException",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.ObjectNullError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.getapikeysop.GetAPIKeysAPIKeysResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.ExtendedLinearAddressRecordError",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.legacy.exceptions.ApiValueError",
+   "carries": {}
+  },
+  {
+   "project": "parallel-web",
+   "cls": "parallel.APITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.ChangelogFormatUnknown",
+   "carries": {}
+  },
+  {
+   "project": "pystache",
+   "cls": "pystache.context.KeyNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "safety",
+   "cls": "safety.errors.InvalidRequirementError",
+   "carries": {}
+  },
+  {
+   "project": "openfga-sdk",
+   "cls": "openfga_sdk.exceptions.ForbiddenException",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.verifyoauthaccesstokenop.VerifyOAuthAccessTokenOauthAccessTokensResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.createadminportallinktokenop.CreateAdminPortalLinkTokenAdminPortalLinkTokensResponse403ResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.validation.request.exceptions.MissingRequiredRequestBody",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.BadAccess16bit",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.asn1.ber.BER_Encoding_Error",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.automaton.Automaton.AutomatonError",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.legacy.exceptions.ApiException",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.LockTimeout",
+   "carries": {}
+  },
+  {
+   "project": "assemblyai",
+   "cls": "assemblyai.types.RedactedAudioIncompleteError",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.JsonRpcInternalError",
+   "carries": {}
+  },
+  {
+   "project": "mssql-python",
+   "cls": "mssql_python.exceptions.DataError",
+   "carries": {}
+  },
+  {
+   "project": "mssql-python",
+   "cls": "mssql_python.exceptions.Warning",
+   "carries": {}
+  },
+  {
+   "project": "safety",
+   "cls": "safety.errors.MachineIdUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.LLMAuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.deleteapikeyop.DeleteAPIKeyAPIKeysResponseResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.createm2mtokenop.CreateM2MTokenM2mResponseResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.MissingCzCustomizeConfigError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.LLMBadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.JsonRpcReservedErrorRangeStart",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_FileIOError",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.StartAddressRecordError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.launch.errors.LaunchStoreError",
+   "carries": {}
+  },
+  {
+   "project": "safety",
+   "cls": "safety.errors.NetworkConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.tool._tool.ToolParsingError",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.legacy.exceptions.ApiKeyError",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.legacy.exceptions.NotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "python-keycloak",
+   "cls": "keycloak.exceptions.KeycloakPermissionFormatError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.LLMServiceUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-providers-databricks",
+   "cls": "airflow.providers.databricks.exceptions.DatabricksGenieError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.NoCommitizenFoundException",
+   "carries": {}
+  },
+  {
+   "project": "openfga-sdk",
+   "cls": "openfga_sdk.exceptions.ApiValueError",
+   "carries": {}
+  },
+  {
+   "project": "reactivex",
+   "cls": "reactivex.internal.exceptions.ArgumentOutOfRangeException",
+   "carries": {}
+  },
+  {
+   "project": "openfga-sdk",
+   "cls": "openfga_sdk.exceptions.ApiException",
+   "carries": {}
+  },
+  {
+   "project": "openhands-tools",
+   "cls": "openhands.tools.file_editor.exceptions.EditorToolParameterMissingError",
+   "carries": {}
+  },
+  {
+   "project": "assemblyai",
+   "cls": "assemblyai.streaming.v3.models.RealTimeError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-tools",
+   "cls": "openhands.tools.file_editor.exceptions.EditorToolParameterInvalidError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.revokem2mtokenop.RevokeM2MTokenM2mResponseResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "python-keycloak",
+   "cls": "keycloak.exceptions.KeycloakOperationError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.InvalidCommandArgumentError",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex._EndOfFile",
+   "carries": {}
+  },
+  {
+   "project": "openfga-sdk",
+   "cls": "openfga_sdk.exceptions.RateLimitExceededError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.NoVersionSpecifiedError",
+   "carries": {}
+  },
+  {
+   "project": "openfga-sdk",
+   "cls": "openfga_sdk.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.KeywordError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.verifym2mtokenop.VerifyM2MTokenM2mResponseResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "python-keycloak",
+   "cls": "keycloak.exceptions.KeycloakPutError",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_AWSBucketNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-providers-databricks",
+   "cls": "airflow.providers.databricks.exceptions.DatabricksUnityMCPThrottledError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-providers-databricks",
+   "cls": "airflow.providers.databricks.exceptions.DatabricksUnityMCPAccessDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.StartLinearAddressRecordError",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.NotEnoughDataError",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.Unauthorized",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.updateapikeyop.UpdateAPIKeyAPIKeysResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.NotAllowed",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.NotAGitProjectError",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.UnsupportedMediaTypeProblem",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.validation.request.exceptions.ParameterValidationError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.NoneIncrementExit",
+   "carries": {}
+  },
+  {
+   "project": "reactivex",
+   "cls": "reactivex.internal.exceptions.WouldBlockException",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.InvalidStartAddressValueError",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.deserializing.styles.exceptions.BaseStyleDeserializeError",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.validation.request.exceptions.InvalidParameter",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.DataError",
+   "carries": {}
+  },
+  {
+   "project": "openfga-sdk",
+   "cls": "openfga_sdk.exceptions.ApiAttributeError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.Gone",
+   "carries": {}
+  },
+  {
+   "project": "apache-beam",
+   "cls": "apache_beam.io.aws.clients.s3.messages.S3ClientError",
+   "carries": {}
+  },
+  {
+   "project": "mssql-python",
+   "cls": "mssql_python.exceptions.Error",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.api.exceptions.SkipExecution",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.automaton.Automaton.CommandMessage",
+   "carries": {}
+  },
+  {
+   "project": "safety",
+   "cls": "safety.errors.DatabaseFetchError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.utils.retries.PermanentError",
+   "carries": {}
+  },
+  {
+   "project": "python-keycloak",
+   "cls": "keycloak.exceptions.KeycloakSecretNotFound",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.deserializing.media_types.exceptions.MediaTypeDeserializeError",
+   "carries": {}
+  },
+  {
+   "project": "openfga-sdk",
+   "cls": "openfga_sdk.exceptions.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.FunctionCallNotExistsError",
+   "carries": {}
+  },
+  {
+   "project": "pdfrw",
+   "cls": "pdfrw.errors.PdfParseError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.revokeapikeyop.RevokeAPIKeyAPIKeysResponseResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.FunctionCallConversionError",
+   "carries": {}
+  },
+  {
+   "project": "pdfrw",
+   "cls": "pdfrw.errors.PdfNotImplementedError",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.JsonRpcReservedErrorRangeEnd",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.getapikeysop.GetAPIKeysAPIKeysResponseResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.validation.schemas.exceptions.InvalidSchemaValue",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.verifyoauthaccesstokenop.VerifyOAuthAccessTokenOauthAccessTokensResponseResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.Busy",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.MethodTypeNotRegisteredError",
+   "carries": {}
+  },
+  {
+   "project": "safety",
+   "cls": "safety.errors.EnrollmentTransientFailure",
+   "carries": {}
+  },
+  {
+   "project": "scapy",
+   "cls": "scapy.layers.msrpce.rpcserver.DCERPC_Fault",
+   "carries": {}
+  },
+  {
+   "project": "intelhex",
+   "cls": "intelhex.HexReaderError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.createadminportallinktokenop.CreateAdminPortalLinkTokenAdminPortalLinkTokensResponseResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-core",
+   "cls": "sagemaker.core.exceptions.ModelStreamError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.LLMError",
+   "carries": {}
+  },
+  {
+   "project": "python-keycloak",
+   "cls": "keycloak.exceptions.KeycloakAuthorizationConfigError",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.JsonRpcRequestCancelled",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.validation.response.exceptions.MissingHeader",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._cli.ctl._http._ServerBusy",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.templating.paths.exceptions.PathNotFound",
+   "carries": {}
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.runner.RunnerException",
+   "carries": {}
+  },
+  {
+   "project": "openhands-tools",
+   "cls": "openhands.tools.file_editor.exceptions.ToolError",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_AWSAccessDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.tool._tool.ToolError",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.JsonRpcException",
+   "carries": {}
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.api.exceptions.Failure",
+   "carries": {}
+  },
+  {
+   "project": "openapi-core",
+   "cls": "openapi_core.templating.security.exceptions.SecurityNotFound",
+   "carries": {}
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.model._model.ModelGenerateError",
+   "carries": {}
+  },
+  {
+   "project": "proxy-py",
+   "cls": "proxy.http.exception.base.HttpProtocolException",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.NonConformingResponseHeaders",
+   "carries": {}
+  },
+  {
+   "project": "reactivex",
+   "cls": "reactivex.internal.exceptions.SequenceContainsNoElementsError",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.GitCommandError",
+   "carries": {}
+  },
+  {
+   "project": "connexion",
+   "cls": "connexion.exceptions.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.clerkbaseerror.ClerkBaseError",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "pygls",
+   "cls": "pygls.exceptions.JsonRpcUnknownErrorCode",
+   "carries": {}
+  },
+  {
+   "project": "commitizen",
+   "cls": "commitizen.exceptions.RunHookError",
+   "carries": {}
+  },
+  {
+   "project": "assemblyai",
+   "cls": "assemblyai.types.RedactedAudioUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.errors.Invalid",
+   "carries": {}
+  },
+  {
+   "project": "clerk-backend-api",
+   "cls": "clerk_backend_api.models.deleteapikeyop.DeleteAPIKeyAPIKeysResponseBody",
+   "carries": {}
+  },
+  {
+   "project": "python-keycloak",
+   "cls": "keycloak.exceptions.KeycloakDeleteError",
+   "carries": {}
+  },
+  {
+   "project": "openfga-sdk",
+   "cls": "openfga_sdk.exceptions.NotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "assemblyai",
+   "cls": "assemblyai.types.LLMGatewayError",
+   "carries": {}
+  },
+  {
+   "project": "assemblyai",
+   "cls": "assemblyai.types.RedactedAudioExpiredError",
+   "carries": {}
+  },
+  {
+   "project": "plaid-python",
+   "cls": "plaid.legacy.exceptions.UnauthorizedException",
+   "carries": {}
+  },
+  {
+   "project": "openhands-sdk",
+   "cls": "openhands.sdk.llm.exceptions.types.LLMContentPolicyViolationError",
+   "carries": {}
+  },
+  {
+   "project": "safety",
+   "cls": "safety.errors.SafetyException",
+   "carries": {}
+  },
+  {
+   "project": "assemblyai",
+   "cls": "assemblyai.types.SyncTranscriptError",
+   "carries": {}
+  },
+  {
+   "project": "fiona",
+   "cls": "fiona._err.CPLE_BaseError",
+   "carries": {}
+  }
+ ],
+ "carries": [
+  {
+   "project": "pyairtable",
+   "cls": "pyairtable.exceptions.CircularFormulaError",
+   "carries": {
+    "args": "an object, its .operator is used"
+   }
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.core.client.PaymentRequiredError",
+   "carries": {
+    "__cause__": "an object, its .response is used, set in prime_sandboxes.sandbox"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.errors.InternalErrorException",
+   "carries": {
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  },
+  {
+   "project": "tableauserverclient",
+   "cls": "tableauserverclient.server.endpoint.exceptions.FlowRunCancelledException",
+   "carries": {
+    "flow_run": "an object, its .completed_at is used"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.errors.AuthenticationException",
+   "carries": {
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.exceptions.SandboxFileNotFoundError",
+   "carries": {
+    "__cause__": "an object, its .response is used, set in prime_sandboxes.sandbox"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.graph.graph_error.GraphMissingError",
+   "carries": {
+    "node": "an object, its .context is used",
+    "require": "an object, its .build is used",
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.errors.ForbiddenException",
+   "carries": {
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.log._file.LogExcludeDirsError",
+   "carries": {
+    "message": "of type ConsoleRenderable"
+   }
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.exceptions.SandboxGoneAPIError",
+   "carries": {
+    "__cause__": "an object, its .response is used, set in prime_sandboxes.sandbox"
+   }
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.exceptions.BatchStatusUnsupportedError",
+   "carries": {
+    "__cause__": "an object, its .response is used, set in prime_sandboxes.sandbox"
+   }
+  },
+  {
+   "project": "tableauserverclient",
+   "cls": "tableauserverclient.server.endpoint.exceptions.JobFailedException",
+   "carries": {
+    "job": "an object, its .completed_at is used"
+   }
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.core.client.APIError",
+   "carries": {
+    "__cause__": "an object, its .response is used, set in prime_sandboxes.sandbox"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.errors.ConanReferenceDoesNotExistInDB",
+   "carries": {
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.exceptions.SandboxFileTooLargeError",
+   "carries": {
+    "__cause__": "an object, its .response is used, set in prime_sandboxes.sandbox"
+   }
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.exceptions.SandboxDiskFullError",
+   "carries": {
+    "__cause__": "an object, its .response is used, set in prime_sandboxes.sandbox"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.graph.graph_error.GraphProvidesError",
+   "carries": {
+    "node": "an object, its .conanfile is used",
+    "conflicting_node": "an object, its .conanfile is used",
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.graph.graph_error.GraphError",
+   "carries": {
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.ExecutionPassed",
+   "carries": {
+    "_continue_on_failure": "an object, its .setter is used, set in robot.errors"
+   }
+  },
+  {
+   "project": "tableauserverclient",
+   "cls": "tableauserverclient.server.exceptions.EndpointUnavailableError",
+   "carries": {
+    "args": "ServerResponseError, an exception that itself breaks the pool"
+   }
+  },
+  {
+   "project": "pystache",
+   "cls": "pystache.parser.ParsingError",
+   "carries": {
+    "_info": "of type ParsingErrorDetails"
+   }
+  },
+  {
+   "project": "django-anymail",
+   "cls": "anymail.exceptions.AnymailRequestsAPIError",
+   "carries": {
+    "email_message": "of type AnymailMessage",
+    "payload": "an object, its .all_recipients is used",
+    "backend": "the AnymailRequestsBackend itself"
+   }
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.core.client.APITimeoutError",
+   "carries": {
+    "__cause__": "an object, its .response is used, set in prime_sandboxes.sandbox"
+   }
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai.util._limit.UnmeteredCallError",
+   "carries": {
+    "message": "of type ConsoleRenderable"
+   }
+  },
+  {
+   "project": "django-anymail",
+   "cls": "anymail.exceptions.AnymailRecipientsRefused",
+   "carries": {
+    "backend": "the AnymailBaseBackend itself"
+   }
+  },
+  {
+   "project": "tableauserverclient",
+   "cls": "tableauserverclient.server.endpoint.exceptions.FlowRunFailedException",
+   "carries": {
+    "flow_run": "an object, its .completed_at is used"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.errors.ConanInvalidConfiguration",
+   "carries": {
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.graph.graph_error.GraphLoopError",
+   "carries": {
+    "node": "an object, its .check_downstream_exists is used",
+    "require": "an object, its .ref is used",
+    "ancestor": "an object, its .test is used",
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.errors.RequestErrorException",
+   "carries": {
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.errors.ConanReferenceAlreadyExistsInDB",
+   "carries": {
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.errors.NotFoundException",
+   "carries": {
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  },
+  {
+   "project": "aioice",
+   "cls": "aioice.stun.TransactionFailed",
+   "carries": {
+    "response": "of type Message"
+   }
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.HandlerExecutionFailed",
+   "carries": {
+    "_continue_on_failure": "an object, its .setter is used, set in robot.errors"
+   }
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.exceptions.ProcessOutputLostError",
+   "carries": {
+    "__cause__": "an object, its .response is used, set in prime_sandboxes.sandbox"
+   }
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.ExecutionFailed",
+   "carries": {
+    "_continue_on_failure": "an object, its .setter is used, set in robot.errors"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.errors.ConanMigrationError",
+   "carries": {
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  },
+  {
+   "project": "tableauserverclient",
+   "cls": "tableauserverclient.server.endpoint.exceptions.InternalServerError",
+   "carries": {
+    "args (server_response)": "of type Response"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.errors.ConanException",
+   "carries": {
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  },
+  {
+   "project": "tableauserverclient",
+   "cls": "tableauserverclient.server.endpoint.exceptions.JobCancelledException",
+   "carries": {
+    "job": "an object, its .completed_at is used"
+   }
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.PassExecution",
+   "carries": {
+    "_continue_on_failure": "an object, its .setter is used, set in robot.errors"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.graph.graph_error.GraphConflictError",
+   "carries": {
+    "node": "the Node itself",
+    "require": "an object, its .defining_require is used",
+    "prev_node": "an object, its .ref is used",
+    "prev_require": "an object, its .override is used",
+    "base_previous": "an object, its .conanfile is used",
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  },
+  {
+   "project": "tableauserverclient",
+   "cls": "tableauserverclient.server.exceptions.ServerInfoEndpointNotFoundError",
+   "carries": {
+    "args": "ServerResponseError, an exception that itself breaks the pool"
+   }
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.ExecutionStatus",
+   "carries": {
+    "_continue_on_failure": "an object, its .setter is used, set in robot.errors"
+   }
+  },
+  {
+   "project": "django-anymail",
+   "cls": "anymail.exceptions.AnymailSerializationError",
+   "carries": {
+    "email_message": "an object, its .content_subtype is used",
+    "backend": "an object, its .ignore_unsupported_features is used",
+    "payload": "the BasePayload itself"
+   }
+  },
+  {
+   "project": "prime-sandboxes",
+   "cls": "prime_sandboxes.core.client.UnauthorizedError",
+   "carries": {
+    "__cause__": "an object, its .response is used, set in prime_sandboxes.sandbox"
+   }
+  },
+  {
+   "project": "django-anymail",
+   "cls": "anymail.exceptions.AnymailAPIError",
+   "carries": {
+    "backend": "the EmailBackend itself"
+   }
+  },
+  {
+   "project": "inspect-ai",
+   "cls": "inspect_ai._util.error.PrerequisiteError",
+   "carries": {
+    "message": "of type ConsoleRenderable"
+   }
+  },
+  {
+   "project": "django-anymail",
+   "cls": "anymail.exceptions.AnymailError",
+   "carries": {
+    "backend": "an object, its .idna_encode is used",
+    "payload": "the MailgunPayload itself"
+   }
+  },
+  {
+   "project": "robotframework",
+   "cls": "robot.errors.ReturnFromKeyword",
+   "carries": {
+    "_continue_on_failure": "an object, its .setter is used, set in robot.errors"
+   }
+  },
+  {
+   "project": "django-anymail",
+   "cls": "anymail.exceptions.AnymailUnsupportedFeature",
+   "carries": {
+    "email_message": "an object, its .content_subtype is used",
+    "payload": "the BasePayload itself",
+    "backend": "an object, its .ignore_unsupported_features is used"
+   }
+  },
+  {
+   "project": "conan",
+   "cls": "conan.internal.errors.ConanConnectionError",
+   "carries": {
+    "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+   }
+  }
+ ]
+}

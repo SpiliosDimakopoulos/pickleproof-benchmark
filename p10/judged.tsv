@@ -1,0 +1,53 @@
+tableauserverclient.server.endpoint.exceptions.XMLError	no	only a base class; from_response is called on its subclasses, tableauserverclient/server/endpoint/exceptions.py:20
+openhands.sdk.llm.exceptions.types.LLMContextWindowTooSmallError	yes	openhands/sdk/llm/llm.py:3260
+openhands.sdk.marketplace.registry.AmbiguousPluginError	yes	openhands/sdk/marketplace/registry.py:260
+plaid.errors.client_request_error.ClientRequestError	yes	plaid/accounts/raw_client.py:133
+parallel.NotFoundError	yes	parallel/_client.py:571
+parallel.InternalServerError	yes	parallel/_client.py:583
+xhtml2pdf.w3c.cssParser.CSSParseError	yes	xhtml2pdf/w3c/css.py:608
+prime_sandboxes.exceptions.VolumeSyncFailedError	yes	prime_sandboxes/volumes.py:292
+python_on_whales.exceptions.DockerException	yes	python_on_whales/components/image/cli_wrapper.py:451
+python_on_whales.exceptions.NoSuchContainer	yes	python_on_whales/utils.py:198, chosen by get_docker_exception_type
+mssql_python._native_fetch._InstallRollbackError	yes	mssql_python/_native_fetch.py:424
+plaid.errors.too_many_requests_error.TooManyRequestsError	yes	plaid/accounts/raw_client.py:111
+pytest_bdd.exceptions.StepError	yes	pytest_bdd/parser.py:391
+robot.errors.ContinueLoop	yes	robot/libraries/BuiltIn.py:3673
+sagemaker.core.utils.exceptions.SageMakerCoreError	no	only a base class, sagemaker/core/utils/exceptions.py:4
+robot.running.bodyrunner.LimitExceeded	yes	robot/running/bodyrunner.py:887
+gcovr.formats.gcov.parser.common.NegativeHitsError	yes	gcovr/formats/gcov/parser/common.py, end of raise_if_not_ignored
+scapy.layers.inet.BadFragments	yes	scapy/layers/inet.py:1465; it is caught there, the one that leaves is made at 1496
+intelhex.EmptyIntelHexError	yes	intelhex/__init__.py:295
+keycloak.exceptions.KeycloakPostError	yes	keycloak/keycloak_admin.py:322, by raise_error_from_response
+plaid.legacy.exceptions.ApiTypeError	yes	plaid/legacy/api_client.py:836
+airflow.providers.amazon.aws.exceptions.EcsOperatorError	yes	airflow/providers/amazon/aws/operators/ecs.py:715
+intelhex.EOFRecordError	yes	intelhex/__init__.py:154
+openapi_core.templating.paths.exceptions.ServerNotFound	yes	openapi_core/templating/paths/finders.py:60
+scapy.automaton.Automaton.ErrorState	yes	scapy/automaton.py:1406
+clerk_backend_api.models.createadminportallinktokenop.CreateAdminPortalLinkTokenAdminPortalLinkTokensResponseBody	yes	clerk_backend_api/admin_portal_link_tokens.py:113
+openhands.sdk.llm.exceptions.types.LLMRateLimitError	yes	openhands/sdk/llm/exceptions/mapping.py:50, returned
+mssql_python.exceptions.InterfaceError	yes	mssql_python/async_query/_connection_context.py:15
+commitizen.exceptions.BumpCommitFailedError	yes	commitizen/commands/bump.py:417
+safety.errors.RequestTimeoutError	yes	safety/platform/http_utils.py:118
+clerk_backend_api.models.getapikeyop.GetAPIKeyAPIKeysResponseResponseBody	yes	clerk_backend_api/api_keys.py:571
+pygls.exceptions.JsonRpcInvalidParams	yes	pygls/protocol/json_rpc.py:480
+commitizen.exceptions.ConfigFileIsEmpty	yes	commitizen/config/__init__.py:41
+pyairtable.exceptions.CircularFormulaError	yes	pyairtable/formulas.py:244
+prime_sandboxes.core.client.PaymentRequiredError	yes	prime_sandboxes/core/client.py:481, returned
+conan.internal.errors.InternalErrorException	yes	conan/internal/rest/file_uploader.py:44; remote is filled at conan/internal/rest/remote_manager.py:340
+tableauserverclient.server.endpoint.exceptions.FlowRunCancelledException	yes	tableauserverclient/server/endpoint/flow_runs_endpoint.py:81
+conan.internal.errors.AuthenticationException	yes	conan/internal/rest/auth_manager.py:102; remote is filled at conan/internal/rest/remote_manager.py:340
+prime_sandboxes.exceptions.SandboxFileNotFoundError	yes	prime_sandboxes/sandbox.py:5428
+tableauserverclient.server.endpoint.exceptions.JobFailedException	yes	tableauserverclient/server/endpoint/jobs_endpoint.py:193
+robot.errors.ExecutionPassed	no	only a base class, robot/errors.py:303 says so itself
+pystache.parser.ParsingError	yes	pystache/parser.py:342
+inspect_ai._util.compression.DecompressedSizeError	yes	inspect_ai/_util/async_zip.py:537
+pytest_bdd.exceptions.BackgroundError	yes	pytest_bdd/gherkin_parser.py:339, by its table of patterns
+inspect_ai._control.log_dir.samples.SampleUnsupportedError	yes	inspect_ai/_control/log_dir/samples.py:169
+sagemaker.core.exceptions.UnexpectedStatusException	yes	sagemaker/core/common_utils.py:2600
+prime_sandboxes.exceptions.VolumeSyncSupersededError	yes	prime_sandboxes/volumes.py:77
+apache_beam.io.azure.blobstorageio.BlobStorageError	yes	apache_beam/io/azure/blobstorageio.py:186
+inspect_ai._eval.evalset.PrunedTaskMissing	yes	inspect_ai/_eval/evalset.py:1911
+inspect_ai.log._file.LogExcludeDirsError	yes	inspect_ai/log/_file.py:145
+anymail.exceptions.AnymailRequestsAPIError	yes	anymail/backends/base_requests.py:120
+fiona._err.CPLE_AWSSignatureDoesNotMatchError	yes	fiona/_err.pyx:224 by its table of numbers; the wheel has it compiled only, read in the tag 1.10.1
+fiona._err.CPLE_HttpResponseError	yes	fiona/_err.pyx:224 by its table of numbers; the wheel has it compiled only, read in the tag 1.10.1

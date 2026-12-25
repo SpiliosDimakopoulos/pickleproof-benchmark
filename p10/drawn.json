@@ -1,0 +1,292 @@
+{
+ "drawn": {
+  "crash": [
+   {
+    "project": "openhands-sdk",
+    "cls": "openhands.sdk.llm.exceptions.types.LLMContextWindowTooSmallError",
+    "carries": {}
+   },
+   {
+    "project": "openhands-sdk",
+    "cls": "openhands.sdk.marketplace.registry.AmbiguousPluginError",
+    "carries": {}
+   },
+   {
+    "project": "plaid-python",
+    "cls": "plaid.errors.client_request_error.ClientRequestError",
+    "carries": {}
+   },
+   {
+    "project": "inspect-ai",
+    "cls": "inspect_ai._util.compression.DecompressedSizeError",
+    "carries": {}
+   },
+   {
+    "project": "pytest-bdd",
+    "cls": "pytest_bdd.exceptions.BackgroundError",
+    "carries": {}
+   },
+   {
+    "project": "parallel-web",
+    "cls": "parallel.NotFoundError",
+    "carries": {}
+   },
+   {
+    "project": "inspect-ai",
+    "cls": "inspect_ai._control.log_dir.samples.SampleUnsupportedError",
+    "carries": {}
+   },
+   {
+    "project": "xhtml2pdf",
+    "cls": "xhtml2pdf.w3c.cssParser.CSSParseError",
+    "carries": {}
+   },
+   {
+    "project": "parallel-web",
+    "cls": "parallel.InternalServerError",
+    "carries": {}
+   },
+   {
+    "project": "prime-sandboxes",
+    "cls": "prime_sandboxes.exceptions.VolumeSyncFailedError",
+    "carries": {}
+   },
+   {
+    "project": "python-on-whales",
+    "cls": "python_on_whales.exceptions.DockerException",
+    "carries": {}
+   },
+   {
+    "project": "mssql-python",
+    "cls": "mssql_python._native_fetch._InstallRollbackError",
+    "carries": {}
+   },
+   {
+    "project": "plaid-python",
+    "cls": "plaid.errors.too_many_requests_error.TooManyRequestsError",
+    "carries": {}
+   },
+   {
+    "project": "pytest-bdd",
+    "cls": "pytest_bdd.exceptions.StepError",
+    "carries": {}
+   },
+   {
+    "project": "robotframework",
+    "cls": "robot.errors.ContinueLoop",
+    "carries": {}
+   },
+   {
+    "project": "robotframework",
+    "cls": "robot.running.bodyrunner.LimitExceeded",
+    "carries": {}
+   },
+   {
+    "project": "python-on-whales",
+    "cls": "python_on_whales.exceptions.NoSuchContainer",
+    "carries": {}
+   },
+   {
+    "project": "gcovr",
+    "cls": "gcovr.formats.gcov.parser.common.NegativeHitsError",
+    "carries": {}
+   },
+   {
+    "project": "sagemaker-core",
+    "cls": "sagemaker.core.exceptions.UnexpectedStatusException",
+    "carries": {}
+   },
+   {
+    "project": "prime-sandboxes",
+    "cls": "prime_sandboxes.exceptions.VolumeSyncSupersededError",
+    "carries": {}
+   }
+  ],
+  "fine": [
+   {
+    "project": "scapy",
+    "cls": "scapy.layers.inet.BadFragments",
+    "carries": {}
+   },
+   {
+    "project": "intelhex",
+    "cls": "intelhex.EmptyIntelHexError",
+    "carries": {}
+   },
+   {
+    "project": "python-keycloak",
+    "cls": "keycloak.exceptions.KeycloakPostError",
+    "carries": {}
+   },
+   {
+    "project": "apache-beam",
+    "cls": "apache_beam.io.azure.blobstorageio.BlobStorageError",
+    "carries": {}
+   },
+   {
+    "project": "plaid-python",
+    "cls": "plaid.legacy.exceptions.ApiTypeError",
+    "carries": {}
+   },
+   {
+    "project": "apache-airflow-providers-amazon",
+    "cls": "airflow.providers.amazon.aws.exceptions.EcsOperatorError",
+    "carries": {}
+   },
+   {
+    "project": "intelhex",
+    "cls": "intelhex.EOFRecordError",
+    "carries": {}
+   },
+   {
+    "project": "openapi-core",
+    "cls": "openapi_core.templating.paths.exceptions.ServerNotFound",
+    "carries": {}
+   },
+   {
+    "project": "scapy",
+    "cls": "scapy.automaton.Automaton.ErrorState",
+    "carries": {}
+   },
+   {
+    "project": "inspect-ai",
+    "cls": "inspect_ai._eval.evalset.PrunedTaskMissing",
+    "carries": {}
+   },
+   {
+    "project": "clerk-backend-api",
+    "cls": "clerk_backend_api.models.createadminportallinktokenop.CreateAdminPortalLinkTokenAdminPortalLinkTokensResponseBody",
+    "carries": {}
+   },
+   {
+    "project": "openhands-sdk",
+    "cls": "openhands.sdk.llm.exceptions.types.LLMRateLimitError",
+    "carries": {}
+   },
+   {
+    "project": "mssql-python",
+    "cls": "mssql_python.exceptions.InterfaceError",
+    "carries": {}
+   },
+   {
+    "project": "fiona",
+    "cls": "fiona._err.CPLE_AWSSignatureDoesNotMatchError",
+    "carries": {}
+   },
+   {
+    "project": "commitizen",
+    "cls": "commitizen.exceptions.BumpCommitFailedError",
+    "carries": {}
+   },
+   {
+    "project": "fiona",
+    "cls": "fiona._err.CPLE_HttpResponseError",
+    "carries": {}
+   },
+   {
+    "project": "safety",
+    "cls": "safety.errors.RequestTimeoutError",
+    "carries": {}
+   },
+   {
+    "project": "clerk-backend-api",
+    "cls": "clerk_backend_api.models.getapikeyop.GetAPIKeyAPIKeysResponseResponseBody",
+    "carries": {}
+   },
+   {
+    "project": "pygls",
+    "cls": "pygls.exceptions.JsonRpcInvalidParams",
+    "carries": {}
+   },
+   {
+    "project": "commitizen",
+    "cls": "commitizen.exceptions.ConfigFileIsEmpty",
+    "carries": {}
+   }
+  ],
+  "carries": [
+   {
+    "project": "pyairtable",
+    "cls": "pyairtable.exceptions.CircularFormulaError",
+    "carries": {
+     "args": "an object, its .operator is used"
+    }
+   },
+   {
+    "project": "prime-sandboxes",
+    "cls": "prime_sandboxes.core.client.PaymentRequiredError",
+    "carries": {
+     "__cause__": "an object, its .response is used, set in prime_sandboxes.sandbox"
+    }
+   },
+   {
+    "project": "conan",
+    "cls": "conan.internal.errors.InternalErrorException",
+    "carries": {
+     "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+    }
+   },
+   {
+    "project": "tableauserverclient",
+    "cls": "tableauserverclient.server.endpoint.exceptions.FlowRunCancelledException",
+    "carries": {
+     "flow_run": "an object, its .completed_at is used"
+    }
+   },
+   {
+    "project": "conan",
+    "cls": "conan.internal.errors.AuthenticationException",
+    "carries": {
+     "remote": "an object, its .disabled is used, set in conan.internal.rest.remote_manager"
+    }
+   },
+   {
+    "project": "prime-sandboxes",
+    "cls": "prime_sandboxes.exceptions.SandboxFileNotFoundError",
+    "carries": {
+     "__cause__": "an object, its .response is used, set in prime_sandboxes.sandbox"
+    }
+   },
+   {
+    "project": "inspect-ai",
+    "cls": "inspect_ai.log._file.LogExcludeDirsError",
+    "carries": {
+     "message": "of type ConsoleRenderable"
+    }
+   },
+   {
+    "project": "tableauserverclient",
+    "cls": "tableauserverclient.server.endpoint.exceptions.JobFailedException",
+    "carries": {
+     "job": "an object, its .completed_at is used"
+    }
+   },
+   {
+    "project": "pystache",
+    "cls": "pystache.parser.ParsingError",
+    "carries": {
+     "_info": "of type ParsingErrorDetails"
+    }
+   },
+   {
+    "project": "django-anymail",
+    "cls": "anymail.exceptions.AnymailRequestsAPIError",
+    "carries": {
+     "email_message": "of type AnymailMessage",
+     "payload": "an object, its .all_recipients is used",
+     "backend": "the AnymailRequestsBackend itself"
+    }
+   }
+  ]
+ },
+ "passed over": {
+  "crash": [
+   "tableauserverclient.server.endpoint.exceptions.XMLError",
+   "sagemaker.core.utils.exceptions.SageMakerCoreError"
+  ],
+  "fine": [],
+  "carries": [
+   "robot.errors.ExecutionPassed"
+  ]
+ }
+}
