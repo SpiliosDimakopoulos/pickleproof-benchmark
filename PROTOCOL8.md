@@ -44,3 +44,13 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 
 ## 25 Dec 2026, before any run with pickleproof on the packages or the ten suites
 - `fit` (no pickleproof), 51698564616: all ten and the four of the reserve ran at once, and no test failed. No reserve is needed. The number of tests of each suite is in p8/suites.json.
+- **The tool of this round is fe3b5f689058810b6873aea141f222692a5be264** of main. Its files are the same as those of 34bd03a, with which the checks below were made.
+- Last development checks with 34bd03a, all on seen code, so they prove nothing about new code: the 60 packages of round 5 (51700105930): the same answer for all 881 classes as in the last check before it.
+  The 60 packages of round 6 (51700145762): the same answer for all 1290 classes. The two suites cookiecutter and platformdirs in all arms (51700166228): no fault, nothing broken by the plugin; 64 exceptions checked in cookiecutter
+  and none in platformdirs, as before, and the pool had an answer for all 64. So the comparison sees something again.
+- The 240 development packages (51692899451, with 1087875): 236 complete, 4961 classes, 0 false alarms and 0 missed of 449 real faults, nothing killed. Four were in a shard that did not end.
+  Run one by one (51698231133), neo4j, flexparser and django-allauth end in seconds. **locust does not end, and that is a fault of this benchmark:** a1/pool/a1b_pool.py imports the package in a thread, locust lets gevent replace
+  the standard library's threads during that import, and the script waits for itself for ever (stacks in 51701780061). pickleproof itself needs 1.2 seconds for locust and has an answer for all 19 classes.
+  The script is not changed for this round. A project that does the same will be incomplete and will be counted and named as that.
+- The changes since round 6 were read by a fresh agent (Claude) that had not written them. The second opinion, Codex, has no quota until 27 December. If it finds a fault after the start, that is for after this round.
+- A3 was done with 34bd03a: it passes at the first try, with the same remark about the version number (p8/a3/result.md).
