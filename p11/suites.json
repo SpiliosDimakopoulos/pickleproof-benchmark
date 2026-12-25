@@ -152,15 +152,11 @@
  },
  "lagom": {
   "repo": "meadsteve/lagom",
-  "tag": "v0.19.1",
+  "tag": "2.7.7",
   "install": [
    [
-    "flit"
-   ],
-   [
-    "--no-build-isolation",
     "-e",
-    ".",
+    ".[env]",
     "pytest",
     "pytest-asyncio",
     "pytest-benchmark",
