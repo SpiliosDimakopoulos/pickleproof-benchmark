@@ -1,0 +1,32 @@
+name: hang10
+on:
+  push:
+    branches: [pexpect-hang]
+permissions:
+  contents: read
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        way: [as-is, split, joined]
+        part: [1, 2, 3, 4, 5, 6]
+        exclude:
+          - {way: split, part: 2}
+          - {way: split, part: 3}
+          - {way: split, part: 4}
+          - {way: split, part: 5}
+          - {way: split, part: 6}
+          - {way: joined, part: 4}
+          - {way: joined, part: 5}
+          - {way: joined, part: 6}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python p10/hang10.py ${{ matrix.way }} ${{ matrix.way == 'split' && 4 || 10 }} 03d3dba8b4f31d7bcd6cd3bfcdf9bad0a6910da1
