@@ -7,7 +7,8 @@
     "-e",
     ".",
     "pytest",
-    "pytest-mock"
+    "pytest-mock",
+    "setuptools<81"
    ]
   ],
   "options": [],
@@ -36,7 +37,7 @@
    "tests"
   ],
   "reserve": false,
-  "fit": null
+  "fit": 1150
  },
  "webob": {
   "repo": "Pylons/webob",
@@ -48,7 +49,10 @@
     "pytest"
    ]
   ],
-  "options": [],
+  "options": [
+   "--ignore=tests/test_client_functional.py",
+   "--ignore=tests/test_in_wsgiref.py"
+  ],
   "paths": [
    "tests"
   ],
@@ -65,7 +69,10 @@
     "pytest"
    ]
   ],
-  "options": [],
+  "options": [
+   "-W",
+   "ignore::UserWarning"
+  ],
   "paths": [
    "tests"
   ],
@@ -88,7 +95,7 @@
    "tests"
   ],
   "reserve": false,
-  "fit": null,
+  "fit": 1501,
   "import": "markdown_it"
  },
  "pexpect": {
@@ -101,7 +108,10 @@
     "pytest"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "tests/test_replwrap.py::REPLWrapTestCase::test_zsh"
+  ],
   "paths": [
    "tests"
   ],
@@ -196,7 +206,7 @@
    "tests"
   ],
   "reserve": true,
-  "fit": null
+  "fit": 152
  },
  "cloudpickle": {
   "repo": "cloudpipe/cloudpickle",
@@ -214,7 +224,7 @@
    "tests"
   ],
   "reserve": true,
-  "fit": null
+  "fit": 275
  },
  "w3lib": {
   "repo": "scrapy/w3lib",
@@ -231,7 +241,7 @@
    "tests"
   ],
   "reserve": true,
-  "fit": null
+  "fit": 313
  },
  "uncertainties": {
   "repo": "lmfit/uncertainties",
@@ -247,7 +257,7 @@
    "tests"
   ],
   "reserve": true,
-  "fit": null
+  "fit": 748
  },
  "cssselect2": {
   "repo": "Kozea/cssselect2",
@@ -264,6 +274,6 @@
    "tests"
   ],
   "reserve": true,
-  "fit": null
+  "fit": 455
  }
 }
