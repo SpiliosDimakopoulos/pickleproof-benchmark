@@ -88,3 +88,10 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - The two cases of fiona hung in the first build: GDAL holds the lock of Python while it waits, so a server in the same process cannot answer. It runs in a process of its own now.
 - All 50 are built and stop at their own line with the message of that line (51739092432). The pool runs once, with the same files (51739556061).
 - The suites were opened after that. Nine of ten had ended. webob (2 exceptions checked) and markdown-it-py (0) have fewer than 10, so by the rule of PROTOCOL3.md the next two reserves run too: cloudpickle and w3lib (51739837048), started before pexpect had ended.
+
+## 25 Dec 2026: the cases by hand are scored
+- 51739556061, the only pool run (p10/score-hand.md). **P5 passes:** 20 of 20 of the crash classes break, 0 of 20 of the fine ones do. **P7 passes: 9 of 10** hold an object in the named attribute, 8 needed.
+- P7 is weaker than that number says. The two classes of conan get their `remote` one step after the first raise, in remote_manager.py:340. At the very first site it is 7 of 10, under the mark. Counting where it is filled is the rule of round 6, set before this round.
+- The one that holds nothing is LogExcludeDirsError of inspect-ai: its message is plain text there. None of the ten has a real fault: nine come back equal and one, of anymail, changed, as pickleproof says.
+- Parts of the library were replaced by stand-ins in the cases of: inspect-ai (SampleUnsupportedError, PrunedTaskMissing), prime-sandboxes (VolumeSyncSupersededError and the two of a download), airflow, conan, tableauserverclient, robotframework (ContinueLoop) and mssql-python (_InstallRollbackError).
+  The class is still raised by the library's own line. The commit of commitizen fails because git does not know the author, not by the hook that the case sets up; the line is the same.
