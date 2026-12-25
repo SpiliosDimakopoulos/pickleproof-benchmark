@@ -7,11 +7,12 @@ permissions:
 jobs:
   look:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
         project: [inspect-ai, openhands-sdk]
+        copy: [0, 1, 2, 3]
     steps:
       - uses: actions/checkout@v7
         with:

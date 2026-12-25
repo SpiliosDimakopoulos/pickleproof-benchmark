@@ -2,8 +2,8 @@
 
     python p10/coldlook.py PROJECT COMMIT      on a runner only; prints what happens, decides nothing
 
-Each module is imported in the main thread, in another thread, and by a pool that has to bring back its
-exception, with a limit of 200 seconds where cold.py had 25. After 25 seconds the stacks are printed.
+The first form of this file (67038b8) asked these two alone: both came back in 1 to 6 seconds, every time.
+This one asks every module of the two projects as the run did, many times. After 25 seconds the stacks are printed.
 """
 
 import json
@@ -12,6 +12,7 @@ import subprocess
 import sys
 import tempfile
 import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -64,35 +65,35 @@ def main():
         (work / name).write_bytes((HERE.parent / "a1/pool" / name).read_bytes())
     (work / "import1.py").write_text(IMPORT, "utf-8")
     (work / "pool1.py").write_text(POOL, "utf-8")
-    asked = {
-        "inspect-ai": ["inspect_ai.util._sandbox.environment.SandboxTimeoutError"],
-        "openhands-sdk": ["openhands.sdk.conversation.resource_lock_manager.ResourceLockTimeout"],
-    }[sys.argv[1]]
+    asked = json.loads((HERE / "cold-asked.json").read_text("utf-8"))[sys.argv[1]]
 
-    def go(*command):
-        return subprocess.Popen([python, *command], cwd=work, stderr=subprocess.STDOUT)
-
-    def wait(processes):
-        for process in processes:
-            try:
-                process.wait(420)
-            except subprocess.TimeoutExpired:
-                print("killed after 420 s", flush=True)
-                process.kill()
-
-    for name in asked:
-        module = name.rpartition(".")[0]
-        for turn in range(2):
-            print("==", module, "alone, turn", turn, flush=True)
-            wait([go("import1.py", module, "main")])
-            wait([go("import1.py", module, "thread")])
-            wait([go("pool1.py", name, "required")])
-        print("==", module, "four pools side by side, as in the run", flush=True)
-        wait([go("pool1.py", name, "required") for _ in range(4)])
-        print("== pickleproof", flush=True)
+    def once(row):
+        said = tempfile.TemporaryFile("w+")  # not a pipe: a worker that lives on would keep it open
+        process = subprocess.Popen([python, "pool1.py", *row], cwd=work, stdout=said, stderr=subprocess.STDOUT, start_new_session=True)
         start = time.time()
-        subprocess.run([python, "-m", "pickleproof", module], cwd=work, timeout=300)
-        print(round(time.time() - start, 1), "s", os.cpu_count(), "cores", flush=True)
+        try:
+            process.wait(300)
+        except subprocess.TimeoutExpired:
+            pass
+        try:
+            os.killpg(process.pid, 9)
+        except ProcessLookupError:
+            pass
+        process.wait()
+        said.seek(0)
+        return row[0], time.time() - start, said.read()
+
+    # Every module of the run, four side by side as there, again and again for 15 minutes.
+    end, count, slow, longest = time.time() + 900, 0, 0, 0
+    with ThreadPoolExecutor(4) as threads:
+        while time.time() < end:
+            for name, took, said in threads.map(once, asked):
+                count += 1
+                longest = max(longest, took if took < 25 else 0)
+                if took >= 25:
+                    slow += 1
+                    print("== SLOW", name, round(took, 1), "s", said[-6000:], flush=True)
+            print("so far", count, "slow", slow, "longest of the others", round(longest, 1), flush=True)
 
 
 if __name__ == "__main__":
