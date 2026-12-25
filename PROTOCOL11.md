@@ -65,3 +65,18 @@ Gate: P0, P1(a), P2, P4, P5, P6, P7, S0, S1, S3, A3. P1(b), P3 and S2 are report
 If a mark of the gate fails: no release, we say so, fix, and prove again on fresh packages and suites.
 
 # Notes (nothing above is changed)
+
+## 25 Dec 2026, before any run with pickleproof on the packages or the twenty suites
+- **`fit` (no pickleproof), three runs each: 51767231009, 51767603842, 51767952655 and 51768101672.** With the settings of p11/suites.json all twenty run, no test fails, and no test was different in the three runs.
+  Tests, with the skipped: dishka 519, sqlite-utils 1905, nornir 130, python-chess 289, schwifty 1516, sismic 350, jsons 238, eliot 445, lagom 241, ncclient 316;
+  reserve: schematics 503, rodi 196, petl 1889, wireup 455, rope 2196, textfsm 113, IMAPClient 296, doit 890, confuse 306, ofxtools 4053. The scorer wants these numbers within 2%.
+- **Packages** (p11/chosen.json, chosen by run 51767255360): 60 projects, places 2344 to 2606 of the list, 947 classes that a reader of the source counts. None shares a name with anything seen before or with a suite.
+- **The tool of this round is 03d3dba8b4f31d7bcd6cd3bfcdf9bad0a6910da1**, the same as in round 9, unless a last reading of it finds a fault before the start. Then the new commit is written here first.
+- **Three faults of the new rule's script were found by a second reading and mended before the start (a5204e3).** Each could have hidden a suite that stands still because of pickleproof:
+  - Tests that differ are repeated too. When such a repeat stood still, the test in it was counted as "passed", and nothing was said. Now it counts as "stood still", and a test that the repeat did not reach has no outcome.
+    The place is judged with the words of the table above, and only "also without it" and "open" do not fail S1. "Open" counts among the 5.
+  - When a repeat stood still at another test of the same file, it counted as the same place. Now only the same test counts. The other places of the file are judged on their own, by the same table.
+  - A second run that stood still at another test of the same file got the word of the first. Now it has its own repeats.
+- Two smaller ones: a run without pickleproof that stands still before the first test no longer fails for the reason that no plugin was seen in it, and the second run that stands still is in the score with its place too.
+- **A fault of the repeats, found while the rule was tried:** the ids of a suite with its own top folder (doit) do not say the whole path, so its repeats would not have found the file. "Not there" on both sides would then have read as "also without it", in our favour.
+  Now the file is found, and "the repeats did not run it" fails S1. In rounds 3 to 9 it did no harm: repeats were made in round 9 only, 3 times with and 3 without for one file of pexpect, and that file was found.
