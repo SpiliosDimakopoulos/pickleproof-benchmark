@@ -60,3 +60,4 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - The cold parent on the 60 packages of round 7: 292 modules were asked. 272 came back and none of them was named. 19 broke: 17 are named, all of pex, and 2 lie behind a package whose optional library is missing (oci, pydantic-ai-harness). One is unclear.
 - The changes since round 7 were read by a fresh agent (Claude) that had not written them. The second opinion, Codex, has no quota until 27 December. If it finds a fault after the start, that is for after this round.
 - A3 was done with 3104f42: it passes at the first try, with the same remark about the version number (p9/a3/result.md).
+- **Started with 3104f42, before any result: packages 51713155528, suites 51713224932.**
