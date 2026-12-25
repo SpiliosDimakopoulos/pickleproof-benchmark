@@ -1,0 +1,28 @@
+name: dev-pex
+on:
+  push:
+    branches: [dev-pex]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: |
+          python -m venv /tmp/e && /tmp/e/bin/pip install -q pex==2.109.5
+          mkdir /tmp/empty results; cp diag/pexone.py /tmp/
+          cp a1/pool/a1b_pool.py /tmp/; ROOT=$PWD; cd /tmp/empty
+          while read -r c; do for m in cold warm; do timeout 100 /tmp/e/bin/python /tmp/pexone.py "$c" $m </dev/null 2>&1; done; done < "$ROOT/dev/pex-broken.txt" | tee "$ROOT/results/one.txt"
+          (cd /tmp/empty; timeout 300 /tmp/e/bin/python /tmp/a1b_pool.py "$ROOT/dev/pex-rows.json" "$ROOT/results/again.jsonl") 2>&1 | tail -20
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: results-0
+          path: results
