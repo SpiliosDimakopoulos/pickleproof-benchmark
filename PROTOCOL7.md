@@ -63,3 +63,8 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   For an argument it does not have, pickleproof makes up an object that has any attribute. `OpError.__str__` of tensorboard walks from an operation to the one it came from until there is none, and the made-up one never ends.
   The command itself gives each such class up after a minute and says so, but uses up to 3 GB for it; it stopped after 240 seconds with 4 classes listed, 3 of them "not checked", and called itself incomplete. The pool script of this benchmark uses the same part of pickleproof with a longer limit, and there the machine died.
   The mend is a branch of pickleproof (pull request 9). It is not in the tool of this round.
+
+## 25 Dec 2026: the packages are complete, and there is no release from this round
+- The second attempt of shard 1 ended well: all 12 shards, 60 projects. p7/score.md is made from them, and only it counts. Every mark of the gate that comes from the packages passes: P0 59 complete and tensorboard incomplete, P1 0 of 271, P2 1 of 272 missed. P3, not in the gate, fails: a fix was offered for 219 of 267 crashes.
+- **No release all the same**, as in round 5 and for the same reason: a fault of pickleproof was found while the round ran, and it can take the memory of a machine. The next round proves the mended command on fresh packages and suites.
+- The part by hand is not done in this round: nothing was drawn or judged. It would cost much and could not change the answer. So P5 and P7 have no result here, and this round cannot be called passed. This is decided before any result of the suites was looked at.
