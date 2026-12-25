@@ -64,3 +64,15 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   The cross-check now has a clock that a test cannot stop. With a stopped clock and nothing else the old way hangs and the new way ends (51731329741, branch litestar-hang). The marks of round 8 stay as they are.
 - A3 was done with 03d3dba: it passes at the first try, with the same remark about the version number (p10/a3/result.md).
 - The changes since round 8 were read by a fresh agent (Claude) that had not written them. The second opinion, Codex, has no quota until 27 December. If it finds a fault after the start, that is for after this round.
+- **Started with 03d3dba, before any result: packages 51731945458.** The suites were started later, after the check of litestar below: 51734072570. The packages were scored by then; nothing in the tool, the marks or the scripts was changed in between.
+
+## 25 Dec 2026: the packages are scored, and every mark passes
+- 51731945458, all 12 shards, all 60 projects (p10/score.md, p10/disagreements.tsv). P0: 60 complete. P1(a): 0 of 112 alarms false. P2: 0 of 112 real faults missed. P3: a fix for 110 of 112, all 110 work. P4: 8 of 1138 not checked. P6: 4.5%.
+- The 8 lines of p10/disagreements.tsv are classes that pickleproof could not build and says so ("not checked"). No answer of pickleproof disagrees with the pool.
+- `other names` is empty in all 60 projects: here no class has a name that leads elsewhere. So this round says nothing new about the two changes for such classes, and they did not help it either.
+- The cold parent (no mark): 322 modules asked, 320 came back, none was named. **Two hang and are not named:** inspect_ai.util._sandbox.environment and openhands.sdk.conversation.resource_lock_manager. The cause has not been looked at yet.
+
+## 25 Dec 2026: the whole of litestar, before the suites were started
+- With 03d3dba and the mended cross-check it ends in every arm (51730999002): 107 s with `fail`. 200 exceptions compared with the pool, 17 real faults, all found, no false alarm.
+- One test fails in the `fail` arm only: test_routing_cache_does_not_prevent_garbage_collection. The file was run alone (51733830434): it passes without pickleproof and with `--pickleproof=fail`; it fails with `report` and the cross-check of this benchmark.
+  The fourth way, `fail` with the cross-check, was lost when the clone of litestar failed. The cross-check keeps the caught exception until the end of the test, and with its traceback the objects of the test. pickleproof keeps a copy without it. The cross-check is left as it is.
