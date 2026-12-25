@@ -68,3 +68,9 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - The second attempt of shard 1 ended well: all 12 shards, 60 projects. p7/score.md is made from them, and only it counts. Every mark of the gate that comes from the packages passes: P0 59 complete and tensorboard incomplete, P1 0 of 271, P2 1 of 272 missed. P3, not in the gate, fails: a fix was offered for 219 of 267 crashes.
 - **No release all the same**, as in round 5 and for the same reason: a fault of pickleproof was found while the round ran, and it can take the memory of a machine. The next round proves the mended command on fresh packages and suites.
 - The part by hand is not done in this round: nothing was drawn or judged. It would cost much and could not change the answer. So P5 and P7 have no result here, and this round cannot be called passed. This is decided before any result of the suites was looked at.
+
+## 25 Dec 2026: the suites, and the end of the round
+- Suites 51673395002: S0, S1 and S2 pass. **S3 was not measured, by a fault of this benchmark:** the comparison with the pool still used a function of the plugin as it was before pull request 8, and saw nothing (p7/disagreements.md). S3 counts as failed.
+  Even without the fault of the packages, this round would have given no release.
+- The ten suites run again as development, with the mended comparison and the mended tool. That is not a result of this round.
+- **Round 6 is closed.** Its answer: no release.

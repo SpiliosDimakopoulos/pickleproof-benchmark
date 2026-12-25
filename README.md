@@ -11,7 +11,7 @@ Each round has a protocol, written before the first run: which packages, how the
 | 3, [PROTOCOL4.md](PROTOCOL4.md) | 60 | failed: 29 of 389 real faults missed |
 | 4, [PROTOCOL5.md](PROTOCOL5.md) | 60 | failed: 15 of 625 real faults missed, and the pytest plugin ran without end on one of ten test suites |
 | 5, [PROTOCOL6.md](PROTOCOL6.md) | 60 | passed every mark of its gate (1 of 109 real faults missed); no release from it, as the tool still had the fault that round 4 found in the plugin |
-| 6, [PROTOCOL7.md](PROTOCOL7.md) | 60 | running, with the fault mended |
+| 6, [PROTOCOL7.md](PROTOCOL7.md) | 60 | failed: an argument that the tool made up had no end and ate the memory of a machine (1 of 272 real faults missed); the test suites were run, but their comparison with the pool did not work |
 
 The packages are installed and run only on GitHub's runners (`.github/workflows`). `a1` holds the scripts for packages, `p3` those for test suites and for the cases written by hand. The lists and scores of rounds 2 to 6 are in `p3`, `p4`, `p5`, `p6` and `p7`.
 
