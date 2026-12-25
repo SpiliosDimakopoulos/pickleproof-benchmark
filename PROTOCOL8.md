@@ -55,3 +55,12 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - The changes since round 6 were read by a fresh agent (Claude) that had not written them. The second opinion, Codex, has no quota until 27 December. If it finds a fault after the start, that is for after this round.
 - A3 was done with 34bd03a: it passes at the first try, with the same remark about the version number (p8/a3/result.md).
 - **Started with fe3b5f6, before any result: packages 51702549124, suites 51702585384.**
+
+## 25 Dec 2026: the packages are scored, and P2 fails
+- 51702549124, all 12 shards, all 60 projects (p8/score.md, p8/disagreements.tsv). P0 passes with 57 complete; nose, django-ninja and aws-encryption-sdk cannot be imported as they are installed. No false alarm (0 of 85).
+  **P2 fails: 21 of 106 real faults were missed (19.8%, the mark is 2%).** P3, P4 and P6 pass. So the gate of this round fails and there is no release from it, whatever the other parts say.
+- All 21 are of one project, pex, and have one cause. A module of pex refuses to be imported outside the main thread ("An SSLContext must be initialized from the main thread"). ProcessPoolExecutor unpickles what comes back in a thread of its own.
+  If the parent has not imported that module before, the import happens there, fails, and the pool breaks. The classes themselves are plain and can be pickled.
+- Seen one by one with nothing but the standard library (51703532542, branch dev-pex): a parent that has not imported the module gets BrokenProcessPool for all 21; a parent that has imported it in its main thread gets all 21 as they were.
+- a1/pool/a1b_pool.py means to import every class in the parent first, but does it in a thread, so for pex that import failed and nobody was told. It is the same line that makes locust hang. With the import in the main thread
+  the pool would have found nothing here. That is a fault of the benchmark, but the break is also real for a parent that is cold, and pickleproof does not say it. The mark is not moved and the number stands.

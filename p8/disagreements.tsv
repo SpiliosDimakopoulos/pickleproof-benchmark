@@ -1,0 +1,31 @@
+project	cls	command	check	pool	offered	fixed	related	detail
+pydantic-ai-harness	pydantic_ai_harness.detect_loops._capability.LoopDetectedError	not checked	not checked	not built	False	no answer	True	required: not built Unbuilt: TypeError: __str__ returned non-string (type StandIn); optional: not built Unbuilt: TypeError: __str__ returned non-string (type StandIn) | TypeError: __str__ returned non-string (type StandIn)
+pyhanko-certvalidator	pyhanko_certvalidator.errors.DisallowedAlgorithmError	not checked	not checked	not built	False	no answer	False	required: not built Unbuilt: TypeError: PathValidationError.__init__() missing 1 required keyword-only argument: 'proc_state'; optional: not built Unbuilt: TypeError: PathValidationError.__init__() missing 1 required keyword-only argument: 'proc_state' | TypeError: PathValidationError.__init__() missing 1 required keyword-only argument: 'proc_state'
+biopython	Bio.SeqIO.QualityIO.InvalidCharError	not checked	not checked	not built	False	no answer	False	required: not built Unbuilt: IndexError: string index out of range; optional: not built Unbuilt: IndexError: string index out of range | IndexError: string index out of range
+web3	web3.exceptions.StaleBlockchain	not checked	not checked	not built	False	no answer	False	required: not built Unbuilt: TypeError: 'str' object cannot be interpreted as an integer; optional: not built Unbuilt: TypeError: 'str' object cannot be interpreted as an integer | TypeError: 'str' object cannot be interpreted as an integer
+weaviate-client	weaviate.exceptions.InsufficientPermissionsError	not checked	not checked	not built	False	no answer	False	required: not built Unbuilt: UnboundLocalError: cannot access local variable 'msg' where it is not associated with a value; optional: not built Unbuilt: UnboundLocalError: cannot access local variable 'msg' where it is not associated with a value | UnboundLocalError: cannot access local variable 'msg' where it is not associated with a value
+bashlex	bashlex.errors.ParsingError	not checked	not checked	not built	False	no answer	False	required: not built Unbuilt: TypeError: '<=' not supported between instances of 'str' and 'int'; optional: not built Unbuilt: TypeError: '<=' not supported between instances of 'str' and 'int' | TypeError: '<=' not supported between instances of 'str' and 'int'
+bashlex	bashlex.tokenizer.MatchedPairError	not checked	not checked	not built	False	no answer	False	required: not built Unbuilt: AttributeError: 'str' object has no attribute 'source'; optional: not built Unbuilt: AttributeError: 'str' object has no attribute 'source' | AttributeError: 'str' object has no attribute 'source'
+dbos	dbos._core._AttemptRetried	not checked	not checked	not built	False	no answer	False	required: not built Unbuilt: AttributeError: 'tuple' object has no attribute 'error'; optional: not built Unbuilt: AttributeError: 'tuple' object has no attribute 'error' | AttributeError: 'tuple' object has no attribute 'error'
+dagster-cloud-cli	dagster_cloud_cli.core.errors.DagsterCloudHTTPError	not checked	not checked	not built	False	no answer	False	required: not built Unbuilt: AttributeError: 'NoneType' object has no attribute 'content'; optional: not built Unbuilt: AttributeError: 'NoneType' object has no attribute 'content' | AttributeError: 'NoneType' object has no attribute 'content'
+pex	pex.pip.installation.PipInstallError	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.rc.pexrc.PexrcError	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.resolve.abbreviated_platforms.CompatibilityTagsParseError	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.resolve.locker.AnalyzeError	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.resolve.lockfile.create.LockError	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.resolve.lockfile.download_manager.DownloadedArtifact.LoadError	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.resolve.lockfile.json_codec.ParseError	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.resolve.lockfile.pep_751.ResolveError	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.resolve.pep_691.api.Client.Error	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.resolve.requirement_options.InvalidConfigurationError	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.resolve.resolver_configuration.BuildConfiguration.Error	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.resolve.resolver_options.InvalidConfigurationError	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.resolve.resolvers.ResolveError	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.resolve.resolvers.Unsatisfiable	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.resolve.resolvers.Untranslatable	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.resolver.BuildError	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.resolver.IntegrityError	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.scie.configure-binding.PexDirNotFound	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.scie.configure-binding.UninstallError	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.scie.resource-binding.ResourceBindingError	ok	ok	breaks	False	no answer	False	required: breaks | []
+pex	pex.scie.science.ScienceError	ok	ok	breaks	False	no answer	False	required: breaks | []
