@@ -1,0 +1,30 @@
+name: hang9
+on:
+  push:
+    branches: [litestar-hang]
+permissions:
+  contents: read
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        way: [none, fail, fail-cross, report-cross]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: sudo $(which python) -m pip install --quiet py-spy
+      - run: python p9/hang9.py ${{ matrix.way }} 3104f420f9806828175001a31c94b5b034809332
+        env:
+          ROUND: p9
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hang-${{ matrix.way }}
+          path: results
