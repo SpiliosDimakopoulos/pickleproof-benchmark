@@ -25,7 +25,6 @@ from pickleproof._fix import apply, instance
 
 TIMEOUT = 60
 CHUNK = 12
-lock = threading.Lock()
 kept = []  # in the worker: the exception to raise next
 
 
@@ -218,13 +217,6 @@ def main():
             out.flush()
 
     def plain_chunk(chunk):
-        # Two threads importing one package at once can see it half initialised.
-        with lock:
-            for row in chunk:
-                try:
-                    locate(row["cls"])
-                except BaseException:
-                    pass
         pool = Pool()
         for row in chunk:
             for how in [*ways(row), "by keyword"]:
@@ -245,6 +237,13 @@ def main():
         with cf.ThreadPoolExecutor(os.cpu_count() or 1) as threads:
             list(threads.map(work, [todo[i : i + CHUNK] for i in range(0, len(todo), CHUNK)]))
 
+    # The pool unpickles in a thread. A module that is not here yet would be imported there, by two threads
+    # at once or where it refuses to be (pex in round 7). This is the main thread and there is no other yet.
+    for row in rows:
+        try:
+            locate(row["cls"])
+        except BaseException as err:
+            save(parent=row["cls"], why=f"{type(err).__name__}: {err}"[:200])
     fixable = [r for r in rows if r.get("fix_on") and r["outcome"] in ("crash", "unsendable", "replaced")]
     spread(plain_chunk, rows)
     spread(fix_chunk, [r for r in fixable if r.get("fix_kind") != "setattr"])
