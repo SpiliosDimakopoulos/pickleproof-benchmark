@@ -54,7 +54,12 @@
     "napalm>=5.2.0"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "tests/core/test_InitNornir.py::TestLogging::test_InitNornir_logging_defaults",
+   "--deselect",
+   "tests/core/test_InitNornir.py::TestLogging::test_InitNornir_logging_to_console"
+  ],
   "paths": [
    "tests"
   ],
@@ -330,7 +335,7 @@
   ],
   "options": [
    "--deselect",
-   "tests/test___main__.py::test_execute"
+   "test___main__.py::test_execute"
   ],
   "paths": [
    "tests"

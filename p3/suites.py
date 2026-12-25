@@ -126,6 +126,13 @@ class Suite:
             self.must([*self.pip, "uninstall", "--quiet", "-y", "pickleproof"], self.work)
         self.has_tool = wanted
 
+    def path(self, file):
+        """The file of a test id from the top of the source: some suites have their own top (doit), and the id starts there."""
+        for top in (".", *self.facts["paths"], *(str(Path(p).parent) for p in self.facts["paths"])):
+            if file and (self.clean / top / file).is_file():
+                return str(Path(top) / file)
+        return None
+
     def pytest(self, arm, label, paths=None, limit=None):
         """One run on a fresh copy of the source with empty caches."""
         self.tool(arm != "none")
@@ -271,14 +278,15 @@ def repeat(suite, ids, usual, keep, limit):
         counts = {i: {"with": Counter(), "without": Counter()} for i in mine}
         row = {"arm": arm, "file": file, "rounds": 0, "tests": counts}
         again[f"{arm} {file}"] = row
-        for number in range(AGAIN + MORE):
+        where = suite.path(file)
+        for number in range(AGAIN + MORE if where else 0):
             if number >= AGAIN and not any(still_open(counts[i], usual[i]) for i in mine):
                 break
             if time.monotonic() - started > AGAIN_BUDGET:
                 break
             for side, which in (("with", arm), ("without", "none")):
                 slug = f"{arm}-{file.replace('/', '_')}"
-                done = suite.pytest(which, f"again-{slug}-{number}-{side}", [file], limit)
+                done = suite.pytest(which, f"again-{slug}-{number}-{side}", [where], limit)
                 for i in mine:
                     counts[i][side][said(done, i)] += 1
             row["rounds"] = number + 1
@@ -353,16 +361,18 @@ def stand_stills(suite, runs, keep):
         if row is None:
             row = {"arm": arm, "file": file, "rounds": 0, "repeats": {"with": Counter(), "without": Counter()}}
             samples[arm, file] = row
-            while arm != "none" and file and row["rounds"] < AGAIN + MORE:
+            where, broken = suite.path(file), False
+            while arm != "none" and where and not broken and row["rounds"] < AGAIN + MORE:
                 if row["rounds"] >= AGAIN and stood_says(row) not in ("open", "only with it", "did not come back"):
                     break
                 if time.monotonic() - started > STOOD_BUDGET:
                     break
                 for side, which in (("with", arm), ("without", "none")):
                     slug = f"stood-{arm}-{file.replace('/', '_')}-{row['rounds']}-{side}"
-                    code = suite.pytest(which, slug, [file], limit)["exit"]
+                    code = suite.pytest(which, slug, [where], limit)["exit"]
+                    broken |= code not in (0, 1, "timeout")  # such a repeat says nothing
                     row["repeats"][side]["stood" if code == "timeout" else "ended"] += 1
-                row["rounds"] += 1
+                row["rounds"] = 0 if broken else row["rounds"] + 1
         says = stood_says(row)
         rows.append({**row, "label": done["label"], "first": short(done), "says": says})
         print(f"{suite.name} {done['label']}: stood still at {done['stood'][:3]}: {says} {row['repeats']}", flush=True)

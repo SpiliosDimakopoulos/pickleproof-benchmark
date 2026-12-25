@@ -68,6 +68,8 @@ def verdict(test, arm, result):
     row = result.get("again", {}).get(f"{arm} {test.partition('::')[0]}")
     if row is None or row["rounds"] < AGAIN:
         return "not repeated 10 times"
+    if usual != "absent" and set(row["tests"][test]["without"]) == {"absent"}:
+        return "the repeats did not run it"
     odd, runs, odd_plain, runs_plain = said_differs(row["tests"][test], usual)
     where = f"{odd} of {runs} with, {odd_plain} of {runs_plain} without"
     if odd + odd_plain == 0:
