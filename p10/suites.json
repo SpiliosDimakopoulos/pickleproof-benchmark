@@ -11,7 +11,10 @@
     "setuptools<81"
    ]
   ],
-  "options": [],
+  "options": [
+   "-W",
+   "ignore::UserWarning"
+  ],
   "paths": [
    "aiosmtpd/tests"
   ],
@@ -57,7 +60,7 @@
    "tests"
   ],
   "reserve": false,
-  "fit": null
+  "fit": 2373
  },
  "josepy": {
   "repo": "certbot/josepy",
@@ -77,7 +80,7 @@
    "tests"
   ],
   "reserve": false,
-  "fit": null
+  "fit": 190
  },
  "markdown-it-py": {
   "repo": "executablebooks/markdown-it-py",
@@ -116,7 +119,7 @@
    "tests"
   ],
   "reserve": false,
-  "fit": null
+  "fit": 256
  },
  "injector": {
   "repo": "python-injector/injector",

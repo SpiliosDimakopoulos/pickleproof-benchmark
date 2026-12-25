@@ -38,7 +38,7 @@ Ten, none ever run with the plugin, none among the 771 packages:
 aiosmtpd, dogpile.cache, webob, josepy, markdown-it-py, pexpect, injector, dacite, itsdangerous, apispec.
 Chosen by reading only, for being different in kind. injector, dacite, itsdangerous and apispec were reserves of round 8 and did not run there.
 Reserve, in this order: pykka, cloudpickle, w3lib, uncertainties, cssselect2. For them `fit` was run before, without pickleproof; nothing else.
-Left out before the start, for reasons seen without pickleproof: the test of pexpect that needs zsh, and two files of webob that call a method of threads that Python no longer has. josepy turns warnings into errors, and a new one of cryptography is let through.
+Left out before the start, for reasons seen without pickleproof: the test of pexpect that needs zsh, and two files of webob that call a method of threads that Python no longer has. aiosmtpd and josepy turn warnings into errors; one of setuptools and one of cryptography, both newer than these versions, are let through.
 A suite that ends in one arm by a signal, a time limit or a lost runner, and not without pickleproof, is a finding about pickleproof until something else is shown. No reserve takes its place then.
 
 ## A newcomer
