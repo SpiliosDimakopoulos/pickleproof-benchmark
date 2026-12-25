@@ -49,3 +49,14 @@ Gate: P0, P1(a), P2, P4, P5, P6, P7, S0, S1, S3, A3. P1(b), P3 and S2 are report
 If a mark of the gate fails: no release, we say so, fix, and prove again on fresh packages and suites.
 
 # Notes (nothing above is changed)
+
+## 25 Dec 2026, before any run with pickleproof on the packages or the ten suites
+- **Packages** (p9/chosen.json, chosen by run 51711975701): 60 projects, places 1912 to 2122 of the list, 2143 classes that a reader of the source counts. None shares a name with anything seen before.
+- **`fit` (no pickleproof), 51709533534, 51710507879 and 51711384206:** all ten run and no test fails. Six needed another install line than the first one. fs and cement stood on the first list and were dropped, because they do not
+  run or build on these machines; genshi came in. No reserve is needed. The number of tests of each suite is in p9/suites.json.
+- **The tool of this round is 3104f420f9806828175001a31c94b5b034809332** of main. Its files are the same as those of 9c8967a, with which the two package checks below were made.
+- Last development checks, all on seen code, so they prove nothing about new code. The 60 packages of round 7 (51709063734): of 1483 classes only the 21 of pex have another answer than in round 7, all from "breaks" to "equal", because the parent now imports in its main thread.
+  pex and locust (51709009130): both end. The suites cookiecutter and platformdirs in all arms, with 3104f42 (51711449060): no fault, nothing changed by the plugin, 64 exceptions compared with the pool, as in the last check before it.
+- The cold parent on the 60 packages of round 7: 292 modules were asked. 272 came back and none of them was named. 19 broke: 17 are named, all of pex, and 2 lie behind a package whose optional library is missing (oci, pydantic-ai-harness). One is unclear.
+- The changes since round 7 were read by a fresh agent (Claude) that had not written them. The second opinion, Codex, has no quota until 27 December. If it finds a fault after the start, that is for after this round.
+- A3 was done with 3104f42: it passes at the first try, with the same remark about the version number (p9/a3/result.md).
