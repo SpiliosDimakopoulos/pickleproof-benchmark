@@ -1,0 +1,269 @@
+{
+ "aiosmtpd": {
+  "repo": "aio-libs/aiosmtpd",
+  "tag": "v1.4.6",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-mock"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "aiosmtpd/tests"
+  ],
+  "reserve": false,
+  "fit": null
+ },
+ "dogpile": {
+  "repo": "sqlalchemy/dogpile.cache",
+  "tag": "rel_1_5_0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "tests"
+   ]
+  ],
+  "options": [
+   "-n",
+   "0"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": null
+ },
+ "webob": {
+  "repo": "Pylons/webob",
+  "tag": "v1.8.3",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": null
+ },
+ "josepy": {
+  "repo": "certbot/josepy",
+  "tag": "v2.4.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": null
+ },
+ "markdown-it-py": {
+  "repo": "executablebooks/markdown-it-py",
+  "tag": "v4.4.0",
+  "install": [
+   [
+    "-e",
+    ".[linkify,plugins]",
+    "pytest",
+    "pytest-regressions"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": null,
+  "import": "markdown_it"
+ },
+ "pexpect": {
+  "repo": "pexpect/pexpect",
+  "tag": "4.9",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": null
+ },
+ "injector": {
+  "repo": "python-injector/injector",
+  "tag": "0.24.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-cov"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "injector_test.py"
+  ],
+  "reserve": false,
+  "fit": 134
+ },
+ "dacite": {
+  "repo": "konradhalas/dacite",
+  "tag": "v1.9.3",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-benchmark"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": 211
+ },
+ "itsdangerous": {
+  "repo": "pallets/itsdangerous",
+  "tag": "2.2.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "freezegun"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": 297
+ },
+ "apispec": {
+  "repo": "marshmallow-code/apispec",
+  "tag": "6.10.1",
+  "install": [
+   [
+    "-e",
+    ".[yaml,marshmallow]",
+    "--group",
+    "tests"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": 642
+ },
+ "pykka": {
+  "repo": "jodal/pykka",
+  "tag": "v4.5.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "tests"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": null
+ },
+ "cloudpickle": {
+  "repo": "cloudpipe/cloudpickle",
+  "tag": "v3.1.3",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "psutil"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": null
+ },
+ "w3lib": {
+  "repo": "scrapy/w3lib",
+  "tag": "v2.4.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": null
+ },
+ "uncertainties": {
+  "repo": "lmfit/uncertainties",
+  "tag": "3.2.3",
+  "install": [
+   [
+    "-e",
+    ".[arrays,test]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": null
+ },
+ "cssselect2": {
+  "repo": "Kozea/cssselect2",
+  "tag": "0.10.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": null
+ }
+}

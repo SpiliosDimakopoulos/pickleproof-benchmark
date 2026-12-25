@@ -1,0 +1,21 @@
+name: p10-choose
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  choose:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install packaging
+      - run: python p10/choose10.py p10/chosen.json
+      - uses: actions/upload-artifact@v7
+        with:
+          name: p10-chosen
+          path: p10/chosen.json

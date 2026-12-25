@@ -203,7 +203,7 @@ def one(project, out, commit):
         found = read_lines(target)
         facts["pool done"] = bool(found and found[-1].get("done"))
         facts["pool"] = [r for r in found if "cls" in r]
-        facts["names"] = [r for r in found if "named" in r]  # classes whose name is not their own
+        facts["other names"] = [r for r in found if "named" in r]  # classes whose name is not their own
         facts["parent"] = [r for r in found if "parent" in r]  # what the parent could not import
         keep()
         if commit:
