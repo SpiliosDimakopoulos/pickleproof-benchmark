@@ -21,6 +21,10 @@ SEEN = {
     "p5": ["chosen.json", "p3/chosen.json", "p4/chosen.json"],
     "p6": ["chosen.json", "p3/chosen.json", "p4/chosen.json", "p5/chosen.json"],
     "p7": ["chosen.json", "p3/chosen.json", "p4/chosen.json", "p5/chosen.json", "p6/chosen.json"],
+    "p8": [
+        "chosen.json", "p3/chosen.json", "p4/chosen.json", "p5/chosen.json", "p6/chosen.json", "p7/chosen.json",
+        "p8/dev240.json",
+    ],
 }[os.environ.get("ROUND", "p3")]
 FIRST = [n for f in SEEN for p in json.loads((ROOT / f).read_text("utf-8"))["chosen"] for n in p["names"]]
 MOST = 0.15  # P6
