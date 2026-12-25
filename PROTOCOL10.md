@@ -85,3 +85,5 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 ## 25 Dec 2026: the cases are built
 - Two sites of judged.tsv were changed after the first build (51737296047) and before any pool run. At both, the library fails with an error of its own before it can raise the drawn class:
   python-on-whales joins a path as if it were text, and sagemaker-core takes `exceptions` from botocore. Each class is now raised at another place of the same library that does raise it. The classes stay the drawn ones.
+- The two cases of fiona hung in the first build: GDAL holds the lock of Python while it waits, so a server in the same process cannot answer. It runs in a process of its own now.
+- All 50 are built and stop at their own line with the message of that line (51739092432). The pool runs once, with the same files (51739556061).
