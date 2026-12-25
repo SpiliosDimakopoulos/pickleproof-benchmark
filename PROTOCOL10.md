@@ -87,3 +87,4 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   python-on-whales joins a path as if it were text, and sagemaker-core takes `exceptions` from botocore. Each class is now raised at another place of the same library that does raise it. The classes stay the drawn ones.
 - The two cases of fiona hung in the first build: GDAL holds the lock of Python while it waits, so a server in the same process cannot answer. It runs in a process of its own now.
 - All 50 are built and stop at their own line with the message of that line (51739092432). The pool runs once, with the same files (51739556061).
+- The suites were opened after that. Nine of ten had ended. webob (2 exceptions checked) and markdown-it-py (0) have fewer than 10, so by the rule of PROTOCOL3.md the next two reserves run too: cloudpickle and w3lib (51739837048), started before pexpect had ended.
