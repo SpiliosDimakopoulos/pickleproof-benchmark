@@ -1,0 +1,29 @@
+name: p11-choose
+on:
+  workflow_dispatch:
+    inputs:
+      what:
+        description: look (possible suites, read only) or choose (the 60 packages)
+        required: true
+permissions:
+  contents: read
+jobs:
+  choose:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - if: inputs.what == 'look'
+        run: python p11/look11.py
+      - if: inputs.what == 'choose'
+        run: pip install packaging && python p11/choose11.py p11/chosen.json
+      - if: inputs.what == 'choose'
+        uses: actions/upload-artifact@v7
+        with:
+          name: p11-chosen
+          path: p11/chosen.json
