@@ -9,7 +9,9 @@ Class names, verdicts and outcomes go to $A2_CROSS.<pid>.jsonl, never values.
 import concurrent.futures as cf
 import json
 import multiprocessing as mp
+import multiprocessing.connection
 import os
+import time
 import warnings
 
 import pytest
@@ -25,6 +27,21 @@ def save(**row):
     target = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_APPEND, 0o600)
     os.write(target, (json.dumps(row) + "\n").encode())
     os.close(target)
+
+
+class RealClock:
+    """The time module for multiprocessing.connection, with a clock that no test can stop.
+
+    Tests freeze time.monotonic (time-machine, freezegun). connection.wait(timeout=0) then never ends,
+    because it goes round until some time has passed, and the pool stands still when it is closed.
+    """
+
+    def __getattr__(self, name):
+        return getattr(time, name)
+
+    @staticmethod
+    def monotonic():
+        return os.times().elapsed
 
 
 def silence():
@@ -65,6 +82,7 @@ def trip(exc):
     plain = ValueError("plain")
     stored.update({0: plain, 1: exc})
     sent = describe(plain), describe(exc)
+    usual, multiprocessing.connection.time = multiprocessing.connection.time, RealClock()
     pool = cf.ProcessPoolExecutor(1, mp_context=mp.get_context("fork"), initializer=silence)
     try:
         first = outcome_of(pool, 0, sent[0])
@@ -86,6 +104,7 @@ def trip(exc):
         for process in list((pool._processes or {}).values()):
             process.kill()
         pool.shutdown(wait=True, cancel_futures=True)
+        multiprocessing.connection.time = usual
 
 
 def safe_trip(exc):
