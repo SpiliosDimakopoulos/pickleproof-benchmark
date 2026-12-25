@@ -48,3 +48,9 @@ As in round 8, with the README of the commit as the page and a fresh agent.
 P0 to P7, S0 to S3 and A3 with the numbers of the table in PROTOCOL3.md. Not one is moved.
 Gate: P0, P1(a), P2, P4, P5, P6, P7, S0, S1, S3, A3. P1(b), P3 and S2 are reported as they fall. Every disagreement is read by hand and explained, whatever the marks say.
 If a mark of the gate fails: no release, we say so, fix, and prove again on fresh packages and suites.
+
+# Notes (nothing above is changed)
+
+## 25 Dec 2026, before any run with pickleproof on the packages or the ten suites
+- **`fit` (no pickleproof), 51720867972, 51725527156 and 51727905337:** aiosmtpd does not start on these machines, because it needs a part of setuptools that is being removed, and three tries did not mend it.
+  **pykka, the first of the reserve, takes its place.** The other nine run and no test fails.

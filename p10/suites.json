@@ -18,7 +18,7 @@
   "paths": [
    "aiosmtpd/tests"
   ],
-  "reserve": false,
+  "reserve": true,
   "fit": null
  },
  "dogpile": {
@@ -208,7 +208,7 @@
   "paths": [
    "tests"
   ],
-  "reserve": true,
+  "reserve": false,
   "fit": 152
  },
  "cloudpickle": {
