@@ -54,3 +54,13 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 ## 25 Dec 2026, before any run with pickleproof on the packages or the ten suites
 - **`fit` (no pickleproof), 51720867972, 51725527156 and 51727905337:** aiosmtpd does not start on these machines, because it needs a part of setuptools that is being removed, and three tries did not mend it.
   **pykka, the first of the reserve, takes its place.** The other nine run and no test fails.
+- **Packages** (p10/chosen.json, chosen by run 51727910769): 60 projects, places 2124 to 2342 of the list, 1150 classes that a reader of the source counts. None shares a name with anything seen before or with the ten suites.
+- **The tool of this round is 03d3dba8b4f31d7bcd6cd3bfcdf9bad0a6910da1** of main. Its files are the same as those of 85c6dc2, with which the two package checks below were made.
+- Last development checks, all on seen code, so they prove nothing about new code. The 60 packages of round 7 (51725732093, 1483 classes) and of round 8 (51725774281, 1595 classes), with both changes of the benchmark:
+  one answer of the pool differs from before, reductoai, from "equal" to "replaced", as it should. One word of pickleproof about oci (ResumableDownloadException) goes between "fine" and "depends on what it carries" from run to run.
+  The likely cause is the limit of 20 seconds for reading a package's own calls; that is not shown. Both words mean "no alarm". The suites cookiecutter and platformdirs with 03d3dba (51731006579): no fault, nothing changed by the plugin, 64 exceptions compared, as before.
+- **Why litestar did not end in round 8: the fault was in this benchmark, not in pickleproof.** That file of its tests was run alone in four ways, with the tool of round 8 (51729767101): without pickleproof and with `--pickleproof=fail` it ends in 16 s;
+  with p3/help/crosscheck.py it stands still, with `fail` and with `report` alike. The test stops the clock (time-machine), and Python's `multiprocessing.connection.wait` with a limit of 0 goes round until the clock has moved, so the pool of the cross-check could not be closed.
+  The cross-check now has a clock that a test cannot stop. With a stopped clock and nothing else the old way hangs and the new way ends (51731329741, branch litestar-hang). The marks of round 8 stay as they are.
+- A3 was done with 03d3dba: it passes at the first try, with the same remark about the version number (p10/a3/result.md).
+- The changes since round 8 were read by a fresh agent (Claude) that had not written them. The second opinion, Codex, has no quota until 27 December. If it finds a fault after the start, that is for after this round.

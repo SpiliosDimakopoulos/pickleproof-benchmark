@@ -81,3 +81,6 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - By hand was left out, as in round 7: it cannot change the answer.
 - The other 49 lines of p9/disagreements.tsv are classes that pickleproof could not build and says so ("not checked"), mostly of astropy and python-xlib.
 - Since then the tool tells two classes of the same name apart, and the benchmark raises the class at the place where it was found. Both belong to round 9 and change nothing here.
+
+## 25 Dec 2026, later: the cause of litestar is shown
+- It was the pool of this benchmark (p3/help/crosscheck.py), not pickleproof. The runs and the cause are in the notes of PROTOCOL10.md. The marks of this round stay as they are.
