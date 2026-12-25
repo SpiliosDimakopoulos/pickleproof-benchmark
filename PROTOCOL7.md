@@ -59,3 +59,7 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   If pickleproof ate the machine, that is a finding about pickleproof, whatever the marks say.
 - I ran the score script on the 55 projects before I saw that a shard was missing. That score is void and was not kept. I saw it: no false alarm and no missed fault in it. Nothing was drawn from it.
 - Suites 51673395002: all ten jobs ended. No result of them was looked at.
+- **The cause (diagnosis 51681464926, one project per job): a fault of pickleproof.** Four of the five projects end in seconds. tensorboard eats the memory of the machine.
+  For an argument it does not have, pickleproof makes up an object that has any attribute. `OpError.__str__` of tensorboard walks from an operation to the one it came from until there is none, and the made-up one never ends.
+  The command itself gives each such class up after a minute and says so, but uses up to 3 GB for it; it stopped after 240 seconds with 4 classes listed, 3 of them "not checked", and called itself incomplete. The pool script of this benchmark uses the same part of pickleproof with a longer limit, and there the machine died.
+  The mend is a branch of pickleproof (pull request 9). It is not in the tool of this round.
