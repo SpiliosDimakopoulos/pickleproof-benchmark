@@ -1,0 +1,22 @@
+name: cold10
+on:
+  push:
+    branches: [cold-hangs]
+permissions:
+  contents: read
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [inspect-ai, openhands-sdk]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: python p10/coldlook.py ${{ matrix.project }} 03d3dba8b4f31d7bcd6cd3bfcdf9bad0a6910da1
