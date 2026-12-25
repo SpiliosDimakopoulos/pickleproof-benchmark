@@ -116,5 +116,30 @@
    40,
    20
   ]
+ },
+ "stand-repeat": {
+  "local": "../p11/seen/stand",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": 4,
+  "import": "standpkg",
+  "env": {
+   "STAND": "repeat"
+  },
+  "least": [
+   20,
+   40,
+   20
+  ]
  }
 }

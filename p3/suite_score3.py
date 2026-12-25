@@ -14,7 +14,7 @@ from collections import Counter
 from pathlib import Path
 from statistics import median
 
-from suites import AGAIN, EXPLAINED, SURE, chance, said_differs, stood_says
+from suites import AGAIN, EXPLAINED, SURE, chance, hangs, said_differs, stood_says
 
 ALARM = ("crash", "unsendable", "replaced")
 FAULT = ("breaks", "replaced")
@@ -52,7 +52,8 @@ def problems(result):
         first = row["first"]
         if stood_says(row) not in EXPLAINED:
             out.append(f"{row['label']} stood still: {stood_says(row)}")
-        if first["loaded"] != LOADED[row["arm"]]:
+        early = row["arm"] == "none" and first["loaded"] is None  # it stood still before the first test
+        if first["loaded"] != LOADED[row["arm"]] and not early:
             out.append(f"{row['label']}, the run that stood still: plugin {first['loaded']}")
     if result.get("same_packages") is False:
         out.append("packages changed")
@@ -70,6 +71,8 @@ def verdict(test, arm, result):
         return "not repeated 10 times"
     if usual != "absent" and set(row["tests"][test]["without"]) == {"absent"}:
         return "the repeats did not run it"
+    if min(sum(side.values()) for side in row["tests"][test].values()) < AGAIN:  # others stood still before it
+        return "not repeated 10 times"
     odd, runs, odd_plain, runs_plain = said_differs(row["tests"][test], usual)
     where = f"{odd} of {runs} with, {odd_plain} of {runs_plain} without"
     if odd + odd_plain == 0:
@@ -77,6 +80,8 @@ def verdict(test, arm, result):
         if whole is None or test not in whole["tests"] or whole["rounds"] < 3:
             return "not repeated 3 times in the whole suite"
         odd, runs, odd_plain, runs_plain = said_differs(whole["tests"][test], usual)
+        if min(runs, runs_plain) < 3:
+            return "not repeated 3 times in the whole suite"
         where = f"whole suite: {odd} of {runs} with, {odd_plain} of {runs_plain} without"
         if odd == runs and not odd_plain:  # three of three cannot be surer
             return f"fault of the plugin ({where})"
@@ -174,6 +179,13 @@ def main():
                 says = verdict(test, arm, result)
                 bad[{"also": "explained", "open": "quiet", "did ": "quiet"}.get(says[:4], "not")] += 1
                 tests.append((name, test, arm, says))
+        for part in ("again", "whole"):
+            for key, row in result.get(part, {}).items():
+                for place, counts, says in hangs(row) if "hung" in row else ():  # rounds 3 to 9 did not write it down
+                    bad["explained" if says == "also without it" else "quiet" if says == "open" else "not"] += 1
+                    said = "{} of {}, {} of {}".format(*counts)
+                    stood.append((name, f"repeats: {part} {key}", place, said, says))
+                    tests.append((name, "a repeat stood still", place, says))
         for row in result.get("stood", []):
             says, sides = stood_says(row), row["repeats"]
             bad["quiet"] += says == "open"

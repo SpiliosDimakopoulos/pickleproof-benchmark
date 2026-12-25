@@ -267,6 +267,39 @@ def patience(runs, least=120):
     return min(LIMIT["none"], max(least, 1.5 * max(ended))) if ended else LIMIT["none"]
 
 
+def hang_says(odd, runs, odd_plain, runs_plain):
+    """The word for a place where repeats stood still: how often with the plugin, and how often without it."""
+    if odd + odd_plain == 0:
+        return "did not come back"
+    if odd > odd_plain and chance(odd, runs, odd_plain, runs_plain) < SURE:
+        return "fault of the plugin"
+    if odd_plain == 0:
+        return "only with it"
+    return "open" if odd > odd_plain else "also without it"
+
+
+def note_hang(row, side, done, but=()):
+    """Writes down where a repeat stood still. "But" are the tests that are counted in another way."""
+    if done["exit"] == "timeout":
+        row["hung"][side].update([i for i in done["stood"] or ["not in a test"] if i not in but])
+
+
+def hangs(row):
+    """[(place, counts, word)] of the repeats of a row that stood still."""
+    with_it, without = row["hung"]["with"], row["hung"]["without"]
+    counts = {i: (with_it.get(i, 0), row["rounds"], without.get(i, 0), row["rounds"]) for i in {**with_it, **without}}
+    return [(i, c, hang_says(*c)) for i, c in sorted(counts.items())]
+
+
+def count(counts, side, done, ids):
+    """The outcomes of a repeat. A test that it did not reach, because it stood still before, has none."""
+    for i in ids:
+        if done["exit"] != "timeout" or ended(done, i):
+            counts[i][side][said(done, i)] += 1
+        elif i in done["stood"]:
+            counts[i][side]["stood still"] += 1
+
+
 def repeat(suite, ids, usual, keep, limit):
     """Each file with a differing test, for each arm that differed: 10 times with and 10 without, 30 if open."""
     again, started = {}, time.monotonic()
@@ -276,19 +309,20 @@ def repeat(suite, ids, usual, keep, limit):
             todo[arm, i.partition("::")[0]].append(i)
     for (arm, file), mine in sorted(todo.items()):
         counts = {i: {"with": Counter(), "without": Counter()} for i in mine}
-        row = {"arm": arm, "file": file, "rounds": 0, "tests": counts}
+        row = {"arm": arm, "file": file, "rounds": 0, "tests": counts, "hung": {"with": Counter(), "without": Counter()}}
         again[f"{arm} {file}"] = row
         where = suite.path(file)
         for number in range(AGAIN + MORE if where else 0):
-            if number >= AGAIN and not any(still_open(counts[i], usual[i]) for i in mine):
+            unsure = any(still_open(counts[i], usual[i]) for i in mine) or any(h[2] in UNSURE for h in hangs(row))
+            if number >= AGAIN and not unsure:
                 break
             if time.monotonic() - started > AGAIN_BUDGET:
                 break
             for side, which in (("with", arm), ("without", "none")):
                 slug = f"{arm}-{file.replace('/', '_')}"
                 done = suite.pytest(which, f"again-{slug}-{number}-{side}", [where], limit)
-                for i in mine:
-                    counts[i][side][said(done, i)] += 1
+                count(counts, side, done, mine)
+                note_hang(row, side, done)
             row["rounds"] = number + 1
         keep(again=again)
     # What did not come back in its file alone may need the whole suite before it.
@@ -300,14 +334,14 @@ def repeat(suite, ids, usual, keep, limit):
     whole = {}
     for arm, mine in sorted(quiet.items()):
         counts = {i: {"with": Counter(), "without": Counter()} for i in mine}
-        whole[arm] = {"rounds": 0, "tests": counts}
+        whole[arm] = {"rounds": 0, "tests": counts, "hung": {"with": Counter(), "without": Counter()}}
         for number in range(WHOLE):
             if time.monotonic() - started > AGAIN_BUDGET:
                 break
             for side, which in (("with", arm), ("without", "none")):
                 done = suite.pytest(which, f"whole-{arm}-{number}-{side}", limit=limit)
-                for i in mine:
-                    counts[i][side][said(done, i)] += 1
+                count(counts, side, done, mine)
+                note_hang(whole[arm], side, done)
             whole[arm]["rounds"] = number + 1
         keep(whole=whole)
     return all(r["rounds"] >= AGAIN for r in again.values()) and all(
@@ -323,23 +357,24 @@ def patient(arm, runs, least=(900, 1800)):
 
 def stood_says(row):
     """What the repeats say about a run with the plugin that stood still. A run counts as "stood" or "ended"."""
+    if row.get("second"):
+        return "stood still again"
     if row["arm"] == "none":
         return "also without it"
     if not row["file"]:
         return "not known where"
     if row["rounds"] < AGAIN:
         return "not repeated 10 times"
-    counts = odd, _, odd_plain, _ = said_differs(row["repeats"], "ended")
-    if odd + odd_plain == 0:
-        return "did not come back"
-    if odd > odd_plain and chance(*counts) < SURE:
-        return "fault of the plugin"
-    if odd_plain == 0:
-        return "only with it"
-    return "open" if odd > odd_plain else "also without it"
+    says = hang_says(*said_differs(row["repeats"], "ended"))
+    if says in EXPLAINED:  # and the other places of that file where a repeat stood still
+        other = [word for *_, word in hangs(row)]
+        bad = [word for word in other if word not in EXPLAINED]
+        return f"elsewhere in the file: {bad[0]}" if bad else "open" if "open" in other else says
+    return says
 
 
 EXPLAINED = ("also without it", "open")  # seen without the plugin, and not surely more often with it
+UNSURE = ("open", "only with it")  # more repeats can say more
 
 
 def stand_stills(suite, runs, keep):
@@ -357,21 +392,25 @@ def stand_stills(suite, runs, keep):
         stood.append({**done, "label": f"{done['label']} (stood still)"})
         arm, files = done["arm"], sorted({i.partition("::")[0] for i in done["stood"]})
         file = files[0] if len(files) == 1 else ""
-        row = samples.get((arm, file))
+        key = arm, *sorted(done["stood"])
+        row = samples.get(key)
         if row is None:
-            row = {"arm": arm, "file": file, "rounds": 0, "repeats": {"with": Counter(), "without": Counter()}}
-            samples[arm, file] = row
+            row = {"arm": arm, "file": file, "rounds": 0, "repeats": {"with": Counter(), "without": Counter()},
+                   "hung": {"with": Counter(), "without": Counter()}}  # fmt: skip
+            samples[key] = row
             where, broken = suite.path(file), False
             while arm != "none" and where and not broken and row["rounds"] < AGAIN + MORE:
-                if row["rounds"] >= AGAIN and stood_says(row) not in ("open", "only with it", "did not come back"):
+                if row["rounds"] >= AGAIN and not stood_says(row).endswith((*UNSURE, "did not come back")):
                     break
                 if time.monotonic() - started > STOOD_BUDGET:
                     break
                 for side, which in (("with", arm), ("without", "none")):
                     slug = f"stood-{arm}-{file.replace('/', '_')}-{row['rounds']}-{side}"
-                    code = suite.pytest(which, slug, [where], limit)["exit"]
-                    broken |= code not in (0, 1, "timeout")  # such a repeat says nothing
-                    row["repeats"][side]["stood" if code == "timeout" else "ended"] += 1
+                    tried = suite.pytest(which, slug, [where], limit)
+                    broken |= tried["exit"] not in (0, 1, "timeout")  # such a repeat says nothing
+                    # Only the same test counts. Where another one of the file stood is written down beside it.
+                    row["repeats"][side]["stood" if set(done["stood"]) & set(tried["stood"]) else "ended"] += 1
+                    note_hang(row, side, tried, done["stood"])
                 row["rounds"] = 0 if broken else row["rounds"] + 1
         says = stood_says(row)
         rows.append({**row, "label": done["label"], "first": short(done), "says": says})
@@ -382,6 +421,8 @@ def stand_stills(suite, runs, keep):
                     path.rename(path.with_name(f"stood-{path.name}"))
             more = suite.pytest(arm, f"once-more-{done['label']}", limit=patient(arm, runs, suite.least))
             done = {**more, "label": done["label"], "once_more": True}
+            if more["exit"] == "timeout":
+                rows.append({**row, "label": done["label"], "first": short(done), "second": True, "says": "stood still again"})
         out.append(done)
         keep(stood=rows)
     return out, stood
