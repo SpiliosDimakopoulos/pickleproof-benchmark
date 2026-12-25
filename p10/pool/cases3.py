@@ -42,6 +42,14 @@ def answering(status, body=b"no", kind="application/json"):
     return f"http://127.0.0.1:{server.server_address[1]}"
 
 
+def answering_apart(status, body, kind):
+    """The same in a process of its own: GDAL holds the lock of Python while it waits for the answer."""
+    code = f"import cases3, time; print(cases3.answering({status}, {body!r}, {kind!r}), flush=True); time.sleep(120)"
+    where = {**os.environ, "PYTHONPATH": str(Path(__file__).parent)}
+    server = subprocess.Popen([sys.executable, "-c", code], stdout=subprocess.PIPE, text=True, env=where)
+    return server.stdout.readline().strip()
+
+
 def folder(**files):
     """A new folder with these files; "__" in a name stands for "/" and "_dot_" for "."."""
     path = Path(tempfile.mkdtemp())
@@ -364,16 +372,17 @@ def fiona_s3():
     import fiona
 
     body = b'<?xml version="1.0"?><Error><Code>SignatureDoesNotMatch</Code><Message>The signature does not match</Message></Error>'
-    os.environ["AWS_S3_ENDPOINT"] = answering(403, body, "application/xml").removeprefix("http://")
+    os.environ["AWS_S3_ENDPOINT"] = answering_apart(403, body, "application/xml").removeprefix("http://")
     os.environ.update(AWS_HTTPS="NO", AWS_VIRTUAL_HOSTING="FALSE", AWS_REGION="us-east-1")
-    os.environ.update(AWS_ACCESS_KEY_ID="id", AWS_SECRET_ACCESS_KEY="secret")
+    os.environ.update(AWS_ACCESS_KEY_ID="id", AWS_SECRET_ACCESS_KEY="secret", GDAL_HTTP_TIMEOUT="20")
     fiona.open("/vsis3/bucket/a.shp")
 
 
 def fiona_http():
     import fiona
 
-    fiona.open("/vsicurl/" + answering(403, b"no", "text/plain") + "/a.shp")
+    os.environ["GDAL_HTTP_TIMEOUT"] = "20"
+    fiona.open("/vsicurl/" + answering_apart(403, b"no", "text/plain") + "/a.shp")
 
 
 def bump_commit():
