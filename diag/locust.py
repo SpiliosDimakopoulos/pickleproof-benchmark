@@ -24,5 +24,5 @@ def short(command, log, limit, cwd):
     if Path(log).exists(): print(Path(log).read_text("utf-8", "replace")[-1500:], flush=True)
     return code
 a1.run = short
-out = Path("results/locust")
+out = Path("results/locust").resolve()
 a1.one(json.loads(Path("dev/locust.json").read_text()), out, sys.argv[2])
