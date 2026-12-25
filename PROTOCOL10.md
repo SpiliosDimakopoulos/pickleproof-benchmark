@@ -96,3 +96,23 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - Parts of the library were replaced by stand-ins in the cases of: inspect-ai (SampleUnsupportedError, PrunedTaskMissing), prime-sandboxes (VolumeSyncSupersededError and the two of a download), airflow, conan, tableauserverclient, robotframework (ContinueLoop) and mssql-python (_InstallRollbackError).
   The class is still raised by the library's own line. The commit of commitizen fails because git does not know the author, not by the hook that the case sets up; the line is the same.
 - cloudpickle and w3lib (51739837048) ran in all arms, no test differs, and 0 exceptions were checked in each. So the last two reserves run: uncertainties and cssselect2 (51740949037). **7 suites have 10 exceptions checked now and S3 needs 8.** There is no other reserve.
+
+## 25 Dec 2026: the suites are scored, and S1 fails by pexpect. The round is closed
+- 14 suites ran: the ten of the list (51734072570) and the four reserves cloudpickle, w3lib (51739837048), uncertainties and cssselect2 (51740949037). The score is in p10/suite-score.md.
+- **S1 FAILS.** The second `off` run of pexpect (the plugin installed, but switched off) stood still at tests/test_socket_fd.py::test_multiple_interrupts until the limit of 3000 s. The other seven runs of that suite, `report` and `fail` among them, end in about 242 s with no test changed.
+  The repeats of that file stood still too, 1 of 3 with the plugin and 2 of 3 without it. Each took 3000 s, so the time for repeats was used up after 3 of 10 rounds. An incomplete sample does not pass: that rule was in the script before the round.
+  The score says "2 of 14". It is one suite, counted once as incomplete and once for its 35 tests that did not run. These are the 35 lines of p10/suite-disagreements.tsv; all come from this one run.
+- **The cause was shown afterwards, and it is a race in that test of pexpect, not pickleproof** (51764191871, branch pexpect-hang, p10/hang10.py). The server of the test sends two messages one after the other. If the first read gets only the first of them, the second read does not time out, and the test waits without end for a time-out.
+  Two tests, each run alone with a limit of 40 s, with the plugin off and without the plugin:
+
+  | Server of the test | stood still, plugin off | stood still, without the plugin |
+  |---|---|---|
+  | as it is | 2 of 120 | 1 of 120 |
+  | waits 0.3 s between the two messages | 8 of 8 | 8 of 8 |
+  | sends both as one message | 0 of 60 | 0 of 60 |
+
+  The mark stays as it is, as with litestar in round 8.
+- S0, S2 and S3 pass: 13 of 14 suites ran in all arms; +2.4% in the median suite; 246 exceptions compared with the pool, 18 real faults, all found, no false alarm; `fail` keeps its promise.
+- S3 passes with exactly the 8 suites it needs, without pexpect (23 exceptions), which is not counted as it is incomplete. The eighth is cssselect2, the last reserve: 20 exceptions, all of one class, all fine. The 18 real faults come from three suites: dacite, injector and josepy.
+- 6 of those 18 are found by the check but not shown by the plugin, on purpose: 3 of dacite and 3 of injector hold a class that was made inside a test function, and the fault is that class. S3 counts what the check says, not what the user is shown.
+- **Gate: P0, P1(a), P2, P4, P5, P6, P7, S0, S3 and A3 pass, S1 fails. Round 9 has failed and gives no release.**
