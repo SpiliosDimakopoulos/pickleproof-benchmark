@@ -80,3 +80,15 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - Two smaller ones: a run without pickleproof that stands still before the first test no longer fails for the reason that no plugin was seen in it, and the second run that stands still is in the score with its place too.
 - **A fault of the repeats, found while the rule was tried:** the ids of a suite with its own top folder (doit) do not say the whole path, so its repeats would not have found the file. "Not there" on both sides would then have read as "also without it", in our favour.
   Now the file is found, and "the repeats did not run it" fails S1. In rounds 3 to 9 it did no harm: repeats were made in round 9 only, 3 times with and 3 without for one file of pexpect, and that file was found.
+
+## 25 Dec 2026, later: a fault of the tool is mended before the start, and the rule is tried
+- **The tool of this round is now e419d6637b51dd0b4b290b27aff977b3402a7845**, in place of 03d3dba. No package and no suite of this round has been run with either.
+- **The fault:** with a `tests/pytest.ini` or a `tests/pyproject.toml` pytest takes `tests/` as its root. The plugin then called the project's own classes a dependency's, and `fail` did not fail for them.
+  It was seen on the made-up suite of p11/seen. doit, a reserve of this round, is laid out in the same way; dropping it would only have hidden the fault. Now the plugin looks for the project above such a root.
+  A reader that had not written the change (Claude) found one layout that it made worse, a repository that is itself named `test`. That was mended too, before the commit above. The README is the same, so A3 of round 9 stands.
+- **The rule for a suite that stands still, tried on p11/seen, came out as planned in all six.** The first four with 03d3dba (51769162416), the last two with e419d66 (51810748935):
+  - stand-plugin (10 of 10 with the plugin, 0 of 10 without), stand-repeat (the same) and stand-once (0 of 30, 0 of 30) fail S1. pexpect as it is passes.
+  - stand-both passes S1 as "also without it" (5 of 10, 5 of 10), and with e419d66 its class is the project's and the promise of `fail` is kept. With 03d3dba it was not.
+  - pexpect-race, with the race of round 9 made more likely, passes as "also without it" (2 of 10, 2 of 10). Two runs of it before said nothing: in one it stood still every time, in the other (51809309485) never.
+- Last development checks with e419d66, all on seen code, so they prove nothing about new code. The 60 packages of round 7 (51810769874, 1483 classes) and of round 8 (51810839260, 1595 classes): no answer of the pool differs from before.
+  The words of pickleproof differ for two classes of oci: the one that goes between "fine" and "depends on what it carries" from run to run, and one where another argument is listed as open. The suites cookiecutter and platformdirs (51810752834): no fault, nothing changed by the plugin, 64 exceptions compared, as before.
