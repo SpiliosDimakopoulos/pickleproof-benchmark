@@ -1,0 +1,120 @@
+{
+ "pexpect": {
+  "repo": "pexpect/pexpect",
+  "tag": "4.9",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "tests/test_replwrap.py::REPLWrapTestCase::test_zsh"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": 256
+ },
+ "pexpect-race": {
+  "repo": "pexpect/pexpect",
+  "tag": "4.9",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests/test_socket_fd.py",
+   "tests/test_ansi.py"
+  ],
+  "reserve": false,
+  "fit": null,
+  "change": [
+   "tests/test_socket.py",
+   "                conn.send(self.motd)\n                conn.send(self.prompt1)\n",
+   "                conn.send(self.motd)\n                __import__('random').SystemRandom().random() < 0.2 and time.sleep(0.3)\n                conn.send(self.prompt1)\n"
+  ]
+ },
+ "stand-both": {
+  "local": "../p11/seen/stand",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": 4,
+  "import": "standpkg",
+  "env": {
+   "STAND": "both"
+  },
+  "least": [
+   20,
+   40,
+   20
+  ]
+ },
+ "stand-plugin": {
+  "local": "../p11/seen/stand",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": 4,
+  "import": "standpkg",
+  "env": {
+   "STAND": "plugin"
+  },
+  "least": [
+   20,
+   40,
+   20
+  ]
+ },
+ "stand-once": {
+  "local": "../p11/seen/stand",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": 4,
+  "import": "standpkg",
+  "env": {
+   "STAND": "once"
+  },
+  "least": [
+   20,
+   40,
+   20
+  ]
+ }
+}

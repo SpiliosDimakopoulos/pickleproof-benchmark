@@ -25,12 +25,13 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parent / os.environ.get("ROUND", "p3")  # the folder with the lists of the round
 SOURCE = "git+https://github.com/SpiliosDimakopoulos/pickleproof@"
-SEED = {"p3": 20261225, "p4": 20261226, "p5": 20261227, "p6": 20261228, "p7": 20261229, "p8": 20261230, "p9": 20261231, "p10": 20270101}[os.environ.get("ROUND", "p3")]
+SEED = {"p3": 20261225, "p4": 20261226, "p5": 20261227, "p6": 20261228, "p7": 20261229, "p8": 20261230, "p9": 20261231, "p10": 20270101, "p11": 20270102, "p11/seen": 0}[os.environ.get("ROUND", "p3")]
 LIMIT = {"fit": 1500, "none": 3000, "off": 3000, "report": 3000, "fail": 6000}  # one run of a suite
 AGAIN, MORE = 10, 20  # MORE only for a file with a test that is still open after AGAIN
 SURE = 0.01  # one-sided Fisher test: odd outcomes with the plugin against without it
 WHOLE = 3  # more runs of the whole suite, with and without, for a test that did not come back
 AGAIN_BUDGET = 7200  # seconds for all repeats together
+STOOD_BUDGET = 5400  # seconds for the repeats of files where a run stood still
 
 
 def run(command, log, limit, cwd, env=None):
@@ -81,6 +82,7 @@ class Suite:
         self.facts = json.loads((DATA / "suites.json").read_text("utf-8"))[name]
         self.work = Path(tempfile.mkdtemp(prefix="a2-"))
         self.source, self.clean = self.work / "src", self.work / "clean"
+        *self.least, self.least_repeat = self.facts.get("least", (900, 1800, 120))  # seconds; less only to try this script
         self.python = self.work / "env/bin/python"
         self.has_tool = False
         self.pip = [self.python, "-m", "pip", "--disable-pip-version-check"]
@@ -97,6 +99,11 @@ class Suite:
             url = f"https://github.com/{self.facts['repo']}"
             tag = ["--depth", "1", "--branch", self.facts["tag"]]
             self.must(["git", "clone", "--quiet", *tag, url, self.source], self.work)
+        if "change" in self.facts:  # only in the suites that try this script
+            file, old, new = self.facts["change"]
+            text = (self.source / file).read_text("utf-8")
+            assert text.count(old) == 1
+            (self.source / file).write_text(text.replace(old, new), "utf-8")
         self.must([sys.executable, "-m", "venv", self.work / "env"], self.work)
         self.must([*self.pip, "install", "--quiet", "--upgrade", "pip"], self.work)
         for arguments in self.facts["install"]:
@@ -136,7 +143,8 @@ class Suite:
             "TMPDIR": str(self.work / "tmp"),
             "XDG_CACHE_HOME": str(self.work / "cache"),
             "A2_RECORD": str(record),
-            "A2_CROSS": str(self.out / "cross"),
+            # Only what the run that counts has seen is compared with the pool, and not its repeats.
+            "A2_CROSS": str(self.out / ("cross" if label in ("fail", "once-more-fail") else f"other-{label}")),
             **self.facts.get("env", {}),
         }
         command = [self.python, "-m", "pytest", "-p", "a2_record", *self.facts["options"]]
@@ -150,16 +158,21 @@ class Suite:
         record.unlink(missing_ok=True)
         with gzip.open(f"{record}.gz", "wt", encoding="utf-8") as file:
             file.write("\n".join(rows))
-        tests, loaded = defaultdict(list), None
+        tests, loaded, begun = defaultdict(list), None, {}
         for row in rows:
             nodeid, *phase = json.loads(row)
             if phase[0] == "loaded":
                 loaded = phase[1:]
+            elif phase[0] == "start":
+                begun[nodeid] = True
+            elif phase[0] == "finish":
+                begun.pop(nodeid, None)
             else:
                 tests[nodeid].append(tuple(phase))  # in the order they came
         kinds = Counter(kind(phases) for phases in tests.values())
         print(f"{self.name} {label}: exit {code}, {seconds:.1f} s, {dict(kinds)}", flush=True)
         done = {"label": label, "arm": arm, "exit": code, "seconds": seconds, "loaded": loaded}
+        done["stood"] = list(begun) if code == "timeout" else []  # the tests that had begun and not ended
         return {**done, "tests": dict(tests)}
 
 
@@ -183,17 +196,23 @@ def function(nodeid):
     return nodeid.partition("[")[0]
 
 
-def compare(runs):
+def ended(done, nodeid):
+    """Whether a run that stood still has an outcome of this test."""
+    return nodeid in done["tests"] and nodeid not in done["stood"]
+
+
+def compare(runs, stood=()):
     """(tests that differ only with the plugin: {id: arms}, tests left out: {id: why}).
 
     A test counts by its outcome. What is not the same in the runs without the plugin is left out. An id
     that only runs with the plugin have is left out if the runs without it have such ids of the same function.
+    Of a run that stood still only the tests that had ended before are compared.
     """
     plain = [r for r in runs if r["arm"] == "none"]
     ids = sorted(set().union(*(r["tests"] for r in runs)))
     left, differ, loose = {}, {}, set()
     for i in ids:
-        without = {said(r, i) for r in plain}
+        without = {said(r, i) for r in plain} | {said(r, i) for r in stood if r["arm"] == "none" and ended(r, i)}
         if len(without) > 1:
             left[i] = "differs without the plugin: " + ", ".join(sorted(without))
             if "absent" in without:
@@ -202,7 +221,8 @@ def compare(runs):
         if i in left:
             continue
         usual = said(plain[0], i)
-        arms = [a for a in ("report", "off") if any(said(r, i) != usual for r in runs if r["arm"] == a)]
+        with_it = [*runs, *(r for r in stood if ended(r, i))]
+        arms = [a for a in ("report", "off") if any(said(r, i) != usual for r in with_it if r["arm"] == a)]
         if arms and usual == "absent" and function(i) in loose:
             left[i] = "its function has other ids in each run without the plugin"
         elif arms:
@@ -234,10 +254,10 @@ def still_open(sides, usual):
     return counts[0] > counts[2] and chance(*counts) >= SURE
 
 
-def patience(runs):
+def patience(runs, least=120):
     """The limit of one repeat. A run that stands still may not use up the time of the others, as pexpect did in round 9."""
     ended = [r["seconds"] for r in runs if r["exit"] != "timeout"]
-    return min(LIMIT["none"], max(120, 1.5 * max(ended))) if ended else LIMIT["none"]
+    return min(LIMIT["none"], max(least, 1.5 * max(ended))) if ended else LIMIT["none"]
 
 
 def repeat(suite, ids, usual, keep, limit):
@@ -287,6 +307,76 @@ def repeat(suite, ids, usual, keep, limit):
     )
 
 
+def patient(arm, runs, least=(900, 1800)):
+    """The limit of a whole run: far more than the longest one that ended, so that one that stands still is seen early."""
+    longest = max((r["seconds"] for r in runs if r["exit"] != "timeout"), default=LIMIT[arm])
+    return min(LIMIT[arm], max(least[1], 10 * longest) if arm == "fail" else max(least[0], 5 * longest))
+
+
+def stood_says(row):
+    """What the repeats say about a run with the plugin that stood still. A run counts as "stood" or "ended"."""
+    if row["arm"] == "none":
+        return "also without it"
+    if not row["file"]:
+        return "not known where"
+    if row["rounds"] < AGAIN:
+        return "not repeated 10 times"
+    counts = odd, _, odd_plain, _ = said_differs(row["repeats"], "ended")
+    if odd + odd_plain == 0:
+        return "did not come back"
+    if odd > odd_plain and chance(*counts) < SURE:
+        return "fault of the plugin"
+    if odd_plain == 0:
+        return "only with it"
+    return "open" if odd > odd_plain else "also without it"
+
+
+EXPLAINED = ("also without it", "open")  # seen without the plugin, and not surely more often with it
+
+
+def stand_stills(suite, runs, keep):
+    """A run that stood still: its file 10 times with that arm and 10 without the plugin, 30 if that says too little.
+
+    If it stands still without the plugin too, the whole run is made once more and takes the place of the first.
+    Gives (the runs, those that stood still).
+    """
+    rows, out, stood, samples = [], [], [], {}
+    started, limit = time.monotonic(), patience(runs, suite.least_repeat)
+    for done in runs:
+        if done["exit"] != "timeout":
+            out.append(done)
+            continue
+        stood.append({**done, "label": f"{done['label']} (stood still)"})
+        arm, files = done["arm"], sorted({i.partition("::")[0] for i in done["stood"]})
+        file = files[0] if len(files) == 1 else ""
+        row = samples.get((arm, file))
+        if row is None:
+            row = {"arm": arm, "file": file, "rounds": 0, "repeats": {"with": Counter(), "without": Counter()}}
+            samples[arm, file] = row
+            while arm != "none" and file and row["rounds"] < AGAIN + MORE:
+                if row["rounds"] >= AGAIN and stood_says(row) not in ("open", "only with it", "did not come back"):
+                    break
+                if time.monotonic() - started > STOOD_BUDGET:
+                    break
+                for side, which in (("with", arm), ("without", "none")):
+                    slug = f"stood-{arm}-{file.replace('/', '_')}-{row['rounds']}-{side}"
+                    code = suite.pytest(which, slug, [file], limit)["exit"]
+                    row["repeats"][side]["stood" if code == "timeout" else "ended"] += 1
+                row["rounds"] += 1
+        says = stood_says(row)
+        rows.append({**row, "label": done["label"], "first": short(done), "says": says})
+        print(f"{suite.name} {done['label']}: stood still at {done['stood'][:3]}: {says} {row['repeats']}", flush=True)
+        if says in EXPLAINED:
+            if arm == "fail":
+                for path in suite.out.glob("cross.*.jsonl"):
+                    path.rename(path.with_name(f"stood-{path.name}"))
+            more = suite.pytest(arm, f"once-more-{done['label']}", limit=patient(arm, runs, suite.least))
+            done = {**more, "label": done["label"], "once_more": True}
+        out.append(done)
+        keep(stood=rows)
+    return out, stood
+
+
 def main():
     mode, name, out = sys.argv[1], sys.argv[2], Path(sys.argv[3]).resolve() / sys.argv[2]
     commit = "".join(sys.argv[4:5])
@@ -303,7 +393,12 @@ def main():
     suite = Suite(name, out, commit)
     suite.prepare()
     if mode == "fit":
-        keep(runs=[short(suite.pytest("none", "fit", limit=LIMIT["fit"]))], done=True)
+        runs = [suite.pytest("none", f"fit-{number}", limit=LIMIT["fit"]) for number in range(3)]
+        _, left = compare([{**r, "arm": "none"} for r in runs])
+        keep(runs=[short(r) for r in runs], left_out=left, done=True)
+        print(f"{name}: {len(left)} tests are not the same in the three runs", *[*left.items()][:10], flush=True)
+        for done in runs[:1]:
+            print("FAILED", *[i[:150] for i in done["tests"] if said(done, i) == "failed"][:30], sep="\n  ", flush=True)
         return
     order = ["none", "off", "report"]
     random.Random(f"{SEED}-{name}").shuffle(order)
@@ -314,17 +409,21 @@ def main():
     # The first run warms the machine: its time does not count, its outcomes do.
     runs = [suite.pytest("none", "warm")] if mode == "run" else []
     for number, arm in enumerate(result["order"]):
-        runs.append(suite.pytest(arm, f"{number}-{arm}"))
+        runs.append(suite.pytest(arm, f"{number}-{arm}", limit=patient(arm, runs, suite.least)))
         keep(runs=[short(r) for r in runs])
-    differ, left = compare(runs)
-    seen = {i: {r["label"]: said(r, i) for r in runs} for i in [*differ, *left]}
+    runs.append(suite.pytest("fail", "fail", limit=patient("fail", runs, suite.least)))
+    keep(fail=short(runs[-1]))
+    (*runs, fail), stood = stand_stills(suite, runs, keep)
+    keep(runs=[short(r) for r in runs], fail=short(fail))
+    stood = [r for r in stood if r["arm"] != "fail"]
+    differ, left = compare(runs, stood)
+    seen = {i: {r["label"]: said(r, i) for r in [*runs, *stood]} for i in [*differ, *left]}
     keep(differing=seen, arms=differ, left_out=left)
     print(f"{name}: {len(differ)} tests differ only with the plugin, {len(left)} left out", flush=True)
     for i, arms in [*differ.items()][:20]:
         print(f"  {i[:200]} {arms} {seen[i]}", flush=True)
-    keep(fail=short(suite.pytest("fail", "fail")))
     first = next(r for r in runs if r["arm"] == "none")
-    complete = mode == "dev" or repeat(suite, differ, {i: said(first, i) for i in differ}, keep, patience(runs))
+    complete = mode == "dev" or repeat(suite, differ, {i: said(first, i) for i in differ}, keep, patience(runs, suite.least_repeat))
     same = suite.freeze("freeze-after.txt") == (out / "freeze.txt").read_text("utf-8")
     keep(done=complete, repeats_complete=complete, same_packages=same)
     for path in out.glob("cross.*.jsonl"):

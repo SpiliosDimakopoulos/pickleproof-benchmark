@@ -28,6 +28,16 @@ def pytest_runtest_logreport(report):
         save(report.nodeid, report.when, report.outcome, hasattr(report, "wasxfail"))
 
 
+def pytest_runtest_logstart(nodeid):
+    if target is not None:
+        save(nodeid, "start")
+
+
+def pytest_runtest_logfinish(nodeid):
+    if target is not None:
+        save(nodeid, "finish")
+
+
 def pytest_collectreport(report):
     if target is not None and report.outcome != "passed":
         save(report.nodeid, "collect", report.outcome, False)

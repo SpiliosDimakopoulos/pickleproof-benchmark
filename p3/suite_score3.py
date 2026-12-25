@@ -14,7 +14,7 @@ from collections import Counter
 from pathlib import Path
 from statistics import median
 
-from suites import AGAIN, SURE, chance, said_differs
+from suites import AGAIN, EXPLAINED, SURE, chance, said_differs, stood_says
 
 ALARM = ("crash", "unsendable", "replaced")
 FAULT = ("breaks", "replaced")
@@ -46,8 +46,14 @@ def problems(result):
         if not run["tests"]:
             out.append(f"{run['label']}: no tests")
         fit = SUITES[result["suite"]]["fit"]  # what ran when pickleproof was not there yet
-        if abs(sum(run["tests"].values()) - fit) > 0.02 * fit:
+        if fit and abs(sum(run["tests"].values()) - fit) > 0.02 * fit:
             out.append(f"{run['label']}: {sum(run['tests'].values())} tests, not {fit}")
+    for row in result.get("stood", []):
+        first = row["first"]
+        if stood_says(row) not in EXPLAINED:
+            out.append(f"{row['label']} stood still: {stood_says(row)}")
+        if first["loaded"] != LOADED[row["arm"]]:
+            out.append(f"{row['label']}, the run that stood still: plugin {first['loaded']}")
     if result.get("same_packages") is False:
         out.append("packages changed")
     return out
@@ -151,7 +157,7 @@ def main():
     suites, tests, checks, lost, per_class = [], [], [], [], {}
     ran = s1_bad = quiet = left = enough = 0
     ratios, slow = [], []
-    skipped, promises, uneven = Counter(), [], []
+    skipped, promises, uneven, stood = Counter(), [], [], []
     for name in names:
         folder = Path(sys.argv[1]) / name
         result = json.loads((folder / "result.json").read_text("utf-8"))
@@ -166,10 +172,16 @@ def main():
                 says = verdict(test, arm, result)
                 bad[{"also": "explained", "open": "quiet", "did ": "quiet"}.get(says[:4], "not")] += 1
                 tests.append((name, test, arm, says))
+        for row in result.get("stood", []):
+            says, sides = stood_says(row), row["repeats"]
+            bad["quiet"] += says == "open"
+            counts = "{} of {}, {} of {}".format(*said_differs(sides, "ended"))
+            stood.append((name, row["label"], ", ".join(row["first"]["stood"]) or "not known", counts, says))
+            tests.append((name, "stood still", row["label"], says))
         exits = {arm: sorted({str(r["exit"]) for r in runs if r["arm"] == arm}) for arm in LOADED}
         # Another exit code needs a test that differs, or nothing explains it.
         moved = any(exits[a] != exits["none"] for a in ("off", "report"))
-        if moved and not bad and not result.get("left_out"):
+        if moved and not bad.total() and not result.get("left_out"):
             bad["not"] += 1
             tests.append((name, "exit code", "", str(exits)))
         s1_bad += bool(wrong or bad["not"])  # a mark with an incomplete sample is not passed
@@ -258,6 +270,8 @@ def main():
         table(marks, ["Mark", "What", "Number", "Result"]),
         table(beside, ["Beside the marks", "Number"]),
         "Not run in all arms: " + ("; ".join(f"{n}: {w}" for n, w in lost) or "none"),
+        "Runs that stood still. The repeats are of that file alone, with the plugin and without it.",
+        table(stood, ["Suite", "Run", "Where", "Stood still, with and without", "Says"]),
         "Promise of `fail`: " + ("; ".join(f"{n}: {w}" for n, w in promises) or "kept everywhere"),
         "Another number of classes than in `report`: " + ("; ".join(f"{n}: {w}" for n, w in uneven) or "none"),
         table(suites, ["Suite", "Tests", "Exit none", "off", "report", "Seconds none", "off", "report",

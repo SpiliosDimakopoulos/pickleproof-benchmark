@@ -1,0 +1,417 @@
+{
+ "dishka": {
+  "repo": "reagento/dishka",
+  "tag": "1.10.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "requirements/test.txt"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests/unit"
+  ],
+  "reserve": false,
+  "fit": null
+ },
+ "sqlite-utils": {
+  "repo": "simonw/sqlite-utils",
+  "tag": "4.4",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "hypothesis",
+    "tabulate"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": null,
+  "import": "sqlite_utils"
+ },
+ "nornir": {
+  "repo": "nornir-automation/nornir",
+  "tag": "v3.6.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-cov",
+    "requests-mock",
+    "decorator"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": null
+ },
+ "chess": {
+  "repo": "niklasf/python-chess",
+  "tag": "v1.11.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "test.py"
+  ],
+  "reserve": false,
+  "fit": null
+ },
+ "tatsu": {
+  "repo": "neogeny/TatSu",
+  "tag": "v5.24.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "dev"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": null
+ },
+ "schwifty": {
+  "repo": "mdomke/schwifty",
+  "tag": "2026.11.4",
+  "install": [
+   [
+    "-e",
+    ".[pydantic]",
+    "--group",
+    "dev"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": null
+ },
+ "sismic": {
+  "repo": "AlexandreDecan/sismic",
+  "tag": "1.7.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-mock",
+    "pytest-cov"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": null
+ },
+ "jsons": {
+  "repo": "ramonhagenaars/jsons",
+  "tag": "v1.6.3",
+  "install": [
+   [
+    "-e",
+    ".[test]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": null
+ },
+ "eliot": {
+  "repo": "itamarst/eliot",
+  "tag": "1.19.1",
+  "install": [
+   [
+    "-e",
+    ".[test]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "eliot"
+  ],
+  "reserve": false,
+  "fit": null
+ },
+ "lagom": {
+  "repo": "meadsteve/lagom",
+  "tag": "v0.19.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-asyncio",
+    "pytest-benchmark",
+    "starlette",
+    "fastapi",
+    "flask",
+    "django",
+    "click",
+    "httpx"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": null
+ },
+ "ncclient": {
+  "repo": "ncclient/ncclient",
+  "tag": "v0.7.2",
+  "install": [
+   [
+    "-e",
+    ".[test]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "test"
+  ],
+  "reserve": true,
+  "fit": null
+ },
+ "schematics": {
+  "repo": "schematics/schematics",
+  "tag": "v2.1.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": null
+ },
+ "rodi": {
+  "repo": "Neoteroi/rodi",
+  "tag": "v2.1.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-asyncio",
+    "pytest-cov"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": null
+ },
+ "petl": {
+  "repo": "petl-developers/petl",
+  "tag": "v1.8.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "tests"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "petl/test"
+  ],
+  "reserve": true,
+  "fit": null
+ },
+ "wireup": {
+  "repo": "maldoinc/wireup",
+  "tag": "v2.14.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-asyncio",
+    "pydantic-settings"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "test/unit"
+  ],
+  "reserve": true,
+  "fit": null
+ },
+ "zodb": {
+  "repo": "zopefoundation/ZODB",
+  "tag": "6.5.1",
+  "install": [
+   [
+    "-e",
+    ".[test]",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "src/ZODB/tests"
+  ],
+  "reserve": true,
+  "fit": null,
+  "import": "ZODB"
+ },
+ "rope": {
+  "repo": "python-rope/rope",
+  "tag": "1.16.0",
+  "install": [
+   [
+    "-e",
+    ".[dev]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "ropetest"
+  ],
+  "reserve": true,
+  "fit": null
+ },
+ "textfsm": {
+  "repo": "google/textfsm",
+  "tag": "v2.1.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": null
+ },
+ "imapclient": {
+  "repo": "mjs/imapclient",
+  "tag": "4.3.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": null
+ },
+ "doit": {
+  "repo": "pydoit/doit",
+  "tag": "0.37.0",
+  "install": [
+   [
+    "-e",
+    ".[cloudpickle]",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": null
+ },
+ "confuse": {
+  "repo": "beetbox/confuse",
+  "tag": "v2.3.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "test"
+  ],
+  "reserve": true,
+  "fit": null
+ },
+ "quart": {
+  "repo": "pallets/quart",
+  "tag": "0.23.1",
+  "install": [
+   [
+    "-e",
+    ".[dotenv]",
+    "--group",
+    "tests"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": null
+ },
+ "ofxtools": {
+  "repo": "csingley/ofxtools",
+  "tag": "1.2.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "requests"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": null
+ }
+}
