@@ -64,3 +64,9 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - Seen one by one with nothing but the standard library (51703532542, branch dev-pex): a parent that has not imported the module gets BrokenProcessPool for all 21; a parent that has imported it in its main thread gets all 21 as they were.
 - a1/pool/a1b_pool.py means to import every class in the parent first, but does it in a thread, so for pex that import failed and nobody was told. It is the same line that makes locust hang. With the import in the main thread
   the pool would have found nothing here. That is a fault of the benchmark, but the break is also real for a parent that is cold, and pickleproof does not say it. The mark is not moved and the number stands.
+
+## 25 Dec 2026: the suites, and the end of the round
+- Suites 51702585384: S0 to S3 pass (p8/suite-score.md). All ten ran, no test changed, 471 exceptions were compared with the pool: 80 of 80 real faults found, no false alarm. The comparison that did not work in round 6 works.
+- The part by hand is not done: nothing was drawn or judged. It could not change the answer. So P5 and P7 have no result here.
+- Every disagreement is read (p8/disagreements.md).
+- **Round 7 is closed.** Its answer: failed on P2, by one project and one cause; no release.
