@@ -35,6 +35,7 @@
   ],
   "reserve": false,
   "fit": null,
+  "import": "pexpect",
   "change": [
    "tests/test_socket.py",
    "                conn.send(self.motd)\n                conn.send(self.prompt1)\n",
