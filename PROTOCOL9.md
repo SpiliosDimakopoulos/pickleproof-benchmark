@@ -1,0 +1,51 @@
+# Proof of pickleproof, round 8, on code it has never seen
+
+Written before any run with pickleproof on the packages and suites named here. The date of this file is the date of its commit on GitHub. Changes after that go in a dated section at
+the end, never in the text above it. Rounds 1 to 4 failed. Round 5 passed its gate and gave no release, because of a fault of the plugin. Round 6 gave no release, because pickleproof could take
+the memory of a machine, and because S3 was not measured by a fault of this benchmark. Round 7 failed on P2: 21 of 106 real faults were missed, all of one project (pex) and one cause.
+Nothing of them is counted again and nothing here changes them.
+
+Tool: one commit of the main branch of pickleproof, written in the notes at the end before the first run with it. The same commit in every part. A change of the tool after a first look
+at results ends this round: what is run after it is development, and the next proof needs fresh packages and suites again.
+Everything as in PROTOCOL8.md, and where that says so in the ones before it (runners, Python 3.12, words, how the scripts count, all numbers and marks), except what stands here.
+Scripts are committed before the run whose data they read. They were tried on seen projects only. `ROUND=p9` tells them where the lists are.
+
+What is different since round 7, in the tool:
+- Some modules can only be imported in the main thread. A pool unpickles in a thread of its own, so a parent that has not imported such a module loses the pool, also for an exception that is fine.
+  The command now lists these modules (`main_thread_only`) as a warning. It is not a fault of a class: it changes no class and no exit code.
+
+What is different since round 7, in this benchmark:
+- **The parent of the pool imports the packages in its main thread** (a1/pool/a1b_pool.py). In round 7 it did that in a thread of its own, which failed for pex, told nobody, and does not end for a project like locust.
+  **This makes P2 easier than it was: the 21 misses of round 7 would not be counted as misses now.** We say it here, before the run, because it is a change in our favour. The reason for it: P1 to P4 ask if a class can come back,
+  and a parent that has the module is the case in which only the class decides. The other case is not dropped, it is measured apart:
+- **A cold parent** (a1/pool/cold.py): for one class of each module, among those that came back, a parent that has never imported the module. It uses nothing but the standard library.
+  p9/cold9.py sets its answer beside `main_thread_only`. The table is reported in full, with every module that broke and was not named.
+  **It has no mark and is not in the gate**, because there is no earlier number to take a mark from. What it shows is reported whatever it is.
+- If the parent cannot import a module in its main thread, that is written down (`parent` in result.json) and named in the notes.
+
+## Packages (p9/choose9.py, a1/a1.py, p3/score3.py)
+The next 60 of `top-pypi.json` by the rules of round 1, with the same cutoff. Left out: every project that shares an import name with the 51, with the 60 of round 1, 2, 3, 4, 5, 6 or 7 or with the 240, and every one
+whose suite was run in any part or is run now. "Related": a base class from any of the 711 of before.
+A score is made only from a download that has all 12 shards and all 60 projects. Anything made from less is void and is said to be.
+
+## By hand (p3/draw3.py, p3/hand3.py, p3/handscore3.py)
+Seed 20261231. The same three groups, the same 20, 20 and 10, at most 2 of one project in each, and the rules of PROTOCOL6.md, with P7 counted as there.
+After the cases are committed and built the pool runs once.
+
+## Suites (p9/suites.json, p3/suites.py, p3/suite_score3.py)
+Ten, none ever run with the plugin, none among the 711 packages:
+litestar, pyjwt, fido2, cmd2, pymemcache, pykwalify, aiortc, docopt-ng, canopen, genshi.
+Chosen by reading only, for being different in kind.
+Reserve, in this order: injector, dacite, itsdangerous, apispec. For them `fit` was run before, without pickleproof; nothing else.
+Left out before the start, for reasons seen without pickleproof: two tests of litestar about the text of its command line, which fail by themselves, and of fido2 the tests that need a security key or the smart card library of the system.
+A suite that ends in one arm by a signal, a time limit or a lost runner, and not without pickleproof, is a finding about pickleproof until something else is shown. No reserve takes its place then.
+
+## A newcomer
+As in round 7, with the README of the commit as the page and a fresh agent.
+
+## Marks
+P0 to P7, S0 to S3 and A3 with the numbers of the table in PROTOCOL3.md. Not one is moved.
+Gate: P0, P1(a), P2, P4, P5, P6, P7, S0, S1, S3, A3. P1(b), P3 and S2 are reported as they fall. Every disagreement is read by hand and explained, whatever the marks say.
+If a mark of the gate fails: no release, we say so, fix, and prove again on fresh packages and suites.
+
+# Notes (nothing above is changed)

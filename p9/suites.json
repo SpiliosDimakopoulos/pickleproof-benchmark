@@ -1,7 +1,7 @@
 {
-  "litestar": {"repo": "litestar-org/litestar", "tag": "v2.25.0", "install": [["-e", ".[full]", "--group", "dev", "--group", "test"]], "options": ["-n", "0", "-W", "ignore:DSA is deprecated", "--deselect=tests/unit/test_cli/test_suggestions.py::test_suggest_version"], "paths": ["tests/unit"], "reserve": false},
+  "litestar": {"repo": "litestar-org/litestar", "tag": "v2.25.0", "install": [["-e", ".[full]", "--group", "dev", "--group", "test"]], "options": ["-n", "0", "-W", "ignore:DSA is deprecated", "--deselect=tests/unit/test_cli/test_suggestions.py::test_suggest_version"], "paths": ["tests/unit"], "reserve": false, "fit": 5563},
   "pyjwt": {"repo": "jpadilla/pyjwt", "tag": "2.15.1", "install": [["-e", ".[crypto]", "pytest>=8.4.2,<9.0.0", "zope.interface"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 475, "import": "jwt"},
-  "fido2": {"repo": "Yubico/python-fido2", "tag": "2.3.0", "install": [["-e", ".", "pytest>=9.0,<10"]], "options": ["--ignore=tests/device", "--ignore=tests/test_pcsc.py"], "paths": ["tests"], "reserve": false},
+  "fido2": {"repo": "Yubico/python-fido2", "tag": "2.3.0", "install": [["-e", ".", "pytest>=9.0,<10"]], "options": ["--ignore=tests/device", "--ignore=tests/test_pcsc.py"], "paths": ["tests"], "reserve": false, "fit": 234},
   "cmd2": {"repo": "python-cmd2/cmd2", "tag": "4.5.0", "install": [["-e", ".", "--group", "test"]], "options": ["-n", "0", "--no-cov"], "paths": ["tests"], "reserve": false, "fit": 4019},
   "pymemcache": {"repo": "pinterest/pymemcache", "tag": "v4.0.0", "install": [["-e", ".", "Faker==15.1.0", "pytest==7.1.1", "pytest-cov==4.0.0", "gevent", "setuptools<81", "zstd"]], "options": ["--no-cov"], "paths": ["pymemcache/test"], "reserve": false, "fit": 471},
   "pykwalify": {"repo": "Grokzen/pykwalify", "tag": "1.8.0", "install": [["-e", ".", "pytest", "testfixtures", "ruamel.yaml<0.18"]], "options": [], "paths": ["tests"], "reserve": false, "fit": 48},
