@@ -15,6 +15,7 @@ import os
 import signal
 import subprocess
 import sys
+import tempfile
 
 LIMIT = 100
 
@@ -56,12 +57,15 @@ def one(name, how):
 
 def child(row):
     command = [sys.executable, __file__, "one", row["cls"], row["how"]]
+    # Not a pipe: a worker that lives longer than its parent keeps it open, and we would wait for that.
+    said = tempfile.TemporaryFile("w+")
     process = subprocess.Popen(
-        command, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, start_new_session=True
+        command, stdin=subprocess.DEVNULL, stdout=said, stderr=subprocess.DEVNULL, start_new_session=True
     )
     try:
-        said = process.communicate(timeout=LIMIT)[0]
-        got = json.loads(said.strip().splitlines()[-1])
+        process.wait(LIMIT)
+        said.seek(0)
+        got = json.loads(said.read().strip().splitlines()[-1])
     except subprocess.TimeoutExpired:
         got = "hangs", "the whole process"
     except (ValueError, IndexError):
@@ -72,6 +76,7 @@ def child(row):
         except ProcessLookupError:
             pass
         process.wait()
+        said.close()
     return {**row, "cold": got[0], "detail": got[1]}
 
 

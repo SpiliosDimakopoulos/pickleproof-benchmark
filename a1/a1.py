@@ -124,14 +124,14 @@ def scan(python, name, proof, work, out, folder):
     return {"exit": code, "wall": round(time.monotonic() - started, 1), "result": result}
 
 
-def cold(python, pool, rows, work, out, folder):
+def cold(python, pool, classes, work, out, folder):
     """One class of each module, in a parent that has not imported it. Beside the marks."""
     came = {r["cls"]: r["how"] for r in reversed(pool) if not r["fix"] and r["pool"] in ("equal", "changed")}
+    modules = {c["cls"] if c["listed"] else c.get("name"): c["module"] for c in classes}
     first = {}
-    for name in sorted(came):
-        if name in rows:
-            module = rows[name].get("module") or name.rpartition(".")[0]
-            first.setdefault(module, {"module": module, "cls": name, "how": came[name]})
+    for name in sorted(came):  # also classes that pickleproof did not list
+        module = modules.get(name) or name.rpartition(".")[0]
+        first.setdefault(module, {"module": module, "cls": name, "how": came[name]})
     (work / "cold.json").write_text(json.dumps(list(first.values())), "utf-8")
     target = out / "cold.jsonl"
     run([python, work / "cold.py", work / "cold.json", target], out / "cold.log", 1200, folder)
@@ -203,7 +203,7 @@ def one(project, out, commit):
         facts["parent"] = [r for r in found if "parent" in r]  # what the parent could not import
         keep()
         if commit:
-            facts["cold"] = cold(python, facts["pool"], rows, work, out, folder)
+            facts["cold"] = cold(python, facts["pool"], facts["classes"], work, out, folder)
     except Exception as err:
         facts["broken"] = f"{type(err).__name__}: {err}"[:300]
     finally:
