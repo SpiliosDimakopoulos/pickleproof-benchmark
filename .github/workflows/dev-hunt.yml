@@ -1,0 +1,60 @@
+name: dev-hunt
+on:
+  push:
+    branches: [dev-hunt]
+permissions:
+  contents: read
+jobs:
+  choose:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    outputs:
+      shards: ${{ steps.n.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install packaging
+      - run: python dev/choose_dev.py dev/chosen.json 240
+      - id: n
+        run: python -c "print('shards=' + str(list(range(60))))" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: chosen
+          path: dev/chosen.json
+  run:
+    needs: choose
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.choose.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v7
+        with:
+          name: chosen
+          path: dev
+      - run: |
+          python -m venv /tmp/spy && /tmp/spy/bin/pip install -q py-spy
+          python diag/watch.py /tmp/spy/bin/py-spy > watch.txt 2>&1 &
+          python a1/a1.py dev/chosen.json results "$SHARD" 60 d89eed5c2261aa75ce9431d31994775e3f3f80a8
+          kill %1
+          mkdir -p results; cp watch.txt "results/watch-$SHARD.txt"
+          grep -A25 STACK watch.txt | head -120 || true
+        env:
+          SHARD: ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: results-${{ matrix.shard }}
+          path: results
