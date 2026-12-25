@@ -61,3 +61,13 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - The changes since round 7 were read by a fresh agent (Claude) that had not written them. The second opinion, Codex, has no quota until 27 December. If it finds a fault after the start, that is for after this round.
 - A3 was done with 3104f42: it passes at the first try, with the same remark about the version number (p9/a3/result.md).
 - **Started with 3104f42, before any result: packages 51713155528, suites 51713224932.**
+
+## 25 Dec 2026: the packages are scored, and P1(a) fails by one alarm
+- 51713155528, all 12 shards, all 60 projects (p9/score.md, p9/disagreements.tsv). P0 passes with 57 complete; wasmtime, nvidia-cutlass-dsl-libs-core and boto cannot be imported as they are installed.
+  **P1(a) fails: 1 of 86 alarms is counted as false (1.2%, the mark is 0).** P2, P3, P4 and P6 pass: 0 of 85 real faults missed. So the gate of this round fails and there is no release from it, whatever the other parts say.
+- The one alarm is `reducto.UnsupportedOnProviderError`, "cannot be sent". It is a private class of reductoai (`_UnsupportedAttribute` in reducto/lib/_page_parse/client.py) that is given the name and the module of a public class.
+  pickle looks for the class by that name, finds the public one and refuses. pickleproof says so. This benchmark looks for the class by the same name (`locate` in a1/pool/a1b_pool.py), so it raised the public class, which is fine, and called the alarm false.
+- The same pattern, written again with nothing but the standard library: the public class comes back, the private one arrives as "PicklingError: Can't pickle ... it's not the same object". So by reading the alarm is right and the benchmark tested another class.
+  The class of reductoai itself was not raised in a pool. **The mark is not moved and the number stands.**
+- pickleproof has a fault here too: its own proof in a real pool also took the public class ("arrives as UnsupportedOnProviderError"), so its report contradicts its own alarm, and the name that it prints is not where the class is.
+- The cold parent: 306 modules asked, 306 came back, none was named. Nothing in these 60 projects needs the main thread, so this round says nothing about how well the new warning finds such modules, only that it raised none that is wrong.

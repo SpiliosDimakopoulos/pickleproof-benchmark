@@ -13,7 +13,7 @@ Each round has a protocol, written before the first run: which packages, how the
 | 5, [PROTOCOL6.md](PROTOCOL6.md) | 60 | passed every mark of its gate (1 of 109 real faults missed); no release from it, as the tool still had the fault that round 4 found in the plugin |
 | 6, [PROTOCOL7.md](PROTOCOL7.md) | 60 | failed: an argument that the tool made up had no end and ate the memory of a machine (1 of 272 real faults missed); the test suites were run, but their comparison with the pool did not work |
 | 7, [PROTOCOL8.md](PROTOCOL8.md) | 60 | failed: 21 of 106 real faults missed, all in one project (pex), whose modules can only be imported in the main thread; the ten test suites passed every mark |
-| 8, [PROTOCOL9.md](PROTOCOL9.md) | 60 | running |
+| 8, [PROTOCOL9.md](PROTOCOL9.md) | 60 | failed: 1 of 86 alarms counted as false, 0 of 85 real faults missed; by reading, that alarm is right and the benchmark tested another class of the same name, but the mark is not moved. The test suites are still running |
 
 The packages are installed and run only on GitHub's runners (`.github/workflows`). `a1` holds the scripts for packages, `p3` those for test suites and for the cases written by hand. The lists and scores of rounds 2 to 8 are in `p3`, `p4`, `p5`, `p6`, `p7`, `p8` and `p9`.
 
