@@ -100,7 +100,7 @@ def safe_trip(exc):
 def patch(plugin):
     """Imported late: before the entry points are read, pytest warns that it is imported already."""
     check, cls_name = plugin.check, plugin.class_name
-    owner_of, note = plugin.Watcher._owner, plugin.Watcher.note
+    owner_of, note, finding = plugin.Watcher._owner, plugin.Watcher.note, plugin.Watcher._finding
     finish = plugin.Watcher.pytest_sessionfinish
     to_keep = plugin._to_keep
 
@@ -128,11 +128,22 @@ def patch(plugin):
         save(**row, pool=pool, detail=detail, copied=caught is not exc)
         return result
 
-    def owned(self, cls):
-        now["owner"] = owner_of(self, cls)
-        if now["owner"] is None:
-            save(event="not looked at: built in or of the tests", cls=cls_name(cls))
-        return now["owner"]
+    def owned(self, name, path):
+        owner = owner_of(self, name, path)
+        if now["when"] == "finish":  # the plugin looks again behind the links
+            save(event="owner at the end", cls=name, owner=owner)
+        elif owner is None:
+            save(event="not looked at: built in or of the tests", cls=name)
+        now["owner"] = owner
+        return owner
+
+    def found(self, exc):
+        """The plugin keeps its own errors from the test, so without this nobody would hear of them."""
+        try:
+            return finding(self, exc)
+        except (Exception, SystemExit) as err:
+            save(event="error: a check ended early", cls=cls_name(type(exc)), error_type=type(err).__name__)
+            raise
 
     def noted(self, exc):
         if self.seen[cls_name(type(exc))] >= plugin._PER_CLASS:
@@ -142,6 +153,7 @@ def patch(plugin):
     @pytest.hookimpl(trylast=True)
     def pytest_sessionfinish(self, session):
         before = int(session.exitstatus)
+        now["when"] = "finish"
         finish(self, session)
         if not hasattr(self.config, "workerinput"):
             save(
@@ -159,6 +171,7 @@ def patch(plugin):
     plugin.check = checked
     plugin._to_keep = kept
     plugin.Watcher._owner = owned
+    plugin.Watcher._finding = found
     plugin.Watcher.note = noted
     plugin.Watcher.pytest_sessionfinish = pytest_sessionfinish
 

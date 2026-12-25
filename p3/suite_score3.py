@@ -8,6 +8,7 @@ tool and the pool do not agree, and every test that differed, goes to the tsv to
 
 import json
 import os
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -18,6 +19,7 @@ from suites import AGAIN, SURE, chance, said_differs
 ALARM = ("crash", "unsendable", "replaced")
 FAULT = ("breaks", "replaced")
 SAME = {"ok": "equal", "changed": "changed"}
+SAID = re.compile(r"(\d+) exception classes checked|Exception classes checked: (\d+)")
 ENOUGH = 10  # checked exceptions that a suite needs for S3
 QUIET = 5  # tests that differed and did not come back, or stayed open, over all suites
 MODULES = {"peewee": {"peewee", "playhouse"}, "smoke": {"smokepkg"}, "smoke-x": {"smokepkg"}}
@@ -83,11 +85,35 @@ def ledger(folder):
         for path in sorted(folder.glob("cross.*.jsonl"))
         for line in path.read_text("utf-8").splitlines()
     ]
+    last = {r["cls"]: r["owner"] for r in rows if r.get("event") == "owner at the end"}
+    checked = [{**r, "owner": last.get(r["cls"], r["owner"])} for r in rows if "check" in r]
     return (
-        [r for r in rows if "check" in r],
+        [r for r in checked if r["owner"]],
         Counter(r["event"] for r in rows if r.get("event", "").startswith("not looked")),
         [r for r in rows if r.get("event") == "finish"],
     )
+
+
+def blind(folder, checked):
+    """What the comparison with the pool did not see. In round 6 it saw nothing and nobody was told."""
+    errors = Counter(
+        f"{row['event']} ({row.get('error_type', '')})"
+        for path in sorted(folder.glob("cross.*.jsonl"))
+        for row in map(json.loads, path.read_text("utf-8").splitlines())
+        if row.get("event", "").startswith("error")
+    )
+    said = [
+        int(n)
+        for path in sorted(folder.glob("*-report.log"))
+        for pair in SAID.findall(path.read_text("utf-8", "replace"))
+        for n in pair
+        if n
+    ]
+    classes = len({r["cls"] for r in checked if not r["hidden"]})
+    out = [f"{n} times {what}" for what, n in sorted(errors.items())]
+    if any(said) and not classes:
+        out.append(f"the plugin checked {max(said)} classes in `report`, the comparison saw none")
+    return out, (f"{max(said)} in `report`, {classes} compared" if said and max(said) != classes else "")
 
 
 def fail_run(name, result, checked, finish):
@@ -125,7 +151,7 @@ def main():
     suites, tests, checks, lost, per_class = [], [], [], [], {}
     ran = s1_bad = quiet = left = enough = 0
     ratios, slow = [], []
-    skipped, promises = Counter(), []
+    skipped, promises, uneven = Counter(), [], []
     for name in names:
         folder = Path(sys.argv[1]) / name
         result = json.loads((folder / "result.json").read_text("utf-8"))
@@ -163,6 +189,9 @@ def main():
         skipped.update(events)
         if "fail" in result:
             promises += [(name, p) for p in fail_run(name, result, checked, finish)]
+            unseen, other = blind(folder, checked)
+            promises += [(name, p) for p in unseen]
+            uneven += [(name, other)] if other else []
         checks += [{**r, "suite": name} for r in checked]
         suites.append((
             name,
@@ -231,6 +260,7 @@ def main():
         table(beside, ["Beside the marks", "Number"]),
         "Not run in all arms: " + ("; ".join(f"{n}: {w}" for n, w in lost) or "none"),
         "Promise of `fail`: " + ("; ".join(f"{n}: {w}" for n, w in promises) or "kept everywhere"),
+        "Another number of classes than in `report`: " + ("; ".join(f"{n}: {w}" for n, w in uneven) or "none"),
         table(suites, ["Suite", "Tests", "Exit none", "off", "report", "Seconds none", "off", "report",
                        "Extra report", "Extra off", "Left out", "Differ, also without", "quiet", "fault", "Checked"]),
         "Classes with a finding, by suite and owner",
