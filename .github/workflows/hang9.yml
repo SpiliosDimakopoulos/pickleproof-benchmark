@@ -15,6 +15,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+      - run: python -m pip install --quiet pytest
       - run: timeout -k 5 60 python p9/frozen9.py old; echo "with the clock of the test, exit $?"
         shell: bash {0}
       - run: timeout -k 5 60 python p9/frozen9.py; echo "with the real clock, exit $?"
