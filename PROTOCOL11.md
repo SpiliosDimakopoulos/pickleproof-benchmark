@@ -136,3 +136,8 @@ Both with 83214b7 and the scripts of 6a3cbac: packages 51890062933, the ten suit
 - 51890062933, all 12 shards, all 60 projects (p11/score.md, p11/disagreements.tsv). P0: 58 complete. P1(a): 0 of 180 alarms false. P2: 0 of 180 real faults missed. P3: a fix for 164 of 178 crashes, and all 165 offered fixes work (the 165th is of a class that cannot be sent). P4: 5 of 1017 not checked. P6: 2.5%.
 - Not complete: comfy-kitchen cannot be imported without torch, which its wheel does not ask for. ibm-db has a module `testfunctions` that wants a module `config` it does not bring; the 10 classes of its other modules were checked.
 - The 6 lines of p11/disagreements.tsv: five classes that pickleproof could not build and says so, and one of vllm that the pool could not answer, because the module can only be imported after vllm has changed the import path. No answer of pickleproof disagrees with the pool.
+
+## 26 Dec 2026: the cases are written, then the suites are opened
+- The 50 cases by hand were committed in 9fd4892, before any of them was run and before the suites were opened. A first start of the build (51893641891) went out on the commit before it, without cases, and failed at once; it built nothing. The build is 51893725544.
+- The ten suites (51890079593) all ran. No test differs in any arm, none stood still, 0 of 209 alarms are false and no fault was missed.
+- nornir has 7 exceptions checked, fewer than 10. So the first reserve runs, as the rule above says: schematics, 51893841817, with the same commit of pickleproof and unchanged scripts. All eleven will count.
