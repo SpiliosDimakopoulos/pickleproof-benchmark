@@ -1,0 +1,293 @@
+{
+ "drawn": {
+  "crash": [
+   {
+    "project": "elastic-apm",
+    "cls": "elasticapm.conf.ConfigurationError",
+    "carries": {}
+   },
+   {
+    "project": "awkward",
+    "cls": "awkward.types._awkward_datashape_parser.VisitError",
+    "carries": {}
+   },
+   {
+    "project": "stagehand",
+    "cls": "stagehand.cdp_client._CDPCommandError",
+    "carries": {}
+   },
+   {
+    "project": "sagemaker-studio",
+    "cls": "sagemaker_studio.exceptions.LocalAppError",
+    "carries": {}
+   },
+   {
+    "project": "pytensor",
+    "cls": "pytensor.compile.debug.debugmode.BadViewMap",
+    "carries": {}
+   },
+   {
+    "project": "pipecat-ai",
+    "cls": "pipecat.services.heygen.api_interactive_avatar.HeygenApiError",
+    "carries": {}
+   },
+   {
+    "project": "ytsaurus-client",
+    "cls": "yt.packages.urllib3.exceptions.IncompleteRead",
+    "carries": {}
+   },
+   {
+    "project": "scenedetect",
+    "cls": "scenedetect.video_stream.FrameRateUnavailable",
+    "carries": {}
+   },
+   {
+    "project": "gto",
+    "cls": "gto.exceptions.PathIsUsed",
+    "carries": {}
+   },
+   {
+    "project": "deep-translator",
+    "cls": "deep_translator.exceptions.TranslationNotFound",
+    "carries": {}
+   },
+   {
+    "project": "gto",
+    "cls": "gto.exceptions.UnknownType",
+    "carries": {}
+   },
+   {
+    "project": "google-apitools",
+    "cls": "apitools.base.py.exceptions.BadStatusCodeError",
+    "carries": {}
+   },
+   {
+    "project": "kopf",
+    "cls": "kopf._cogs.clients.errors.APIServerError",
+    "carries": {}
+   },
+   {
+    "project": "versioningit",
+    "cls": "versioningit.errors.NoConfigFileError",
+    "carries": {}
+   },
+   {
+    "project": "kopf",
+    "cls": "kopf._core.engines.activities.ActivityError",
+    "carries": {}
+   },
+   {
+    "project": "platformio",
+    "cls": "platformio.package.exception.ManifestValidationError",
+    "carries": {}
+   },
+   {
+    "project": "scenedetect",
+    "cls": "scenedetect._cli.config.OptionParseFailure",
+    "carries": {}
+   },
+   {
+    "project": "niquests",
+    "cls": "niquests.exceptions.JSONDecodeError",
+    "carries": {}
+   },
+   {
+    "project": "hyperopt",
+    "cls": "hyperopt.exceptions.InvalidAnnotatedParameter",
+    "carries": {}
+   },
+   {
+    "project": "pytensor",
+    "cls": "pytensor.gradient.GradientError",
+    "carries": {}
+   }
+  ],
+  "fine": [
+   {
+    "project": "niquests",
+    "cls": "niquests.exceptions.UnrewindableBodyError",
+    "carries": {}
+   },
+   {
+    "project": "jh2",
+    "cls": "jh2.exceptions.NoSuchStreamError",
+    "carries": {}
+   },
+   {
+    "project": "ytsaurus-client",
+    "cls": "yt.wrapper.py_runner_helpers.YtStandardStreamAccessError",
+    "carries": {}
+   },
+   {
+    "project": "sagemaker-studio",
+    "cls": "sagemaker_studio.sql_engine._sqlalchemy_redshift_data_api.dbapi.exceptions.StatementLimitExceededError",
+    "carries": {}
+   },
+   {
+    "project": "ytsaurus-client",
+    "cls": "yt.wrapper.batch_execution.YtBatchRequestFailedError",
+    "carries": {}
+   },
+   {
+    "project": "niquests",
+    "cls": "niquests.exceptions.ChunkedEncodingError",
+    "carries": {}
+   },
+   {
+    "project": "dashscope",
+    "cls": "dashscope.errors.APITimeoutError",
+    "carries": {}
+   },
+   {
+    "project": "vercel-queue",
+    "cls": "vercel.queue._internal.errors.ConsumerRegistryNotConfiguredError",
+    "carries": {}
+   },
+   {
+    "project": "dashscope",
+    "cls": "dashscope.applications.agentstudio.exceptions.StreamClosedError",
+    "carries": {}
+   },
+   {
+    "project": "gto",
+    "cls": "gto.exceptions.NotImplementedInGTO",
+    "carries": {}
+   },
+   {
+    "project": "ruyaml",
+    "cls": "ruyaml.constructor.DuplicateKeyFutureWarning",
+    "carries": {}
+   },
+   {
+    "project": "ruyaml",
+    "cls": "ruyaml.parser.ParserError",
+    "carries": {}
+   },
+   {
+    "project": "sagemaker-studio",
+    "cls": "sagemaker_studio.sql_engine._sqlalchemy_redshift_data_api.dbapi.exceptions.ClusterNotFoundError",
+    "carries": {}
+   },
+   {
+    "project": "txtorcon",
+    "cls": "txtorcon.socks.TtlExpiredError",
+    "carries": {}
+   },
+   {
+    "project": "whatthepatch",
+    "cls": "whatthepatch.exceptions.ParseException",
+    "carries": {}
+   },
+   {
+    "project": "deep-translator",
+    "cls": "deep_translator.exceptions.MicrosoftAPIerror",
+    "carries": {}
+   },
+   {
+    "project": "txtorcon",
+    "cls": "txtorcon.socks.HostUnreachableError",
+    "carries": {}
+   },
+   {
+    "project": "amazon-transcribe",
+    "cls": "amazon_transcribe.exceptions.LimitExceededException",
+    "carries": {}
+   },
+   {
+    "project": "rx",
+    "cls": "rx.internal.exceptions.DisposedException",
+    "carries": {}
+   },
+   {
+    "project": "vercel-queue",
+    "cls": "vercel.queue._internal.client._DuplicateMessageRedirect",
+    "carries": {}
+   }
+  ],
+  "carries": [
+   {
+    "project": "ytsaurus-client",
+    "cls": "yt.yson.common.YsonError",
+    "carries": {
+     "code": "an object, its ._bytes is used"
+    }
+   },
+   {
+    "project": "ytsaurus-client",
+    "cls": "yt.common.YtError",
+    "carries": {
+     "code": "an object, its ._bytes is used",
+     "inner_errors": "YsonError, an exception that itself keeps an object"
+    }
+   },
+   {
+    "project": "strawberry-graphql-django",
+    "cls": "strawberry_django.exceptions.MissingFieldArgumentError",
+    "carries": {
+     "args (resolver)": "of type FilterOrderFieldResolver"
+    }
+   },
+   {
+    "project": "jh2",
+    "cls": "jh2.exceptions.StreamClosedError",
+    "carries": {
+     "_events": "of type StreamReset, set in jh2.stream"
+    }
+   },
+   {
+    "project": "niquests",
+    "cls": "niquests.exceptions.SSLError",
+    "carries": {
+     "request": "of type PreparedRequest"
+    }
+   },
+   {
+    "project": "dashscope",
+    "cls": "dashscope.errors.APIResponseValidationError",
+    "carries": {
+     "cause": "an object, its .errors is used"
+    }
+   },
+   {
+    "project": "asyncio-mqtt",
+    "cls": "asyncio_mqtt.error.MqttConnectError",
+    "carries": {
+     "rc": "of type ReasonCodes"
+    }
+   },
+   {
+    "project": "niquests",
+    "cls": "niquests.exceptions.InvalidURL",
+    "carries": {
+     "request": "of type PreparedRequest"
+    }
+   },
+   {
+    "project": "strawberry-graphql-django",
+    "cls": "strawberry_django.exceptions.ForbiddenFieldArgumentError",
+    "carries": {
+     "args (resolver)": "of type FilterOrderFieldResolver"
+    }
+   },
+   {
+    "project": "returns",
+    "cls": "returns.primitives.exceptions.UnwrapFailedError",
+    "carries": {
+     "halted_container": "of type Unwrappable"
+    }
+   }
+  ]
+ },
+ "passed over": {
+  "crash": [
+   "pytensor.graph.features.BadOptimization"
+  ],
+  "fine": [
+   "yt.packages.requests.exceptions.Timeout",
+   "kopf._core.actions.execution.TemporaryError",
+   "ariadne.exceptions.WebSocketConnectionError",
+   "kopf._core.engines.admission.AdmissionError"
+  ],
+  "carries": []
+ }
+}

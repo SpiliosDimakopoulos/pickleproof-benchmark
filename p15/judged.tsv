@@ -1,0 +1,55 @@
+elasticapm.conf.ConfigurationError	yes	elasticapm/conf/__init__.py:149
+awkward.types._awkward_datashape_parser.VisitError	yes	awkward/types/_awkward_datashape_parser.py:584
+stagehand.cdp_client._CDPCommandError	yes	stagehand/cdp_client.py:638
+sagemaker_studio.exceptions.LocalAppError	yes	sagemaker_studio/local_kernel.py:396
+pytensor.compile.debug.debugmode.BadViewMap	yes	pytensor/compile/debug/debugmode.py:599
+pipecat.services.heygen.api_interactive_avatar.HeygenApiError	yes	pipecat/services/heygen/api_interactive_avatar.py:184
+yt.packages.urllib3.exceptions.IncompleteRead	yes	yt/packages/urllib3/response.py:599
+scenedetect.video_stream.FrameRateUnavailable	yes	scenedetect/backends/opencv.py:431
+gto.exceptions.PathIsUsed	yes	gto/index.py:196
+deep_translator.exceptions.TranslationNotFound	yes	deep_translator/baidu.py:103
+gto.exceptions.UnknownType	yes	gto/config.py:52
+apitools.base.py.exceptions.BadStatusCodeError	yes	apitools/base/py/http_wrapper.py:223
+kopf._cogs.clients.errors.APIServerError	yes	kopf/_cogs/clients/errors.py:189
+versioningit.errors.NoConfigFileError	yes	versioningit/core.py:183
+kopf._core.engines.activities.ActivityError	yes	kopf/_core/engines/activities.py:146
+platformio.package.exception.ManifestValidationError	yes	platformio/package/manifest/schema.py:38
+scenedetect._cli.config.OptionParseFailure	yes	scenedetect/_cli/config.py:99
+niquests.exceptions.JSONDecodeError	yes	niquests/models.py:1597
+hyperopt.exceptions.InvalidAnnotatedParameter	yes	hyperopt/fmin.py:525
+pytensor.graph.features.BadOptimization	no	debugmode.py:723 raises the subclass of the same name (debugmode.py:169), nothing makes this one itself
+yt.packages.requests.exceptions.Timeout	no	only its subclasses ConnectTimeout and ReadTimeout are raised, nothing makes it itself
+niquests.exceptions.UnrewindableBodyError	yes	niquests/utils.py:1016
+jh2.exceptions.NoSuchStreamError	yes	jh2/connection.py:770
+yt.wrapper.py_runner_helpers.YtStandardStreamAccessError	yes	yt/wrapper/py_runner_helpers.py:30
+sagemaker_studio.sql_engine._sqlalchemy_redshift_data_api.dbapi.exceptions.StatementLimitExceededError	yes	sagemaker_studio/sql_engine/_sqlalchemy_redshift_data_api/dbapi/exceptions.py:333
+niquests.exceptions.ChunkedEncodingError	yes	niquests/models.py:1294
+dashscope.errors.APITimeoutError	yes	dashscope/applications/agentstudio/streaming.py:69
+vercel.queue._internal.errors.ConsumerRegistryNotConfiguredError	yes	vercel/queue/_internal/response.py:68
+dashscope.applications.agentstudio.exceptions.StreamClosedError	yes	dashscope/applications/agentstudio/streaming.py:123
+gto.exceptions.NotImplementedInGTO	yes	gto/api.py:59
+ruyaml.constructor.DuplicateKeyFutureWarning	yes	ruyaml/constructor.py:312 (given as a warning)
+ruyaml.parser.ParserError	yes	ruyaml/parser.py:230
+sagemaker_studio.sql_engine._sqlalchemy_redshift_data_api.dbapi.exceptions.ClusterNotFoundError	yes	sagemaker_studio/sql_engine/_sqlalchemy_redshift_data_api/dbapi/client.py:292
+txtorcon.socks.TtlExpiredError	yes	txtorcon/socks.py:631 (made through the map of codes)
+kopf._core.actions.execution.TemporaryError	no	raised by the user's handlers, the package makes only its subclass HandlerChildrenRetry
+whatthepatch.exceptions.ParseException	yes	whatthepatch/patch.py:670
+ariadne.exceptions.WebSocketConnectionError	no	only caught (asgi/handlers/graphql_ws.py:271), the user raises it
+deep_translator.exceptions.MicrosoftAPIerror	yes	deep_translator/microsoft.py:106
+txtorcon.socks.HostUnreachableError	yes	txtorcon/socks.py:631 (made through the map of codes)
+amazon_transcribe.exceptions.LimitExceededException	yes	amazon_transcribe/deserialize.py:80
+yt.yson.common.YsonError	yes	yt/yson/common.py:10
+yt.common.YtError	yes	yt/cli/yt_binary.py:422 (fills inner_errors; the very first is cli/command_explain_id.py:12)
+strawberry_django.exceptions.MissingFieldArgumentError	yes	strawberry_django/fields/filter_order.py:60
+jh2.exceptions.StreamClosedError	yes	jh2/stream.py:351 (fills _events; the very first is connection.py:772)
+niquests.exceptions.SSLError	yes	niquests/adapters.py:980 (fills request; the very first is adapters.py:203)
+dashscope.errors.APIResponseValidationError	yes	dashscope/transport/sse.py:150
+asyncio_mqtt.error.MqttConnectError	yes	asyncio_mqtt/client.py:690
+niquests.exceptions.InvalidURL	yes	niquests/adapters.py:854
+strawberry_django.exceptions.ForbiddenFieldArgumentError	yes	strawberry_django/fields/filter_order.py:71
+returns.primitives.exceptions.UnwrapFailedError	yes	returns/maybe.py:381
+pytensor.gradient.GradientError	yes	pytensor/gradient.py:1959
+yt.wrapper.batch_execution.YtBatchRequestFailedError	yes	yt/wrapper/batch_execution.py:58
+kopf._core.engines.admission.AdmissionError	no	only looked at (engines/admission.py:234 and 242), the user's handler raises it
+rx.internal.exceptions.DisposedException	yes	rx/scheduler/eventloopscheduler.py:94
+vercel.queue._internal.client._DuplicateMessageRedirect	yes	vercel/queue/_internal/client.py:1094

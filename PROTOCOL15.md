@@ -77,3 +77,12 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 ## 27 Dec 2026: the round has started
 Commit of the scripts and of this file: f3c8693. Tool: 0d54f33df1b5897c2583b7e70d5736e42a1e1862. Packages: run 52017675889. Suites: run 52017682671, the ten.
 From here on neither the tool, nor the scripts, nor the marks change.
+
+## 27 Dec 2026: the packages are scored, every mark of them passes, and the 50 are drawn
+- 52017675889, all 60 projects (p15/score.md, p15/disagreements.tsv). P0: 56 complete, 4 without a result (chispa wants pyspark, dvc-render flatten_dict, aioredis distutils, botframework-connector aiohttp), passes. P1(a): 0 of 105 alarms false. P2: 0 of 105 real faults missed, with the limit said above.
+  P3: a fix for 102 of 105 crashes, all 102 work. P4: 8 of 958 not checked (0.8%), passes. P6: 5.7%, passes.
+- The 8 disagreements are read. All are "not checked", none is a wrong answer. Their constructors refuse the made-up values: plum-dispatch 2, dashscope 2, awkward 2, sagemaker-studio and kgb 1 each. The pool could not build them either.
+- The draw (p15/order.json, p15/judged.tsv, p15/drawn.json): 20, 20 and 10. All three groups are full from the 60, so no lot runs. Five classes were passed over because the library does not raise them itself; each stands with its reason in p15/judged.tsv.
+- For P7 the site is the first one that fills an attribute the tool names (the rule of PROTOCOL4.md, set before this round, and it helps us). Three classes therefore do not take their very first site: YtError, StreamClosedError of jh2 and SSLError of niquests.
+  Both places stand in p15/judged.tsv, and the number for the very first sites is reported beside the mark. No site of YsonError passes the `code` that the tool names, so it takes its first site and is expected to hold nothing.
+- The suites 52017682671 are not opened before the 50 cases are committed.
