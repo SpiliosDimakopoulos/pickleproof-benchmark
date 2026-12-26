@@ -69,3 +69,14 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 ## 26 Dec 2026: the round has started
 Commit of the scripts and of this file: 93efd6d. Tool: 4f3e5afe91f235b612d3737b0f9e3858706a4e44. Packages: run 51995539678. Suites: run 51995551905, the ten.
 From here on neither the tool, nor the scripts, nor the marks change.
+
+## 26 Dec 2026: the packages are scored and every mark of them passes, but P7 can not be measured, so round 12 gives no release
+- 51995539678, all 12 shards, all 60 projects (p13/score.md, p13/disagreements.tsv). P0: 59 complete, 1 without a result (pynput wants a screen), passes. P1(a): 0 of 276 alarms false. P2: 0 of 276 real faults missed, with the limit said above: the pool uses the same made-up values.
+  P3: a fix for 261 of 277 crashes, 260 of the 261 work. P4: 47 of 2041 not checked (2.3%), passes. P6: 1.3%, passes. More than half of the classes are of one project, openmed.
+- The 51 disagreements are read. None of them is a wrong answer that the pool shows. 32 are "not checked" of openmed, whose constructors refuse values that are not of their own kind. pyglet (8) wants a screen, and one more of its classes is not in the list of the tool.
+  The other "not checked" are appier 2, coredis 2, airflow, cassandra and prefect-cloud 1 each. Two names of cassandra.cqlengine.models can not be found again by their module. AirflowRuntimeError is called a crash and the pool could not build it, so nobody has checked that answer.
+- **P7 needs 10 classes that keep an object, at most 2 of one project. This list has 27 such classes, but in only four projects: openrouter 22, starlette-context 3, appier 1, prefect-cloud 1. So at most 6 can be drawn, and 8 good ones are needed.**
+  The rule was written before the round and does not say what happens then. The scorer calls it a failure. We do not draw more than 2 of a project, do not add packages and do not count 6 as if they were 10. All of that would be a change after a result.
+- **So P7 is not passed, the gate can not be passed, and round 12 gives no release, whatever the suites say.** This is no fault that was found in pickleproof, and it is no proof of it either: P7 has no result.
+- The cases by hand are not written in this round, as it was in PROTOCOL7.md and PROTOCOL8.md: they would cost much and could not change the answer. So P5 has no result here either. This is decided before any result of the suites was looked at. The suites are opened and reported.
+- What the next round has to say before it starts: where more classes come from when a group is not full.

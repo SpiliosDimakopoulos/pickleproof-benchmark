@@ -1,0 +1,4342 @@
+{
+ "crash": [
+  {
+   "project": "openmed",
+   "cls": "openmed.ner.exceptions.MissingDependencyError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_participant_sampling.ParticipantSamplingError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.model_card_privacy.PrivacyDisclosureError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.model_cache_policy.CacheIntegrityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.export_qualification.ExportQualificationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.model_integrity.ModelIntegrityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.suites.cblue_coverage.CblueProvenanceError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.deletion_verify.ArtifactNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.verify_pdf.RedactedTextRemovalError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-task-sdk",
+   "cls": "airflow.sdk.exceptions.TaskDeferred",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.interop.fhir.bulk.FHIRNDJSONLineError",
+   "carries": {}
+  },
+  {
+   "project": "openai-codex",
+   "cls": "openai_codex.errors.ServerBusyError",
+   "carries": {}
+  },
+  {
+   "project": "browserbase",
+   "cls": "browserbase.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "coredis",
+   "cls": "coredis.commands._validators.RequiredParameterError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.tools.argument_classifier.ArgumentClassifierValidationError",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.CacheError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.tools.argument_classifier.ArgumentClassifierError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.ResultSetError",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.MemoryError",
+   "carries": {}
+  },
+  {
+   "project": "coredis",
+   "cls": "coredis.exceptions.PersistenceError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.grounding.ecl.ECLValidationError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.ResultGetError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.image.ImageRedactionVerificationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.brief_context.BriefContextError",
+   "carries": {}
+  },
+  {
+   "project": "browserbase",
+   "cls": "browserbase.APIError",
+   "carries": {}
+  },
+  {
+   "project": "redisvl",
+   "cls": "redisvl.exceptions.PartialDeletionError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-task-sdk",
+   "cls": "airflow.sdk.exceptions.AirflowRescheduleException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.model_activation._PhaseFailure",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.language_pack_coherence.LanguagePackCoherenceError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.harness.DUARelationPromotionGateFailure",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.directid_release.DirectIDGateFailure",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.deletion_verify.FingerprintMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.batcher.BatcherClosedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.traces.fidelity.TraceFidelityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.tools.data_projection.DataProjectionValidationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.secret_files.SecretSourceError",
+   "carries": {}
+  },
+  {
+   "project": "qh3",
+   "cls": "qh3.quic.tls_bridge.QuicTlsBridgeError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.traces.jsonl.TraceJSONLLineError",
+   "carries": {}
+  },
+  {
+   "project": "coredis",
+   "cls": "coredis.exceptions.CommandSyntaxError",
+   "carries": {}
+  },
+  {
+   "project": "pycollada",
+   "cls": "collada.common.DaeError",
+   "carries": {}
+  },
+  {
+   "project": "pycollada",
+   "cls": "collada.common.DaeUnsupportedError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.SharedBrokerSendTaskError",
+   "carries": {}
+  },
+  {
+   "project": "coredis",
+   "cls": "coredis.commands._validators.MutuallyExclusiveParametersError",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.MemoryQuotaExceededError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.onnx.tensorrt_export.TensorRTQuantizationRejected",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.protocol_map.ProtocolDriftError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.portable_bundle.PortableBundleError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.deletion_verify.UnsafePathError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.guard.preflight.PreflightBlockedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.risk.budget.RiskBudgetExceeded",
+   "carries": {}
+  },
+  {
+   "project": "browserbase",
+   "cls": "browserbase.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.suites.chinese_clinical_ner.ChineseClinicalNerLeakageError",
+   "carries": {}
+  },
+  {
+   "project": "browserbase",
+   "cls": "browserbase.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.error.Error",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.deletion_verify.DeletionVerificationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.risk.differential_privacy.PrivacyBudgetExceeded",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.tokenizer_conformance.TokenizerConformanceError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.deletion_verify.DeletionTransactionError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.SharedBrokerListenError",
+   "carries": {}
+  },
+  {
+   "project": "composio-client",
+   "cls": "composio_client._exceptions.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "composio-client",
+   "cls": "composio_client._exceptions.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.ecg.annotation_privacy.AnnotationPrivacyError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.MCPDestinationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.digest.DigestLimitExceededError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.synthetic.governance.SyntheticReleaseBlockedError",
+   "carries": {}
+  },
+  {
+   "project": "appier",
+   "cls": "appier.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "composio-client",
+   "cls": "composio_client._exceptions.UnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.resilience.CircuitBreakerOpenError",
+   "carries": {}
+  },
+  {
+   "project": "pycollada",
+   "cls": "collada.scene.DaeInstanceNotLoadedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.relations.directionality.InvalidRelationDirectionError",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.VectorSearchError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.plugins.conformance.PluginConformanceError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.native_intake.NativeIntakeError",
+   "carries": {}
+  },
+  {
+   "project": "browserbase",
+   "cls": "browserbase.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "browserbase",
+   "cls": "browserbase.APIResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.interop.fhir.bulk._BulkResourceRejected",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.mcp.workflow.ClinicalStageOrderError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.SessionConfigConflictError",
+   "carries": {}
+  },
+  {
+   "project": "browserbase",
+   "cls": "browserbase.APIStatusError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.onnx.webgpu_gate.WebGpuFp16GateError",
+   "carries": {}
+  },
+  {
+   "project": "pyshacl",
+   "cls": "pyshacl.errors.ConstraintLoadWarning",
+   "carries": {}
+  },
+  {
+   "project": "composio-client",
+   "cls": "composio_client._exceptions.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker._response.MissingStreamClassError",
+   "carries": {}
+  },
+  {
+   "project": "github-copilot-sdk",
+   "cls": "copilot._jsonrpc.JsonRpcError",
+   "carries": {}
+  },
+  {
+   "project": "browserbase",
+   "cls": "browserbase.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.job_recovery.StaleLeaseError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-task-sdk",
+   "cls": "airflow.sdk.exceptions.TaskAlreadyInTaskGroup",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.api_compatibility.APICompatibilityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.store.deadlines.StoreWaitError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.warm_pool.WarmPoolClosedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.job_bounds.BulkJobsSaturatedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.record_migrations.RecordMigrationRefused",
+   "carries": {}
+  },
+  {
+   "project": "composio-client",
+   "cls": "composio_client._exceptions.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ApiKeyNotProvidedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_label_coverage.FederatedLabelCoverageError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.ambient_corrections.ReviewConflict",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.utils.gateway.InputValidationError",
+   "carries": {}
+  },
+  {
+   "project": "pyshacl",
+   "cls": "pyshacl.errors.ShapeRecursionWarning",
+   "carries": {}
+  },
+  {
+   "project": "pycollada",
+   "cls": "collada.common.DaeMalformedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.exporters.fhir.exchange.FHIRValidationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.suites.chinese_clinical_ner.ChineseClinicalNerContractError",
+   "carries": {}
+  },
+  {
+   "project": "ably",
+   "cls": "ably.sync.util.exceptions.AblyException",
+   "carries": {}
+  },
+  {
+   "project": "browserbase",
+   "cls": "browserbase.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.backpressure.BackpressureError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ToolVersionRequiredError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.interop.fhir.versions.UnsupportedFHIRFieldError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.core.models.tool_router_session_files._UrlFetchError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.languages.offline_bundle.OfflineBundleError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_egress_report.FederatedEgressError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.TaskiqResultTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.clinical_privacy_release.ClinicalPrivacyGateFailure",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.relations.directionality.UnknownRelationTypeError",
+   "carries": {}
+  },
+  {
+   "project": "rerun-sdk",
+   "cls": "rerun.error_utils.RerunMissingDependencyError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.store.deadlines.StoreDeadlineExceededError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.FunctionFailure",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.summary_input.SummaryInputValidationError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.TaskBrokerMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "starlette-context",
+   "cls": "starlette_context.errors.ContextDoesNotExistError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.mcp.authorization_conformance.ConformanceCoverageError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_key_compromise.KeyCompromiseHoldError",
+   "carries": {}
+  },
+  {
+   "project": "openai-codex",
+   "cls": "openai_codex.errors.InternalRpcError",
+   "carries": {}
+  },
+  {
+   "project": "openai-codex",
+   "cls": "openai_codex.errors.JsonRpcError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.TaskRejectedError",
+   "carries": {}
+  },
+  {
+   "project": "pycollada",
+   "cls": "collada.common.DaeIncompleteError",
+   "carries": {}
+  },
+  {
+   "project": "ably",
+   "cls": "ably.util.exceptions.AblyAuthException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.relations.directionality.DirectionalityError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.TaskiqError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.job_admission.JobQueueFullError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.deletion_verify.AmbiguousPathError",
+   "carries": {}
+  },
+  {
+   "project": "pytube",
+   "cls": "pytube.exceptions.PlaylistUnavailable",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_client_runner.FederatedTrainingStop",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.admission.PrincipalAdmissionLimited",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ToolInputRequiredError",
+   "carries": {}
+  },
+  {
+   "project": "coredis",
+   "cls": "coredis.commands._validators.MutuallyInclusiveParametersMissing",
+   "carries": {}
+  },
+  {
+   "project": "asciinema",
+   "cls": "asciinema.api.APIError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.language_pack_activation.LanguageBundleActivationError",
+   "carries": {}
+  },
+  {
+   "project": "openai-codex",
+   "cls": "openai_codex.errors.InvalidRequestError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.BrokerError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.metadata_scrub.MetadataScrubError",
+   "carries": {}
+  },
+  {
+   "project": "tokenspeed-triton",
+   "cls": "tokenspeed_triton._filecheck.MatchError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.models.clinical_slm_templates.ClinicalSLMTemplateDigestMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.APIError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.summary_length_budget.SummaryLengthBudgetError",
+   "carries": {}
+  },
+  {
+   "project": "openai-codex",
+   "cls": "openai_codex.errors.ParseError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.security.adversarial.AdversarialSuiteValidationError",
+   "carries": {}
+  },
+  {
+   "project": "browserbase",
+   "cls": "browserbase.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.reviewed_local_evidence.ReviewAdmissionError",
+   "carries": {}
+  },
+  {
+   "project": "openai-codex",
+   "cls": "openai_codex.errors.InvalidParamsError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.store.deadlines.StoreBusyError",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.verify_pdf.RedactionFidelityError",
+   "carries": {}
+  },
+  {
+   "project": "coredis",
+   "cls": "coredis.exceptions.ReplicationError",
+   "carries": {}
+  },
+  {
+   "project": "pycollada",
+   "cls": "collada.common.DaeSaveValidationError",
+   "carries": {}
+  },
+  {
+   "project": "appier",
+   "cls": "appier.exceptions.ValidationInternalError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-task-sdk",
+   "cls": "airflow.sdk.exceptions.AirflowRuntimeError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.annotation.toolkit.AnnotationValidationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.terminology_cache.StaleTerminologyError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.surrogate_key_provider.MissingSurrogateKeyCapabilityError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.ListenError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.SecurityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.summarize.SummarizationLeakageError",
+   "carries": {}
+  },
+  {
+   "project": "browserbase",
+   "cls": "browserbase.UnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.synthetic.hl7v2_messages.HL7V2SynthesisError",
+   "carries": {}
+  },
+  {
+   "project": "openai-codex",
+   "cls": "openai_codex.errors.RetryLimitExceededError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.risk.budget.DPSurrogateBudgetExceeded",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.brief_cancellation.BriefInterrupted",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.traces.parallel.TraceProcessingError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-task-sdk",
+   "cls": "airflow.sdk.exceptions.DagRunTriggerException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.summary_section_plan.SummarySectionPlanError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.apple_contract.AppleContractError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.VersionSelectionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.result_scope.ResultQuarantinedError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-task-sdk",
+   "cls": "airflow.sdk.exceptions.AirflowInactiveAssetInInletOrOutletException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.tool_inventory.ToolInventoryError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.deletion_verify.EvidenceWriteError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.portable_bundle._Refusal",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.tools.argument_classifier.ArgumentClassificationCoverageError",
+   "carries": {}
+  },
+  {
+   "project": "pycollada",
+   "cls": "collada.common.DaeBrokenRefError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.revocation.AuthorityDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_pooled_eval.PooledEvaluationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.guard.operational_limits.JsonStructureLimitError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.deletion_verify.ArtifactAccessError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.relations.directionality.InvalidEndpointTypeError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.ResultBackendError",
+   "carries": {}
+  },
+  {
+   "project": "tokenspeed-triton",
+   "cls": "tokenspeed_triton.language.semantic.IncompatibleTypeErrorImpl",
+   "carries": {}
+  },
+  {
+   "project": "redisvl",
+   "cls": "redisvl.mcp.errors.RedisVLMCPError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.onnx.ram_budget.RamBudgetExceeded",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.runtime.StreamDeadlineExceeded",
+   "carries": {}
+  },
+  {
+   "project": "openai-codex",
+   "cls": "openai_codex.errors.CodexRpcError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.rdp_accountant.RdpAccountantError",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker._response.StreamAlreadyConsumed",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.site_budget.SiteBudgetRefused",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.portable_bundle_calibration.DecisionCalibrationError",
+   "carries": {}
+  },
+  {
+   "project": "composio-client",
+   "cls": "composio_client._exceptions.APIResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "coredis",
+   "cls": "coredis.exceptions.CommandNotSupportedError",
+   "carries": {}
+  },
+  {
+   "project": "composio-client",
+   "cls": "composio_client._exceptions.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.risk.exception_budget.ExceptionBudgetExceeded",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.traces.jsonl.TraceJSONLTransformError",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "composio-client",
+   "cls": "composio_client._exceptions.APIStatusError",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.NetworkError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.capabilities.MissingOptionalDependencyError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.UserApiKeyNotProvidedError",
+   "carries": {}
+  },
+  {
+   "project": "ably",
+   "cls": "ably.sync.util.exceptions.AblyAuthException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.admission.AdmissionRejected",
+   "carries": {}
+  },
+  {
+   "project": "ably",
+   "cls": "ably.sync.util.exceptions.IncompatibleClientIdException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.compatibility.IncompatibleStateError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.native_intake._Hold",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.runtime.ModelNotServedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.replica_state.ReplicaComponentUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.synthetic.cda_documents.CdaSynthesisError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.model_activation.ModelActivationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_update_encoding.FederatedUpdateEncodingError",
+   "carries": {}
+  },
+  {
+   "project": "prefect-cloud",
+   "cls": "prefect_cloud.utilities.exception.ObjectAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "browserbase",
+   "cls": "browserbase.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.ScheduledTaskCancelledError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.deletion_verify.InvalidDeletionRequest",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-task-sdk",
+   "cls": "airflow.sdk.exceptions.DownstreamTasksSkipped",
+   "carries": {}
+  },
+  {
+   "project": "github-copilot-sdk",
+   "cls": "copilot.canvas.CanvasError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_roster.FederatedRosterError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.harness.RelationGateFailure",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.admission.AdmissionSaturated",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.ResultIsReadyError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.EnumStringNotFound",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.APITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.execution_plan.ExecutionConstraintsError",
+   "carries": {}
+  },
+  {
+   "project": "browserbase",
+   "cls": "browserbase._response.MissingStreamClassError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.onnx.openvino_export.OpenVinoQuantizationRejected",
+   "carries": {}
+  },
+  {
+   "project": "rerun-sdk",
+   "cls": "rerun.error_utils.RerunIncompatibleDependencyVersionError",
+   "carries": {}
+  },
+  {
+   "project": "repoze-lru",
+   "cls": "repoze.lru.CacheMaxsizeRequired",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.keyed_digest.DigestKeyError",
+   "carries": {}
+  },
+  {
+   "project": "pyshacl",
+   "cls": "pyshacl.errors.ValidationWarning",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.render_pdf.PdfRenderVerificationError",
+   "carries": {}
+  },
+  {
+   "project": "composio-client",
+   "cls": "composio_client._exceptions.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "warcio",
+   "cls": "warcio.statusandheaders.StatusAndHeadersParserException",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.MemoryNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_accountant_checkpoint.AccountantCheckpointError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.job_admission.JobTooManyDocumentsError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.compliance.data_use.DataUsePolicyViolation",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.warm_pool.WarmPoolBackpressureError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.cli.agent_tools.AgentToolsCliError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.compliance.governance.training_use_policy.TrainingUsePolicyViolation",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.relations.directionality.RelationShapeError",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.ConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.render_pdf.PdfLayoutFidelityError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-task-sdk",
+   "cls": "airflow.sdk.exceptions.TaskAwaitingInput",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.exceptions.MissingDependencyError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.risk.budget.BudgetExceeded",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.ner.families.zero_shot_export.ZeroShotRequestError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_holdout_split.FederatedHoldoutSplitError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.flaky.NondeterministicGateRunError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-task-sdk",
+   "cls": "airflow.sdk.exceptions.XComNotFound",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.processing.tokenization.DictionaryEntryValidationError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.HTTPError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.SendTaskError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.UnknownTaskError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.job_admission.JobTooLargeError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.tools.data_projection.DataProjectionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.interop.fhir_capability_preflight.CapabilityStatementError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.private_candidate_quant_gate.PrivateCandidateQuantGateError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.tool_catalog_diff.ToolCatalogDiffError",
+   "carries": {}
+  },
+  {
+   "project": "composio-client",
+   "cls": "composio_client._exceptions.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "openai-codex",
+   "cls": "openai_codex.errors.MethodNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "browserbase",
+   "cls": "browserbase._response.StreamAlreadyConsumed",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.compliance.assurance.training_environment.TrainingEnvironmentLockError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.exceptions.NoResultError",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.MemoryCorruptionError",
+   "carries": {}
+  },
+  {
+   "project": "ably",
+   "cls": "ably.util.exceptions.IncompatibleClientIdException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.device_capabilities.DeviceCapabilityError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.connection.ProtocolVersionUnsupported",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-task-sdk",
+   "cls": "airflow.sdk.execution_time.comms.DeadlockImminentError",
+   "carries": {}
+  },
+  {
+   "project": "composio-client",
+   "cls": "composio_client._exceptions.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "pytube",
+   "cls": "pytube.exceptions.RegexMatchError",
+   "carries": {}
+  },
+  {
+   "project": "ably",
+   "cls": "ably.util.exceptions.AblyException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.interop.ingest.pipeline._WriteRejected",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.privacy.mask_lineage._ArithmeticLimit",
+   "carries": {}
+  }
+ ],
+ "fine": [
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.compatibility.FederatedCompatibilityError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ComposioError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.cli.service_recovery.ServiceRecoveryError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.models.clinical_slm_templates.ClinicalSLMTemplateError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.InvalidEnum",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.security.MetadataDiscoveryError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ResourceError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.privacy_gateway.PrivacyTripwireViolation",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.InvalidLockFile",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.UnavailableErrorMessage",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.models.clinical_slm_manifest.ClinicalSLMValidationError",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.plotting.errors.RenderWindowUnavailable",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.privacy_gateway.PrivacyTransportError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.rdp_adapters.RenyiAdapterError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.dicom.DicomDeidentificationError",
+   "carries": {}
+  },
+  {
+   "project": "pyshacl",
+   "cls": "pyshacl.errors.ConstraintLoadError",
+   "carries": {}
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.oautherrorresponse.OAuthErrorResponse",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.native_review_packets.NativeReviewIncompleteError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.dp_mechanism.FederatedDpError",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.DatabaseError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.offset_properties.OffsetProjectionError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.RequestValidationException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.processing.tokenization.DictionarySizeLimitError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.processing.text.InputComplexityError",
+   "carries": {}
+  },
+  {
+   "project": "pyscaffold",
+   "cls": "pyscaffold.exceptions.GitNotConfigured",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.policy.PolicyCompilationError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.EntityIDError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-task-sdk",
+   "cls": "airflow.sdk.definitions._internal.expandinput._NotFullyPopulated",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.round_replay.FederatedRoundReplayError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.compliance.audit_envelope.AuditEnvelopeValidationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.approvals.tokens.ApprovalReplayError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.WebhookSignatureVerificationError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.InvalidEntityIdError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ComposioSharedConnectionNotAccessibleError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.custom_recognizer.CustomRecognizerInputError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.signing_keys.KeyringIntegrityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.delegation.DelegationValidationError",
+   "carries": {}
+  },
+  {
+   "project": "composio-client",
+   "cls": "composio_client._exceptions.APITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "qh3",
+   "cls": "qh3.h3.connection.FrameUnexpected",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.WriteTimeoutErrorMessage",
+   "carries": {}
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.utils.retries.TemporaryError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.approvals.restore_reconciliation.RestoreReconciliationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.bmp_dimensions.BmpDimensionsError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.robust_aggregate.RobustAggregationError",
+   "carries": {}
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.openroutererror.OpenRouterError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.security.InvalidRedirectURIError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.signing_keys.RetiredSigningKeyError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.evidence_packet.EvidencePacketValidationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.image_header.ImageHeaderError",
+   "carries": {}
+  },
+  {
+   "project": "warcio",
+   "cls": "warcio.bufferedreaders.ChunkedDataException",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ProcessorError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ComposioConnectedAccountRevocationNotSupportedError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.PluginError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.audio_resample_plan.AudioResamplePlanError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.errors.PolicyError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.audit_continuity.AuditContinuityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.decision_server.DecisionServerUnsupportedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.cli.governed_workflows.WorkflowCLIError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.models.clinical_slm_manifest.ClinicalSLMArtifactError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.TruncateError",
+   "carries": {}
+  },
+  {
+   "project": "aws-embedded-metrics",
+   "cls": "aws_embedded_metrics.exceptions.InvalidDimensionError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.RemoteFileDownloadError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.security.PKCEError",
+   "carries": {}
+  },
+  {
+   "project": "pyshacl",
+   "cls": "pyshacl.errors.ShapeLoadError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.InvalidTriggerFilters",
+   "carries": {}
+  },
+  {
+   "project": "influxdb",
+   "cls": "influxdb.exceptions.InfluxDBClientError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.delegation.DelegationExpiredError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.delegation.DelegationScopeError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.dicom_transfer_syntax.TransferSyntaxError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.compliance.governance.contribution_ledger.ContributionLedgerError",
+   "carries": {}
+  },
+  {
+   "project": "qh3",
+   "cls": "qh3.h3.connection.QpackDecoderStreamError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.image_geometry.ImageGeometryError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.BlockedInternalUrlError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_compatibility.FederatedRequirementError",
+   "carries": {}
+  },
+  {
+   "project": "qh3",
+   "cls": "qh3.h3.connection.ClosedCriticalStream",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.security.StateChangePermissionError",
+   "carries": {}
+  },
+  {
+   "project": "langchain-experimental",
+   "cls": "langchain_experimental.comprehend_moderation.base_moderation_exceptions.ModerationPromptSafetyError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.TriggerError",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.core.errors.PyVistaAttributeError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.connection.ConnectionShutdown",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.delegation.DelegationChainError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.security.MCPGatewaySecurityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.registry.naaccr.NAACCRProjectionError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.InvalidConnectedAccount",
+   "carries": {}
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.openrouterdefaulterror.OpenRouterDefaultError",
+   "carries": {}
+  },
+  {
+   "project": "influxdb",
+   "cls": "influxdb.exceptions.InfluxDBServerError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.claim_integrity.ClaimIntegrityError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.UnsafePathComponentError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_weighting_sensitivity.WeightingSensitivityError",
+   "carries": {}
+  },
+  {
+   "project": "pyscaffold",
+   "cls": "pyscaffold.exceptions.PyScaffoldTooOld",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.delegation.DelegationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.agent_run_summary_fixtures.AgentRunSummaryFixtureError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.synthetic.burned_in.BurnedInFontUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.TriggerSubscriptionAuthError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.SensitiveFilePathBlockedError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.VersionError",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "coredis",
+   "cls": "coredis.exceptions.ClusterDownError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.cqlengine.query.LWTException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.errors.LegacyRootedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.interop.omop_rollback_manifest.OmopRollbackManifestError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq",
+   "cls": "taskiq.serialization._UnpickleableExceptionWrapper",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.locale_tag.LocaleTagError",
+   "carries": {}
+  },
+  {
+   "project": "pyscaffold",
+   "cls": "pyscaffold.extensions.venv.NotInstalled",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.pdf_geometry.PdfGeometryError",
+   "carries": {}
+  },
+  {
+   "project": "usaddress-scourgify",
+   "cls": "scourgify.exceptions.AmbiguousAddressError",
+   "carries": {}
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.no_response_error.NoResponseError",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.LLMError",
+   "carries": {}
+  },
+  {
+   "project": "usaddress-scourgify",
+   "cls": "scourgify.exceptions.IncompleteAddressError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.idempotency.IdempotencyError",
+   "carries": {}
+  },
+  {
+   "project": "qh3",
+   "cls": "qh3.h3.connection.QpackDecompressionFailed",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.dicom_waveform.DicomWaveformError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.event_attributes.EventAttributeError",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.plotting.errors.InvalidCameraError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.dropout_recovery.DropoutRecoveryError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.decision_qualification.DecisionQualificationError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.WebhookPayloadError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.models.clinical_slm_memory.ClinicalSLMMemoryValidationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.job_recovery.ReplayRefusedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.errors.MissingExtraError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.errors.InternalError",
+   "carries": {}
+  },
+  {
+   "project": "warp-lang",
+   "cls": "warp._src.codegen.WarpCodegenKeyError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.cli.airgap_rehearsal.RehearsalReportError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.SyntaxException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.grants.CapabilityGrantKeyError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.NoItemsFound",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.CDCWriteFailure",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.webp_dimensions.WebpDimensionsError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.sealed_federated_client.SealedNetworkEgressError",
+   "carries": {}
+  },
+  {
+   "project": "coredis",
+   "cls": "coredis.exceptions.ClusterTransactionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.delegation.DelegationVerificationError",
+   "carries": {}
+  },
+  {
+   "project": "redisvl",
+   "cls": "redisvl.exceptions.SchemaValidationError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.InvalidVersionString",
+   "carries": {}
+  },
+  {
+   "project": "qh3",
+   "cls": "qh3.h3.connection.ProtocolError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.InvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.InvalidParams",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.workflows.abstraction_evidence.AbstractionEvidenceError",
+   "carries": {}
+  },
+  {
+   "project": "vobject",
+   "cls": "vobject.base.NativeError",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.DependencyError",
+   "carries": {}
+  },
+  {
+   "project": "warp-lang",
+   "cls": "warp._src.codegen.WarpCodegenTypeError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.languages.dialect_abstention.DialectRouteError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.mcp.upstream_endpoint_policy.UpstreamEndpointConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "warp-lang",
+   "cls": "warp._src.codegen.WarpCodegenAttributeError",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.core.errors.PointSetDimensionReductionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.job_recovery.JobRecoveryError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.TriggerTypeNotFound",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.script_detect.EncodingInputLimitError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.service_recovery_drill.RecoveryDrillError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.local_trainer.FederatedLocalTrainingError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.workflows.cohort_criterion_evidence.CohortExplanationError",
+   "carries": {}
+  },
+  {
+   "project": "pyscaffold",
+   "cls": "pyscaffold.exceptions.DirectoryDoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.security.MCPConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "loky",
+   "cls": "loky.process_executor._RemoteTraceback",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.EmbeddingError",
+   "carries": {}
+  },
+  {
+   "project": "coredis",
+   "cls": "coredis.exceptions.ClusterCrossSlotError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.diagnostics._Interrupted",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.guard.query_safety.QuerySafetyError",
+   "carries": {}
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.createprivateendpoint.UnprocessableEntity",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.decision_server.DecisionServerError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.grants.CapabilityGrantValidationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.security.injection_guard.PromptInjectionDetected",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.wfdb.WfdbError",
+   "carries": {}
+  },
+  {
+   "project": "pyscaffold",
+   "cls": "pyscaffold.exceptions.ImpossibleToFindConfigDir",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.summary_section_plan._PlanInputError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.runtime_session._Abstain",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.core.errors.PointSetCellOperationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.access_events.AccessEventError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.kit_release.KitReleaseError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.errors.InputError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_artifact_purge.FederatedPurgeBlockedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.sealed_federated_client.SealedEvaluationError",
+   "carries": {}
+  },
+  {
+   "project": "scrubadub",
+   "cls": "scrubadub.exceptions.InvalidReplaceWith",
+   "carries": {}
+  },
+  {
+   "project": "vobject",
+   "cls": "vobject.base.VObjectError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.schema_compatibility.SchemaCompatibilityError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.ClientWriteError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.security.adversarial.AdversarialSuiteFailure",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.approvals.tokens.ApprovalExpiredError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ActionError",
+   "carries": {}
+  },
+  {
+   "project": "coredis",
+   "cls": "coredis.exceptions.UnknownCommandError",
+   "carries": {}
+  },
+  {
+   "project": "aws-embedded-metrics",
+   "cls": "aws_embedded_metrics.exceptions.InvalidMetricError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ComposioSharedAccessDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.task_packs.TaskPackError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.synthetic.burned_in.BurnedInShapingUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.guard.dataset.DatasetUploadBlockedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.privacy.pixel_coverage._GateFailure",
+   "carries": {}
+  },
+  {
+   "project": "composio-client",
+   "cls": "composio_client._exceptions.APIError",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.UnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-task-sdk",
+   "cls": "airflow.sdk.execution_time.coordinator.TaskLaunchError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.approvals.tokens.ApprovalReviewerRoleMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.cli._output.CliError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.approvals.tokens.ApprovalTokenValidationError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.SDKError",
+   "carries": {}
+  },
+  {
+   "project": "qh3",
+   "cls": "qh3.h3.connection.FrameError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.models.clinical_slm_templates.ClinicalSLMTemplateValidationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.aggregate_commitment.AggregateCommitmentError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ErrorProcessingToolExecutionRequest",
+   "carries": {}
+  },
+  {
+   "project": "vobject",
+   "cls": "vobject.base.ParseError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.processing.text.InputTypeError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.SDKFileNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.OverloadedErrorMessage",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_lora_aggregation.LoraAggregationError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.InvalidSchemaError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.voice_embeddings.VoiceEmbeddingError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.attestation.NoEgressAttestationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.artifact_reference.ArtifactReferenceError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.wav_metadata.WavMetadataError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ToolkitError",
+   "carries": {}
+  },
+  {
+   "project": "aws-embedded-metrics",
+   "cls": "aws_embedded_metrics.exceptions.DimensionSetExceededError",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.cli.exceptions.TinkerCliError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.interop.lineage.nlp_omop_writes.NlpOmopStagingError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.cross_site_drift.CrossSiteDriftError",
+   "carries": {}
+  },
+  {
+   "project": "tokenspeed-triton",
+   "cls": "tokenspeed_triton.runtime.errors.PTXASError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.ServerError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.InvalidExecuteFunctionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.mechanism_compatibility.FederatedMechanismCompatibilityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.service_release.ServiceReleaseError",
+   "carries": {}
+  },
+  {
+   "project": "usaddress-scourgify",
+   "cls": "scourgify.exceptions.UnParseableAddressError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.security.MissingScopeError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.IntegrationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.dp_budget_policy.DPBudgetPolicyRejected",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.recovery.RecoveryError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.security.ToolPolicyError",
+   "carries": {}
+  },
+  {
+   "project": "warcio",
+   "cls": "warcio.exceptions.ArchiveLoadFailed",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.identity.FederatedIdentityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.secure_shares.SecureAggregationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.cohort.circe.CirceLimitError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.egress.EgressDenied",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.review_packet_privacy.ReviewPacketPrivacyBlocked",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.interop.omop.vocabulary_write_gate.VocabularyWriteGateError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.citation_boundaries.CitationBoundaryError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ApiKeyError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.cli.airgap_rehearsal.RehearsalError",
+   "carries": {}
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.createprivateendpoint.Conflict",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ComposioClientError",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker._exceptions._AuthFlowError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.models.clinical_slm_templates.ClinicalSLMTemplateSubstitutionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.redaction_admission.RedactionAdmissionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.approvals.tokens.ApprovalNotYetValidError",
+   "carries": {}
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.createprivateendpoint.NotFound",
+   "carries": {}
+  },
+  {
+   "project": "langchain-experimental",
+   "cls": "langchain_experimental.comprehend_moderation.base_moderation_exceptions.ModerationToxicityError",
+   "carries": {}
+  },
+  {
+   "project": "vobject",
+   "cls": "vobject.errors.ValidateError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.workflows.prior_auth_completeness.PriorAuthCompletenessError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.interop.omop.sqlite_committer.OmopDatabaseError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.decision_interop.DecisionRequestShapeError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.AlreadyExistsException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.diagnostics._LimitReached",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.iso_bmff.BmffPreflightError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.private_artifact_guard.PrivateArtifactGuardError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.cli.multimodal_inference.SessionRefusal",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.errors.CapabilityError",
+   "carries": {}
+  },
+  {
+   "project": "tokenspeed-triton",
+   "cls": "tokenspeed_triton.runtime.errors.AutotunerError",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.core.errors.MissingDataError",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.core.errors.InvalidMeshError",
+   "carries": {}
+  },
+  {
+   "project": "vobject",
+   "cls": "vobject.errors.AmbiguousTimeError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.run_invariants.RunInvariantError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.required_audit.RequiredAuditStoreError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.capabilities.FederatedCapabilityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.guard.session_hook.SessionTraceError",
+   "carries": {}
+  },
+  {
+   "project": "vobject",
+   "cls": "vobject.errors.NativeError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.errors.InferenceError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.signing_keys.UnknownSigningKeyError",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.core.errors.PointSetNotSupported",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.ConfigurationException",
+   "carries": {}
+  },
+  {
+   "project": "browserbase",
+   "cls": "browserbase.APITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.ErrorMessageSub",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.summarize_backends.LocalSummarizerPackageError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.synthetic.burned_in.BurnedInFontError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.fixed_point.FixedPointCodecError",
+   "carries": {}
+  },
+  {
+   "project": "qh3",
+   "cls": "qh3.h3.connection.StreamCreationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.streaming.speech.providers.SpeechProviderError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.mcp.consent_receipts.ConsentReceiptStoreError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.compatibility.CompatibilityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.mlx.maple.MapleResponseError",
+   "carries": {}
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.utils.retries.PermanentError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.registry.naaccr.NAACCRDictionaryError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.approvals.tokens.ApprovalTokenError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.mcp.upstream_endpoint_policy.UpstreamEndpointResolutionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.schemas.policy_receipt.PolicyReceiptError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.script_detect.UnsupportedIngestionEncodingError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ErrorUploadingFile",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.brief._Stop",
+   "carries": {}
+  },
+  {
+   "project": "vobject",
+   "cls": "vobject.base.ValidateError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.grants.CapabilityGrantVerificationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.required_audit.RequiredAuditError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.errors.ConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.grants.CapabilityGrantExpiredError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.JSONSchemaRefResolutionError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.FileUploadAbortedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.tool_catalog_binding.ToolCatalogReviewRequired",
+   "carries": {}
+  },
+  {
+   "project": "usaddress-scourgify",
+   "cls": "scourgify.exceptions.AddressValidationError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ConnectedAccountError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.webhook_replay.ReplayLedgerError",
+   "carries": {}
+  },
+  {
+   "project": "scrubadub",
+   "cls": "scrubadub.exceptions.FilthMergeError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.interop.lineage.fhir_omop_writes.FhirOmopLineageError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.workflows.session.EvaluationSessionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.custom_recognizer.CustomRecognizerLimitError",
+   "carries": {}
+  },
+  {
+   "project": "scrubadub",
+   "cls": "scrubadub.exceptions.UnicodeRequired",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.cli.airgap_rehearsal.InjectedFault",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.reviewer_handoff.ReviewerHandoffError",
+   "carries": {}
+  },
+  {
+   "project": "vobject",
+   "cls": "vobject.errors.VObjectError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.mcp.upstream_endpoint_policy.UpstreamEndpointRedirectError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.decision_server.DecisionServerTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.interop.fhir.smart_custody.SmartCustodyError",
+   "carries": {}
+  },
+  {
+   "project": "qh3",
+   "cls": "qh3.h3.connection.FieldSectionTooLarge",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.connection.ConnectionException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.agent_trace_fixtures.AgentTraceFixtureError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.frame_sampling_manifest.FrameSamplingManifestError",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.core.errors.AmbiguousDataError",
+   "carries": {}
+  },
+  {
+   "project": "pyshacl",
+   "cls": "pyshacl.errors.ValidationFailure",
+   "carries": {}
+  },
+  {
+   "project": "aws-embedded-metrics",
+   "cls": "aws_embedded_metrics.exceptions.InvalidTimestampError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.security.InsecureRemoteURLError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.processing.text.InputEncodingError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.errors.ErrorEnvelopeError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.models.clinical_slm_memory.ClinicalSLMMemoryError",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.core.errors.CellSizeError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.models.clinical_slm_capabilities.ClinicalSLMCapabilityError",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.lib.retryable_exception.RetryableException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.asr_hallucination.AsrHallucinationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.security.PromptInjectionError",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.languages.offline_bundle._CheckFailure",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.FileUploadPathNotAllowedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.portable_bundle_adapters.PortableBundleAdapterError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.diagnostics._Signal",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.compliance.audit_envelope.AuditEnvelopeError",
+   "carries": {}
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.batcherrorresponse.BatchErrorResponse",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.store.postgres._PostgresTLSRequired",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.tools.argument_classifier.ArgumentDispatchBlockedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.exchange_record_schemas.ExchangeRecordSchemaError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.risk.budget_migration.BudgetMigrationRejected",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ComposioConnectedAccountNotRevokableError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.tiff_metadata.TiffMetadataError",
+   "carries": {}
+  },
+  {
+   "project": "pyshacl",
+   "cls": "pyshacl.errors.RuleLoadError",
+   "carries": {}
+  },
+  {
+   "project": "scrubadub",
+   "cls": "scrubadub.exceptions.UnexpectedFilth",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.torch.awq_grounding.GroundingAwqRejected",
+   "carries": {}
+  },
+  {
+   "project": "repoze-lru",
+   "cls": "repoze.lru.CacheSizeMustBeGreaterThanZero",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.core.errors.DeprecationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.tool_catalog_binding.ToolCatalogBindingError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.approvals.tokens.ApprovalKeyError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.processing.tokenization.DictionaryEntryLimitError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.recovery._Stop",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.BadCredentials",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.interop.fhir.write_client.FHIRWriteError",
+   "carries": {}
+  },
+  {
+   "project": "lifelines",
+   "cls": "lifelines.exceptions.ConvergenceError",
+   "carries": {}
+  },
+  {
+   "project": "langchain-experimental",
+   "cls": "langchain_experimental.comprehend_moderation.base_moderation_exceptions.ModerationPiiError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.WriteFailureMessage",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.TriggerSubscriptionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.continuation_auth.ContinuationError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.InvalidPusherClusterError",
+   "carries": {}
+  },
+  {
+   "project": "qh3",
+   "cls": "qh3.h3.connection.SettingsError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.processing.text.InputSizeError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.suites.private_learning.PrivateLearningProtocolError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.decision_server.DecisionServerConflictError",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.APIResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.connection.CrcMismatchException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.compliance.audit_envelope.AuditEnvelopeBoundsError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.processing.tokenization.DictionarySourceError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ComposioLegacyConnectedAccountsEndpointRetiredError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.workflows.recovery.RecoveryError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.signing_keys.SigningKeyError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.runtime.resource_budget.ResourceBudgetError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.privacy_gateway.PrivacyPolicyViolation",
+   "carries": {}
+  },
+  {
+   "project": "langchain-experimental",
+   "cls": "langchain_experimental.prompt_injection_identifier.hugging_face_identifier.PromptInjectionException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.compliance.audit_envelope.AuditEnvelopeSignatureError",
+   "carries": {}
+  },
+  {
+   "project": "qh3",
+   "cls": "qh3.h3.connection.QpackEncoderStreamError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.approval_evidence.ApprovalEvidenceError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.models.clinical_slm_manifest.ClinicalSLMArtifactMissingError",
+   "carries": {}
+  },
+  {
+   "project": "warp-lang",
+   "cls": "warp._src.codegen.WarpCodegenIndexError",
+   "carries": {}
+  },
+  {
+   "project": "appier",
+   "cls": "appier.exceptions.BaseInternalError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.round_manifest.FederatedRoundManifestError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.event_sequence.EventSequenceError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ResponseTooLargeError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.grants.CapabilityGrantRequiredError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.privacy_gateway.PrivacyReidentificationError",
+   "carries": {}
+  },
+  {
+   "project": "qh3",
+   "cls": "qh3.h3.connection.MissingSettingsError",
+   "carries": {}
+  },
+  {
+   "project": "warp-lang",
+   "cls": "warp._src.codegen.WarpCodegenError",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.action_phases.ActionPhaseError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.egress.EgressConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.privacy_gateway.PrivacyGatewayError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.approvals.tokens.ApprovalSignatureError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.orientation_preflight.OrientationPreflightError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.risk.policy_migration.PolicyMigrationAcknowledgementRequired",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.exporters.fhir.provenance.GovernedWriteAuditError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.onnx.gguf_int4_export.GgufInt4Rejected",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.processing.tokenization.DictionaryRecordLimitError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.models.clinical_slm_manifest.ClinicalSLMArtifactDigestMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "tokenspeed-triton",
+   "cls": "tokenspeed_triton.runtime.errors.OutOfResources",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.page_windows.PageBatchError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.diagnostics.DiagnosticRequestError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.decision_server.DecisionServerEndpointError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.extractive_selection.ExtractiveSelectionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.delegation.DelegationSignatureError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ConnectedAccountNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ErrorDownloadingFile",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.policy.PolicyCoverageError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ComposioMultipleConnectedAccountsError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_distributed_noise.DistributedNoiseError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.interop.fhir.smart_refresh.SMARTTokenValidationError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.InvalidModifier",
+   "carries": {}
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.createprivateendpoint.BadGateway",
+   "carries": {}
+  },
+  {
+   "project": "usaddress-scourgify",
+   "cls": "scourgify.exceptions.AddressNormalizationError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ErrorFetchingResource",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.processing.tokenization.DictionaryExpansionLimitError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.IsBootstrappingErrorMessage",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.core.errors.VTKVersionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.registry.naaccr.NAACCRValueError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.grants.CapabilityGrantError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.transport.FederatedTransportError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.workflows.trial_eligibility_review.TrialEligibilityReviewError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.private_artifact_guard._ParseFailure",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.LockFileError",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.APIStatusError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.cluster.NoHostAvailable",
+   "carries": {}
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.creditpurchaseunavailableresponse_error.CreditPurchaseUnavailableResponseError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.metric_disclosure.MetricDisclosureError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.audit_continuity._Failure",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ComposioSDKTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.plotting.errors.MismatchedInteractorError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.audit.action_ledger.ActionLedgerError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-task-sdk",
+   "cls": "airflow.sdk.exceptions.UnmappableXComTypePushed",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.core.errors.PyVistaPipelineError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.FileError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.EnumMetadataNotFound",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.exporters.fhir.sdoh_observation.SDOHFHIRExportError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.policy_matrix.PolicyMatrixError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.audio_format_summary.AudioFormatSummaryError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-task-sdk",
+   "cls": "airflow.sdk.api.client.ServerResponseError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.models.clinical_slm_templates.UndeclaredTemplateSubstitutionError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.RequestExecutionException",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.governed_workflows.WorkflowServiceError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.runtime.circuit_breaker.CircuitBreakerError",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.RequestFailedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.exporters.fhir.brief_document._Blocked",
+   "carries": {}
+  },
+  {
+   "project": "github-copilot-sdk",
+   "cls": "copilot.session_fs_provider.SessionFsSqliteTransactionFailure",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.models.clinical_slm_manifest.ClinicalSLMManifestError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.SchemaError",
+   "carries": {}
+  },
+  {
+   "project": "pytube",
+   "cls": "pytube.exceptions.FFmpegNotFound",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated_artifact_purge.FederatedPurgeError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.asr_audio_profile.AsrAudioProfileError",
+   "carries": {}
+  },
+  {
+   "project": "pyscaffold",
+   "cls": "pyscaffold.exceptions.NoPyScaffoldProject",
+   "carries": {}
+  },
+  {
+   "project": "aws-embedded-metrics",
+   "cls": "aws_embedded_metrics.exceptions.InvalidNamespaceError",
+   "carries": {}
+  },
+  {
+   "project": "appier",
+   "cls": "appier.exceptions.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "appier",
+   "cls": "appier.exceptions.AssertionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.compliance.assurance.private_round_evidence.PrivateRoundEvidenceError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.identifiers.GovernanceIdError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.delegation.DelegationCycleError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.coordinator_ports.FederatedCoordinatorPortError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.eval.private_model_promotion.PrivateModelPromotionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.processing.tokenization.DictionaryEncodingError",
+   "carries": {}
+  },
+  {
+   "project": "appier",
+   "cls": "appier.exceptions.NotImplementedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.outcomes.OutcomeError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.output_use_policy.OutputUsePolicyError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.FunctionFailureMessage",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.errors.ModelLoadError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "pyshacl",
+   "cls": "pyshacl.errors.ReportableRuntimeError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.DescopeAuthError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.drain.ServiceShuttingDownError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.capability_validity.CapabilityValidityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.contribution_verifier.FederatedContributionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.approvals.tokens.ApprovalLifetimeError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.egress.EgressDestinationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.adapter_materializer.FederatedAdapterMaterializationError",
+   "carries": {}
+  },
+  {
+   "project": "pyglet",
+   "cls": "pyglet.graphics.allocation.AllocatorMemoryException",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.ReadFailureMessage",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.approvals.tokens.ApprovalActionMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "scrubadub",
+   "cls": "scrubadub.exceptions.ScrubadubException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.script_detect.EncodingIngestionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.workflows.quality_measure_evidence.QualityMeasureEvidenceError",
+   "carries": {}
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.responsevalidationerror.ResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.createprivateendpoint.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.audio_windows.AudioWindowError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.processing.tokenization.DictionaryIngestionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.mcp.upstream_endpoint_policy.UpstreamEndpointPolicyError",
+   "carries": {}
+  },
+  {
+   "project": "tables",
+   "cls": "tables.exceptions.HDF5ExtError",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.BillingError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.signing_keys.KeyringRollbackError",
+   "carries": {}
+  },
+  {
+   "project": "mem0ai",
+   "cls": "mem0.exceptions.VectorStoreError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.cli.airgap_lifecycle.LifecycleError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.DescopeConfigError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.structured.cohort.circe.CirceInputError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.workflows.dispatch.GuardedDispatchError",
+   "carries": {}
+  },
+  {
+   "project": "pyscaffold",
+   "cls": "pyscaffold.exceptions.DirectoryAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.PreparedQueryNotFound",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.security.MCPAuthorizationError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.DependencyException",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.ReadTimeoutErrorMessage",
+   "carries": {}
+  },
+  {
+   "project": "qh3",
+   "cls": "qh3.quic.connection.QuicConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.gif_dimensions.GifDimensionsError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.security.PayloadBoundsError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.UsageError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.delegation.DelegationDepthError",
+   "carries": {}
+  },
+  {
+   "project": "warp-lang",
+   "cls": "warp._src.codegen.WarpCodegenValueError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.integrations.flower_strategy.FlowerBridgeError",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.core.errors.PartitionedDataSetsNotSupported",
+   "carries": {}
+  },
+  {
+   "project": "pyscaffold",
+   "cls": "pyscaffold.exceptions.GitNotInstalled",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.audit.replay_verifier.ReplayError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.grants.CapabilityGrantSignatureError",
+   "carries": {}
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.creditpurchasepaymentrequired_error.CreditPurchasePaymentRequiredError",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.core.errors.NotAllTrianglesError",
+   "carries": {}
+  },
+  {
+   "project": "pyscaffold",
+   "cls": "pyscaffold.exceptions.GitDirtyWorkspace",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "tokenspeed-triton",
+   "cls": "tokenspeed_triton.runtime.errors.InterpreterError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.cli.training_round_client.FederatedClientPortError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.federated.coordinator.FederatedCoordinatorError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.training.synthetic.burned_in.BurnedInGlyphCoverageError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.action_graph.ActionGraphError",
+   "carries": {}
+  },
+  {
+   "project": "pyscaffold",
+   "cls": "pyscaffold.exceptions.DirectErrorForUser",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.compliance.audit_envelope.AuditEnvelopeParseError",
+   "carries": {}
+  },
+  {
+   "project": "appier",
+   "cls": "appier.exceptions.OperationalError",
+   "carries": {}
+  },
+  {
+   "project": "tinker",
+   "cls": "tinker.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ComposioAclOnlyForSharedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.cli.airgap_rehearsal._CheckFailed",
+   "carries": {}
+  },
+  {
+   "project": "vobject",
+   "cls": "vobject.errors.NonExistentTimeError",
+   "carries": {}
+  },
+  {
+   "project": "qh3",
+   "cls": "qh3.h3.connection.MessageError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.offline.OfflineModelUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.edf.EdfError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.ProtocolException",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ToolNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "pyvista",
+   "cls": "pyvista.core.errors.VTKExecutionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.script_detect.EncodingConversionError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.errors.OpenMedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.processing.tokenization.DictionaryArchiveError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.guard.dataset.DatasetUploadError",
+   "carries": {}
+  },
+  {
+   "project": "appier",
+   "cls": "appier.exceptions.AppierException",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.EnumError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.approvals.tokens.ApprovalNonceStoreError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.permissions.grants.CapabilityGrantScopeError",
+   "carries": {}
+  },
+  {
+   "project": "composio",
+   "cls": "composio.exceptions.ExecuteToolFnNotSetError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.interop.omop.mutation_batch.OmopMutationError",
+   "carries": {}
+  },
+  {
+   "project": "vobject",
+   "cls": "vobject.errors.ParseError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.multimodal.aecg.AecgError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.CDCWriteException",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.compliance.audit_envelope.AuditEnvelopeUnsignedError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.security.TokenPassthroughError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.service.diagnostics._SourceProblem",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.errors.BudgetExceededError",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.UnauthorizedErrorMessage",
+   "carries": {}
+  },
+  {
+   "project": "cassandra-driver",
+   "cls": "cassandra.protocol.ErrorMessage",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.agent.correlation.CorrelationIdError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.clinical.languages.graduation.LanguageGraduationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.schemas.evidence_ref.EvidenceRefError",
+   "carries": {}
+  },
+  {
+   "project": "github-copilot-sdk",
+   "cls": "copilot.client.StopError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.interop.fhir.write_labels.WriteLabelError",
+   "carries": {}
+  },
+  {
+   "project": "appier",
+   "cls": "appier.exceptions.SecurityError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.core.policy.PolicyVerificationError",
+   "carries": {}
+  },
+  {
+   "project": "openmed",
+   "cls": "openmed.guard.operational_limits.OperationalLimitError",
+   "carries": {}
+  }
+ ],
+ "carries": [
+  {
+   "project": "starlette-context",
+   "cls": "starlette_context.errors.WrongUUIDError",
+   "carries": {
+    "error_response": "of type Response"
+   }
+  },
+  {
+   "project": "appier",
+   "cls": "appier.exceptions.HTTPError",
+   "carries": {
+    "error": "an object, its .getcode is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.unprocessableentityresponse_error.UnprocessableEntityResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.unauthorizedresponse_error.UnauthorizedResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.provideroverloadedresponse_error.ProviderOverloadedResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.internalserverresponse_error.InternalServerResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.requesttimeoutresponse_error.RequestTimeoutResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "prefect-cloud",
+   "cls": "prefect_cloud.utilities.exception.ObjectNotFound",
+   "carries": {
+    "http_exc": "an object, its .response is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.badrequestresponse_error.BadRequestResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.badgatewayresponse_error.BadGatewayResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.batchpaymentrequiredresponse_error.BatchPaymentRequiredResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "starlette-context",
+   "cls": "starlette_context.errors.DateFormatError",
+   "carries": {
+    "error_response": "of type Response"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.edgenetworktimeoutresponse_error.EdgeNetworkTimeoutResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.clientclosedrequestresponse_error.ClientClosedRequestResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.responsesbadrequestresponse_error.ResponsesBadRequestResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.forbiddenresponse_error.ForbiddenResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.paymentrequiredresponse_error.PaymentRequiredResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.payloadtoolargeresponse_error.PayloadTooLargeResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.goneresponse_error.GoneResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.gatewaytimeoutresponse_error.GatewayTimeoutResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.toomanyrequestsresponse_error.TooManyRequestsResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.serviceunavailableresponse_error.ServiceUnavailableResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.productfeedbackbadrequest_error.ProductFeedbackBadRequestError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "starlette-context",
+   "cls": "starlette_context.errors.MiddleWareValidationError",
+   "carries": {
+    "error_response": "of type Response"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.createprivateendpointvalidationfailedresponse_error.CreatePrivateEndpointValidationFailedResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.notfoundresponse_error.NotFoundResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "openrouter",
+   "cls": "openrouter.errors.conflictresponse_error.ConflictResponseError",
+   "carries": {
+    "data": "an object, its .error is used"
+   }
+  }
+ ]
+}
