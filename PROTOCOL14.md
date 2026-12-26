@@ -70,3 +70,7 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 - **The tool is 4f3e5afe91f235b612d3737b0f9e3858706a4e44.** The README is the same as in round 9 to 12, so A3 of round 9 stands for this round. It is from there, not measured again.
 - The rule for a group that is not full and p3/draw3.py were read by a fresh reader that had not written them (Claude). What it found was mended before this file was committed (f99dfda): the draw refuses a download that is not whole or is of another commit, an `order` after a lot, a lot after the draw, and one class twice in a group.
   The draws of rounds 11 and 12 come out the same as before. The points of wording it found are in the text above.
+
+## 26 Dec 2026: the round has started
+Commit of the scripts and of this file: 3c75fd2. Tool: 4f3e5afe91f235b612d3737b0f9e3858706a4e44. Packages: run 52003695615. Suites: run 52003699173, the ten.
+From here on neither the tool, nor the scripts, nor the marks change.
