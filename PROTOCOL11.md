@@ -152,3 +152,5 @@ Both with 83214b7 and the scripts of 6a3cbac: packages 51890062933, the ten suit
   The class is still raised by the library's own line.
 - bibtexparser ParserStateException: the library calls the site an internal error, and no input is known that leads there. The case calls the inner method by itself.
 - For P7 we expect misses, and bend nothing for them: `reason` of JSPromiseError is always text, `cells_to_rerun` of MarimoRescheduleError is a set of texts, and MatchFailureError probably keeps only text in `args`. With three misses P7 fails, for 8 of 10 are needed.
+
+- The third build (51895202349) ended at the drawn class in all 50 cases. **The one pool run is 51895819035**, with 83214b7 and the cases of 5074ec2.
