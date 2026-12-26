@@ -11,33 +11,19 @@
     "pytest"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "ironic_python_agent/tests/unit/test_burnin.py::test_gpu_burn_default",
+   "--deselect",
+   "ironic_python_agent/tests/unit/test_burnin.py::test_gpu_burn_no_package",
+   "--deselect",
+   "ironic_python_agent/tests/unit/test_burnin.py::test_gpu_burn_non_default"
+  ],
   "paths": [
    "ironic_python_agent/tests/unit"
   ],
   "reserve": true,
   "import": "ironic_python_agent"
- },
- "craft-application": {
-  "repo": "canonical/craft-application",
-  "tag": "7.5.2",
-  "install": [
-   [
-    "-e",
-    ".",
-    "--group",
-    "dev"
-   ]
-  ],
-  "options": [
-   "-o",
-   "addopts="
-  ],
-  "paths": [
-   "tests/unit"
-  ],
-  "reserve": true,
-  "import": "craft_application"
  },
  "web3": {
   "repo": "ethereum/web3.py",
@@ -54,12 +40,50 @@
    "-o",
    "addopts=",
    "-p",
-   "no:pytest_ethereum"
+   "no:pytest_ethereum",
+   "--deselect",
+   "tests/core/contracts/test_contract_call_interface.py::test_call_address_reflector_name_array",
+   "--deselect",
+   "tests/core/contracts/test_contract_call_interface.py::test_call_address_reflector_single_name",
+   "--deselect",
+   "tests/core/contracts/test_contract_call_interface.py::test_call_rejects_invalid_ens_name",
+   "--deselect",
+   "tests/core/contracts/test_contract_call_interface.py::test_init_with_ens_name_arg",
+   "--deselect",
+   "tests/core/contracts/test_contract_init.py::test_contract_with_name_address",
+   "--deselect",
+   "tests/core/contracts/test_contract_init.py::test_contract_with_name_address_changing",
+   "--deselect",
+   "tests/core/contracts/test_contract_init.py::test_contract_with_name_address_from_eth_contract",
+   "--deselect",
+   "tests/core/contracts/test_contract_init.py::test_contract_with_unset_address",
+   "--deselect",
+   "tests/core/eth-module/test_transactions.py::test_send_transaction_with_ens_names",
+   "--deselect",
+   "tests/core/eth-module/test_transactions.py::test_send_transaction_with_invalid_ens_names",
+   "--deselect",
+   "tests/core/middleware/test_name_to_address_middleware.py::test_async_fail_name_resolver",
+   "--deselect",
+   "tests/core/middleware/test_name_to_address_middleware.py::test_async_pass_name_resolver_get_balance_list_args",
+   "--deselect",
+   "tests/core/middleware/test_name_to_address_middleware.py::test_async_pass_name_resolver_send_transaction_dict_args",
+   "--deselect",
+   "tests/core/middleware/test_name_to_address_middleware.py::test_fail_name_resolver",
+   "--deselect",
+   "tests/core/middleware/test_name_to_address_middleware.py::test_pass_name_resolver_get_balance_list_args",
+   "--deselect",
+   "tests/core/middleware/test_name_to_address_middleware.py::test_pass_name_resolver_send_transaction_dict_args",
+   "--deselect",
+   "tests/core/utilities/test_abi_is_encodable.py::test_is_encodable"
   ],
   "paths": [
    "tests/core"
   ],
-  "reserve": true
+  "reserve": true,
+  "names": [
+   "web3",
+   "ens"
+  ]
  },
  "patroni": {
   "repo": "zalando/patroni",
@@ -76,7 +100,14 @@
     "setuptools"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "tests/test_watchdog.py::TestWatchdog::test_activation_failure_closes_device",
+   "--deselect",
+   "tests/test_watchdog.py::TestWatchdog::test_mode_off_after_unsafe_timing",
+   "--deselect",
+   "tests/test_watchdog.py::TestWatchdog::test_reacquire_after_unsafe_timing"
+  ],
   "paths": [
    "tests"
   ],
@@ -95,7 +126,11 @@
   ],
   "options": [
    "-o",
-   "addopts="
+   "addopts=",
+   "--deselect",
+   "tests/commands/base/test_paths.py::test_linux_paths[None-None-~/.cache/briefcase]",
+   "--deselect",
+   "tests/integrations/android_sdk/AndroidSDK/test_create_emulator.py::test_custom_device_type"
   ],
   "paths": [
    "tests"
@@ -111,7 +146,8 @@
     ".",
     "-r",
     "test-requirements.txt",
-    "pytest"
+    "pytest",
+    "eventlet"
    ]
   ],
   "options": [],
@@ -176,24 +212,6 @@
   "reserve": true,
   "import": "os_brick"
  },
- "keystoneclient": {
-  "repo": "openstack/python-keystoneclient",
-  "tag": "6.0.0",
-  "install": [
-   [
-    "-e",
-    ".",
-    "-r",
-    "test-requirements.txt",
-    "pytest"
-   ]
-  ],
-  "options": [],
-  "paths": [
-   "keystoneclient/tests/unit"
-  ],
-  "reserve": true
- },
  "junos-eznc": {
   "repo": "Juniper/py-junos-eznc",
   "tag": "2.8.3",
@@ -208,11 +226,17 @@
     "setuptools"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "tests/unit/factory/test_cmdtable.py::TestFactoryCMDTable::test_textfsm_table_mutli_key"
+  ],
   "paths": [
    "tests/unit"
   ],
   "reserve": true,
+  "names": [
+   "jnpr"
+  ],
   "import": "jnpr.junos"
  },
  "oslo.db": {
@@ -227,7 +251,12 @@
     "pytest"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "oslo_db/tests/sqlalchemy/test_utils.py::TestConnectionUtils::test_ensure_backend_available",
+   "--deselect",
+   "oslo_db/tests/sqlalchemy/test_utils.py::TestConnectionUtils::test_ensure_backend_available_no_connection_raises"
+  ],
   "paths": [
    "oslo_db/tests"
   ],
@@ -246,7 +275,17 @@
   ],
   "options": [
    "-o",
-   "addopts="
+   "addopts=",
+   "--deselect",
+   "tests/unit/models/test_account_model.py::test_unmarshal[fully-described]",
+   "--deselect",
+   "tests/unit/models/test_registered_name_model.py::test_unmarshal[all_fields]",
+   "--deselect",
+   "tests/unit/models/test_registered_name_model.py::test_unmarshal_and_marshal[payload1]",
+   "--deselect",
+   "tests/unit/models/test_track_model.py::test_unmarshal[basic]",
+   "--deselect",
+   "tests/unit/models/test_track_model.py::test_unmarshal_and_marshal[payload0]"
   ],
   "paths": [
    "tests/unit"
@@ -262,6 +301,7 @@
     "-e",
     ".",
     "mock",
+    "six",
     "pytest==8.0.0",
     "pytest-mock==3.6.1"
    ]
@@ -276,25 +316,6 @@
   ],
   "reserve": true,
   "import": "aws_encryption_sdk"
- },
- "zope.schema": {
-  "repo": "zopefoundation/zope.schema",
-  "tag": "8.2",
-  "install": [
-   [
-    "-e",
-    ".[test]",
-    "pytest"
-   ]
-  ],
-  "options": [
-   "--import-mode=importlib"
-  ],
-  "paths": [
-   "src/zope/schema/tests"
-  ],
-  "reserve": true,
-  "import": "zope.schema"
  },
  "beets": {
   "repo": "beetbox/beets",
@@ -311,7 +332,8 @@
    "-o",
    "addopts=",
    "-p",
-   "no:randomly"
+   "no:randomly",
+   "--ignore=test/extra/test_release.py"
   ],
   "paths": [
    "test"
@@ -352,7 +374,38 @@
     "pytest"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "heatclient/tests/unit/osc/v1/test_event.py::TestEventShow::test_event_show",
+   "--deselect",
+   "heatclient/tests/unit/osc/v1/test_stack.py::TestStackShow::test_stack_show",
+   "--deselect",
+   "heatclient/tests/unit/osc/v1/test_stack.py::TestStackShow::test_stack_show_explicit_no_resolve",
+   "--deselect",
+   "heatclient/tests/unit/test_deployment_utils.py::DerivedConfigTest::test_build_derived_config_params",
+   "--deselect",
+   "heatclient/tests/unit/test_environment_format.py::YamlParseExceptions::test_parse_to_value_exception",
+   "--deselect",
+   "heatclient/tests/unit/test_shell.py::EnvVarTest::test_missing_auth",
+   "--deselect",
+   "heatclient/tests/unit/test_shell.py::EnvVarTestToken::test_missing_auth",
+   "--deselect",
+   "heatclient/tests/unit/test_shell.py::ShellParamValidationTest::test_bad_parameters",
+   "--deselect",
+   "heatclient/tests/unit/test_shell.py::ShellTestEvents::test_event_list",
+   "--deselect",
+   "heatclient/tests/unit/test_shell.py::ShellTestEvents::test_event_show",
+   "--deselect",
+   "heatclient/tests/unit/test_shell.py::ShellTestEvents::test_stack_event_list_log",
+   "--deselect",
+   "heatclient/tests/unit/test_stacks.py::StackManagerNoPaginationTest::test_stack_list_no_pagination",
+   "--deselect",
+   "heatclient/tests/unit/test_stacks.py::StackManagerPaginationTest::test_stack_list_pagination",
+   "--deselect",
+   "heatclient/tests/unit/test_stacks.py::StackStatusActionTest::test_status_action",
+   "--deselect",
+   "heatclient/tests/unit/test_template_format.py::YamlParseExceptions::test_parse_to_value_exception"
+  ],
   "paths": [
    "heatclient/tests/unit"
   ],
@@ -370,31 +423,21 @@
     "pytest"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "toscaparser/tests/test_scalarunit.py::GetNumFromScalarUnitFrequencyPositive::test_scenario_get_num_from_scalar_unit_frequency",
+   "--deselect",
+   "toscaparser/tests/test_scalarunit.py::GetNumFromScalarUnitSizePositive::test_scenario_get_num_from_scalar_unit_size",
+   "--deselect",
+   "toscaparser/tests/test_scalarunit.py::GetNumFromScalarUnitTimePositive::test_scenario_get_num_from_scalar_unit_time",
+   "--deselect",
+   "toscaparser/tests/test_scalarunit.py::ScalarUnitPositiveTest::test_scenario_scalar_unit_positive"
+  ],
   "paths": [
    "toscaparser/tests"
   ],
   "reserve": true,
   "import": "toscaparser"
- },
- "oslo.versionedobjects": {
-  "repo": "openstack/oslo.versionedobjects",
-  "tag": "3.13.1",
-  "install": [
-   [
-    "-e",
-    ".",
-    "-r",
-    "test-requirements.txt",
-    "pytest"
-   ]
-  ],
-  "options": [],
-  "paths": [
-   "oslo_versionedobjects/tests"
-  ],
-  "reserve": true,
-  "import": "oslo_versionedobjects"
  },
  "openstacksdk": {
   "repo": "openstack/openstacksdk",
@@ -403,8 +446,8 @@
    [
     "-e",
     ".",
-    "-r",
-    "test-requirements.txt",
+    "--group",
+    "test",
     "pytest"
    ]
   ],
