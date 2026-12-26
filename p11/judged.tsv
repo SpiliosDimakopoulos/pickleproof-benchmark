@@ -1,0 +1,35 @@
+gotrue.errors.AuthError	no	only a base class; handle_exception returns its subclasses, gotrue/errors.py:92
+suds.BuildError	yes	suds/client.py:264
+llama_cloud.APIError	no	only a base class, never made itself, llama_cloud/_exceptions.py:25
+marimo._environments.pixi.PixiUnsupportedVersionError	yes	marimo/_environments/pixi.py:123
+marimo._environments.pixi.PixiNotFoundError	yes	marimo/_environments/pixi.py:106
+azure.ai.ml._utils._path_containment.LocalPathContainmentError	yes	azure/ai/ml/_utils/_path_containment.py:202
+stone.frontend.exception.InvalidSpec	yes	stone/frontend/frontend.py:48
+aiogram.exceptions.TelegramForbiddenError	yes	aiogram/client/session/base.py:138
+aiogram.exceptions.TelegramRetryAfter	yes	aiogram/client/session/base.py:118
+llama_cloud.ConflictError	yes	llama_cloud/_client.py:377
+blosc2.hdf5_source.HDF5GroupError	yes	blosc2/hdf5_source.py:1141
+apify_client.errors.NotFoundError	yes	apify_client/http_clients/_base.py:795
+apify_client.errors.ServerError	yes	apify_client/http_clients/_base.py:795
+lark_oapi.core.exception.AccessTokenException	yes	lark_oapi/core/access_token/client.py:102
+bibtexparser.exceptions.ParserStateException	yes	bibtexparser/splitter.py:196
+supafunc.errors.FunctionsError	no	only a base class; its two subclasses are raised, supafunc/errors.py:12
+asynch.errors.OperationalError	no	never raised, asynch/errors.py:521
+asynch.errors.UnknownPacketFromServerError	no	never raised, asynch/errors.py:461
+ibis.common.exceptions.DuplicateUDFError	yes	ibis/backends/impala/__init__.py:955
+fal_client.client.RealtimeError	yes	fal_client/client.py:893
+hatchet_sdk.clients.rest.exceptions.UnauthorizedException	yes	hatchet_sdk/clients/rest/exceptions.py:148
+hatchet_sdk.clients.rest.exceptions.NotFoundError	yes	hatchet_sdk/clients/rest/exceptions.py:154
+ibm_db_dbi.OperationalError	yes	ibm_db_dbi.py:483
+ibm_db_dbi.InterfaceError	yes	ibm_db_dbi.py:302
+aiogram.exceptions.UnsupportedKeywordArgument	yes	aiogram/dispatcher/event/telegram.py:77
+marimo._runtime.exceptions.MarimoMissingRefError	yes	marimo/_runtime/exceptions.py:75
+aiogram.exceptions.DetailedAiogramError	no	only a base class, aiogram/exceptions.py:14
+pynamodb.exceptions.TransactGetError	yes	pynamodb/connection/base.py:1015
+pynamodb.exceptions.ScanError	yes	pynamodb/connection/base.py:1171
+magic_filter.exceptions.SwitchModeToAll	yes	magic_filter/operations/getitem.py:29
+ibis.common.exceptions.MissingReturnAnnotationError	yes	ibis/expr/operations/udf.py:121
+pymilvus.exceptions.MilvusUnavailableException	no	never raised, pymilvus/exceptions.py:96
+azure.ai.ml.exceptions.UserErrorException	yes	azure/ai/ml/dsl/_condition.py:68
+marimo._runtime.exceptions.MarimoRescheduleError	yes	marimo/_runtime/executor/lifecycles/cached.py:348
+aiogram.exceptions.ClientDecodeError	yes	aiogram/client/session/base.py:96
