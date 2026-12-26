@@ -1,0 +1,629 @@
+{
+ "streamlink": {
+  "repo": "streamlink/streamlink",
+  "tag": "8.6.3",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts="
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": 7271
+ },
+ "python-liquid": {
+  "repo": "jg-rp/liquid",
+  "tag": "v3.0.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-mock",
+    "pytest-timeout",
+    "hypothesis",
+    "mock",
+    "pyyaml"
+   ]
+  ],
+  "options": [
+   "--ignore=tests/test_golden_liquid.py"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "import": "liquid",
+  "fit": 5698
+ },
+ "cattrs": {
+  "repo": "python-attrs/cattrs",
+  "tag": "v26.2.1",
+  "install": [
+   [
+    "-e",
+    ".[ujson,orjson,msgpack,pyyaml,tomlkit,cbor2,bson,msgspec,tomllib]",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [
+   "--benchmark-disable",
+   "--deselect",
+   "tests/test_preconf.py::test_tomlkit",
+   "--deselect",
+   "tests/test_preconf.py::test_tomlkit_converter"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "import": "cattrs",
+  "fit": 990
+ },
+ "marshmallow": {
+  "repo": "marshmallow-code/marshmallow",
+  "tag": "4.4.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "tests"
+   ]
+  ],
+  "options": [
+   "--ignore=tests/mypy_test_cases",
+   "--deselect",
+   "tests/test_deserialization.py::TestFieldDeserialization::test_invalid_datetime_deserialization"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": 1181
+ },
+ "ape": {
+  "repo": "ApeWorX/ape",
+  "tag": "v0.8.56",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts=",
+   "-p",
+   "no:pytest_ethereum",
+   "-p",
+   "no:boa_test"
+  ],
+  "paths": [
+   "tests/functional"
+  ],
+  "reserve": true
+ },
+ "conda": {
+  "repo": "conda/conda",
+  "tag": "26.11.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-mock",
+    "pytest-timeout",
+    "pytest-xprocess",
+    "flask",
+    "responses",
+    "requests-mock"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts="
+  ],
+  "paths": [
+   "tests/common",
+   "tests/models",
+   "tests/base",
+   "tests/gateways"
+  ],
+  "reserve": true
+ },
+ "taskflow": {
+  "repo": "openstack/taskflow",
+  "tag": "6.5.0",
+  "install": [
+   [
+    "-e",
+    ".[zookeeper,redis,etcd,workers,eventlet,database]",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "taskflow/tests/unit"
+  ],
+  "reserve": true
+ },
+ "novaclient": {
+  "repo": "openstack/python-novaclient",
+  "tag": "18.13.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "fixtures",
+    "requests-mock",
+    "openstacksdk",
+    "osprofiler",
+    "testscenarios",
+    "testtools",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "novaclient/tests/unit"
+  ],
+  "reserve": true
+ },
+ "oslo.policy": {
+  "repo": "openstack/oslo.policy",
+  "tag": "6.0.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "oslo_policy/tests"
+  ],
+  "reserve": true,
+  "import": "oslo_policy"
+ },
+ "oslo.messaging": {
+  "repo": "openstack/oslo.messaging",
+  "tag": "18.4.0",
+  "install": [
+   [
+    "-e",
+    ".[eventlet,kafka]",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--ignore=oslo_messaging/tests/functional"
+  ],
+  "paths": [
+   "oslo_messaging/tests"
+  ],
+  "reserve": true,
+  "import": "oslo_messaging"
+ },
+ "praw": {
+  "repo": "praw-dev/praw",
+  "tag": "v8.0.3",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests/unit",
+   "tests/integration"
+  ],
+  "reserve": true
+ },
+ "in-toto": {
+  "repo": "in-toto/in-toto",
+  "tag": "v3.1.0",
+  "install": [
+   [
+    "-r",
+    "requirements-test.txt",
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "import": "in_toto"
+ },
+ "bravado-core": {
+  "repo": "Yelp/bravado-core",
+  "tag": "v6.4.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "jsonschema<4",
+    "mock",
+    "pytest",
+    "pytest-benchmark",
+    "rfc3339-validator"
+   ]
+  ],
+  "options": [
+   "--ignore=tests/profiling"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "import": "bravado_core"
+ },
+ "llm": {
+  "repo": "simonw/llm",
+  "tag": "0.38",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "dev"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true
+ },
+ "pinject": {
+  "repo": "google/pinject",
+  "tag": "v0.15.3",
+  "install": [
+   [
+    "semver<3",
+    "setuptools",
+    "wheel"
+   ],
+   [
+    "--no-build-isolation",
+    "-e",
+    ".",
+    "mock",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true
+ },
+ "py-evm": {
+  "repo": "ethereum/py-evm",
+  "tag": "v0.12.1-beta.1",
+  "install": [
+   [
+    "-e",
+    ".[eth,test]"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts="
+  ],
+  "paths": [
+   "tests/core",
+   "tests/database"
+  ],
+  "reserve": true,
+  "import": "eth"
+ },
+ "stem": {
+  "repo": "torproject/stem",
+  "tag": "1.8.3",
+  "install": [
+   [
+    "-e",
+    ".",
+    "mock",
+    "cryptography==39.0.2",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "-o",
+   "python_files=*.py"
+  ],
+  "paths": [
+   "test/unit"
+  ],
+  "reserve": true
+ },
+ "pyinfra": {
+  "repo": "pyinfra-dev/pyinfra",
+  "tag": "v3.11.3",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [
+   "-m",
+   "not end_to_end"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true
+ },
+ "betamax": {
+  "repo": "betamaxpy/betamax",
+  "tag": "0.9.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "mock"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true
+ },
+ "parglare": {
+  "repo": "igordejanovic/parglare",
+  "tag": "0.22.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 271
+ },
+ "django-storages": {
+  "repo": "jschneier/django-storages",
+  "tag": "1.14.6",
+  "install": [
+   [
+    "-e",
+    ".[azure,boto3,dropbox,google,libcloud,sftp]",
+    "pytest",
+    "pytest-django",
+    "cryptography",
+    "moto<5",
+    "rsa"
+   ]
+  ],
+  "options": [
+   "--ds=tests.settings",
+   "-o",
+   "pythonpath=."
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "import": "storages",
+  "fit": 253
+ },
+ "hy": {
+  "repo": "hylang/hy",
+  "tag": "1.3.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 640
+ },
+ "rodi": {
+  "repo": "Neoteroi/rodi",
+  "tag": "v2.1.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-asyncio",
+    "pytest-cov"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 196
+ },
+ "petl": {
+  "repo": "petl-developers/petl",
+  "tag": "v1.8.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "tests"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "petl/test"
+  ],
+  "reserve": true,
+  "fit": 1889
+ },
+ "wireup": {
+  "repo": "maldoinc/wireup",
+  "tag": "v2.14.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-asyncio",
+    "pydantic-settings"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "test/unit"
+  ],
+  "reserve": true,
+  "fit": 455
+ },
+ "rope": {
+  "repo": "python-rope/rope",
+  "tag": "1.16.0",
+  "install": [
+   [
+    "-e",
+    ".[dev]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "ropetest"
+  ],
+  "reserve": true,
+  "fit": 2196
+ },
+ "textfsm": {
+  "repo": "google/textfsm",
+  "tag": "v2.1.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 113
+ },
+ "imapclient": {
+  "repo": "mjs/imapclient",
+  "tag": "4.3.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "tests/test_imapclient.py::TestCreateIMAP4::test_python_38_rejects_connect_timeout"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 296
+ },
+ "doit": {
+  "repo": "pydoit/doit",
+  "tag": "0.37.0",
+  "install": [
+   [
+    "-e",
+    ".[cloudpickle]",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "test___main__.py::test_execute"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 890
+ },
+ "confuse": {
+  "repo": "beetbox/confuse",
+  "tag": "v2.3.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "test"
+  ],
+  "reserve": true,
+  "fit": 306
+ },
+ "ofxtools": {
+  "repo": "csingley/ofxtools",
+  "tag": "1.2.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "requests"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 4053
+ }
+}
