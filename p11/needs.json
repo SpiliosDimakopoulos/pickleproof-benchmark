@@ -1,6 +1,7 @@
 {
   "ibis-framework": [
-    "ibis-framework[impala]"
+    "ibis-framework[impala]",
+    "packaging"
   ],
   "blosc2": [
     "h5py",

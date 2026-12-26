@@ -182,23 +182,21 @@ def apify(status, kind):
 
 
 def lark_token():
-    import lark_oapi
     from lark_oapi.core.access_token.client import AccessToken
+    from lark_oapi.core.model import Config
 
-    config = lark_oapi.Config()
+    config = Config()
     config.app_id, config.app_secret = "app", "secret"
     config.domain = answering(400, b'{"code": 20003, "error": "invalid_grant", "error_description": "code expired"}')
     AccessToken(config).retrieve_by_authorization_code("code")
 
 
 def lark_event():
-    from lark_oapi.core.model import RawRequest
+    """As the websocket client does it. `do` raises the same at line 139, but keeps it to itself."""
     from lark_oapi.event.dispatcher_handler import EventDispatcherHandler
 
-    request = RawRequest()
-    request.uri, request.headers = "/event", {}
-    request.body = b'{"schema": "2.0", "header": {"event_type": "im.message.receive_v1"}, "event": {}}'
-    EventDispatcherHandler().do(request)
+    body = b'{"schema": "2.0", "header": {"event_type": "im.message.receive_v1"}, "event": {}}'
+    EventDispatcherHandler()._do_without_validation(body)
 
 
 def bibtex_state():
@@ -307,7 +305,8 @@ def milvus_key():
 def racer_promise():
     from py_mini_racer import MiniRacer
 
-    MiniRacer().eval("Promise.reject(new Error('no'))").get(timeout=20)
+    racer = MiniRacer()  # a name, or it is closed before the answer
+    racer.eval("Promise.reject(new Error('no'))").get(timeout=20)
 
 
 def smb_negotiate():
@@ -428,7 +427,7 @@ CASES = {
     "pynamodb.exceptions.ScanError": ("pynamodb/connection/base.py:1171", lambda: dynamo(lambda c: c.scan("t"))),
     "pymilvus.exceptions.ClusteringKeyException": ("pymilvus/orm/schema.py:84", milvus_key),
     "stone.backends.python_rsrc.stone_validators.ValidationError": ("stone/backends/python_rsrc/stone_serializers.py:160", stone_type),
-    "lark_oapi.core.exception.EventException": ("lark_oapi/event/dispatcher_handler.py:139", lark_event),
+    "lark_oapi.core.exception.EventException": ("lark_oapi/event/dispatcher_handler.py:199", lark_event),
     "marimo._plugins.ui._impl.dataframes.dataframe.GetDataFrameError": ("marimo/_plugins/ui/_impl/dataframes/dataframe.py:277", marimo_frame),
     "py_mini_racer._exc.JSPromiseError": ("py_mini_racer/_context.py:204", racer_promise),
     "smb.smb_structs.ProtocolError": ("smb/base.py:260", smb_negotiate),

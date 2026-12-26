@@ -41,7 +41,7 @@ expandvars.NegativeSubStringExpression	yes	expandvars.py:389
 mss.exception.ScreenShotError	yes	mss/base.py:309
 pymilvus.exceptions.ClusteringKeyException	yes	pymilvus/orm/schema.py:84
 stone.backends.python_rsrc.stone_validators.ValidationError	yes	stone/backends/python_rsrc/stone_serializers.py:160
-lark_oapi.core.exception.EventException	yes	lark_oapi/event/dispatcher_handler.py:139
+lark_oapi.core.exception.EventException	yes	lark_oapi/event/dispatcher_handler.py:199
 marimo._plugins.ui._impl.dataframes.dataframe.GetDataFrameError	yes	marimo/_plugins/ui/_impl/dataframes/dataframe.py:277
 py_mini_racer._exc.JSPromiseError	yes	py_mini_racer/_context.py:204
 smb.smb_structs.ProtocolError	yes	smb/base.py:260
