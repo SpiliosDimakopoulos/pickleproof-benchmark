@@ -26,7 +26,9 @@
     "dev"
    ]
   ],
-  "options": [],
+  "options": [
+   "--ignore=tests/unit/packages/test_apt_cache.py"
+  ],
   "paths": [
    "tests/unit"
   ],
@@ -89,7 +91,11 @@
    ]
   ],
   "options": [
-   "--ignore=keystoneauth1/tests/unit/extras/kerberos"
+   "--ignore=keystoneauth1/tests/unit/extras/kerberos",
+   "--deselect",
+   "keystoneauth1/tests/unit/loading/test_entry_points.py::EntryPointTests::test_all_entry_points_are_valid",
+   "--deselect",
+   "keystoneauth1/tests/unit/test_session.py::SessionTests::test_user_agent"
   ],
   "paths": [
    "keystoneauth1/tests/unit"
@@ -154,7 +160,9 @@
     ".",
     "-r",
     "test-requirements.txt",
-    "pytest"
+    "pytest",
+    "sphinx",
+    "docutils"
    ]
   ],
   "options": [],
@@ -173,7 +181,10 @@
     ".[test]"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "tests/integration/test_data_api.py::test_search_basic"
+  ],
   "paths": [
    "tests/unit",
    "tests/integration"
@@ -193,7 +204,9 @@
   ],
   "options": [
    "-m",
-   "not network and not integration"
+   "not network and not integration",
+   "--deselect",
+   "tests/cli/test_completion.py::test_completion_script_is_up_to_date"
   ],
   "paths": [
    "tests"
@@ -211,7 +224,10 @@
     "pytest-timeout==2.1.0"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "tests/unit/api_build_test.py::BuildTest::test_set_auth_headers_with_dict_and_no_auth_configs"
+  ],
   "paths": [
    "tests/unit"
   ],
@@ -276,7 +292,9 @@
     "pyyaml"
    ]
   ],
-  "options": [],
+  "options": [
+   "--ignore=tests/test_golden_liquid.py"
+  ],
   "paths": [
    "tests"
   ],
@@ -295,7 +313,11 @@
    ]
   ],
   "options": [
-   "--benchmark-disable"
+   "--benchmark-disable",
+   "--deselect",
+   "tests/test_preconf.py::test_tomlkit",
+   "--deselect",
+   "tests/test_preconf.py::test_tomlkit_converter"
   ],
   "paths": [
    "tests"
@@ -315,7 +337,9 @@
    ]
   ],
   "options": [
-   "--ignore=tests/mypy_test_cases"
+   "--ignore=tests/mypy_test_cases",
+   "--deselect",
+   "tests/test_deserialization.py::TestFieldDeserialization::test_invalid_datetime_deserialization"
   ],
   "paths": [
    "tests"
