@@ -1,0 +1,549 @@
+{
+ "python-tfe": {
+  "repo": "hashicorp/python-tfe",
+  "tag": "v1.5.0",
+  "install": [
+   [
+    "-e",
+    ".[dev]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests/units"
+  ],
+  "reserve": false,
+  "import": "pytfe"
+ },
+ "craft-parts": {
+  "repo": "canonical/craft-parts",
+  "tag": "2.38.4",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "dev"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests/unit"
+  ],
+  "reserve": false,
+  "import": "craft_parts"
+ },
+ "vyper": {
+  "repo": "vyperlang/vyper",
+  "tag": "v0.4.3",
+  "install": [
+   [
+    "-e",
+    ".[test]"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts=",
+   "-m",
+   "not fuzzing"
+  ],
+  "paths": [
+   "tests/unit"
+  ],
+  "reserve": false
+ },
+ "operator": {
+  "repo": "canonical/operator",
+  "tag": "3.11.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "unit"
+   ]
+  ],
+  "options": [
+   "--ignore=test/smoke",
+   "--ignore=test/integration",
+   "--ignore=test/benchmark",
+   "--ignore=test/charms"
+  ],
+  "paths": [
+   "test"
+  ],
+  "reserve": false,
+  "import": "ops"
+ },
+ "keystoneauth": {
+  "repo": "openstack/keystoneauth",
+  "tag": "5.20.0",
+  "install": [
+   [
+    "-e",
+    ".[betamax,oauth1,saml2]",
+    "--group",
+    "test",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--ignore=keystoneauth1/tests/unit/extras/kerberos"
+  ],
+  "paths": [
+   "keystoneauth1/tests/unit"
+  ],
+  "reserve": false,
+  "import": "keystoneauth1"
+ },
+ "prawcore": {
+  "repo": "praw-dev/prawcore",
+  "tag": "v4.0.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false
+ },
+ "datasette": {
+  "repo": "simonw/datasette",
+  "tag": "0.65.7",
+  "install": [
+   [
+    "-e",
+    ".[test]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false
+ },
+ "cryptography": {
+  "repo": "pyca/cryptography",
+  "tag": "51.0.1",
+  "install": [
+   [
+    "cryptography[ssh]==51.0.1",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false
+ },
+ "oslo.config": {
+  "repo": "openstack/oslo.config",
+  "tag": "10.8.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "oslo_config/tests"
+  ],
+  "reserve": false,
+  "import": "oslo_config"
+ },
+ "planet": {
+  "repo": "planetlabs/planet-client-python",
+  "tag": "3.7.0",
+  "install": [
+   [
+    "-e",
+    ".[test]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests/unit",
+   "tests/integration"
+  ],
+  "reserve": false
+ },
+ "pdm": {
+  "repo": "pdm-project/pdm",
+  "tag": "2.30.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [
+   "-m",
+   "not network and not integration"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true
+ },
+ "docker-py": {
+  "repo": "docker/docker-py",
+  "tag": "7.2.0",
+  "install": [
+   [
+    "-e",
+    ".[ssh,websockets]",
+    "pytest==7.4.2",
+    "pytest-timeout==2.1.0"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests/unit"
+  ],
+  "reserve": true,
+  "import": "docker"
+ },
+ "streamlink": {
+  "repo": "streamlink/streamlink",
+  "tag": "8.6.3",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts="
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true
+ },
+ "dramatiq": {
+  "repo": "Bogdanp/dramatiq",
+  "tag": "v2.2.1",
+  "install": [
+   [
+    "-e",
+    ".[memcached,prometheus,rabbitmq,redis,watch]",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts="
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "env": {
+   "GITHUB_ACTION": ""
+  }
+ },
+ "python-liquid": {
+  "repo": "jg-rp/liquid",
+  "tag": "v3.0.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-mock",
+    "pytest-timeout",
+    "hypothesis",
+    "mock",
+    "pyyaml"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "import": "liquid"
+ },
+ "cattrs": {
+  "repo": "python-attrs/cattrs",
+  "tag": "v26.2.1",
+  "install": [
+   [
+    "-e",
+    ".[ujson,orjson,msgpack,pyyaml,tomlkit,cbor2,bson,msgspec,tomllib]",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [
+   "--benchmark-disable"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "import": "cattrs"
+ },
+ "marshmallow": {
+  "repo": "marshmallow-code/marshmallow",
+  "tag": "4.4.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "tests"
+   ]
+  ],
+  "options": [
+   "--ignore=tests/mypy_test_cases"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true
+ },
+ "parglare": {
+  "repo": "igordejanovic/parglare",
+  "tag": "0.22.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 271
+ },
+ "django-storages": {
+  "repo": "jschneier/django-storages",
+  "tag": "1.14.6",
+  "install": [
+   [
+    "-e",
+    ".[azure,boto3,dropbox,google,libcloud,sftp]",
+    "pytest",
+    "pytest-django",
+    "cryptography",
+    "moto<5",
+    "rsa"
+   ]
+  ],
+  "options": [
+   "--ds=tests.settings",
+   "-o",
+   "pythonpath=."
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "import": "storages",
+  "fit": 253
+ },
+ "hy": {
+  "repo": "hylang/hy",
+  "tag": "1.3.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 640
+ },
+ "rodi": {
+  "repo": "Neoteroi/rodi",
+  "tag": "v2.1.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-asyncio",
+    "pytest-cov"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 196
+ },
+ "petl": {
+  "repo": "petl-developers/petl",
+  "tag": "v1.8.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "tests"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "petl/test"
+  ],
+  "reserve": true,
+  "fit": 1889
+ },
+ "wireup": {
+  "repo": "maldoinc/wireup",
+  "tag": "v2.14.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-asyncio",
+    "pydantic-settings"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "test/unit"
+  ],
+  "reserve": true,
+  "fit": 455
+ },
+ "rope": {
+  "repo": "python-rope/rope",
+  "tag": "1.16.0",
+  "install": [
+   [
+    "-e",
+    ".[dev]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "ropetest"
+  ],
+  "reserve": true,
+  "fit": 2196
+ },
+ "textfsm": {
+  "repo": "google/textfsm",
+  "tag": "v2.1.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 113
+ },
+ "imapclient": {
+  "repo": "mjs/imapclient",
+  "tag": "4.3.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "tests/test_imapclient.py::TestCreateIMAP4::test_python_38_rejects_connect_timeout"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 296
+ },
+ "doit": {
+  "repo": "pydoit/doit",
+  "tag": "0.37.0",
+  "install": [
+   [
+    "-e",
+    ".[cloudpickle]",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "test___main__.py::test_execute"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 890
+ },
+ "confuse": {
+  "repo": "beetbox/confuse",
+  "tag": "v2.3.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "test"
+  ],
+  "reserve": true,
+  "fit": 306
+ },
+ "ofxtools": {
+  "repo": "csingley/ofxtools",
+  "tag": "1.2.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "requests"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 4053
+ }
+}
