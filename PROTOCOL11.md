@@ -154,3 +154,14 @@ Both with 83214b7 and the scripts of 6a3cbac: packages 51890062933, the ten suit
 - For P7 we expect misses, and bend nothing for them: `reason` of JSPromiseError is always text, `cells_to_rerun` of MarimoRescheduleError is a set of texts, and MatchFailureError probably keeps only text in `args`. With three misses P7 fails, for 8 of 10 are needed.
 
 - The third build (51895202349) ended at the drawn class in all 50 cases. **The one pool run is 51895819035**, with 83214b7 and the cases of 5074ec2.
+
+## 26 Dec 2026: the cases by hand are scored, P7 fails, and with it round 10
+- 51895819035, all 50 answered (p11/score-hand.md). **P5 passes:** 20 of 20 crashes are real, 1 of 20 "fine" classes has a fault (at most 2). **P7 FAILS: 7 of 10** hold an object in the attribute that pickleproof names, 8 are needed.
+- **The gate: P0, P1(a), P2, P4, P5, P6, S0, S1, S3 and A3 pass, P7 fails. Round 10 has failed and gives no release.** The mark is not moved and the cases are not run again.
+- The three misses of P7. In all three the exception itself arrives, but pickleproof warns of an object where there is none:
+  - marimo MarimoRescheduleError: `cells_to_rerun` is a set of CellId_t, and that is `NewType("CellId_t", str)`. pickleproof took the new name for a class. A plain fault of the tool.
+  - mini-racer JSPromiseError: `reason` may be many things by its annotation, objects too, but the only call in the package passes text. pickleproof did not follow the variable.
+  - onnxscript MatchFailureError: it does hold the Value, in `failure_sources`, but pickleproof named `args`, which holds only the reason. The warning is right and the name is wrong. Counted by any attribute it would be 8 of 10; the mark asks for the named one, so it counts as a miss.
+- The one of modelscope-hub counts only where `response` is filled, as said above. At the very first site P7 would be 6 of 10.
+- The "fine" class with a fault: ibis MissingReturnAnnotationError says `func_name: str`, but the library passes the function itself. Pickle cannot send that function, because its name is not bound yet, so an AttributeError arrives. pickleproof believed the annotation.
+- Two "fine" classes of pynamodb arrive changed, in `cause`. That is no fault by the rule of P5, and the check of the tool says "changed" too. blosc2 HDF5GroupError fails already in the worker, as it holds a lock; pickleproof lists it as a failure.
