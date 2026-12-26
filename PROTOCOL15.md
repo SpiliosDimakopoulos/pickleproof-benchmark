@@ -114,3 +114,12 @@ From here on neither the tool, nor the scripts, nor the marks change.
 
 ## 27 Dec 2026: two reserves run
 - Nine of the ten suites of 52017682671 have ended, briefcase still runs. os-brick has 3 exceptions checked and oslo.db 7, fewer than 10. So the first two reserves run, as the rule above says: cinderclient and heatclient, with the same commit of pickleproof and unchanged scripts. All twelve will count.
+
+## 27 Dec 2026: the suites are scored, S1 and S3 fail on briefcase, and round 14 is closed without a release
+- 52017682671, the ten suites, and 52021725775, the reserves cinderclient (24 exceptions checked) and heatclient (46), so no other reserve runs (p15/suite-score.md, p15/suite-disagreements.tsv).
+- **briefcase stood still in its `fail` run**, at tests/platforms/web/static/test_dev.py::test_run_dev_app_raises_unsupported_command_error, after 30 minutes; without pickleproof the suite needs about 32 seconds. The whole suite was repeated: it stood still at the same test in 3 of 3 runs with the plugin and in 0 of 3 without. That file alone stood still in 0 of 30 and 0 of 30. The word of the rule is "did not come back".
+- So S0: 11 of 12 ran in all arms. **S1 fails** (1 of 12). S2: +2.3% in the median suite, +0.5% at worst. S3: 0 of 243 alarms false, 0 of 243 real faults missed, but **`fail` did not keep its promise** in briefcase, because that run never ended.
+- The other eleven suites have no fault of the plugin and no open test, and `fail` kept its promise in them. No reserve takes the place of briefcase.
+- The cause is not known. The two `report` runs of briefcase ended as usual. In a `fail` run the comparison of this benchmark (p3/help/crosscheck.py) is loaded too, and in a `report` run it is not, so either of the two can be the cause. Until something else is shown it counts as a fault of pickleproof, and the mark does not move, whatever is found.
+- 311 rows of suite-disagreements.tsv come from the tests of briefcase that this run did not finish or did not reach. The row of junos-eznc: `column`, `found` and `lineno` of ParseException of pyparsing are worked out when its message is read, and sent on they arrive equal. That is no loss, and it counts in no mark.
+- **Round 14 fails on S1 and S3, so there is no release.** P0, P1(a), P2, P4, P5, P6, P7 and S0 pass. P7 is 9 of 10, and 6 of 10 at the very first sites.

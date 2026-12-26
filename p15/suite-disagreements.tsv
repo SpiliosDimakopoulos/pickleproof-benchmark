@@ -1,0 +1,312 @@
+junos-eznc	pyparsing.exceptions.ParseException	ok	changed	column, found, lineno	tests/unit/factory/test_state_machine.py::TestIdentifiersNumbers::test_numbers_rejects_non_numeric
+test	briefcase	tests/platforms/web/static/test_dev.py::test_venv_name_override	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_mixin.py::test_binary_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_mixin.py::test_distribution_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_mixin.py::test_project_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_mixin.py::test_wheel_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_package.py::test_default_packaging_format	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_package.py::test_package_app	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_package.py::test_packaging_formats	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_cache_headers	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_cleanup_runtime_server_error	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_cleanup_server_error[999.999.999.999-8080-exception2-999.999.999.999 is not a valid hostname.]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_cleanup_server_error[999.999.999.999-8080-exception3-999.999.999.999 is not a valid hostname.]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_cleanup_server_error[localhost-80-exception0-Try using a port > 1023\\.]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_cleanup_server_error[localhost-8080-exception1-Did you specify a valid host and port\\?]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_cleanup_server_error[localhost-8080-exception4-Unknown error]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_cleanup_server_error[localhost-99999-exception5-Port must be in the range 0-65535.]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_default_options	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_log_requests_to_logger	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_options	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_run	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_run_autoselect_port	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_run_with_args	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_run_with_fallback_port[exception0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_run_with_fallback_port[exception1]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_run_without_browser	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_served_paths	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/web/static/test_run.py::test_test_mode	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_binary_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_completion_dialog[False]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_completion_dialog[True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_completion_dialog_partial	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_completion_dialog_strip_newlines	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_context	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_default_install_scope	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_explicit_guid	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_explicit_version_triple	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_external	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_guid	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_install_managed_python_env	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_installer_images	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_min_os_version[10240-10240-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_min_os_version[10240-17763-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_min_os_version[10240-7601-False0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_min_os_version[10240-7601-False1]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_min_os_version[10240-7601-False2]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_min_os_version[10240-7601-False3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_min_os_version[10240-None-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_min_os_version[None-10240-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_min_os_version[None-None-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_no_completion_dialog	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_no_installer_images	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_package_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_per_machine_install_scope	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_per_user_install_scope	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_stub_binary_filename[False-AMD64-42-GUI-Stub-3.X-amd64-b42.zip]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_stub_binary_filename[False-arm64-37-GUI-Stub-3.X-arm64-b37.zip]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_stub_binary_filename[True-AMD64-42-Console-Stub-3.X-amd64-b42.zip]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_stub_binary_filename[True-arm64-37-Console-Stub-3.X-arm64-b37.zip]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_support_package_url[0a3-0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_support_package_url[0b2-0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_support_package_url[0rc1-0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_support_package_url[5-5_0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_support_package_url[5-5_1]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_supported_arch	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_target_windows_build	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_unsupported_32bit_python	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_unsupported_arch[i686]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_unsupported_arch[wonky]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_unsupported_arch_external[i686]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_unsupported_arch_external[wonky]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_unsupported_host_os[Darwin]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_unsupported_host_os[Linux]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_unsupported_host_os[WeirdOS]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_verify_windows_cpu_arch	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_verify_windows_cpu_arch_warning	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_version_triple[1-1.0.0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_version_triple[1.2-1.2.0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_version_triple[1.2.3-1.2.3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_version_triple[1.2.3.4-1.2.3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_version_triple[1.2.3.dev7-1.2.3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_version_triple[1.2.3.post8-1.2.3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_version_triple[1.2.3a4-1.2.3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_version_triple[1.2.3b5-1.2.3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_create.py::test_version_triple[1.2.3rc6-1.2.3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_install_app_resources.py::test_alternate_installer_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_install_app_resources.py::test_legacy_template_support	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_install_app_resources.py::test_minimal_app_resources	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_install_app_resources.py::test_missing_post_install_script	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_install_app_resources.py::test_missing_pre_uninstall_script	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_install_app_resources.py::test_non_batch_post_install_script	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_install_app_resources.py::test_non_batch_pre_uninstall_script	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_install_app_resources.py::test_post_install_script	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_install_app_resources.py::test_pre_uninstall_script	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_install_license.py::test_license_file_multi	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_install_license.py::test_license_file_multi_all_rtf_raises	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_install_license.py::test_license_file_multi_with_rtf_raises	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_install_license.py::test_license_file_rtf	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_install_license.py::test_license_file_txt	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_install_license.py::test_no_license_files	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_txt_to_rtf.py::test_txt_to_rtf[2-para-document]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_txt_to_rtf.py::test_txt_to_rtf[bullet-document]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_txt_to_rtf.py::test_txt_to_rtf[empty-doc]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_txt_to_rtf.py::test_txt_to_rtf[multi-element-list]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/create/test_txt_to_rtf.py::test_txt_to_rtf[single-element-list]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_build.py::test_build_app_error_remove_signature	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_build.py::test_build_app_failure	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_build.py::test_build_app_with_support_package_update	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_build.py::test_build_app_with_windows_sdk[False]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_build.py::test_build_app_with_windows_sdk[True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_build.py::test_build_app_without_any_digital_signatures	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_build.py::test_build_app_without_windows_sdk[False-False]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_build.py::test_build_app_without_windows_sdk[False-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_build.py::test_build_app_without_windows_sdk[True-False]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_build.py::test_build_app_without_windows_sdk[True-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_build.py::test_verify_with_windows_sdk	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_build.py::test_verify_without_windows_sdk	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_dev.py::test_dev_app_starts	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_mixin.py::test_binary_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_mixin.py::test_distribution_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_mixin.py::test_project_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_open.py::test_open_windows	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_external_package_zip	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_package_formats	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_package_msi[kwargs0-False]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_package_msi[kwargs1-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_package_msi[kwargs2-False]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_package_msi_failed_compile	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_package_msi_failed_sign_app	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_package_msi_failed_signing_msi	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_package_msi_invalid_identity	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_package_msi_with_codesigning[False-additional_args0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_package_msi_with_codesigning[True-additional_args1]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_package_zip[kwargs0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_package_zip[kwargs1]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_package_zip_with_codesigning[False-additional_args0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_package_zip_with_codesigning[True-additional_args1]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_parse_options[cli_args0-signing_options0-False]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_parse_options[cli_args1-signing_options1-False]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_parse_options[cli_args2-signing_options2-False]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_parse_options[cli_args3-signing_options3-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_parse_options[cli_args4-signing_options4-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_parse_options[cli_args5-signing_options5-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_parse_options[cli_args6-signing_options6-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_verify	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_package.py::test_verify_with_signing	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_run.py::test_run_app_test_mode[False]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_run.py::test_run_app_test_mode[True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_run.py::test_run_app_test_mode_with_passthrough[False]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_run.py::test_run_app_test_mode_with_passthrough[True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_run.py::test_run_console_app	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_run.py::test_run_console_app_failed	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_run.py::test_run_console_app_with_passthrough	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_run.py::test_run_gui_app	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_run.py::test_run_gui_app_debugger	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_run.py::test_run_gui_app_failed	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/app/test_run.py::test_run_gui_app_with_passthrough	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_build.py::test_build_app[False]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_build.py::test_build_app[True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_build.py::test_build_app_failure	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_build.py::test_verify	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_binary_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_completion_dialog[False]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_completion_dialog[True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_completion_dialog_partial	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_completion_dialog_strip_newlines	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_context	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_default_install_scope	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_explicit_guid	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_explicit_version_triple	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_external	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_guid	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_install_managed_python_env	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_installer_images	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_min_os_version[10240-10240-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_min_os_version[10240-17763-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_min_os_version[10240-7601-False]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_min_os_version[10240-None-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_min_os_version[None-10240-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_min_os_version[None-None-True]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_no_completion_dialog	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_no_installer_images	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_package_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_per_machine_install_scope	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_per_user_install_scope	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_stub_binary_filename[False-AMD64-42-GUI-Stub-3.X-amd64-b42.zip]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_stub_binary_filename[False-arm64-37-GUI-Stub-3.X-arm64-b37.zip]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_stub_binary_filename[True-AMD64-42-Console-Stub-3.X-amd64-b42.zip]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_stub_binary_filename[True-arm64-37-Console-Stub-3.X-arm64-b37.zip]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_support_lib_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_support_package_url[0a3-0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_support_package_url[0b2-0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_support_package_url[0rc1-0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_support_package_url[5-5_0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_support_package_url[5-5_1]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_supported_arch	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_target_windows_build	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_unsupported_32bit_python	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_unsupported_arch[i686]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_unsupported_arch[wonky]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_unsupported_arch_external[i686]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_unsupported_arch_external[wonky]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_unsupported_host_os[Darwin]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_unsupported_host_os[Linux]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_unsupported_host_os[WeirdOS]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_verify_windows_cpu_arch	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_verify_windows_cpu_arch_warning	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_version_triple[1-1.0.0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_version_triple[1.2-1.2.0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_version_triple[1.2.3-1.2.3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_version_triple[1.2.3.4-1.2.3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_version_triple[1.2.3.dev7-1.2.3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_version_triple[1.2.3.post8-1.2.3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_version_triple[1.2.3a4-1.2.3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_version_triple[1.2.3b5-1.2.3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_create.py::test_version_triple[1.2.3rc6-1.2.3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_dev.py::test_dev_visualstudio_app_starts	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_mixin.py::test_binary_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_mixin.py::test_distribution_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_mixin.py::test_project_path	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_mixin.py::test_unsupported_host_os[Darwin]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_mixin.py::test_unsupported_host_os[Linux]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_mixin.py::test_unsupported_host_os[WeirdOS]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_open.py::test_open	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_package.py::test_package_msi	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_run.py::test_run_app	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_run.py::test_run_app_debugger	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_run.py::test_run_app_test_mode	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_run.py::test_run_app_test_mode_with_args	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/platforms/windows/visualstudio/test_run.py::test_run_app_with_args	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_bare_command	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_bare_command_help	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_bare_command_version	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_command_disable_input	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_command_explicit_format	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_command_explicit_format_help	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_command_explicit_platform	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_command_explicit_platform_case_handling	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_command_explicit_platform_help	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_command_explicit_unsupported_format	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_command_options	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_command_overrides	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_command_unknown_format	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_command_unknown_platform	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_convert_command[cmdline2-expected_options2-expected_overrides2]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_convert_command[convert --template=path/to/template --template-branch=experiment -C version=\\'1.2.3\\' -C other=42-expected_options1-expected_overrides1]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_convert_command[convert-expected_options0-expected_overrides0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev -- ''-app-expected_options7-expected_overrides7]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev -- --test-app-expected_options8-expected_overrides8]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev -- -y --no maybe-app-expected_options12-expected_overrides12]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev ---app-expected_options6-expected_overrides6]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev --no-isolation-app-expected_options15-expected_overrides15]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev --no-run-app-expected_options14-expected_overrides14]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev --test -- --test-app-expected_options9-expected_overrides9]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev --test -- -r-app-expected_options10-expected_overrides10]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev --test -- -y --no maybe-app-expected_options13-expected_overrides13]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev --test -r-app-expected_options5-expected_overrides5]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev --test-app-expected_options4-expected_overrides4]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev --update-requirements-app-expected_options3-expected_overrides3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev -app-expected_options0-expected_overrides0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev -r -- --test-app-expected_options11-expected_overrides11]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev -r -C version=\\'1.2.3\\' -C other=42-app-expected_options2-expected_overrides2]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev -r-app-expected_options1-expected_overrides1]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev macOS Xcode-Xcode-expected_options17-expected_overrides17]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command[dev macOS-app-expected_options16-expected_overrides16]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command_unsupported_platform[dev Android]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_dev_command_unsupported_platform[dev iOS]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_empty	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_help_only	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_linux_default	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_macOS_default	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_new_command[cmdline2-expected_options2-expected_overrides2]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_new_command[new --template=path/to/template --template-branch=experiment -C version=\\'1.2.3\\' -C other=42-expected_options1-expected_overrides1]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_new_command[new-expected_options0-expected_overrides0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run -- ''-expected_options7-expected_overrides7]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run -- --test-expected_options8-expected_overrides8]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run -- -y --no maybe-expected_options12-expected_overrides12]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run ---expected_options6-expected_overrides6]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run --no-update-expected_options19-expected_overrides19]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run --test -- --test-expected_options9-expected_overrides9]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run --test -- -r-expected_options10-expected_overrides10]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run --test -- -y --no maybe-expected_options13-expected_overrides13]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run --test -r-expected_options5-expected_overrides5]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run --test-expected_options4-expected_overrides4]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run --update-expected_options15-expected_overrides15]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run --update-requirements-expected_options3-expected_overrides3]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run --update-resources-expected_options16-expected_overrides16]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run --update-stub-expected_options18-expected_overrides18]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run --update-support-expected_options17-expected_overrides17]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run -expected_options0-expected_overrides0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run -r -- --test-expected_options11-expected_overrides11]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run -r -C version=\\'1.2.3\\' -C other=42-expected_options2-expected_overrides2]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run -r-expected_options1-expected_overrides1]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_run_command[run -u-expected_options14-expected_overrides14]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_unknown_command	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_unknown_command_options	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_upgrade_command[upgrade -C version="'1.2.3'" -C other=42-expected_options1-expected_overrides1]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_upgrade_command[upgrade-expected_options0-expected_overrides0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_version_only	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_web_dev_command[dev web --no-isolation-static-expected_options1-expected_overrides1]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_web_dev_command[dev web-static-expected_options0-expected_overrides0]	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_cmdline.py::test_windows_default	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_mainline.py::test_command	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_mainline.py::test_command_error	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_mainline.py::test_command_warning	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_mainline.py::test_help	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_mainline.py::test_interrupted_command	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_mainline.py::test_interrupted_command_with_log	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_mainline.py::test_test_failure	fail	not repeated 3 times in the whole suite
+test	briefcase	tests/test_mainline.py::test_unknown_command_error	fail	not repeated 3 times in the whole suite
+test	briefcase	a repeat stood still	tests/platforms/web/static/test_dev.py::test_run_dev_app_raises_unsupported_command_error	not repeated 10 times
+test	briefcase	stood still	fail	did not come back
