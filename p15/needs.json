@@ -1,0 +1,11 @@
+{
+  "scenedetect": [
+    "opencv-python-headless"
+  ],
+  "kopf": [
+    "aiohttp"
+  ],
+  "pipecat-ai": [
+    "aiohttp"
+  ]
+}
