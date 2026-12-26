@@ -25,12 +25,20 @@ from facts import classes, load  # noqa: E402
 SEED = {"p3": 20261225, "p4": 20261226, "p5": 20261227, "p6": 20261228, "p7": 20261229, "p8": 20261230, "p9": 20261231, "p10": 20270101, "p11": 20270102, "p12": 20270103, "p13": 20270104, "p14": 20270105}[DATA.name]
 WANTED = {"crash": 20, "fine": 20, "carries": 10}
 MOST = 2  # of one project, in each group
+TOOL = {"p14": "4f3e5afe91f235b612d3737b0f9e3858706a4e44"}  # the 60 and every lot have to be of this commit
 LOTS = 3  # more1.json to more3.json, chosen and committed with chosen.json
 
 
 def shuffled(results, chosen, lot=None):
     """The classes of each group. A lot has a shuffle of its own, from the same seed and its name."""
-    rows = [row for project in load(results, chosen) for row in classes(project)]
+    projects = load(results, chosen)
+    lost = [project["project"] for project in projects if "lost" in project]
+    if lost:
+        raise SystemExit(f"void, not all projects of {Path(chosen).name} are in {results}: {' '.join(lost)}")
+    tool = TOOL.get(DATA.name)
+    if tool and any(project.get("commit") != tool for project in projects):
+        raise SystemExit(f"void, {results} is not of {tool}")
+    rows = [row for project in projects for row in classes(project)]
     kept = {id(r) for r in rows if r.get("a", {}).get("carries")}
     groups = {
         "crash": [r for r in rows if r["says a"] == "crash"],
@@ -49,23 +57,29 @@ def shuffled(results, chosen, lot=None):
 
 
 def order(results, chosen):
+    old = DATA / "order.json"
+    if old.exists() and '"lot"' in old.read_text("utf-8"):
+        raise SystemExit("a lot was taken already, the order stands")
     out = shuffled(results, chosen)
     (DATA / "order.json").write_text(json.dumps(out, indent=1) + "\n", "utf-8")
     print({kind: len(mine) for kind, mine in out.items()})
 
 
 def lot(number, results):
+    if (DATA / "drawn.json").exists():
+        raise SystemExit("the draw is made, no lot runs after it")
     name, short = wanting()
     if name != f"more{number}":
         raise SystemExit(f"more{number} is not the lot that is needed now: {name}")
     lists = json.loads((DATA / "order.json").read_text("utf-8"))
     for kind, rows in shuffled(results, DATA / f"{name}.json", name).items():
         if kind in short:
+            lists[kind] = [row for row in lists[kind] if row.get("lot") != name]  # of a try that broke off
             lists[kind] += [{**row, "lot": name} for row in rows]
             print(kind, len(rows), "classes more, from", len({row["project"] for row in rows}), "projects")
+    (DATA / "order.json").write_text(json.dumps(lists, indent=1) + "\n", "utf-8")
     with (DATA / "lots.txt").open("a", encoding="utf-8") as log:
         log.write(f"{name} {' '.join(short)}\n")
-    (DATA / "order.json").write_text(json.dumps(lists, indent=1) + "\n", "utf-8")
 
 
 def wanting():
@@ -102,7 +116,7 @@ def go_down(quiet=False):
         for row in rows:
             if len(mine) + len(todo) == WANTED[kind]:
                 break
-            if count[row["project"]] == MOST or row["cls"] in taken:
+            if count[row["project"]] == MOST or row["cls"] in taken | {r["cls"] for r in mine + todo}:
                 continue
             said = judged.get(row["cls"])
             if said == "no":
