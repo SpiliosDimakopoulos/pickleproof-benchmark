@@ -1,4 +1,227 @@
 {
+ "taskflow": {
+  "repo": "openstack/taskflow",
+  "tag": "6.5.0",
+  "install": [
+   [
+    "-e",
+    ".[zookeeper,redis,etcd,workers,eventlet,database]",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_dir_backend_cache_overfill",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_dir_backend_entry_point",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_dir_backend_invalid_cache_size",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_dir_backend_name",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_file_backend_entry_point",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_flow_detail_lazy_fetch",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_flow_detail_meta_update",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_flow_detail_save",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_flow_detail_update_not_existing",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_add_flow_detail",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_add_task_detail",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_delete",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_lazy_fetch",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_merge_flow_detail",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_save_retrieve",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_save_retrieve_many",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_retry_detail_save_intention",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_retry_detail_save_with_task_failure",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_task_detail_meta_update",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_task_detail_retry_type_",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_task_detail_save",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_task_detail_update_not_existing",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_task_detail_with_failure",
+   "--deselect",
+   "taskflow/tests/unit/test_conductors.py::test_factory",
+   "--deselect",
+   "taskflow/tests/unit/test_utils.py::TestReversedEnumerate::test_sample_equivalence",
+   "--deselect",
+   "taskflow/tests/unit/test_utils.py::TestSafeCopyDict::test_expected",
+   "--deselect",
+   "taskflow/tests/unit/test_utils.py::TestSafeCopyDictRaises::test_exceptions"
+  ],
+  "paths": [
+   "taskflow/tests/unit"
+  ],
+  "reserve": false,
+  "fit": 1441
+ },
+ "novaclient": {
+  "repo": "openstack/python-novaclient",
+  "tag": "18.13.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "fixtures",
+    "requests-mock",
+    "openstacksdk",
+    "osprofiler",
+    "testscenarios",
+    "testtools",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "novaclient/tests/unit/v2/test_agents.py::AgentsTest::test_agents_create",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_agents.py::AgentsTest::test_agents_delete",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_agents.py::AgentsTest::test_agents_modify",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_agents.py::AgentsTest::test_list_agents",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_agents.py::AgentsTest::test_list_agents_with_hypervisor",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_add_host",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_create_aggregate",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_delete_aggregate",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_get",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_get_details",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_list_aggregates",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_remove_host",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_set_metadata",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_update",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_update_with_availability_zone",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesV281Test::test_cache_images",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesV281Test::test_cache_images_just_ids",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesV281Test::test_cache_images_pre281",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_availability_zone.py::AvailabilityZoneTest::test_detail_availability_zone",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_availability_zone.py::AvailabilityZoneTest::test_list_availability_zone"
+  ],
+  "paths": [
+   "novaclient/tests/unit"
+  ],
+  "reserve": false,
+  "fit": 3619
+ },
+ "oslo.policy": {
+  "repo": "openstack/oslo.policy",
+  "tag": "6.0.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "oslo_policy/tests"
+  ],
+  "reserve": false,
+  "import": "oslo_policy",
+  "fit": 330
+ },
+ "praw": {
+  "repo": "praw-dev/praw",
+  "tag": "v8.0.3",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests/unit",
+   "tests/integration"
+  ],
+  "reserve": false,
+  "fit": 1037
+ },
+ "in-toto": {
+  "repo": "in-toto/in-toto",
+  "tag": "v3.1.0",
+  "install": [
+   [
+    "-r",
+    "requirements-test.txt",
+    "-e",
+    ".",
+    "pytest<8.2"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "import": "in_toto",
+  "fit": 250
+ },
+ "bravado-core": {
+  "repo": "Yelp/bravado-core",
+  "tag": "v6.4.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "jsonschema<4",
+    "mock",
+    "pytest",
+    "pytest-benchmark",
+    "rfc3339-validator"
+   ]
+  ],
+  "options": [
+   "--ignore=tests/profiling",
+   "--deselect",
+   "tests/marshal/marshal_schema_object_test.py::test_marshal_raises_SwaggerMappingError_if_SwaggerFormat_fails_during_to_wire"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "import": "bravado_core",
+  "fit": 875
+ },
  "streamlink": {
   "repo": "streamlink/streamlink",
   "tag": "8.6.3",
@@ -96,250 +319,6 @@
   "reserve": false,
   "fit": 1181
  },
- "ape": {
-  "repo": "ApeWorX/ape",
-  "tag": "v0.8.56",
-  "install": [
-   [
-    "-e",
-    ".",
-    "--group",
-    "test"
-   ]
-  ],
-  "options": [
-   "-o",
-   "addopts=",
-   "-p",
-   "no:pytest_ethereum",
-   "-p",
-   "no:boa_test"
-  ],
-  "paths": [
-   "tests/functional"
-  ],
-  "reserve": true
- },
- "taskflow": {
-  "repo": "openstack/taskflow",
-  "tag": "6.5.0",
-  "install": [
-   [
-    "-e",
-    ".[zookeeper,redis,etcd,workers,eventlet,database]",
-    "-r",
-    "test-requirements.txt",
-    "pytest"
-   ]
-  ],
-  "options": [
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_dir_backend_cache_overfill",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_dir_backend_entry_point",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_dir_backend_invalid_cache_size",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_dir_backend_name",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_file_backend_entry_point",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_flow_detail_lazy_fetch",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_flow_detail_meta_update",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_flow_detail_save",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_flow_detail_update_not_existing",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_add_flow_detail",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_add_task_detail",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_delete",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_lazy_fetch",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_merge_flow_detail",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_save_retrieve",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_save_retrieve_many",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_retry_detail_save_intention",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_retry_detail_save_with_task_failure",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_task_detail_meta_update",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_task_detail_retry_type_",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_task_detail_save",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_task_detail_update_not_existing",
-   "--deselect",
-   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_task_detail_with_failure",
-   "--deselect",
-   "taskflow/tests/unit/test_conductors.py::test_factory",
-   "--deselect",
-   "taskflow/tests/unit/test_utils.py::TestReversedEnumerate::test_sample_equivalence",
-   "--deselect",
-   "taskflow/tests/unit/test_utils.py::TestSafeCopyDict::test_expected",
-   "--deselect",
-   "taskflow/tests/unit/test_utils.py::TestSafeCopyDictRaises::test_exceptions"
-  ],
-  "paths": [
-   "taskflow/tests/unit"
-  ],
-  "reserve": true
- },
- "novaclient": {
-  "repo": "openstack/python-novaclient",
-  "tag": "18.13.1",
-  "install": [
-   [
-    "-e",
-    ".",
-    "fixtures",
-    "requests-mock",
-    "openstacksdk",
-    "osprofiler",
-    "testscenarios",
-    "testtools",
-    "pytest"
-   ]
-  ],
-  "options": [
-   "--deselect",
-   "novaclient/tests/unit/v2/test_agents.py::AgentsTest::test_agents_create",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_agents.py::AgentsTest::test_agents_delete",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_agents.py::AgentsTest::test_agents_modify",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_agents.py::AgentsTest::test_list_agents",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_agents.py::AgentsTest::test_list_agents_with_hypervisor",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_add_host",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_create_aggregate",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_delete_aggregate",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_get",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_get_details",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_list_aggregates",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_remove_host",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_set_metadata",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_update",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_update_with_availability_zone",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesV281Test::test_cache_images",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesV281Test::test_cache_images_just_ids",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesV281Test::test_cache_images_pre281",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_availability_zone.py::AvailabilityZoneTest::test_detail_availability_zone",
-   "--deselect",
-   "novaclient/tests/unit/v2/test_availability_zone.py::AvailabilityZoneTest::test_list_availability_zone"
-  ],
-  "paths": [
-   "novaclient/tests/unit"
-  ],
-  "reserve": true,
-  "fit": 3619
- },
- "oslo.policy": {
-  "repo": "openstack/oslo.policy",
-  "tag": "6.0.1",
-  "install": [
-   [
-    "-e",
-    ".",
-    "-r",
-    "test-requirements.txt",
-    "pytest"
-   ]
-  ],
-  "options": [],
-  "paths": [
-   "oslo_policy/tests"
-  ],
-  "reserve": true,
-  "import": "oslo_policy"
- },
- "praw": {
-  "repo": "praw-dev/praw",
-  "tag": "v8.0.3",
-  "install": [
-   [
-    "-e",
-    ".",
-    "--group",
-    "test"
-   ]
-  ],
-  "options": [],
-  "paths": [
-   "tests/unit",
-   "tests/integration"
-  ],
-  "reserve": true
- },
- "in-toto": {
-  "repo": "in-toto/in-toto",
-  "tag": "v3.1.0",
-  "install": [
-   [
-    "-r",
-    "requirements-test.txt",
-    "-e",
-    ".",
-    "pytest<8.2"
-   ]
-  ],
-  "options": [],
-  "paths": [
-   "tests"
-  ],
-  "reserve": true,
-  "import": "in_toto",
-  "fit": 250
- },
- "bravado-core": {
-  "repo": "Yelp/bravado-core",
-  "tag": "v6.4.1",
-  "install": [
-   [
-    "-e",
-    ".",
-    "jsonschema<4",
-    "mock",
-    "pytest",
-    "pytest-benchmark",
-    "rfc3339-validator"
-   ]
-  ],
-  "options": [
-   "--ignore=tests/profiling",
-   "--deselect",
-   "tests/marshal/marshal_schema_object_test.py::test_marshal_raises_SwaggerMappingError_if_SwaggerFormat_fails_during_to_wire"
-  ],
-  "paths": [
-   "tests"
-  ],
-  "reserve": true,
-  "import": "bravado_core",
-  "fit": 875
- },
  "llm": {
   "repo": "simonw/llm",
   "tag": "0.38",
@@ -410,7 +389,8 @@
    "tests/database"
   ],
   "reserve": true,
-  "import": "eth"
+  "import": "eth",
+  "fit": 5071
  },
  "pyinfra": {
   "repo": "pyinfra-dev/pyinfra",
