@@ -86,3 +86,17 @@ From here on neither the tool, nor the scripts, nor the marks change.
 - For P7 the site is the first one that fills an attribute the tool names (the rule of PROTOCOL4.md, set before this round, and it helps us). Three classes therefore do not take their very first site: YtError, StreamClosedError of jh2 and SSLError of niquests.
   Both places stand in p15/judged.tsv, and the number for the very first sites is reported beside the mark. No site of YsonError passes the `code` that the tool names, so it takes its first site and is expected to hold nothing.
 - The suites 52017682671 are not opened before the 50 cases are committed.
+
+## 27 Dec 2026: the 50 cases by hand are built
+- The 50 cases were committed in 47fdc15, before any of them was run and before the suites were opened. No pool run was made before this note.
+- The first build (52019898566) ended at the drawn class in 48 of 50 cases. Two were corrected in 9da677c, only so that they reach their sites, and the second build (52020695963) ended at the drawn class in all 50.
+  - ParserError of ruyaml: two documents on one line gave a ComposerError. A `%YAML` line without `---` reaches parser.py:230.
+  - MqttConnectError of asyncio-mqtt: with paho-mqtt 2 its Client cannot be made at all, because it calls a method that paho-mqtt 2 removed. The case installs paho-mqtt below 2 (p15/needs.json), which the library also allows.
+- The message of each one was laid beside the line of the source it should come from, and they agree.
+- Where a case does not go the whole way of a user:
+  - VisitError of awkward is raised by the library's transformer on the parsed tree, not through from_datashape.
+  - NotImplementedInGTO: one version is tagged at two commits, so the shortcut finds two.
+  - StreamClosedError of jh2: a data frame arrives on a stream that is still idle.
+  - The two of sagemaker-studio use boto3's own client against a server on the same machine.
+  - YtBatchRequestFailedError has stand-ins for execute_batch and get_api_version, and the Microsoft translator one for its list of languages, which it asks from the network.
+- The pool now runs once.
