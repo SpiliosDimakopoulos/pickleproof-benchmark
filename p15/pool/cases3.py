@@ -339,7 +339,7 @@ def yaml_twice():
 def yaml_document():
     from ruyaml import YAML
 
-    YAML(typ="safe", pure=True).load("{a: 1} {b: 2}")
+    YAML(typ="safe", pure=True).load("%YAML 1.1\na: 1\n")
 
 
 def patch_context():
