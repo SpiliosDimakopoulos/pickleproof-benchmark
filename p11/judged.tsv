@@ -33,3 +33,21 @@ pymilvus.exceptions.MilvusUnavailableException	no	never raised, pymilvus/excepti
 azure.ai.ml.exceptions.UserErrorException	yes	azure/ai/ml/dsl/_condition.py:68
 marimo._runtime.exceptions.MarimoRescheduleError	yes	marimo/_runtime/executor/lifecycles/cached.py:348
 aiogram.exceptions.ClientDecodeError	yes	aiogram/client/session/base.py:96
+imagecodecs._lerc.LercError	yes	imagecodecs/_lerc.pyx:308
+imagecodecs._webp.WebpError	yes	imagecodecs/_webp.pyx:305
+llama_cloud.InternalServerError	yes	llama_cloud/_client.py:386
+azure.ai.ml.exceptions.InvalidLocalEndpointError	yes	azure/ai/ml/operations/_local_endpoint_helper.py:52
+expandvars.NegativeSubStringExpression	yes	expandvars.py:389
+mss.exception.ScreenShotError	yes	mss/base.py:309
+pymilvus.exceptions.ClusteringKeyException	yes	pymilvus/orm/schema.py:84
+stone.backends.python_rsrc.stone_validators.ValidationError	yes	stone/backends/python_rsrc/stone_serializers.py:160
+lark_oapi.core.exception.EventException	yes	lark_oapi/event/dispatcher_handler.py:139
+marimo._plugins.ui._impl.dataframes.dataframe.GetDataFrameError	yes	marimo/_plugins/ui/_impl/dataframes/dataframe.py:277
+py_mini_racer._exc.JSPromiseError	yes	py_mini_racer/_context.py:204
+smb.smb_structs.ProtocolError	yes	smb/base.py:260
+modelscope_hub.errors.QuotaExceededError	yes	modelscope_hub/errors.py, by the map at 527
+modelscope_hub.errors.APIError	yes	modelscope_hub/_legacy_api.py:1050
+onnxscript.rewriter._basics.MatchFailureError	yes	onnxscript/rewriter/_fusion_utils.py:31
+fasttransport.errors.APIError	yes	fasttransport/errors.py:216
+runtype.pytypes.LengthMismatchError	yes	runtype/pytypes.py:82
+ibis.common.exceptions.InputTypeError	yes	ibis/expr/schema.py:448
