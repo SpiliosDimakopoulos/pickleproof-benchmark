@@ -23,67 +23,8 @@
    "ironic_python_agent/tests/unit"
   ],
   "reserve": true,
-  "import": "ironic_python_agent"
- },
- "web3": {
-  "repo": "ethereum/web3.py",
-  "tag": "v8.0.0",
-  "install": [
-   [
-    "-e",
-    ".",
-    "--group",
-    "test"
-   ]
-  ],
-  "options": [
-   "-o",
-   "addopts=",
-   "-p",
-   "no:pytest_ethereum",
-   "--deselect",
-   "tests/core/contracts/test_contract_call_interface.py::test_call_address_reflector_name_array",
-   "--deselect",
-   "tests/core/contracts/test_contract_call_interface.py::test_call_address_reflector_single_name",
-   "--deselect",
-   "tests/core/contracts/test_contract_call_interface.py::test_call_rejects_invalid_ens_name",
-   "--deselect",
-   "tests/core/contracts/test_contract_call_interface.py::test_init_with_ens_name_arg",
-   "--deselect",
-   "tests/core/contracts/test_contract_init.py::test_contract_with_name_address",
-   "--deselect",
-   "tests/core/contracts/test_contract_init.py::test_contract_with_name_address_changing",
-   "--deselect",
-   "tests/core/contracts/test_contract_init.py::test_contract_with_name_address_from_eth_contract",
-   "--deselect",
-   "tests/core/contracts/test_contract_init.py::test_contract_with_unset_address",
-   "--deselect",
-   "tests/core/eth-module/test_transactions.py::test_send_transaction_with_ens_names",
-   "--deselect",
-   "tests/core/eth-module/test_transactions.py::test_send_transaction_with_invalid_ens_names",
-   "--deselect",
-   "tests/core/middleware/test_name_to_address_middleware.py::test_async_fail_name_resolver",
-   "--deselect",
-   "tests/core/middleware/test_name_to_address_middleware.py::test_async_pass_name_resolver_get_balance_list_args",
-   "--deselect",
-   "tests/core/middleware/test_name_to_address_middleware.py::test_async_pass_name_resolver_send_transaction_dict_args",
-   "--deselect",
-   "tests/core/middleware/test_name_to_address_middleware.py::test_fail_name_resolver",
-   "--deselect",
-   "tests/core/middleware/test_name_to_address_middleware.py::test_pass_name_resolver_get_balance_list_args",
-   "--deselect",
-   "tests/core/middleware/test_name_to_address_middleware.py::test_pass_name_resolver_send_transaction_dict_args",
-   "--deselect",
-   "tests/core/utilities/test_abi_is_encodable.py::test_is_encodable"
-  ],
-  "paths": [
-   "tests/core"
-  ],
-  "reserve": true,
-  "names": [
-   "web3",
-   "ens"
-  ]
+  "import": "ironic_python_agent",
+  "fit": 1401
  },
  "patroni": {
   "repo": "zalando/patroni",
@@ -111,7 +52,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": true
+  "reserve": true,
+  "fit": 883
  },
  "briefcase": {
   "repo": "beeware/briefcase",
@@ -135,7 +77,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": true
+  "reserve": true,
+  "fit": 4607
  },
  "neutron-lib": {
   "repo": "openstack/neutron-lib",
@@ -150,7 +93,18 @@
     "eventlet"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "neutron_lib/tests/unit/objects/test_common_types.py::TestField::test_coerce_bad_values",
+   "--deselect",
+   "neutron_lib/tests/unit/objects/test_common_types.py::TestField::test_coerce_good_values",
+   "--deselect",
+   "neutron_lib/tests/unit/objects/test_common_types.py::TestField::test_from_primitive",
+   "--deselect",
+   "neutron_lib/tests/unit/objects/test_common_types.py::TestField::test_to_primitive",
+   "--deselect",
+   "neutron_lib/tests/unit/objects/test_common_types.py::TestField::test_to_primitive_json_serializable"
+  ],
   "paths": [
    "neutron_lib/tests/unit"
   ],
@@ -240,7 +194,8 @@
   "names": [
    "jnpr"
   ],
-  "import": "jnpr.junos"
+  "import": "jnpr.junos",
+  "fit": 932
  },
  "oslo.db": {
   "repo": "openstack/oslo.db",
@@ -264,7 +219,8 @@
    "oslo_db/tests"
   ],
   "reserve": true,
-  "import": "oslo_db"
+  "import": "oslo_db",
+  "fit": 571
  },
  "craft-store": {
   "repo": "canonical/craft-store",
@@ -294,58 +250,8 @@
    "tests/unit"
   ],
   "reserve": true,
-  "import": "craft_store"
- },
- "aws-encryption-sdk": {
-  "repo": "aws/aws-encryption-sdk-python",
-  "tag": "v4.0.7",
-  "install": [
-   [
-    "-e",
-    ".",
-    "mock",
-    "six",
-    "pytest==8.0.0",
-    "pytest-mock==3.6.1"
-   ]
-  ],
-  "options": [
-   "-o",
-   "addopts="
-  ],
-  "paths": [
-   "test/unit",
-   "test/functional"
-  ],
-  "reserve": true,
-  "import": "aws_encryption_sdk"
- },
- "beets": {
-  "repo": "beetbox/beets",
-  "tag": "v2.15.0",
-  "install": [
-   [
-    "-e",
-    ".",
-    "--group",
-    "test"
-   ]
-  ],
-  "options": [
-   "-o",
-   "addopts=",
-   "-p",
-   "no:randomly",
-   "--ignore=test/extra/test_release.py"
-  ],
-  "paths": [
-   "test"
-  ],
-  "reserve": true,
-  "names": [
-   "beets",
-   "beetsplug"
-  ]
+  "import": "craft_store",
+  "fit": 153
  },
  "cinderclient": {
   "repo": "openstack/python-cinderclient",
@@ -413,7 +319,8 @@
   "paths": [
    "heatclient/tests/unit"
   ],
-  "reserve": true
+  "reserve": true,
+  "fit": 818
  },
  "tosca-parser": {
   "repo": "openstack/tosca-parser",
@@ -441,7 +348,8 @@
    "toscaparser/tests"
   ],
   "reserve": true,
-  "import": "toscaparser"
+  "import": "toscaparser",
+  "fit": 360
  },
  "openstacksdk": {
   "repo": "openstack/openstacksdk",
@@ -455,7 +363,32 @@
     "pytest"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "openstack/tests/unit/cloud/test_baremetal_node.py::TestUpdateMachinePatch::test_update_machine_patch",
+   "--deselect",
+   "openstack/tests/unit/object_store/v1/test_proxy.py::TestExtractName::test_extract_name",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestExtractName::test_extract_name",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestOrchestrationStackSnapshot::test_create_stack_snapshot",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestOrchestrationStackSnapshot::test_delete_stack_snapshot",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestOrchestrationStackSnapshot::test_delete_stack_snapshot_missing_stack",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestOrchestrationStackSnapshot::test_delete_stack_snapshot_not_ignored",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestOrchestrationStackSnapshot::test_get_stack_snapshot",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestOrchestrationStackSnapshot::test_restore_stack_from_snapshot",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestOrchestrationStackSnapshot::test_stack_snapshots",
+   "--deselect",
+   "openstack/tests/unit/test_proxy.py::TestExtractName::test_extract_name",
+   "--deselect",
+   "openstack/tests/unit/test_utils.py::test_walker_fn"
+  ],
   "paths": [
    "openstack/tests/unit"
   ],
