@@ -67,3 +67,7 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   To be open about it: one of the lost warnings was found with the `Request` of starlette, and the suite of starlette is in this round. The suite was not run with pickleproof. The mend is general and brings back what the tool of round 10 said.
 - **Checks on seen code with 90acb63** (they prove nothing, they look for damage): the 60 of round 10 (51984330488), of round 9 (51984334322) and of round 8 (51984337995). No answer of the pool differs from the run with the tool of round 10, in 1017, 1595 and 1483 classes.
   What differs is what is said to be kept, in a few classes, as meant above; each was read. Two classes of oci in the list of round 8 change from run to run by themselves.
+
+## 26 Dec 2026: the round has started
+Commit of the scripts and of this file: 6326ec9. Tool: 40f920d2e6340b74f2fea92674fdc7480b4dffdd. Packages: run 51985940192. Suites: run 51985944103, the ten.
+From here on neither the tool, nor the scripts, nor the marks change.
