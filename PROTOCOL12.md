@@ -97,3 +97,14 @@ From here on neither the tool, nor the scripts, nor the marks change.
   - crewai LegacyHookBlocked: raised at llm_hooks.py:214, but through `run_hooks`, which sets `source`. Called by itself, that line leaves it empty.
   - azure-cli-core AAZShowHelp: through the action of an argument, _arg_action.py:131, which sets `schema`. Where it is first raised, `schema` is None.
 - azure-cli-core InvalidArgumentValueError is raised at validators.py:109, where the library hands over a CLIError as the message. In most other places the message is text.
+
+## 26 Dec 2026: the cases by hand are scored, and round 11 is closed: failed on P4 alone
+- The one pool run is 51988565505, with 40f920d and the cases of 32ce6e1. All 50 answered (p12/score-hand.md).
+- **P5 passes, at its limit for the crashes:** 18 of 20 are real (18 are needed), 1 of 20 "fine" classes has a fault (at most 2). **P7 passes:** 10 of 10 hold an object in the attribute that pickleproof names.
+  Two of the 10 have a real fault: crewai ToolExecutionFailedError breaks the pool, copier CopierAnswersInterrupt arrives as an AttributeError. At the very first sites of LegacyHookBlocked and AAZShowHelp, named above, it would be 8 of 10.
+- **The gate: P0, P1(a), P2, P5, P6, P7, S0, S1, S3 and A3 pass, P4 fails (19.2% not checked, the mark is 5%). Round 11 has failed and gives no release.** No mark is moved and nothing is run again.
+- The two crashes that are not, both of bleak. In both the class can break the pool, but at the library's own line it arrives changed, not broken:
+  - BleakDeviceNotFoundError(identifier, *args) keeps only `args`. With the identifier alone it cannot be rebuilt, and that is what pickleproof tried. The library always gives a text too, so it is rebuilt from that: the text ends in `identifier` and the message is lost.
+  - BleakDBusError(dbus_error, error_body) spreads the list into `args`. The library hands over what the bus answered. With one text in it, as in the case, the text is taken for the list and spread into its letters. With none or with two, as pickleproof tried, it breaks.
+- The "fine" class with a fault: langgraph-api ProtocolV2UnsupportedError passes `capabilities.error_message`, a text, to `args`, and is rebuilt from that text, that has no `error_message`. The value that pickleproof made up answers to every name, and so does what is found in it. So the exception could be rebuilt there, and pickleproof said "ok". A real miss of the tool.
+  The pool of the packages did not see it, because it uses the same made-up values. So 0 of 183 under P2 does not count faults of this kind; the cases by hand are there to find them.
