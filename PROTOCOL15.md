@@ -111,3 +111,6 @@ From here on neither the tool, nor the scripts, nor the marks change.
   For P5 this touches only BadViewMap. Without it 19 of 20 crashes are real, and 18 are needed. For P7 it changes nothing, because P7 asks only what the attribute holds.
 - Of the ten classes of P7, three have a fault in the pool: MqttConnectError, and the two of strawberry-django for the reason above. The message of SSLError arrives changed. The other six arrive as they were.
 - The suites are opened now.
+
+## 27 Dec 2026: two reserves run
+- Nine of the ten suites of 52017682671 have ended, briefcase still runs. os-brick has 3 exceptions checked and oslo.db 7, fewer than 10. So the first two reserves run, as the rule above says: cinderclient and heatclient, with the same commit of pickleproof and unchanged scripts. All twelve will count.
