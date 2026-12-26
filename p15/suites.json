@@ -1,0 +1,807 @@
+{
+ "ironic-python-agent": {
+  "repo": "openstack/ironic-python-agent",
+  "tag": "14.0.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "ironic_python_agent/tests/unit"
+  ],
+  "reserve": true,
+  "import": "ironic_python_agent"
+ },
+ "craft-application": {
+  "repo": "canonical/craft-application",
+  "tag": "7.5.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "dev"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts="
+  ],
+  "paths": [
+   "tests/unit"
+  ],
+  "reserve": true,
+  "import": "craft_application"
+ },
+ "web3": {
+  "repo": "ethereum/web3.py",
+  "tag": "v8.0.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts=",
+   "-p",
+   "no:pytest_ethereum"
+  ],
+  "paths": [
+   "tests/core"
+  ],
+  "reserve": true
+ },
+ "patroni": {
+  "repo": "zalando/patroni",
+  "tag": "v5.0.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "requirements.txt",
+    "psycopg2-binary",
+    "mock",
+    "pytest",
+    "setuptools"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true
+ },
+ "briefcase": {
+  "repo": "beeware/briefcase",
+  "tag": "v0.4.8",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts="
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true
+ },
+ "neutron-lib": {
+  "repo": "openstack/neutron-lib",
+  "tag": "5.2.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "neutron_lib/tests/unit"
+  ],
+  "reserve": true,
+  "import": "neutron_lib"
+ },
+ "fava": {
+  "repo": "beancount/fava",
+  "tag": "v1.31",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true
+ },
+ "astroquery": {
+  "repo": "astropy/astroquery",
+  "tag": "v0.4.12",
+  "install": [
+   [
+    "-e",
+    ".[test,all]"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts=",
+   "--ignore=astroquery/astrometry_net"
+  ],
+  "paths": [
+   "astroquery"
+  ],
+  "reserve": true
+ },
+ "os-brick": {
+  "repo": "openstack/os-brick",
+  "tag": "7.3.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "os_brick/tests"
+  ],
+  "reserve": true,
+  "import": "os_brick"
+ },
+ "keystoneclient": {
+  "repo": "openstack/python-keystoneclient",
+  "tag": "6.0.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "keystoneclient/tests/unit"
+  ],
+  "reserve": true
+ },
+ "junos-eznc": {
+  "repo": "Juniper/py-junos-eznc",
+  "tag": "2.8.3",
+  "install": [
+   [
+    "-e",
+    ".",
+    "mock",
+    "nose2",
+    "ntc-templates",
+    "pytest",
+    "setuptools"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests/unit"
+  ],
+  "reserve": true,
+  "import": "jnpr.junos"
+ },
+ "oslo.db": {
+  "repo": "openstack/oslo.db",
+  "tag": "18.2.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "oslo_db/tests"
+  ],
+  "reserve": true,
+  "import": "oslo_db"
+ },
+ "craft-store": {
+  "repo": "canonical/craft-store",
+  "tag": "v2.4.0",
+  "install": [
+   [
+    "-e",
+    ".[dev]",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts="
+  ],
+  "paths": [
+   "tests/unit"
+  ],
+  "reserve": true,
+  "import": "craft_store"
+ },
+ "aws-encryption-sdk": {
+  "repo": "aws/aws-encryption-sdk-python",
+  "tag": "v4.0.7",
+  "install": [
+   [
+    "-e",
+    ".",
+    "mock",
+    "pytest==8.0.0",
+    "pytest-mock==3.6.1"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts="
+  ],
+  "paths": [
+   "test/unit",
+   "test/functional"
+  ],
+  "reserve": true,
+  "import": "aws_encryption_sdk"
+ },
+ "zope.schema": {
+  "repo": "zopefoundation/zope.schema",
+  "tag": "8.2",
+  "install": [
+   [
+    "-e",
+    ".[test]",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--import-mode=importlib"
+  ],
+  "paths": [
+   "src/zope/schema/tests"
+  ],
+  "reserve": true,
+  "import": "zope.schema"
+ },
+ "beets": {
+  "repo": "beetbox/beets",
+  "tag": "v2.15.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts=",
+   "-p",
+   "no:randomly"
+  ],
+  "paths": [
+   "test"
+  ],
+  "reserve": true,
+  "names": [
+   "beets",
+   "beetsplug"
+  ]
+ },
+ "cinderclient": {
+  "repo": "openstack/python-cinderclient",
+  "tag": "9.10.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "cinderclient/tests/unit"
+  ],
+  "reserve": true
+ },
+ "heatclient": {
+  "repo": "openstack/python-heatclient",
+  "tag": "5.3.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "heatclient/tests/unit"
+  ],
+  "reserve": true
+ },
+ "tosca-parser": {
+  "repo": "openstack/tosca-parser",
+  "tag": "2.15.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "toscaparser/tests"
+  ],
+  "reserve": true,
+  "import": "toscaparser"
+ },
+ "oslo.versionedobjects": {
+  "repo": "openstack/oslo.versionedobjects",
+  "tag": "3.13.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "oslo_versionedobjects/tests"
+  ],
+  "reserve": true,
+  "import": "oslo_versionedobjects"
+ },
+ "openstacksdk": {
+  "repo": "openstack/openstacksdk",
+  "tag": "4.27.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "openstack/tests/unit"
+  ],
+  "reserve": true,
+  "import": "openstack"
+ },
+ "cirq": {
+  "repo": "quantumlib/Cirq",
+  "tag": "v1.8.0",
+  "install": [
+   [
+    "-e",
+    "./cirq-core",
+    "pytest",
+    "pytest-asyncio",
+    "pytest-benchmark",
+    "freezegun",
+    "setuptools"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts=--benchmark-disable",
+   "--ignore=cirq-core/cirq/contrib",
+   "-o",
+   "python_files=*_test.py"
+  ],
+  "paths": [
+   "cirq-core/cirq"
+  ],
+  "reserve": true
+ },
+ "luigi": {
+  "repo": "spotify/luigi",
+  "tag": "v3.8.1",
+  "install": [
+   [
+    "-e",
+    ".[jsonschema,prometheus,toml]",
+    "--group",
+    "common"
+   ]
+  ],
+  "options": [
+   "--ignore=test/contrib",
+   "--ignore=test/visualiser"
+  ],
+  "paths": [
+   "test"
+  ],
+  "reserve": true
+ },
+ "llm": {
+  "repo": "simonw/llm",
+  "tag": "0.38",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "dev"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "tests/test_openai_responses.py::test_async_web_search_streaming_refreshes_from_final_payload",
+   "--deselect",
+   "tests/test_openai_responses.py::test_responses_web_search_request_and_result_capture",
+   "--deselect",
+   "tests/test_openai_responses.py::test_web_search_streaming_refreshes_from_final_payload"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 1595
+ },
+ "pinject": {
+  "repo": "google/pinject",
+  "tag": "v0.15.3",
+  "install": [
+   [
+    "semver<3",
+    "setuptools",
+    "wheel"
+   ],
+   [
+    "--no-build-isolation",
+    "-e",
+    ".",
+    "mock",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "tests/version_test.py::VersionTest::testVersion"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 256
+ },
+ "py-evm": {
+  "repo": "ethereum/py-evm",
+  "tag": "v0.12.1-beta.1",
+  "install": [
+   [
+    "-e",
+    ".[eth,test]"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts="
+  ],
+  "paths": [
+   "tests/core",
+   "tests/database"
+  ],
+  "reserve": true,
+  "import": "eth",
+  "fit": 5071
+ },
+ "pyinfra": {
+  "repo": "pyinfra-dev/pyinfra",
+  "tag": "v3.11.3",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [
+   "-m",
+   "not end_to_end"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "names": [
+   "pyinfra",
+   "pyinfra_cli"
+  ],
+  "fit": 2313
+ },
+ "betamax": {
+  "repo": "betamaxpy/betamax",
+  "tag": "0.9.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "mock"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "tests/integration/test_record_modes.py::TestRecordOnce::test_records_new_interaction"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 146
+ },
+ "parglare": {
+  "repo": "igordejanovic/parglare",
+  "tag": "0.22.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 271
+ },
+ "django-storages": {
+  "repo": "jschneier/django-storages",
+  "tag": "1.14.6",
+  "install": [
+   [
+    "-e",
+    ".[azure,boto3,dropbox,google,libcloud,sftp]",
+    "pytest",
+    "pytest-django",
+    "cryptography",
+    "moto<5",
+    "rsa"
+   ]
+  ],
+  "options": [
+   "--ds=tests.settings",
+   "-o",
+   "pythonpath=."
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "import": "storages",
+  "fit": 253
+ },
+ "hy": {
+  "repo": "hylang/hy",
+  "tag": "1.3.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 640
+ },
+ "rodi": {
+  "repo": "Neoteroi/rodi",
+  "tag": "v2.1.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-asyncio",
+    "pytest-cov"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 196
+ },
+ "petl": {
+  "repo": "petl-developers/petl",
+  "tag": "v1.8.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "tests"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "petl/test"
+  ],
+  "reserve": true,
+  "fit": 1889
+ },
+ "wireup": {
+  "repo": "maldoinc/wireup",
+  "tag": "v2.14.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-asyncio",
+    "pydantic-settings"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "test/unit"
+  ],
+  "reserve": true,
+  "fit": 455
+ },
+ "rope": {
+  "repo": "python-rope/rope",
+  "tag": "1.16.0",
+  "install": [
+   [
+    "-e",
+    ".[dev]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "ropetest"
+  ],
+  "reserve": true,
+  "fit": 2196
+ },
+ "textfsm": {
+  "repo": "google/textfsm",
+  "tag": "v2.1.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 113
+ },
+ "imapclient": {
+  "repo": "mjs/imapclient",
+  "tag": "4.3.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "tests/test_imapclient.py::TestCreateIMAP4::test_python_38_rejects_connect_timeout"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 296
+ },
+ "doit": {
+  "repo": "pydoit/doit",
+  "tag": "0.37.0",
+  "install": [
+   [
+    "-e",
+    ".[cloudpickle]",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "test___main__.py::test_execute"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 890
+ },
+ "confuse": {
+  "repo": "beetbox/confuse",
+  "tag": "v2.3.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "test"
+  ],
+  "reserve": true,
+  "fit": 306
+ },
+ "ofxtools": {
+  "repo": "csingley/ofxtools",
+  "tag": "1.2.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "requests"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 4053
+ }
+}
