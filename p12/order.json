@@ -1,0 +1,1612 @@
+{
+ "crash": [
+  {
+   "project": "agno",
+   "cls": "agno.knowledge.page.types.SearchUnavailable",
+   "carries": {}
+  },
+  {
+   "project": "pybtex",
+   "cls": "pybtex.scanner.PrematureEOF",
+   "carries": {}
+  },
+  {
+   "project": "pybtex",
+   "cls": "pybtex.database.input.bibtex.DuplicateField",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.rest_api.errors.forbidden_error.ForbiddenError",
+   "carries": {}
+  },
+  {
+   "project": "taskipy",
+   "cls": "taskipy.exceptions.InvalidVariableError",
+   "carries": {}
+  },
+  {
+   "project": "python-debian",
+   "cls": "debian.changelog.VersionError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.rest_api.errors.internal_server_error.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.exceptions.LLMJudgeParseError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.fs.errors.VersionConflictError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.exceptions.PromptTemplateStructureMismatch",
+   "carries": {}
+  },
+  {
+   "project": "cloudflare",
+   "cls": "cloudflare.APIError",
+   "carries": {}
+  },
+  {
+   "project": "pybtex",
+   "cls": "pybtex.scanner.TokenRequired",
+   "carries": {}
+  },
+  {
+   "project": "boxsdk",
+   "cls": "box_sdk_gen.box.errors.BoxAPIError",
+   "carries": {}
+  },
+  {
+   "project": "pydantic-handlebars",
+   "cls": "pydantic_handlebars._exceptions.TemplateSchemaError",
+   "carries": {}
+  },
+  {
+   "project": "python-jsonpath",
+   "cls": "jsonpath.exceptions.JSONPathRecursionError",
+   "carries": {}
+  },
+  {
+   "project": "pybtex",
+   "cls": "pybtex.auxfile.AuxDataError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.RunStatusError",
+   "carries": {}
+  },
+  {
+   "project": "pybtex",
+   "cls": "pybtex.bibtex.names.UnbalancedBraceError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.exceptions.GuardrailValidationFailed",
+   "carries": {}
+  },
+  {
+   "project": "bleak",
+   "cls": "bleak.exc.BleakDeviceNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "cucumber-expressions",
+   "cls": "cucumber_expressions.errors.CantEscape",
+   "carries": {}
+  },
+  {
+   "project": "cloudflare",
+   "cls": "cloudflare.APIStatusError",
+   "carries": {}
+  },
+  {
+   "project": "cloudflare",
+   "cls": "cloudflare.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "pdpyras",
+   "cls": "pdpyras.PDHTTPError",
+   "carries": {}
+  },
+  {
+   "project": "bleak",
+   "cls": "bleak.exc.BleakDBusError",
+   "carries": {}
+  },
+  {
+   "project": "cloudflare",
+   "cls": "cloudflare.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "acme",
+   "cls": "acme.errors.BadNonce",
+   "carries": {}
+  },
+  {
+   "project": "traceloop-sdk",
+   "cls": "traceloop.sdk.guardrail.model.GuardInputTypeError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.sandbox.agentcore.server._Refused",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.rest_api.errors.too_many_requests_error.TooManyRequestsError",
+   "carries": {}
+  },
+  {
+   "project": "dbus-fast",
+   "cls": "dbus_fast.errors.DBusError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.rest_api.errors.bad_gateway_error.BadGatewayError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.RunWaitError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.exceptions.OpikCloudRequestsRateLimited",
+   "carries": {}
+  },
+  {
+   "project": "crewai",
+   "cls": "crewai.memory.storage.backend.EmbeddingDimensionMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.knowledge.page.types.SyncFailed",
+   "carries": {}
+  },
+  {
+   "project": "cucumber-expressions",
+   "cls": "cucumber_expressions.errors.ParameterIsNotAllowedInOptional",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.context.wiki.git_ops.GitError",
+   "carries": {}
+  },
+  {
+   "project": "taskipy",
+   "cls": "taskipy.exceptions.TaskNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "copier",
+   "cls": "copier.errors.ForbiddenPathError",
+   "carries": {}
+  },
+  {
+   "project": "python-jsonpath",
+   "cls": "jsonpath.exceptions.RelativeJSONPointerSyntaxError",
+   "carries": {}
+  },
+  {
+   "project": "pdpyras",
+   "cls": "pdpyras.PDServerError",
+   "carries": {}
+  },
+  {
+   "project": "pywinrm",
+   "cls": "winrm.exceptions.WSManFaultError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.aaz.exceptions.AAZInvalidShorthandSyntaxError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.tools.studio_runner.AmbiguousComponentNameError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.aaz.exceptions.AAZConflictFieldDefinitionError",
+   "carries": {}
+  },
+  {
+   "project": "python-debian",
+   "cls": "debian.changelog.ChangelogParseError",
+   "carries": {}
+  },
+  {
+   "project": "model-hosting-container-standards",
+   "cls": "model_hosting_container_standards.exceptions.InvalidHandlerSpecError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-api",
+   "cls": "langgraph_api.js.errors.RemoteException",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli",
+   "cls": "azure.cli.command_modules.role._msgrpah._graph_client.GraphError",
+   "carries": {}
+  },
+  {
+   "project": "bleak",
+   "cls": "bleak.exc.BleakGATTProtocolError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.RunWaitTimeout",
+   "carries": {}
+  },
+  {
+   "project": "crewai",
+   "cls": "crewai.llms.base_llm.MissingAPIKeyError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.knowledge.page.types.PageError",
+   "carries": {}
+  },
+  {
+   "project": "configupdater",
+   "cls": "configupdater.configupdater.NoConfigFileReadError",
+   "carries": {}
+  },
+  {
+   "project": "cucumber-expressions",
+   "cls": "cucumber_expressions.errors.UndefinedParameterTypeError",
+   "carries": {}
+  },
+  {
+   "project": "algoliasearch",
+   "cls": "algoliasearch.http.exceptions.MissingObjectIdException",
+   "carries": {}
+  },
+  {
+   "project": "ultralytics-platform",
+   "cls": "ultralytics_platform._exceptions.APIError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.rest_api.errors.service_unavailable_error.ServiceUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "copier",
+   "cls": "copier.errors.PathNotRelativeError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "cucumber-expressions",
+   "cls": "cucumber_expressions.errors.AlternativeMayNotBeEmpty",
+   "carries": {}
+  },
+  {
+   "project": "pybtex",
+   "cls": "pybtex.database.input.bibtex.UndefinedMacro",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.rest_api.errors.unauthorized_error.UnauthorizedError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.cli.local_runner.error_view.RichClickError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.sandbox.agentcore.sandbox._Refusal",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli",
+   "cls": "azure.cli.command_modules.acr._docker_utils.RegistryException",
+   "carries": {}
+  },
+  {
+   "project": "model-hosting-container-standards",
+   "cls": "model_hosting_container_standards.exceptions.HandlerNotCallableError",
+   "carries": {}
+  },
+  {
+   "project": "pybtex",
+   "cls": "pybtex.plugin.PluginNotFound",
+   "carries": {}
+  },
+  {
+   "project": "cucumber-expressions",
+   "cls": "cucumber_expressions.errors.AlternationNotAllowedInOptional",
+   "carries": {}
+  },
+  {
+   "project": "cucumber-expressions",
+   "cls": "cucumber_expressions.errors.MissingEndToken",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.knowledge.page.types.PageSourceBusy",
+   "carries": {}
+  },
+  {
+   "project": "cloudflare",
+   "cls": "cloudflare.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "protovalidate",
+   "cls": "protovalidate._errors.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "cucumber-expressions",
+   "cls": "cucumber_expressions.errors.AlternativeMayNotExclusivelyContainOptionals",
+   "carries": {}
+  },
+  {
+   "project": "cloudflare",
+   "cls": "cloudflare.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-api",
+   "cls": "langgraph_api.utils.errors.HealthServerStartupError",
+   "carries": {}
+  },
+  {
+   "project": "unstructured",
+   "cls": "unstructured.errors.DecompressedSizeExceededError",
+   "carries": {}
+  },
+  {
+   "project": "pybtex",
+   "cls": "pybtex.style.template.FieldIsMissing",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.HTTPError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.knowledge.page.types.PageNotFound",
+   "carries": {}
+  },
+  {
+   "project": "cucumber-expressions",
+   "cls": "cucumber_expressions.errors.InvalidParameterTypeNameInNode",
+   "carries": {}
+  },
+  {
+   "project": "model-hosting-container-standards",
+   "cls": "model_hosting_container_standards.exceptions.ModuleLoadError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.aaz.exceptions.AAZInvalidFieldError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.knowledge.page.types.PageChanged",
+   "carries": {}
+  },
+  {
+   "project": "pybtex",
+   "cls": "pybtex.scanner.PybtexSyntaxError",
+   "carries": {}
+  },
+  {
+   "project": "dropbox",
+   "cls": "dropbox.exceptions.ApiError",
+   "carries": {}
+  },
+  {
+   "project": "copier",
+   "cls": "copier.errors.PathNotAbsoluteError",
+   "carries": {}
+  },
+  {
+   "project": "cloudflare",
+   "cls": "cloudflare._response.StreamAlreadyConsumed",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.aaz.exceptions.AAZUndefinedValueError",
+   "carries": {}
+  },
+  {
+   "project": "cucumber-expressions",
+   "cls": "cucumber_expressions.errors.AmbiguousParameterTypeError",
+   "carries": {}
+  },
+  {
+   "project": "cloudflare",
+   "cls": "cloudflare.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.rest_api.errors.unprocessable_entity_error.UnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "taskipy",
+   "cls": "taskipy.exceptions.MalformedTaskError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.fs.errors.QuotaExceededError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.aaz.exceptions.AAZInvalidArgValueError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.rest_api.errors.bad_request_error.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.rest_api.errors.conflict_error.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "dropbox",
+   "cls": "dropbox.exceptions.BadInputError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.aaz.exceptions.AAZUnknownFieldError",
+   "carries": {}
+  },
+  {
+   "project": "unstructured",
+   "cls": "unstructured.errors.PageCountExceededError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.rest_api.errors.gone_error.GoneError",
+   "carries": {}
+  },
+  {
+   "project": "cucumber-expressions",
+   "cls": "cucumber_expressions.errors.OptionalMayNotBeEmpty",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.tools.input_required.ToolInputRequired",
+   "carries": {}
+  },
+  {
+   "project": "ifcopenshell",
+   "cls": "ifcopenshell.file.UndoSystemError",
+   "carries": {}
+  },
+  {
+   "project": "ccxt",
+   "cls": "ccxt.static_dependencies.starkware.crypto.signature.InvalidPublicKeyError",
+   "carries": {}
+  },
+  {
+   "project": "algoliasearch",
+   "cls": "algoliasearch.http.exceptions.RequestException",
+   "carries": {}
+  },
+  {
+   "project": "crewai",
+   "cls": "crewai.flow.async_feedback.types.HumanFeedbackPending",
+   "carries": {}
+  },
+  {
+   "project": "inline-snapshot",
+   "cls": "inline_snapshot._core._external._storage._protocol.StorageLookupError",
+   "carries": {}
+  },
+  {
+   "project": "dropbox",
+   "cls": "dropbox.exceptions.PathRootError",
+   "carries": {}
+  },
+  {
+   "project": "pytest-docker-tools",
+   "cls": "pytest_docker_tools.exceptions.ContainerFailed",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.rest_api.errors.not_found_error.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.rest_api.errors.not_implemented_error.NotImplementedError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-api",
+   "cls": "langgraph_api.utils.errors.GraphLoadError",
+   "carries": {}
+  },
+  {
+   "project": "cucumber-expressions",
+   "cls": "cucumber_expressions.errors.OptionalIsNotAllowedInOptional",
+   "carries": {}
+  },
+  {
+   "project": "pytest-docker-tools",
+   "cls": "pytest_docker_tools.exceptions.ContainerError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.exceptions.UnsupportedParameterError",
+   "carries": {}
+  },
+  {
+   "project": "cloudflare",
+   "cls": "cloudflare.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.file_upload.s3_multipart_upload.s3_upload_error.S3UploadFileError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.knowledge.page.types.PageNotMarkdown",
+   "carries": {}
+  },
+  {
+   "project": "ase",
+   "cls": "ase.io.vasp_parsers.vasp_outcar_parsers.UnableToLocateDelimiter",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.tools.models.aimlapi.AIMLAPIError",
+   "carries": {}
+  },
+  {
+   "project": "cloudflare",
+   "cls": "cloudflare._response.MissingStreamClassError",
+   "carries": {}
+  },
+  {
+   "project": "acme",
+   "cls": "acme.errors.PollError",
+   "carries": {}
+  },
+  {
+   "project": "model-hosting-container-standards",
+   "cls": "model_hosting_container_standards.exceptions.HandlerFileNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "model-hosting-container-standards",
+   "cls": "model_hosting_container_standards.exceptions.HandlerNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "traceloop-sdk",
+   "cls": "traceloop.sdk.guardrail.model.GuardValidationError",
+   "carries": {}
+  },
+  {
+   "project": "ase",
+   "cls": "ase.io.castep.castep_input_file.ConversionError",
+   "carries": {}
+  },
+  {
+   "project": "cloudflare",
+   "cls": "cloudflare.UnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.exceptions.PromptPlaceholdersDontMatchFormatArguments",
+   "carries": {}
+  },
+  {
+   "project": "acme",
+   "cls": "acme.errors.IssuanceError",
+   "carries": {}
+  },
+  {
+   "project": "traceloop-sdk",
+   "cls": "traceloop.sdk.guardrail.model.GuardExecutionError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.exceptions.ScoreMethodMissingArguments",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-api",
+   "cls": "langgraph_api.errors.DispatchDisconnectedError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.aaz.exceptions.AAZValuePrecisionLossError",
+   "carries": {}
+  },
+  {
+   "project": "pytest-docker-tools",
+   "cls": "pytest_docker_tools.exceptions.ContainerNotReady",
+   "carries": {}
+  },
+  {
+   "project": "crewai",
+   "cls": "crewai.rag.core.exceptions.ClientMethodMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.runner.bridge_handlers.CommandError",
+   "carries": {}
+  },
+  {
+   "project": "cloudflare",
+   "cls": "cloudflare.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "cloudflare",
+   "cls": "cloudflare.APIResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "cloudflare",
+   "cls": "cloudflare.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "acme",
+   "cls": "acme.errors.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.fs.errors.UnsupportedOperationError",
+   "carries": {}
+  },
+  {
+   "project": "copier",
+   "cls": "copier.errors.InvalidConfigFileError",
+   "carries": {}
+  }
+ ],
+ "fine": [
+  {
+   "project": "copier",
+   "cls": "copier.errors.InteractiveSessionError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.file_upload.s3_multipart_upload.s3_upload_error.S3UploadErrorFileIsTooLarge",
+   "carries": {}
+  },
+  {
+   "project": "python-arango",
+   "cls": "arango.exceptions.SortValidationError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.EmbeddingError",
+   "carries": {}
+  },
+  {
+   "project": "slackblocks",
+   "cls": "slackblocks.errors.TypeMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "python-jsonpath",
+   "cls": "jsonpath.exceptions.JSONPathValueError",
+   "carries": {}
+  },
+  {
+   "project": "apache-airflow-providers-standard",
+   "cls": "airflow.providers.standard.operators.trigger_dagrun.DagIsPaused",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-api",
+   "cls": "langgraph_api.event_streaming.capabilities.ProtocolV2UnsupportedError",
+   "carries": {}
+  },
+  {
+   "project": "ase",
+   "cls": "ase.utils.structure_comparator.SpgLibNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "slackblocks",
+   "cls": "slackblocks.errors.RangeError",
+   "carries": {}
+  },
+  {
+   "project": "arpeggio",
+   "cls": "arpeggio.GrammarError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.AzureConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.ArgumentUsageError",
+   "carries": {}
+  },
+  {
+   "project": "algoliasearch",
+   "cls": "algoliasearch.http.exceptions.ApiAttributeError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.ClientRequestError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.DeploymentError",
+   "carries": {}
+  },
+  {
+   "project": "boxsdk",
+   "cls": "box_sdk_gen.box.errors.BoxSDKError",
+   "carries": {}
+  },
+  {
+   "project": "bleak",
+   "cls": "bleak.exc.BleakBluetoothNotAvailableError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.AgentRunException",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.CommandNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "pycognito",
+   "cls": "pycognito.exceptions.SoftwareTokenMFAChallengeException",
+   "carries": {}
+  },
+  {
+   "project": "slackblocks",
+   "cls": "slackblocks.errors.MissingRequiredError",
+   "carries": {}
+  },
+  {
+   "project": "crewai",
+   "cls": "crewai.tools.tool_usage.ToolUsageError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.AzureResponseError",
+   "carries": {}
+  },
+  {
+   "project": "ase",
+   "cls": "ase.io.aims.AimsParseError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.AzCLIError",
+   "carries": {}
+  },
+  {
+   "project": "algoliasearch",
+   "cls": "algoliasearch.http.exceptions.AlgoliaUnreachableHostException",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.agents.claude.agent.ClaudeResultError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.agents.codex.agent.CodexTurnError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.UnauthorizedError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.AgnoError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.ServiceError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.skills.errors.SkillValidationError",
+   "carries": {}
+  },
+  {
+   "project": "crewai",
+   "cls": "crewai.mcp.exceptions.MCPConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "copier",
+   "cls": "copier.errors.ExtensionNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.agents.codex.agent.CodexCompactionBusyError",
+   "carries": {}
+  },
+  {
+   "project": "ifcopenshell",
+   "cls": "ifcopenshell.simple_spf.parser.errors.CollectedValidationErrors",
+   "carries": {}
+  },
+  {
+   "project": "pycognito",
+   "cls": "pycognito.exceptions.SMSMFAChallengeException",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-api",
+   "cls": "langgraph_api.errors.UserRollback",
+   "carries": {}
+  },
+  {
+   "project": "arpeggio",
+   "cls": "arpeggio.ArpeggioError",
+   "carries": {}
+  },
+  {
+   "project": "evergreen-py",
+   "cls": "evergreen.errors.exceptions.MetricsException",
+   "carries": {}
+  },
+  {
+   "project": "pdpyras",
+   "cls": "pdpyras.PDClientError",
+   "carries": {}
+  },
+  {
+   "project": "slackblocks",
+   "cls": "slackblocks.errors.LengthError",
+   "carries": {}
+  },
+  {
+   "project": "acme",
+   "cls": "acme.errors.ARIError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.cloud.CloudNotRegisteredException",
+   "carries": {}
+  },
+  {
+   "project": "evergreen-py",
+   "cls": "evergreen.errors.exceptions.EvergreenGraphQLError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.file_upload.s3_multipart_upload.s3_upload_error.S3UploadError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.exceptions.GuardrailValidationError",
+   "carries": {}
+  },
+  {
+   "project": "crewai",
+   "cls": "crewai.utilities.converter.ConverterError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.NoTTYError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.ForbiddenError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.RetryableModelProviderError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-api",
+   "cls": "langgraph_api.agent_auth._UntrustedKey",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.SessionBusyError",
+   "carries": {}
+  },
+  {
+   "project": "pybtex",
+   "cls": "pybtex.bibtex.exceptions.BibTeXError",
+   "carries": {}
+  },
+  {
+   "project": "crewai",
+   "cls": "crewai.utilities.errors.DatabaseOperationError",
+   "carries": {}
+  },
+  {
+   "project": "pydantic-handlebars",
+   "cls": "pydantic_handlebars._exceptions.HandlebarsParseError",
+   "carries": {}
+  },
+  {
+   "project": "copier",
+   "cls": "copier.errors.UnsupportedVersionError",
+   "carries": {}
+  },
+  {
+   "project": "dropbox",
+   "cls": "dropbox.exceptions.HttpError",
+   "carries": {}
+  },
+  {
+   "project": "dropbox",
+   "cls": "dropbox.exceptions.DropboxException",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.UserFault",
+   "carries": {}
+  },
+  {
+   "project": "python-arango",
+   "cls": "arango.exceptions.JWTRefreshError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.RequiredArgumentMissingError",
+   "carries": {}
+  },
+  {
+   "project": "copier",
+   "cls": "copier.errors.MultipleConfigFilesError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-api",
+   "cls": "langgraph_api.auth.errors.AuthError",
+   "carries": {}
+  },
+  {
+   "project": "ase",
+   "cls": "ase.config.ASEEnvDeprecationWarning",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.OutputCheckError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-api",
+   "cls": "langgraph_api.agent_auth.AgentAuthRefused",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.profiles._shared.APIVersionException",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.FileOperationError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.db.schemas.goals.ObjectiveChanged",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-api",
+   "cls": "langgraph_api.errors.UserTimeout",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.exceptions.EmptyLLMResponseError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-api",
+   "cls": "langgraph_api.errors.AgentDisabledError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-api",
+   "cls": "langgraph_api.agent_auth._InvalidRunToken",
+   "carries": {}
+  },
+  {
+   "project": "dropbox",
+   "cls": "dropbox.exceptions.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "unleashclient",
+   "cls": "UnleashClient.errors.AlreadyClosedError",
+   "carries": {}
+  },
+  {
+   "project": "python-arango",
+   "cls": "arango.exceptions.BatchStateError",
+   "carries": {}
+  },
+  {
+   "project": "cloudflare",
+   "cls": "cloudflare.APITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "slackblocks",
+   "cls": "slackblocks.errors.MutualExclusivityError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.knowledge.page.types.PageMoved",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.MediaStagingError",
+   "carries": {}
+  },
+  {
+   "project": "python-arango",
+   "cls": "arango.exceptions.CursorStateError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.MutuallyExclusiveArgumentError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.ModelAuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "ase",
+   "cls": "ase.io.turbomole.TurbomoleFormatError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.RunCancelledException",
+   "carries": {}
+  },
+  {
+   "project": "ifcopenshell",
+   "cls": "ifcopenshell.validate.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.UnsupportedMediaError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.ComponentRehydrationError",
+   "carries": {}
+  },
+  {
+   "project": "crewai",
+   "cls": "crewai.utilities.import_utils.OptionalDependencyError",
+   "carries": {}
+  },
+  {
+   "project": "boxsdk",
+   "cls": "box_sdk_gen.internal.errors.GeneratedCodeError",
+   "carries": {}
+  },
+  {
+   "project": "algoliasearch",
+   "cls": "algoliasearch.http.exceptions.ApiValueError",
+   "carries": {}
+  },
+  {
+   "project": "verifiers",
+   "cls": "verifiers.v1.errors.ProviderError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.AzureInternalError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.cloud.CloudAlreadyRegisteredException",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.InvalidTemplateError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.PathSecurityError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.ManualInterrupt",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.UnknownError",
+   "carries": {}
+  },
+  {
+   "project": "pybtex",
+   "cls": "pybtex.exceptions.PybtexError",
+   "carries": {}
+  },
+  {
+   "project": "python-arango",
+   "cls": "arango.exceptions.JWTExpiredError",
+   "carries": {}
+  },
+  {
+   "project": "python-jsonpath",
+   "cls": "jsonpath.exceptions.JSONPathError",
+   "carries": {}
+  },
+  {
+   "project": "algoliasearch",
+   "cls": "algoliasearch.http.exceptions.ApiException",
+   "carries": {}
+  },
+  {
+   "project": "python-arango",
+   "cls": "arango.exceptions.DocumentParseError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.exceptions.BaseLLMError",
+   "carries": {}
+  },
+  {
+   "project": "algoliasearch",
+   "cls": "algoliasearch.http.exceptions.ApiTypeError",
+   "carries": {}
+  },
+  {
+   "project": "taskipy",
+   "cls": "taskipy.exceptions.MalformedPyProjectError",
+   "carries": {}
+  },
+  {
+   "project": "copier",
+   "cls": "copier.errors.UserMessageError",
+   "carries": {}
+  },
+  {
+   "project": "evergreen-py",
+   "cls": "evergreen.errors.exceptions.EvergreenException",
+   "carries": {}
+  },
+  {
+   "project": "configupdater",
+   "cls": "configupdater.parser.InconsistentStateError",
+   "carries": {}
+  },
+  {
+   "project": "arpeggio",
+   "cls": "arpeggio.SemanticError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.file_upload.s3_multipart_upload.s3_upload_error.S3UploadErrorFileIsEmpty",
+   "carries": {}
+  },
+  {
+   "project": "crewai",
+   "cls": "crewai.telemetry.tracing.grants.TraceGrantError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.UnrecognizedArgumentError",
+   "carries": {}
+  },
+  {
+   "project": "python-arango",
+   "cls": "arango.exceptions.CursorCountError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.RemoteServerUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.extension.ExtensionNotInstalledException",
+   "carries": {}
+  },
+  {
+   "project": "copier",
+   "cls": "copier.errors.TaskError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.CLIInternalError",
+   "carries": {}
+  },
+  {
+   "project": "slackblocks",
+   "cls": "slackblocks.errors.InvalidUsageError",
+   "carries": {}
+  },
+  {
+   "project": "pybtex",
+   "cls": "pybtex.database.BibliographyDataError",
+   "carries": {}
+  },
+  {
+   "project": "python-arango",
+   "cls": "arango.exceptions.BatchJobResultError",
+   "carries": {}
+  },
+  {
+   "project": "ifcopenshell",
+   "cls": "ifcopenshell.simple_spf.parser.errors.HeaderFieldError",
+   "carries": {}
+  },
+  {
+   "project": "algoliasearch",
+   "cls": "algoliasearch.http.exceptions.ApiKeyError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.ResourceNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.AgentBusyError",
+   "carries": {}
+  },
+  {
+   "project": "pybtex",
+   "cls": "pybtex.database.convert.ConvertError",
+   "carries": {}
+  },
+  {
+   "project": "crewai",
+   "cls": "crewai.agents.parser.OutputParserError",
+   "carries": {}
+  },
+  {
+   "project": "python-arango",
+   "cls": "arango.exceptions.IndexMissingError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "python-arango",
+   "cls": "arango.exceptions.ArangoClientError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.ClientError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.company.execution._TaskRunRefused",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.ComponentPinError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "drf-yasg",
+   "cls": "drf_yasg.errors.SwaggerValidationError",
+   "carries": {}
+  },
+  {
+   "project": "flax",
+   "cls": "flax.errors.FlaxError",
+   "carries": {}
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.InputCheckError",
+   "carries": {}
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.RecommendationError",
+   "carries": {}
+  },
+  {
+   "project": "pycognito",
+   "cls": "pycognito.exceptions.MFAChallengeException",
+   "carries": {}
+  },
+  {
+   "project": "cucumber-expressions",
+   "cls": "cucumber_expressions.errors.CucumberExpressionError",
+   "carries": {}
+  },
+  {
+   "project": "python-arango",
+   "cls": "arango.exceptions.CursorEmptyError",
+   "carries": {}
+  },
+  {
+   "project": "opik",
+   "cls": "opik.rest_api.core.api_error.ApiError",
+   "carries": {}
+  },
+  {
+   "project": "langgraph-api",
+   "cls": "langgraph_api.errors.UserInterrupt",
+   "carries": {}
+  }
+ ],
+ "carries": [
+  {
+   "project": "dropbox",
+   "cls": "dropbox.exceptions.RateLimitError",
+   "carries": {
+    "error": "an object, its .retry_after is used"
+   }
+  },
+  {
+   "project": "copier",
+   "cls": "copier.errors.CopierAnswersInterrupt",
+   "carries": {
+    "answers": "of type AnswersMap",
+    "last_question": "of type Question"
+   }
+  },
+  {
+   "project": "crewai",
+   "cls": "crewai.tools.tool_failure.ToolExecutionFailedError",
+   "carries": {
+    "record": "an object, its .agent_role is used"
+   }
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.DecisionRefusedError",
+   "carries": {
+    "result": "of type DecisionResult, set in agno.models.decision.base"
+   }
+  },
+  {
+   "project": "crewai",
+   "cls": "crewai.hooks.llm_hooks.LegacyHookBlocked",
+   "carries": {
+    "source": "a function, set in crewai.hooks.dispatch"
+   }
+  },
+  {
+   "project": "ifcopenshell",
+   "cls": "ifcopenshell.express.rule_executor.error",
+   "carries": {
+    "instance": "of type entity_instance"
+   }
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.aaz._help.AAZShowHelp",
+   "carries": {
+    "schema": "an object, its ._blank is used, set in azure.cli.core.aaz._arg_action"
+   }
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.DecisionOutputError",
+   "carries": {
+    "result": "of type DecisionResult"
+   }
+  },
+  {
+   "project": "dropbox",
+   "cls": "dropbox.exceptions.AuthError",
+   "carries": {
+    "error": "an object, its .retry_after is used"
+   }
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.InvalidArgumentValueError",
+   "carries": {
+    "error_msg": "an object, its .recommendations is used"
+   }
+  },
+  {
+   "project": "crewai",
+   "cls": "crewai.events.handler_graph.CircularDependencyError",
+   "carries": {
+    "handlers": "a function"
+   }
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.ModelProviderError",
+   "carries": {
+    "partial_response": "of type ModelResponse, set in agno.models.base"
+   }
+  },
+  {
+   "project": "crewai",
+   "cls": "crewai.hooks.dispatch.HookAborted",
+   "carries": {
+    "source": "a function, set in crewai.hooks.dispatch"
+   }
+  },
+  {
+   "project": "evergreen-py",
+   "cls": "evergreen.errors.exceptions.ActiveTaskMetricsException",
+   "carries": {
+    "task": "of type Task"
+   }
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.UnclassifiedUserFault",
+   "carries": {
+    "error_msg": "an object, its .inner_exception is used"
+   }
+  },
+  {
+   "project": "azure-cli-core",
+   "cls": "azure.cli.core.azclierror.AuthenticationError",
+   "carries": {
+    "error_msg": "an object, its .inner_exception is used"
+   }
+  },
+  {
+   "project": "agno",
+   "cls": "agno.tools.function._DerivationFailed",
+   "carries": {
+    "payload": "an object, its .error is used"
+   }
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.ModelRateLimitError",
+   "carries": {
+    "partial_response": "of type ModelResponse, set in agno.models.base"
+   }
+  },
+  {
+   "project": "python-jsonpath",
+   "cls": "jsonpath.exceptions.JSONPathTypeError",
+   "carries": {
+    "args": "of type Token"
+   }
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.ContextWindowExceededError",
+   "carries": {
+    "partial_response": "of type ModelResponse, set in agno.models.base"
+   }
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.StopAgentRun",
+   "carries": {
+    "user_message": "of type Message",
+    "agent_message": "of type Message",
+    "messages": "of type Message"
+   }
+  },
+  {
+   "project": "agno",
+   "cls": "agno.exceptions.RetryAgentRun",
+   "carries": {
+    "user_message": "of type Message",
+    "agent_message": "of type Message",
+    "messages": "of type Message"
+   }
+  }
+ ]
+}

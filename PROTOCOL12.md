@@ -71,3 +71,12 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 ## 26 Dec 2026: the round has started
 Commit of the scripts and of this file: 6326ec9. Tool: 40f920d2e6340b74f2fea92674fdc7480b4dffdd. Packages: run 51985940192. Suites: run 51985944103, the ten.
 From here on neither the tool, nor the scripts, nor the marks change.
+
+## 26 Dec 2026: the packages are scored, P4 fails, and with it round 11
+- 51985940192, all 12 shards, all 60 projects (p12/score.md, p12/disagreements.tsv). P0: 55 complete, 2 incomplete, 3 without a result, passes. P1(a): 0 of 183 alarms false. P2: 0 of 183 real faults missed. P3: a fix for 141 of 144 crashes, and all 179 offered fixes work. P6: 1.8%, passes.
+- **P4 FAILS: 229 of 1195 classes were not checked (19.2%, the mark is 5%). So the gate of this round fails and there is no release from it, whatever the other parts say.** The mark is not moved and the packages are not run again.
+- 217 of the 229 are of one project, python-arango. They share one constructor, that takes the `Response` of the library and reads `error_message` of it. pickleproof made a `Response` without that attribute, so none of the 217 could be built.
+  It says "not checked" for them and gives no wrong answer, but for a user of that library it is of no use. Without that project it would be 12 of 978 (1.2%). That is said to explain the failure, it does not take it back.
+- The other 12: ifcopenshell 4, python-jsonpath 3, acme 2, arpeggio, nibabel and taskipy 1 each. In all of them the constructor wants more of a value than the made-up one has. No answer that pickleproof gave disagrees with the pool.
+- Not complete: redis-py-cluster and arsenic import `distutils`, which Python 3.12 does not have. qtpy wants a Qt binding. langgraph-api wants a setting in the environment for one of its packages, and flax brings a source folder that is no package of its own.
+- The cases by hand and the suites are done and reported all the same.
