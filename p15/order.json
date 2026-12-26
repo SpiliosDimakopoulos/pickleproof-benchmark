@@ -1,0 +1,1907 @@
+{
+ "crash": [
+  {
+   "project": "elastic-apm",
+   "cls": "elasticapm.conf.ConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "awkward",
+   "cls": "awkward.types._awkward_datashape_parser.VisitError",
+   "carries": {}
+  },
+  {
+   "project": "stagehand",
+   "cls": "stagehand.cdp_client._CDPCommandError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.exceptions.LocalAppError",
+   "carries": {}
+  },
+  {
+   "project": "pytensor",
+   "cls": "pytensor.compile.debug.debugmode.BadViewMap",
+   "carries": {}
+  },
+  {
+   "project": "pipecat-ai",
+   "cls": "pipecat.services.heygen.api_interactive_avatar.HeygenApiError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.urllib3.exceptions.IncompleteRead",
+   "carries": {}
+  },
+  {
+   "project": "scenedetect",
+   "cls": "scenedetect.video_stream.FrameRateUnavailable",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.PathIsUsed",
+   "carries": {}
+  },
+  {
+   "project": "deep-translator",
+   "cls": "deep_translator.exceptions.TranslationNotFound",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.UnknownType",
+   "carries": {}
+  },
+  {
+   "project": "google-apitools",
+   "cls": "apitools.base.py.exceptions.BadStatusCodeError",
+   "carries": {}
+  },
+  {
+   "project": "kopf",
+   "cls": "kopf._cogs.clients.errors.APIServerError",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.NoActiveAssignment",
+   "carries": {}
+  },
+  {
+   "project": "versioningit",
+   "cls": "versioningit.errors.NoConfigFileError",
+   "carries": {}
+  },
+  {
+   "project": "kopf",
+   "cls": "kopf._core.engines.activities.ActivityError",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.WrongArtifactsYaml",
+   "carries": {}
+  },
+  {
+   "project": "platformio",
+   "cls": "platformio.package.exception.ManifestValidationError",
+   "carries": {}
+  },
+  {
+   "project": "scenedetect",
+   "cls": "scenedetect._cli.config.OptionParseFailure",
+   "carries": {}
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.JSONDecodeError",
+   "carries": {}
+  },
+  {
+   "project": "kopf",
+   "cls": "kopf._cogs.clients.errors.APIError",
+   "carries": {}
+  },
+  {
+   "project": "hyperopt",
+   "cls": "hyperopt.exceptions.InvalidAnnotatedParameter",
+   "carries": {}
+  },
+  {
+   "project": "pytensor",
+   "cls": "pytensor.graph.features.BadOptimization",
+   "carries": {}
+  },
+  {
+   "project": "pytensor",
+   "cls": "pytensor.gradient.GradientError",
+   "carries": {}
+  },
+  {
+   "project": "aiomqtt",
+   "cls": "aiomqtt.exceptions.MqttCodeError",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.IncomparableVersions",
+   "carries": {}
+  },
+  {
+   "project": "hyperopt",
+   "cls": "hyperopt.exceptions.InvalidLoss",
+   "carries": {}
+  },
+  {
+   "project": "awkward",
+   "cls": "awkward.types._awkward_datashape_parser.UnexpectedToken",
+   "carries": {}
+  },
+  {
+   "project": "vercel-queue",
+   "cls": "vercel.queue._internal.errors.ServiceError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.exceptions.ConnectionConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "kopf",
+   "cls": "kopf._cogs.clients.errors.APINotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "google-apitools",
+   "cls": "apitools.base.py.exceptions.HttpNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "deep-translator",
+   "cls": "deep_translator.exceptions.NotValidLength",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.UnknownStage",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.applications.agentstudio.sandbox.exceptions.SandboxWaitTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "stagehand",
+   "cls": "stagehand.cdp_client.StagehandRuntimeIncompatibleError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.urllib3.exceptions.InvalidChunkLength",
+   "carries": {}
+  },
+  {
+   "project": "hyperopt",
+   "cls": "hyperopt.exceptions.InvalidResultStatus",
+   "carries": {}
+  },
+  {
+   "project": "vercel-queue",
+   "cls": "vercel.queue._internal.types.RetryAfter",
+   "carries": {}
+  },
+  {
+   "project": "versioningit",
+   "cls": "versioningit.errors.NoConfigSectionError",
+   "carries": {}
+  },
+  {
+   "project": "pipecat-ai",
+   "cls": "pipecat.services.heygen.api_liveavatar.LiveAvatarApiError",
+   "carries": {}
+  },
+  {
+   "project": "deep-translator",
+   "cls": "deep_translator.exceptions.LanguageNotSupportedException",
+   "carries": {}
+  },
+  {
+   "project": "pytensor",
+   "cls": "pytensor.compile.debug.debugmode.BadOptimization",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtOperationFailedError",
+   "carries": {}
+  },
+  {
+   "project": "txtorcon",
+   "cls": "txtorcon.torcontrolprotocol.TorDisconnectError",
+   "carries": {}
+  },
+  {
+   "project": "platformio",
+   "cls": "platformio.http.HTTPClientError",
+   "carries": {}
+  },
+  {
+   "project": "txtorcon",
+   "cls": "txtorcon.torcontrolprotocol.TorProtocolError",
+   "carries": {}
+  },
+  {
+   "project": "google-apitools",
+   "cls": "apitools.base.py.exceptions.HttpUnauthorizedError",
+   "carries": {}
+  },
+  {
+   "project": "kopf",
+   "cls": "kopf._cogs.clients.errors.APIClientError",
+   "carries": {}
+  },
+  {
+   "project": "asyncio-mqtt",
+   "cls": "asyncio_mqtt.error.MqttCodeError",
+   "carries": {}
+  },
+  {
+   "project": "kgb",
+   "cls": "kgb.errors.IncompatibleFunctionError",
+   "carries": {}
+  },
+  {
+   "project": "pytensor",
+   "cls": "pytensor.compile.debug.debugmode.BadThunkOutput",
+   "carries": {}
+  },
+  {
+   "project": "deep-translator",
+   "cls": "deep_translator.exceptions.ElementNotFoundInGetRequest",
+   "carries": {}
+  },
+  {
+   "project": "google-apitools",
+   "cls": "apitools.base.py.exceptions.RetryAfterError",
+   "carries": {}
+  },
+  {
+   "project": "hyperopt",
+   "cls": "hyperopt.exceptions.InvalidTrial",
+   "carries": {}
+  },
+  {
+   "project": "hyperopt",
+   "cls": "hyperopt.mongoexp.InvalidMongoTrial",
+   "carries": {}
+  },
+  {
+   "project": "taskiq-redis",
+   "cls": "taskiq_redis.exceptions.TaskIQRedisError",
+   "carries": {}
+  },
+  {
+   "project": "kopf",
+   "cls": "kopf._cogs.clients.errors.APIConflictError",
+   "carries": {}
+  },
+  {
+   "project": "deep-translator",
+   "cls": "deep_translator.exceptions.BaseError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.JSONDecodeError",
+   "carries": {}
+  },
+  {
+   "project": "kopf",
+   "cls": "kopf._cogs.clients.errors.APITooManyRequestsError",
+   "carries": {}
+  },
+  {
+   "project": "ariadne",
+   "cls": "ariadne.exceptions.GraphQLFileSyntaxError",
+   "carries": {}
+  },
+  {
+   "project": "kopf",
+   "cls": "kopf._cogs.clients.errors.APIForbiddenError",
+   "carries": {}
+  },
+  {
+   "project": "stagehand",
+   "cls": "stagehand.rpc_client.RPCError",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.ManyVersions",
+   "carries": {}
+  },
+  {
+   "project": "pipecat-ai",
+   "cls": "pipecat.services.meta.realtime.events.MalformedEventError",
+   "carries": {}
+  },
+  {
+   "project": "pipecat-ai",
+   "cls": "pipecat.services.deepgram.flux.stt_base.FluxFatalError",
+   "carries": {}
+  },
+  {
+   "project": "dvc-data",
+   "cls": "dvc_data.hashfile.build.IgnoreInCollectedDirError",
+   "carries": {}
+  },
+  {
+   "project": "deep-translator",
+   "cls": "deep_translator.exceptions.ApiKeyException",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.urllib3.exceptions.HeaderParsingError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq-redis",
+   "cls": "taskiq_redis.exceptions.DuplicateExpireTimeSelectedError",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.VersionExistsForCommit",
+   "carries": {}
+  },
+  {
+   "project": "amazon-transcribe",
+   "cls": "amazon_transcribe.eventstream.ChecksumMismatch",
+   "carries": {}
+  },
+  {
+   "project": "pipecat-ai",
+   "cls": "pipecat.evals.client.EvalBotUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.NoStageForVersion",
+   "carries": {}
+  },
+  {
+   "project": "vercel-queue",
+   "cls": "vercel.queue._internal.errors.MessageCorruptedError",
+   "carries": {}
+  },
+  {
+   "project": "google-apitools",
+   "cls": "apitools.base.py.exceptions.HttpBadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "pytensor",
+   "cls": "pytensor.compile.debug.debugmode.BadDestroyMap",
+   "carries": {}
+  },
+  {
+   "project": "taskiq-redis",
+   "cls": "taskiq_redis.exceptions.ExpireTimeMustBeMoreThanZeroError",
+   "carries": {}
+  },
+  {
+   "project": "lmfit",
+   "cls": "lmfit.minimizer.MinimizerException",
+   "carries": {}
+  },
+  {
+   "project": "dvc-task",
+   "cls": "dvc_task.proc.exceptions.TimeoutExpired",
+   "carries": {}
+  },
+  {
+   "project": "pytensor",
+   "cls": "pytensor.compile.debug.debugmode.InvalidValueError",
+   "carries": {}
+  },
+  {
+   "project": "dvc-data",
+   "cls": "dvc_data.hashfile.cache.DiskError",
+   "carries": {}
+  },
+  {
+   "project": "kopf",
+   "cls": "kopf._cogs.clients.errors.APIUnauthorizedError",
+   "carries": {}
+  },
+  {
+   "project": "lmfit",
+   "cls": "lmfit.minimizer.AbortFitException",
+   "carries": {}
+  },
+  {
+   "project": "google-apitools",
+   "cls": "apitools.base.py.exceptions.HttpForbiddenError",
+   "carries": {}
+  },
+  {
+   "project": "stagehand",
+   "cls": "stagehand.cdp_client.CDPConnectionClosedError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-queue",
+   "cls": "vercel.queue._internal.errors.InvalidLimitError",
+   "carries": {}
+  },
+  {
+   "project": "google-apitools",
+   "cls": "apitools.base.py.exceptions.HttpConflictError",
+   "carries": {}
+  },
+  {
+   "project": "crawl4ai",
+   "cls": "crawl4ai.async_crawler_strategy.HTTPStatusError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.utils.athena_v4.AthenaQueryError",
+   "carries": {}
+  },
+  {
+   "project": "scenedetect",
+   "cls": "scenedetect._cli.config.ConfigLoadFailure",
+   "carries": {}
+  },
+  {
+   "project": "deep-translator",
+   "cls": "deep_translator.exceptions.InvalidSourceOrTargetLanguage",
+   "carries": {}
+  },
+  {
+   "project": "scmrepo",
+   "cls": "scmrepo.exceptions.CloneError",
+   "carries": {}
+  },
+  {
+   "project": "pipecat-ai",
+   "cls": "pipecat.utils.env.InvalidEnvVarValueError",
+   "carries": {}
+  },
+  {
+   "project": "ariadne",
+   "cls": "ariadne.exceptions.HttpError",
+   "carries": {}
+  },
+  {
+   "project": "whatthepatch",
+   "cls": "whatthepatch.exceptions.SubprocessException",
+   "carries": {}
+  },
+  {
+   "project": "deep-translator",
+   "cls": "deep_translator.exceptions.NotValidPayload",
+   "carries": {}
+  },
+  {
+   "project": "google-apitools",
+   "cls": "apitools.base.py.exceptions.HttpError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.exceptions.UnsupportedInModeError",
+   "carries": {}
+  },
+  {
+   "project": "pyqt6",
+   "cls": "PyQt6.uic.exceptions.UIFileException",
+   "carries": {}
+  },
+  {
+   "project": "jh2",
+   "cls": "jh2.exceptions.InvalidSettingsValueError",
+   "carries": {}
+  },
+  {
+   "project": "kopf",
+   "cls": "kopf._cogs.clients.errors.APIUnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "pipecat-ai",
+   "cls": "pipecat.flows.exceptions.FlowReferenceError",
+   "carries": {}
+  },
+  {
+   "project": "taskiq-redis",
+   "cls": "taskiq_redis.exceptions.ResultIsMissingError",
+   "carries": {}
+  }
+ ],
+ "fine": [
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.Timeout",
+   "carries": {}
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.UnrewindableBodyError",
+   "carries": {}
+  },
+  {
+   "project": "jh2",
+   "cls": "jh2.exceptions.NoSuchStreamError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.py_runner_helpers.YtStandardStreamAccessError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.sql_engine._sqlalchemy_redshift_data_api.dbapi.exceptions.StatementLimitExceededError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.batch_execution.YtBatchRequestFailedError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtTabletIsInIntermediateState",
+   "carries": {}
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.ChunkedEncodingError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.APITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-queue",
+   "cls": "vercel.queue._internal.errors.ConsumerRegistryNotConfiguredError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.applications.agentstudio.exceptions.StreamClosedError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtRpcUnavailable",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.NotImplementedInGTO",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.agentstudio.exceptions.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.InvalidSchema",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.agentstudio.exceptions.APITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "ruyaml",
+   "cls": "ruyaml.constructor.DuplicateKeyFutureWarning",
+   "carries": {}
+  },
+  {
+   "project": "ruyaml",
+   "cls": "ruyaml.parser.ParserError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.agentstudio.exceptions.OverloadedError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.sql_engine._sqlalchemy_redshift_data_api.dbapi.exceptions.ClusterNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.WsQueueCapacityExceededError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.UnrewindableBodyError",
+   "carries": {}
+  },
+  {
+   "project": "txtorcon",
+   "cls": "txtorcon.socks.TtlExpiredError",
+   "carries": {}
+  },
+  {
+   "project": "ruyaml",
+   "cls": "ruyaml.error.MarkedYAMLWarning",
+   "carries": {}
+  },
+  {
+   "project": "kopf",
+   "cls": "kopf._core.actions.execution.TemporaryError",
+   "carries": {}
+  },
+  {
+   "project": "whatthepatch",
+   "cls": "whatthepatch.exceptions.ParseException",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.format.YtFormatError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.format.YtFormatReadError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.agentstudio.exceptions.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "ariadne",
+   "cls": "ariadne.exceptions.WebSocketConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.agentstudio.exceptions.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.agentstudio.exceptions.APIStatusError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.audio.tts_v2.enrollment.VoiceEnrollmentException",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtNoSuchTablet",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio._openapi.exceptions.ApiAttributeError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.ContentDecodingError",
+   "carries": {}
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.InvalidProxyURL",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.RequestException",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtBlockedRowWaitTimeout",
+   "carries": {}
+  },
+  {
+   "project": "deep-translator",
+   "cls": "deep_translator.exceptions.MicrosoftAPIerror",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.RequestException",
+   "carries": {}
+  },
+  {
+   "project": "txtorcon",
+   "cls": "txtorcon.socks.HostUnreachableError",
+   "carries": {}
+  },
+  {
+   "project": "amazon-transcribe",
+   "cls": "amazon_transcribe.exceptions.LimitExceededException",
+   "carries": {}
+  },
+  {
+   "project": "kopf",
+   "cls": "kopf._core.engines.admission.AdmissionError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.agentstudio.exceptions.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.MultiplexingError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtFlowViewKeeperNotInitialized",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio._openapi.exceptions.ServiceException",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.agentstudio.exceptions.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtAccountLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.StreamConsumedError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.agentstudio.exceptions.InvalidRequestError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.WsBinaryOwnerConflictError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtRetriableArchiveError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.RequestTooLargeError",
+   "carries": {}
+  },
+  {
+   "project": "ruyaml",
+   "cls": "ruyaml.error.MarkedYAMLFutureWarning",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtProxyBanned",
+   "carries": {}
+  },
+  {
+   "project": "rx",
+   "cls": "rx.internal.exceptions.DisposedException",
+   "carries": {}
+  },
+  {
+   "project": "vercel-queue",
+   "cls": "vercel.queue._internal.client._DuplicateMessageRedirect",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.InvalidProxyURL",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtAuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-queue",
+   "cls": "vercel.queue._internal.errors.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtResolveError",
+   "carries": {}
+  },
+  {
+   "project": "scenedetect",
+   "cls": "scenedetect.stats_manager.StatsFileCorrupt",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio._openapi.exceptions.ApiTypeError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.sql_engine._sqlalchemy_redshift_data_api.dbapi.exceptions.StatementExecutionError",
+   "carries": {}
+  },
+  {
+   "project": "bullmq",
+   "cls": "bullmq.abort_controller.AbortError",
+   "carries": {}
+  },
+  {
+   "project": "jh2",
+   "cls": "jh2.exceptions.StreamIDTooLowError",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.WrongArgs",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtTransportError",
+   "carries": {}
+  },
+  {
+   "project": "deep-translator",
+   "cls": "deep_translator.exceptions.TooManyRequests",
+   "carries": {}
+  },
+  {
+   "project": "deep-translator",
+   "cls": "deep_translator.exceptions.BaiduAPIerror",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.sql_engine._sqlalchemy_opensearch.dbapi.exceptions.QueryExecutionError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.sql_engine._sqlalchemy_redshift_data_api.dbapi.exceptions.TransientError",
+   "carries": {}
+  },
+  {
+   "project": "kopf",
+   "cls": "kopf._core.actions.execution.HandlerChildrenRetry",
+   "carries": {}
+  },
+  {
+   "project": "deep-translator",
+   "cls": "deep_translator.exceptions.ServerException",
+   "carries": {}
+  },
+  {
+   "project": "jh2",
+   "cls": "jh2.hyperframe.exceptions.UnknownFrameError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.audio.asr.vocabulary.VocabularyServiceException",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtRequestTimedOut",
+   "carries": {}
+  },
+  {
+   "project": "rx",
+   "cls": "rx.internal.exceptions.SequenceContainsNoElementsError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.GatewayTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "amazon-transcribe",
+   "cls": "amazon_transcribe.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.yson.yson_types.NotUnicodeError",
+   "carries": {}
+  },
+  {
+   "project": "rx",
+   "cls": "rx.internal.exceptions.ReEntracyException",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.common.error.RequestFailure",
+   "carries": {}
+  },
+  {
+   "project": "ruyaml",
+   "cls": "ruyaml.composer.ComposerError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-queue",
+   "cls": "vercel.queue._internal.errors.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.sql_engine._sqlalchemy_redshift_data_api.dbapi.exceptions.InvalidParameterError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.sql_engine._sqlalchemy_opensearch.dbapi.exceptions.OpenSearchConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.GTOException",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtRowIsBlocked",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio._openapi.exceptions.ApiValueError",
+   "carries": {}
+  },
+  {
+   "project": "txtorcon",
+   "cls": "txtorcon.socks.NetworkUnreachableError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "ruyaml",
+   "cls": "ruyaml.constructor.DuplicateKeyError",
+   "carries": {}
+  },
+  {
+   "project": "dvc-data",
+   "cls": "dvc_data.hashfile.checkout.CheckoutError",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.NotFound",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.SdkError",
+   "carries": {}
+  },
+  {
+   "project": "whatthepatch",
+   "cls": "whatthepatch.exceptions.HunkApplyException",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtNoSuchService",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.agentstudio.exceptions.StreamClosedError",
+   "carries": {}
+  },
+  {
+   "project": "ruyaml",
+   "cls": "ruyaml.reader.ReaderError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.common.error.AssistantError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.agentstudio.exceptions.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "ruyaml",
+   "cls": "ruyaml.error.MarkedYAMLError",
+   "carries": {}
+  },
+  {
+   "project": "rx",
+   "cls": "rx.internal.exceptions.WouldBlockException",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.models.execution.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtTokenError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtAllTargetNodesFailed",
+   "carries": {}
+  },
+  {
+   "project": "vercel-queue",
+   "cls": "vercel.queue._internal.types.Handoff",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.common.YtResponseError",
+   "carries": {}
+  },
+  {
+   "project": "amazon-transcribe",
+   "cls": "amazon_transcribe.exceptions.BadRequestException",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtChunkNotPreloaded",
+   "carries": {}
+  },
+  {
+   "project": "pipecat-ai",
+   "cls": "pipecat.services.cartesia.turns.stt.CartesiaTurnsRequestError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.agentstudio.exceptions.AgentStudioError",
+   "carries": {}
+  },
+  {
+   "project": "txtorcon",
+   "cls": "txtorcon.socks.ConnectionNotAllowedError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtHunkTabletStoreToggleConflict",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.ContentFilterError",
+   "carries": {}
+  },
+  {
+   "project": "ariadne",
+   "cls": "ariadne.exceptions.HttpBadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.AmbiguousArg",
+   "carries": {}
+  },
+  {
+   "project": "amazon-transcribe",
+   "cls": "amazon_transcribe.exceptions.SerializationException",
+   "carries": {}
+  },
+  {
+   "project": "jh2",
+   "cls": "jh2.exceptions.InvalidBodyLengthError",
+   "carries": {}
+  },
+  {
+   "project": "rx",
+   "cls": "rx.internal.exceptions.ArgumentOutOfRangeException",
+   "carries": {}
+  },
+  {
+   "project": "bullmq",
+   "cls": "bullmq.custom_errors.rate_limit_error.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtTabletNotMounted",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.sql_engine._sqlalchemy_opensearch.dbapi.exceptions.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtHunkStoreAllocationFailed",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.ChunkedEncodingError",
+   "carries": {}
+  },
+  {
+   "project": "gto",
+   "cls": "gto.exceptions.InvalidVersion",
+   "carries": {}
+  },
+  {
+   "project": "vercel-queue",
+   "cls": "vercel.queue._internal.errors.ConsumerDiscoveryError",
+   "carries": {}
+  },
+  {
+   "project": "pytensor",
+   "cls": "pytensor.graph.utils.MissingInputError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-queue",
+   "cls": "vercel.queue._internal.errors.ForbiddenError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.agentstudio.exceptions.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "txtorcon",
+   "cls": "txtorcon.socks.CommandNotSupportedError",
+   "carries": {}
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.ContentDecodingError",
+   "carries": {}
+  },
+  {
+   "project": "pipecat-ai",
+   "cls": "pipecat.services.openclaw.client.OpenClawError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.DashScopeError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtConcurrentOperationsLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtNoSuchTransaction",
+   "carries": {}
+  },
+  {
+   "project": "amazon-transcribe",
+   "cls": "amazon_transcribe.exceptions.UnknownServiceException",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtConfigError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.WsEventError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtMasterCommunicationError",
+   "carries": {}
+  },
+  {
+   "project": "amazon-transcribe",
+   "cls": "amazon_transcribe.exceptions.ServiceUnavailableException",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.ServiceUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.legacy_1x.agentstudio.exceptions.StreamError",
+   "carries": {}
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.MissingSchema",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.devkit.mock.DevMockMiss",
+   "carries": {}
+  },
+  {
+   "project": "txtorcon",
+   "cls": "txtorcon.socks.SocksError",
+   "carries": {}
+  },
+  {
+   "project": "txtorcon",
+   "cls": "txtorcon.socks.ConnectionRefusedError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtCypressTransactionLockConflict",
+   "carries": {}
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.URLRequired",
+   "carries": {}
+  },
+  {
+   "project": "elastic-apm",
+   "cls": "elasticapm.transport.exceptions.TransportException",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.applications.agentstudio.exceptions.StreamError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtRequestQueueSizeLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "whatthepatch",
+   "cls": "whatthepatch.exceptions.HunkException",
+   "carries": {}
+  },
+  {
+   "project": "mongoengine",
+   "cls": "mongoengine.errors.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.sql_engine._sqlalchemy_redshift_data_api.dbapi.exceptions.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.applications.agentstudio.sandbox.exceptions.SandboxAPIError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.sql_engine._sqlalchemy_opensearch.dbapi.exceptions.TransientError",
+   "carries": {}
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.StreamConsumedError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.WsStateError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio._openapi.exceptions.ApiException",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.APIStatusError",
+   "carries": {}
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.Timeout",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio._openapi.exceptions.ApiKeyError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.InvalidSchema",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.URLRequired",
+   "carries": {}
+  },
+  {
+   "project": "rx",
+   "cls": "rx.internal.exceptions.CompletedException",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtChunkUnavailable",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtMasterDisconnectedError",
+   "carries": {}
+  },
+  {
+   "project": "txtorcon",
+   "cls": "txtorcon.socks.AddressTypeNotSupportedError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtAllWritesDisabled",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio._openapi.exceptions.UnauthorizedException",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtNoInSyncReplicas",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.models.execution.RequestError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.sql_engine._sqlalchemy_opensearch.dbapi.exceptions.InvalidParameterError",
+   "carries": {}
+  },
+  {
+   "project": "dvc-data",
+   "cls": "dvc_data.hashfile.checkout.LinkError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio.sql_engine._sqlalchemy_redshift_data_api.dbapi.exceptions.StatementTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtTabletTransactionLockConflict",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtNoSuchCell",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio._openapi.exceptions.ForbiddenException",
+   "carries": {}
+  },
+  {
+   "project": "scenedetect",
+   "cls": "scenedetect.video_stream.VideoOpenFailure",
+   "carries": {}
+  },
+  {
+   "project": "vercel-queue",
+   "cls": "vercel.queue._internal.types.QueueDirective",
+   "carries": {}
+  },
+  {
+   "project": "txtorcon",
+   "cls": "txtorcon.socks.GeneralServerFailureError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-queue",
+   "cls": "vercel.queue._internal.errors.UnauthorizedError",
+   "carries": {}
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.MissingSchema",
+   "carries": {}
+  },
+  {
+   "project": "amazon-transcribe",
+   "cls": "amazon_transcribe.exceptions.InternalFailureException",
+   "carries": {}
+  },
+  {
+   "project": "deep-translator",
+   "cls": "deep_translator.exceptions.RequestError",
+   "carries": {}
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "sagemaker-studio",
+   "cls": "sagemaker_studio._openapi.exceptions.NotFoundException",
+   "carries": {}
+  }
+ ],
+ "carries": [
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.yson.common.YsonError",
+   "carries": {
+    "code": "an object, its ._bytes is used"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.common.YtError",
+   "carries": {
+    "code": "an object, its ._bytes is used",
+    "inner_errors": "YsonError, an exception that itself keeps an object"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.SSLError",
+   "carries": {
+    "request": "an object, its .url is used"
+   }
+  },
+  {
+   "project": "strawberry-graphql-django",
+   "cls": "strawberry_django.exceptions.MissingFieldArgumentError",
+   "carries": {
+    "args (resolver)": "of type FilterOrderFieldResolver"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.ConnectionError",
+   "carries": {
+    "request": "an object, its .url is used"
+   }
+  },
+  {
+   "project": "jh2",
+   "cls": "jh2.exceptions.StreamClosedError",
+   "carries": {
+    "_events": "of type StreamReset, set in jh2.stream"
+   }
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.SSLError",
+   "carries": {
+    "request": "of type PreparedRequest"
+   }
+  },
+  {
+   "project": "dashscope",
+   "cls": "dashscope.errors.APIResponseValidationError",
+   "carries": {
+    "cause": "an object, its .errors is used"
+   }
+  },
+  {
+   "project": "asyncio-mqtt",
+   "cls": "asyncio_mqtt.error.MqttConnectError",
+   "carries": {
+    "rc": "of type ReasonCodes"
+   }
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.InvalidURL",
+   "carries": {
+    "request": "of type PreparedRequest"
+   }
+  },
+  {
+   "project": "strawberry-graphql-django",
+   "cls": "strawberry_django.exceptions.ForbiddenFieldArgumentError",
+   "carries": {
+    "args (resolver)": "of type FilterOrderFieldResolver"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.urllib3.exceptions.SSLError",
+   "carries": {
+    "args": "TimeoutError, an exception that itself keeps an object"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.urllib3.exceptions.ReadTimeoutError",
+   "carries": {
+    "pool": "the HTTPConnectionPool itself"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtQueryFailedError",
+   "carries": {
+    "attributes": "an object, its ._bytes is used"
+   }
+  },
+  {
+   "project": "returns",
+   "cls": "returns.primitives.exceptions.UnwrapFailedError",
+   "carries": {
+    "halted_container": "of type Unwrappable"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.urllib3.exceptions.HostChangedError",
+   "carries": {
+    "pool": "the HTTPConnectionPool itself",
+    "retries": "an object, its .is_retry is used"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtProxyUnavailable",
+   "carries": {
+    "response": "an object, its .status_code is used"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.urllib3.exceptions.TimeoutError",
+   "carries": {
+    "args": "the AppEngineManager itself"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.schema.SkiffError",
+   "carries": {
+    "code": "an object, its ._bytes is used"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.urllib3.exceptions.MaxRetryError",
+   "carries": {
+    "pool": "the AppEngineManager itself"
+   }
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.ConnectionError",
+   "carries": {
+    "request": "of type PreparedRequest"
+   }
+  },
+  {
+   "project": "ruyaml",
+   "cls": "ruyaml.constructor.ConstructorError",
+   "carries": {
+    "context_mark": "an object, its .line is used",
+    "problem_mark": "an object, its .line is used"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.urllib3.exceptions.EmptyPoolError",
+   "carries": {
+    "pool": "the HTTPConnectionPool itself"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.InvalidURL",
+   "carries": {
+    "request": "an object, its .url is used"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.TooManyRedirects",
+   "carries": {
+    "response": "an object, its .history is used"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.urllib3.exceptions.ProtocolError",
+   "carries": {
+    "args": "TimeoutError, an exception that itself keeps an object"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.HTTPError",
+   "carries": {
+    "response": "the Response itself"
+   }
+  },
+  {
+   "project": "ruyaml",
+   "cls": "ruyaml.error.MantissaNoDotYAML1_1Warning",
+   "carries": {
+    "node": "an object, its .start_mark is used"
+   }
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.TooManyRedirects",
+   "carries": {
+    "request": "an object, its .conn_info is used",
+    "response": "an object, its .history is used"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.wrapper.errors.YtIncorrectResponse",
+   "carries": {
+    "response": "an object, its .json is used"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.urllib3.exceptions.ConnectTimeoutError",
+   "carries": {
+    "args": "the HTTPConnection itself"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.urllib3.exceptions.NewConnectionError",
+   "carries": {
+    "pool": "the HTTPConnection itself"
+   }
+  },
+  {
+   "project": "hyperopt",
+   "cls": "hyperopt.ipy.LostEngineError",
+   "carries": {
+    "args": "an object, its .ready is used"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.RetryError",
+   "carries": {
+    "request": "an object, its .url is used"
+   }
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.ConnectTimeout",
+   "carries": {
+    "request": "of type PreparedRequest"
+   }
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.InvalidJSONError",
+   "carries": {
+    "request": "the PreparedRequest itself"
+   }
+  },
+  {
+   "project": "aiomqtt",
+   "cls": "aiomqtt.exceptions.MqttConnectError",
+   "carries": {
+    "rc": "of type ReasonCode"
+   }
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.RetryError",
+   "carries": {
+    "request": "of type PreparedRequest"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.InvalidHeader",
+   "carries": {
+    "request": "an object, its .url is used"
+   }
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.ProxyError",
+   "carries": {
+    "request": "of type PreparedRequest"
+   }
+  },
+  {
+   "project": "ruyaml",
+   "cls": "ruyaml.scanner.ScannerError",
+   "carries": {
+    "context_mark": "an object, its .line is used"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.ConnectTimeout",
+   "carries": {
+    "request": "an object, its .url is used"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.urllib3.exceptions.ProxyError",
+   "carries": {
+    "original_error": "TimeoutError, an exception that itself keeps an object"
+   }
+  },
+  {
+   "project": "amazon-transcribe",
+   "cls": "amazon_transcribe.eventstream.InvalidHeaderValue",
+   "carries": {
+    "value": "of type HeaderValue"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.InvalidJSONError",
+   "carries": {
+    "request": "the PreparedRequest itself"
+   }
+  },
+  {
+   "project": "pytensor",
+   "cls": "pytensor.graph.utils.InconsistencyError",
+   "carries": {
+    "args": "an object, its .ndim is used"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.ProxyError",
+   "carries": {
+    "request": "an object, its .url is used"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.urllib3.exceptions.ClosedPoolError",
+   "carries": {
+    "pool": "the HTTPConnectionPool itself"
+   }
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.HTTPError",
+   "carries": {
+    "response": "the Response itself"
+   }
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.InvalidHeader",
+   "carries": {
+    "request": "of type PreparedRequest"
+   }
+  },
+  {
+   "project": "platformio",
+   "cls": "platformio.platform.exception.UnknownPlatform",
+   "carries": {
+    "args": "an object, its .path is used"
+   }
+  },
+  {
+   "project": "pygsheets",
+   "cls": "pygsheets.exceptions.CellNotFound",
+   "carries": {
+    "args": "an object, its .row is used"
+   }
+  },
+  {
+   "project": "ytsaurus-client",
+   "cls": "yt.packages.requests.exceptions.ReadTimeout",
+   "carries": {
+    "request": "an object, its .url is used"
+   }
+  },
+  {
+   "project": "platformio",
+   "cls": "platformio.account.client.AccountError",
+   "carries": {
+    "args": "HTTPClientError, an exception that itself breaks the pool"
+   }
+  },
+  {
+   "project": "niquests",
+   "cls": "niquests.exceptions.ReadTimeout",
+   "carries": {
+    "request": "of type PreparedRequest"
+   }
+  }
+ ]
+}
