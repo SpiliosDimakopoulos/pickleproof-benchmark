@@ -1,0 +1,784 @@
+{
+ "chosen": [
+  {
+   "rank": 3323,
+   "project": "chispa",
+   "version": "0.12.0",
+   "names": [
+    "chispa"
+   ],
+   "wheel": "chispa-0.12.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/80/19/9a431f9f52cbaa5ba5b0d46f489337f51948cf579cb7eea7137c675fdb73/chispa-0.12.0-py3-none-any.whl",
+   "sha256": "e7a04239d5edf2001f3d5b1f349ce6378233684901915e8c984609ea5837f91d",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3326,
+   "project": "inscriptis",
+   "version": "2.9.0",
+   "names": [
+    "inscriptis"
+   ],
+   "wheel": "inscriptis-2.9.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/f8/f8/414108c43c6ae4be48cdeaad9dd0ca911f9c5d9e2c0eb6c509b17f769da2/inscriptis-2.9.0-py3-none-any.whl",
+   "sha256": "c45efbf9f536506ca4550a3f680ab22484f3a43da2cfc8d48aee78cad99bf8ed",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3328,
+   "project": "dvc-data",
+   "version": "3.18.3",
+   "names": [
+    "dvc_data"
+   ],
+   "wheel": "dvc_data-3.18.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/65/e0/695d043a0a2a4e830456e841c4a14be99d31305198fc4feccaeaace0b979/dvc_data-3.18.3-py3-none-any.whl",
+   "sha256": "ab459a033c07ad94ec23ad4e83c14c68b73e7291367629813e751f882b10b4f3",
+   "counted": 13,
+   "unread": []
+  },
+  {
+   "rank": 3332,
+   "project": "crawl4ai",
+   "version": "0.9.6",
+   "names": [
+    "crawl4ai"
+   ],
+   "wheel": "crawl4ai-0.9.6-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/a2/9f/86b352e11d898d9a2d0249c1ff4d3408aac0646a45a9a69115329891ba80/crawl4ai-0.9.6-py3-none-any.whl",
+   "sha256": "38471aabd137ebb26e487b4fba74cee77460b52c1ad9bb80bba854fcced33adb",
+   "counted": 9,
+   "unread": []
+  },
+  {
+   "rank": 3340,
+   "project": "ruyaml",
+   "version": "0.91.0",
+   "names": [
+    "ruyaml"
+   ],
+   "wheel": "ruyaml-0.91.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1e/9a/16ca152a04b231c179c626de40af1d5d0bc2bc57bc875c397706016ddb2b/ruyaml-0.91.0-py3-none-any.whl",
+   "sha256": "50e0ee3389c77ad340e209472e0effd41ae0275246df00cdad0a067532171755",
+   "counted": 21,
+   "unread": []
+  },
+  {
+   "rank": 3342,
+   "project": "taskiq-redis",
+   "version": "1.2.4",
+   "names": [
+    "taskiq_redis"
+   ],
+   "wheel": "taskiq_redis-1.2.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/2b/4c/d969bea733f1450e05af8738fb0eaf843852932901598c959ec82200d746/taskiq_redis-1.2.4-py3-none-any.whl",
+   "sha256": "76e3621517a3c285bc9b72830cb7fa065be8213c08033025b4b13401eec9268e",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3346,
+   "project": "pyqt6",
+   "version": "6.12.2",
+   "names": [
+    "PyQt6"
+   ],
+   "wheel": "pyqt6-6.12.2-cp310-abi3-manylinux_2_34_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/0c/4c/5c0afc82bec7248449da21771dbb02e34c91b513cb8744521cc7f4ac4c44/pyqt6-6.12.2-cp310-abi3-manylinux_2_34_x86_64.whl",
+   "sha256": "aa4248c59ce457e597cc78efcbd2c16eafa072c875c865acda21de590548a03a",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3347,
+   "project": "ariadne",
+   "version": "1.1.1",
+   "names": [
+    "ariadne"
+   ],
+   "wheel": "ariadne-1.1.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/46/f3/26840f06bd2e31810a478cfda1b72ae8481ec7413ca285cf779cf8a482cf/ariadne-1.1.1-py3-none-any.whl",
+   "sha256": "af71765ac085b333545bbf7a08217308e2f9c5db62737fea03b2de958b1b446c",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3357,
+   "project": "bullmq",
+   "version": "3.8.0",
+   "names": [
+    "bullmq"
+   ],
+   "wheel": "bullmq-3.8.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1c/e6/72e59d55d23e52845e31381d49b46b52c6224047e9d6ef34a22a3a6eecec/bullmq-3.8.0-py3-none-any.whl",
+   "sha256": "1060c8b73b55b808295594c2bf03f8ef82e0572c53d260dc0fa90f9b4f1f0253",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3360,
+   "project": "dvc-studio-client",
+   "version": "0.24.0",
+   "names": [
+    "dvc_studio_client"
+   ],
+   "wheel": "dvc_studio_client-0.24.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/6d/16/f281251b08b6a4fc1219a24575ec15175371a031d1b22abee0bf00263e40/dvc_studio_client-0.24.0-py3-none-any.whl",
+   "sha256": "5dea7cdeaf9871b1d4727d153aebd1a36f29ae73bb85e7cda3db6699e80bf5ff",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3361,
+   "project": "flagsmith",
+   "version": "6.7.0",
+   "names": [
+    "flagsmith"
+   ],
+   "wheel": "flagsmith-6.7.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/de/c7/8d61a93140efc55b5fddda39994d967652aa21700927f1e61e89cf8a0cc1/flagsmith-6.7.0-py3-none-any.whl",
+   "sha256": "65f65ea1e9ddecfdb65842cb6fc28ca74ff955ec18f384dafa9507977466cdaf",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3367,
+   "project": "mongoengine",
+   "version": "0.29.3",
+   "names": [
+    "mongoengine"
+   ],
+   "wheel": "mongoengine-0.29.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/c7/b5/214ea32710fa3ad7c13820cbb9f9a457d4809a5d54995e0d081f33c75116/mongoengine-0.29.3-py3-none-any.whl",
+   "sha256": "2d5a216cf2368867d43e5321b13044ecc3e72c3f19ace21b1c5e7403951ca685",
+   "counted": 19,
+   "unread": []
+  },
+  {
+   "rank": 3374,
+   "project": "google-apitools",
+   "version": "0.5.35",
+   "names": [
+    "apitools"
+   ],
+   "wheel": "google_apitools-0.5.35-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/76/42/b622c27391f2579a752a72ccfb33439c18628213cdad1058507c8e6eaf6f/google_apitools-0.5.35-py3-none-any.whl",
+   "sha256": "0f6f67fbe6f228f4777ae7e9d00e01476f7b8a48dca3a4353a1c32369437bbd0",
+   "counted": 42,
+   "unread": []
+  },
+  {
+   "rank": 3380,
+   "project": "stagehand",
+   "version": "4.5.0",
+   "names": [
+    "stagehand"
+   ],
+   "wheel": "stagehand-4.5.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/c5/5a/91c903551a1a696ce92d1786c0f749630269f5b0f6567ead049363f58ca6/stagehand-4.5.0-py3-none-any.whl",
+   "sha256": "864c98ab0409d68e5f3af6e8f57c6177d9536cf8f9b0a29ef5142f74190c3e70",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3383,
+   "project": "rpyc",
+   "version": "6.0.2",
+   "names": [
+    "rpyc"
+   ],
+   "wheel": "rpyc-6.0.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/3f/99/2e119d541d596daea39643eb9312b47c7847383951300f889166938035b1/rpyc-6.0.2-py3-none-any.whl",
+   "sha256": "8072308ad30725bc281c42c011fc8c922be15f3eeda6eafb2917cafe1b6f00ec",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3385,
+   "project": "scmrepo",
+   "version": "3.6.2",
+   "names": [
+    "scmrepo"
+   ],
+   "wheel": "scmrepo-3.6.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/16/42/f4bb5e4612681d28fb01335d5faa67e1478adc63077c86555776fe89e584/scmrepo-3.6.2-py3-none-any.whl",
+   "sha256": "b6d2a904562d3fc8a1a375234ce6f9a3e47ce83cb67257381fa5dc43c6006d4a",
+   "counted": 13,
+   "unread": []
+  },
+  {
+   "rank": 3388,
+   "project": "rx",
+   "version": "3.2.0",
+   "names": [
+    "rx"
+   ],
+   "wheel": "Rx-3.2.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e2/a9/efeaeca4928a9a56d04d609b5730994d610c82cf4d9dd7aa173e6ef4233e/Rx-3.2.0-py3-none-any.whl",
+   "sha256": "922c5f4edb3aa1beaa47bf61d65d5380011ff6adcd527f26377d05cb73ed8ec8",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3390,
+   "project": "asyncio-mqtt",
+   "version": "0.16.2",
+   "names": [
+    "asyncio_mqtt"
+   ],
+   "wheel": "asyncio_mqtt-0.16.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/2a/64/c8a8c2ed51f3c1f4b8d2f244424d3bad3fbd4333eb01589c6b00a6dd2c04/asyncio_mqtt-0.16.2-py3-none-any.whl",
+   "sha256": "fe70ea2c648b248779a7ff3d9218262cdd739083743dfaa7c0d52ba458a8ad71",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3392,
+   "project": "platformio",
+   "version": "6.2.0",
+   "names": [
+    "platformio"
+   ],
+   "wheel": "platformio-6.2.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/bf/98/6c5cc249129c72b076ca238a435c48b48568d866c12890e01ee50fb8f322/platformio-6.2.0-py3-none-any.whl",
+   "sha256": "c3de675539f90cbd51466dd326f2fb64c7b83a54c7229b6c30c55865a85eddc2",
+   "counted": 55,
+   "unread": []
+  },
+  {
+   "rank": 3393,
+   "project": "jh2",
+   "version": "5.0.15",
+   "names": [
+    "jh2"
+   ],
+   "wheel": "jh2-5.0.15-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/60/9f/f94e7a18e880824bef49a1f80b4ce081570a3c19e8a3937ad2fea0544651/jh2-5.0.15-py3-none-any.whl",
+   "sha256": "0ed7246846e68109fef261fdb00534ca5af3363d48dbf881d06a2d0e3a814e99",
+   "counted": 25,
+   "unread": []
+  },
+  {
+   "rank": 3407,
+   "project": "dep-logic",
+   "version": "0.8.1",
+   "names": [
+    "dep_logic"
+   ],
+   "wheel": "dep_logic-0.8.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/91/0c/86089156996462ec7559ac514fae4cb331306951aabd05bddcd279b872cf/dep_logic-0.8.1-py3-none-any.whl",
+   "sha256": "46f8423a20f67fc829597cf99131763e8d38211b91870c941382253963236c2d",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3410,
+   "project": "zthreading",
+   "version": "0.1.19",
+   "names": [
+    "zthreading"
+   ],
+   "wheel": "zthreading-0.1.19-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/97/42/6127d24a6c4b3fdaa198298c09676e48079aeb88a41161c5b60fc3cd7890/zthreading-0.1.19-py2.py3-none-any.whl",
+   "sha256": "194dc30206f72faca9d348fcb46ec3524f45eee72567fd31ed4a49e49866d7ec",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3412,
+   "project": "dvc-render",
+   "version": "1.0.2",
+   "names": [
+    "dvc_render"
+   ],
+   "wheel": "dvc_render-1.0.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/25/e4/d79fe332346a47b5468751292c0e45e496e10441e548ef447df1b6adb018/dvc_render-1.0.2-py3-none-any.whl",
+   "sha256": "7e3e3cec1200fda41a99984190f14871f3cb878db7f94c853305056f69614ddb",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3413,
+   "project": "plum-dispatch",
+   "version": "2.11.0",
+   "names": [
+    "plum"
+   ],
+   "wheel": "plum_dispatch-2.11.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/c4/a8/b510b37b03f2eb609b198ea6ac60dc7727c7ba0aa70821dd778844c3cc4e/plum_dispatch-2.11.0-py3-none-any.whl",
+   "sha256": "9dc5de59e991b2e82e3be18276ab43f2e54b664a2fcbcd85b439f76abbe7440b",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3414,
+   "project": "dpkt",
+   "version": "1.9.8",
+   "names": [
+    "dpkt"
+   ],
+   "wheel": "dpkt-1.9.8-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/11/79/479e2194c9096b92aecdf33634ae948d2be306c6011673e98ee1917f32c2/dpkt-1.9.8-py3-none-any.whl",
+   "sha256": "4da4d111d7bf67575b571f5c678c71bddd2d8a01a3d57d489faf0a92c748fbfd",
+   "counted": 10,
+   "unread": []
+  },
+  {
+   "rank": 3415,
+   "project": "sqlakeyset",
+   "version": "2.0.1796008381",
+   "names": [
+    "sqlakeyset"
+   ],
+   "wheel": "sqlakeyset-2.0.1796008381-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/f2/86/14ccebb8efd897d469a6676e728d97140ceec60ea035a25bb007d71ac013/sqlakeyset-2.0.1796008381-py3-none-any.whl",
+   "sha256": "071ba9e7cd574020e131cda38f89137a17e58b94a41fe284e77d5510ca77e795",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3417,
+   "project": "equinox",
+   "version": "0.13.8",
+   "names": [
+    "equinox"
+   ],
+   "wheel": "equinox-0.13.8-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ae/d6/69a76c8ccdef14af687c497040292a46e59fc7a0ab24724b60e50ca61030/equinox-0.13.8-py3-none-any.whl",
+   "sha256": "ca004348533cc30a63ebe8823d7dd4bb626dce17743d40bbddb89b402ef2a240",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3422,
+   "project": "meshio",
+   "version": "5.3.5",
+   "names": [
+    "meshio"
+   ],
+   "wheel": "meshio-5.3.5-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/89/5f/39cbadc320cd78f4834b0a9f7a2fa3c980dca942bf193f315837eacb8870/meshio-5.3.5-py3-none-any.whl",
+   "sha256": "0736c6e34ecc768f62f2cde5d8233a3529512a9399b25c68ea2ca0d5900cdc10",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3423,
+   "project": "dvc-task",
+   "version": "0.40.2",
+   "names": [
+    "dvc_task"
+   ],
+   "wheel": "dvc_task-0.40.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/64/bf/f23e8eff38556d479ab421f8b9ac9a9a0b44f8400098c934dce0607da1de/dvc_task-0.40.2-py3-none-any.whl",
+   "sha256": "3891b94cf9d349072ee32ce47217b73530b1905e6dd5a1e378bd74afc8b4c030",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3429,
+   "project": "dashscope",
+   "version": "2.1.7",
+   "names": [
+    "dashscope"
+   ],
+   "wheel": "dashscope-2.1.7-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/86/42/65fc35979a85fa4392e268c7083de1e528d9707d6e8d5da0c88157cd452d/dashscope-2.1.7-py3-none-any.whl",
+   "sha256": "cf4b95430cdf9ba85eaee1d00af4d4fa2d9c40c23a2c03674b843abddf5b5f1e",
+   "counted": 107,
+   "unread": []
+  },
+  {
+   "rank": 3431,
+   "project": "vercel-queue",
+   "version": "0.11.6",
+   "names": [
+    "vercel.queue"
+   ],
+   "wheel": "vercel_queue-0.11.6-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/60/b1/87c216894d072fbb7b5c92c473b4f3a4e972f8a4be453a60218b61988583/vercel_queue-0.11.6-py3-none-any.whl",
+   "sha256": "f54cc9e3f107e519d4ba52f28bf0e0ffd9390e020c72f1172a31781e717f64a7",
+   "counted": 30,
+   "unread": []
+  },
+  {
+   "rank": 3432,
+   "project": "pipecat-ai",
+   "version": "1.19.0",
+   "names": [
+    "pipecat"
+   ],
+   "wheel": "pipecat_ai-1.19.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/30/5b/65af97703819852bc90263a9e9461b037344afc896a74b4f532deef0d5ca/pipecat_ai-1.19.0-py3-none-any.whl",
+   "sha256": "c64cb496400753d764db4695a5ca0fc5d3280d069112ae26d64286c1a9ca2d19",
+   "counted": 38,
+   "unread": []
+  },
+  {
+   "rank": 3433,
+   "project": "sagemaker-studio",
+   "version": "1.1.41",
+   "names": [
+    "sagemaker_studio"
+   ],
+   "wheel": "sagemaker_studio-1.1.41-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/85/eb/1c09f389eb2ce3c5056678a98ff95218f3caee368ddc0f6ad4774019d0a9/sagemaker_studio-1.1.41-py3-none-any.whl",
+   "sha256": "8d403deb061f86834b0c84fe09d043261cda3d85d8e8571a827c60d27855a51b",
+   "counted": 90,
+   "unread": []
+  },
+  {
+   "rank": 3436,
+   "project": "hyperopt",
+   "version": "0.3.0",
+   "names": [
+    "hyperopt"
+   ],
+   "wheel": "hyperopt-0.3.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/c3/e9/a570402c6df9df203b114a27e90cf5fa2a1a18ac6567c058bea7a6c89ae4/hyperopt-0.3.0-py3-none-any.whl",
+   "sha256": "f2533e4363ebc0c7e9e5a5322243ece23bf62956e6e236f489080298f558404c",
+   "counted": 13,
+   "unread": []
+  },
+  {
+   "rank": 3443,
+   "project": "spake2",
+   "version": "0.9",
+   "names": [
+    "spake2"
+   ],
+   "wheel": "spake2-0.9-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d2/42/a4e93badf46c20d862ce298d8873451e19f18141c6811ae7fdfaef0ea107/spake2-0.9-py3-none-any.whl",
+   "sha256": "2d7cbe936519c4172866649ddceefdec08e3d9b3ce4c8a75bbf84d6bdd07a2fb",
+   "counted": 9,
+   "unread": []
+  },
+  {
+   "rank": 3444,
+   "project": "returns",
+   "version": "0.30.0",
+   "names": [
+    "returns"
+   ],
+   "wheel": "returns-0.30.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0d/61/80af914168131784d5970171b800791bfe3747657c1aab902a586cc83d46/returns-0.30.0-py3-none-any.whl",
+   "sha256": "bc1ab0ec51391a36545acbff43f3abb916d3d3625ec17f93605e15ee60efa687",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3448,
+   "project": "niquests",
+   "version": "3.21.6",
+   "names": [
+    "niquests"
+   ],
+   "wheel": "niquests-3.21.6-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e4/f6/bfb5e0483b051c40cd2143dd562f98c3010e763f16341a612df041bf0891/niquests-3.21.6-py3-none-any.whl",
+   "sha256": "c3c42cd07612371db39c45972e012aaa51587fe69671e47811dda48781e28b3c",
+   "counted": 26,
+   "unread": []
+  },
+  {
+   "rank": 3449,
+   "project": "ansible-runner",
+   "version": "2.4.3",
+   "names": [
+    "ansible_runner"
+   ],
+   "wheel": "ansible_runner-2.4.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e3/89/fa7f81db6134caa455c9351373ee934b5fdeed212eb939d6c42d80d683d7/ansible_runner-2.4.3-py3-none-any.whl",
+   "sha256": "cdac6daa151a50084ffda710e769db23fa975fc0507796191d7708831b286e37",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3451,
+   "project": "elastic-apm",
+   "version": "6.26.3",
+   "names": [
+    "elasticapm"
+   ],
+   "wheel": "elastic_apm-6.26.3-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/49/49/c4afb6953991fe8dc59b877fdc21f1c82cbd0aed2d0be4a11128ab7267c2/elastic_apm-6.26.3-py2.py3-none-any.whl",
+   "sha256": "3d2dc1a5d25a7c3b5b49bf61c2b84fc4e2f1b0f8ce9276c76d30a6012505812a",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3456,
+   "project": "pytensor",
+   "version": "3.4.1",
+   "names": [
+    "pytensor"
+   ],
+   "wheel": "pytensor-3.4.1-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/77/6e/f2074c7cfa83ac3b61108bc3b1355803ded34403724f9f2d19e34242f004/pytensor-3.4.1-py2.py3-none-any.whl",
+   "sha256": "dad2971aa561a9a4cd459507f56ed71342252b55ab6a1924b1791e5b35ecdfc4",
+   "counted": 30,
+   "unread": []
+  },
+  {
+   "rank": 3462,
+   "project": "kopf",
+   "version": "1.45.2",
+   "names": [
+    "kopf"
+   ],
+   "wheel": "kopf-1.45.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/9b/cc/09d467019084f7031adcd7bdcf70425d45205615d04fed9051f7fa010808/kopf-1.45.2-py3-none-any.whl",
+   "sha256": "14582509dfdf6d9b01996914d1c1727bec58740b3ce224d559aa2c0d9255780b",
+   "counted": 25,
+   "unread": []
+  },
+  {
+   "rank": 3463,
+   "project": "pygsheets",
+   "version": "2.0.6",
+   "names": [
+    "pygsheets"
+   ],
+   "wheel": "pygsheets-2.0.6-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/07/c5/f462089614ae9d9f3354b34ec6e527c2d520d5cdad85925ad89f65beaf2d/pygsheets-2.0.6-py3-none-any.whl",
+   "sha256": "3338c2eb8990fdee9f463b42a370ec0870c118d607d775471a6dfb8b08f6cd87",
+   "counted": 14,
+   "unread": []
+  },
+  {
+   "rank": 3464,
+   "project": "ytsaurus-client",
+   "version": "0.13.55",
+   "names": [
+    "yt"
+   ],
+   "wheel": "ytsaurus_client-0.13.55-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0c/55/03ce6aba107d9eae717f6f401eedb19f824372fbcd9fa17bb5f40b08e811/ytsaurus_client-0.13.55-py2.py3-none-any.whl",
+   "sha256": "56eaafbb86f7560f0a93b36a33fb4f52130eb6c66ad22681098e46d15d3f1328",
+   "counted": 125,
+   "unread": []
+  },
+  {
+   "rank": 3466,
+   "project": "lmfit",
+   "version": "1.3.4",
+   "names": [
+    "lmfit"
+   ],
+   "wheel": "lmfit-1.3.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/38/7e/7b91c89a4cf0f543a83be978657afb20c86af6d725253e319589dcc4ce52/lmfit-1.3.4-py3-none-any.whl",
+   "sha256": "afce1593b42324d37ae2908249b0c55445e2f4c1a0474ff706a8e2f7b5d949fa",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3467,
+   "project": "deep-translator",
+   "version": "1.11.4",
+   "names": [
+    "deep_translator"
+   ],
+   "wheel": "deep_translator-1.11.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/38/3f/61a8ef73236dbea83a1a063a8af2f8e1e41a0df64f122233938391d0f175/deep_translator-1.11.4-py3-none-any.whl",
+   "sha256": "d635df037e23fa35d12fd42dab72a0b55c9dd19e6292009ee7207e3f30b9e60a",
+   "counted": 14,
+   "unread": []
+  },
+  {
+   "rank": 3475,
+   "project": "strawberry-graphql-django",
+   "version": "0.99.4",
+   "names": [
+    "strawberry_django"
+   ],
+   "wheel": "strawberry_graphql_django-0.99.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e7/a9/e75cda1d66e72d4bb95a4f6a9450b7ba765155c101ebf110275c62973b73/strawberry_graphql_django-0.99.4-py3-none-any.whl",
+   "sha256": "4570c81a5e69746195406aad6516bb89c27e81bb9d62f7b4a8a9310c4e1fac1f",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3478,
+   "project": "awkward",
+   "version": "2.15.1",
+   "names": [
+    "awkward"
+   ],
+   "wheel": "awkward-2.15.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/39/f7/a772195f7badc2dca53ddb27dca1ffaca804c089b533ed09c3eeed0b22d1/awkward-2.15.1-py3-none-any.whl",
+   "sha256": "d33fee2a1f64352f405c21802a0dc42d77d7a82ce8c216abcc65f71da5eccd6a",
+   "counted": 18,
+   "unread": []
+  },
+  {
+   "rank": 3479,
+   "project": "aioredis",
+   "version": "2.0.1",
+   "names": [
+    "aioredis"
+   ],
+   "wheel": "aioredis-2.0.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/9b/a9/0da089c3ae7a31cbcd2dcf0214f6f571e1295d292b6139e2bac68ec081d0/aioredis-2.0.1-py3-none-any.whl",
+   "sha256": "9ac0d0b3b485d293b8ca1987e6de8658d7dafcca1cddfcd1d506cae8cdebfdd6",
+   "counted": 21,
+   "unread": []
+  },
+  {
+   "rank": 3480,
+   "project": "gto",
+   "version": "1.10.1",
+   "names": [
+    "gto"
+   ],
+   "wheel": "gto-1.10.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/88/af/23fba84f3e03fcf58bd73e1d28ef9db7b46c5b48df95fae4b5f658db7993/gto-1.10.1-py3-none-any.whl",
+   "sha256": "f357f7dee2cf91552408545e17f53a4ea54d0d16e676e35b92edf1291414d06d",
+   "counted": 29,
+   "unread": []
+  },
+  {
+   "rank": 3481,
+   "project": "esp-pylib",
+   "version": "1.2.1",
+   "names": [
+    "esp_pylib"
+   ],
+   "wheel": "esp_pylib-1.2.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/73/9b/7ecb4bf9b563431aa9c0b5f3579b57d1f6d2a9903f5c1f2d951d977561bf/esp_pylib-1.2.1-py3-none-any.whl",
+   "sha256": "fb05017676200e38dc182013c994e62d9088d377081c88562e14a2f5aaae6456",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3482,
+   "project": "txtorcon",
+   "version": "26.6.0",
+   "names": [
+    "txtorcon"
+   ],
+   "wheel": "txtorcon-26.6.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/41/27/c8b133268a62f7afa637f0cba1a02741a91cb91ad24596bc3f947c1754a2/txtorcon-26.6.0-py3-none-any.whl",
+   "sha256": "2c5a6e9bf639e48a8fb8a19ceedca0c8b40a8b15c7c049483671fec625dc93a0",
+   "counted": 15,
+   "unread": []
+  },
+  {
+   "rank": 3488,
+   "project": "scenedetect",
+   "version": "0.7.4",
+   "names": [
+    "scenedetect"
+   ],
+   "wheel": "scenedetect-0.7.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d3/65/53da82475d37e93224b161054d71260b7e91514cffe21b65b5a9e16400e2/scenedetect-0.7.4-py3-none-any.whl",
+   "sha256": "c3e8dc4ec2d5e85f3431469cc3a2f389ae24f098c19bd3e345336a8c1b56f6ad",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 3492,
+   "project": "treelib",
+   "version": "1.8.0",
+   "names": [
+    "treelib"
+   ],
+   "wheel": "treelib-1.8.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/2e/24/32361f5d0e2eff7ff1881ac6833b6b090cfe34515b1ee9082636cbe69442/treelib-1.8.0-py3-none-any.whl",
+   "sha256": "5235d1ebf988c5026f26ce6e5e0cd470007f16d4978185f5c9b3eee8a25aef81",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 3493,
+   "project": "amazon-transcribe",
+   "version": "0.6.4",
+   "names": [
+    "amazon_transcribe"
+   ],
+   "wheel": "amazon_transcribe-0.6.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/91/c9/d13edab9292aff456f10250bc9d2ad7584de69d35878574e24631efac630/amazon_transcribe-0.6.4-py3-none-any.whl",
+   "sha256": "ba5a27616106e659f031c975da12c331665d122d2518e2018a88b308e66fdee7",
+   "counted": 23,
+   "unread": []
+  },
+  {
+   "rank": 3498,
+   "project": "versioningit",
+   "version": "3.3.0",
+   "names": [
+    "versioningit"
+   ],
+   "wheel": "versioningit-3.3.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1c/59/964ecb8008722d27d8a835baea81f56a91cea8e097b3be992bc6ccde6367/versioningit-3.3.0-py3-none-any.whl",
+   "sha256": "23b1db3c4756cded9bd6b0ddec6643c261e3d0c471707da3e0b230b81ce53e4b",
+   "counted": 11,
+   "unread": []
+  },
+  {
+   "rank": 3505,
+   "project": "aiomqtt",
+   "version": "2.5.1",
+   "names": [
+    "aiomqtt"
+   ],
+   "wheel": "aiomqtt-2.5.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/01/9e/5089fa596220bf0dc73deeb23db27904e4b3504986caf08571f6f5cb84a8/aiomqtt-2.5.1-py3-none-any.whl",
+   "sha256": "fd58c3593160e4d475d90ce911cdfc4239cd64de96b0ba22edf6c86bd7afa278",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3510,
+   "project": "whatthepatch",
+   "version": "1.0.7",
+   "names": [
+    "whatthepatch"
+   ],
+   "wheel": "whatthepatch-1.0.7-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/8e/93/af1d6ccb69ab6b5a00e03fa0cefa563f9862412667776ea15dd4eece3a90/whatthepatch-1.0.7-py3-none-any.whl",
+   "sha256": "1b6f655fd31091c001c209529dfaabbabdbad438f5de14e3951266ea0fc6e7ed",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3511,
+   "project": "kgb",
+   "version": "7.3",
+   "names": [
+    "kgb"
+   ],
+   "wheel": "kgb-7.3-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/eb/d6/1c81a1292fc50ad93d0b145f1c241ecb7d541fba4dcec7166e2e1d99f9cd/kgb-7.3-py2.py3-none-any.whl",
+   "sha256": "0b300cd6d234a951f60e54ccda78c99a355393d6ae878d3d5925e726ae2f0450",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3515,
+   "project": "datacompy",
+   "version": "1.3.0",
+   "names": [
+    "datacompy"
+   ],
+   "wheel": "datacompy-1.3.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/4f/eb/71350417a909a4a62008a78174eb7e94e8f4b1522f451a1cf5afc81ddc58/datacompy-1.3.0-py3-none-any.whl",
+   "sha256": "3b8ff9cf1dc904c410eaf30e524136a1fb652707600c89480e7c110afbdcb9a7",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3516,
+   "project": "botframework-connector",
+   "version": "4.17.1",
+   "names": [
+    "botframework.connector"
+   ],
+   "wheel": "botframework_connector-4.17.1-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/9a/37/6c325f4e6441cba2b3184e6c9a15c3ddc00b5e5aa47966398c3d9836b598/botframework_connector-4.17.1-py2.py3-none-any.whl",
+   "sha256": "929d242a242f16c7c637eec7c239a84fd7f5f5bb7f95968407d3a9aa9d7bdf8d",
+   "counted": 3,
+   "unread": []
+  }
+ ]
+}

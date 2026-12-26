@@ -1,0 +1,268 @@
+{
+ "chosen": [
+  {
+   "rank": 3522,
+   "project": "draccus",
+   "version": "0.11.6",
+   "names": [
+    "draccus"
+   ],
+   "wheel": "draccus-0.11.6-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/18/f1/d56bef4563d1cfaf55dd58de298a456587b9fe0a85dabb55768d44ace8f7/draccus-0.11.6-py3-none-any.whl",
+   "sha256": "1cf3f37c64766e0f17d757099b388e762f1d22c772cc2376b4e366b515fb5737",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3525,
+   "project": "ct3",
+   "version": "3.4.0.post5",
+   "names": [
+    "Cheetah"
+   ],
+   "wheel": "ct3-3.4.0.post5-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/9f/27/3c3e5398fa49227b2dd67211b4402c84ed9d5b48a4257bf5b1196f9b6a8e/ct3-3.4.0.post5-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.whl",
+   "sha256": "3be2cd9d24b6c6741e90c3f854b20dd019b0c47f7887962972a515b92c35204e",
+   "counted": 17,
+   "unread": []
+  },
+  {
+   "rank": 3547,
+   "project": "kedro",
+   "version": "1.9.0",
+   "names": [
+    "kedro"
+   ],
+   "wheel": "kedro-1.9.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/5b/24/98396d2c591d2e8bcf29453105b210842ab81efa174eeaac3a6f926e981e/kedro-1.9.0-py3-none-any.whl",
+   "sha256": "d11dc7df85b1680d00309562e5bfb7c3ee1ba27d45cdaef92cb9edae07aa6e3d",
+   "counted": 24,
+   "unread": [
+    "kedro/templates/project/{{ cookiecutter.repo_name }}/docs/source/conf.py: SyntaxError"
+   ]
+  },
+  {
+   "rank": 3550,
+   "project": "python-consul",
+   "version": "1.1.0",
+   "names": [
+    "consul"
+   ],
+   "wheel": "python_consul-1.1.0-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/3f/d0/59bc5f1c6c4d4b498c41d8ce7052ee9e9d68be19e16038a55252018a6c4d/python_consul-1.1.0-py2.py3-none-any.whl",
+   "sha256": "eeaaeeae87807ad1bc0d476ca3a9c53823ed5d514832951acebeca671eb54b20",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3553,
+   "project": "aws-sam-cli",
+   "version": "1.176.0",
+   "names": [
+    "samcli"
+   ],
+   "wheel": "aws_sam_cli-1.176.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/be/ea/43bda9c41802b9c586ae7d31e86561e46f832ada5040a83179e013e81cac/aws_sam_cli-1.176.0-py3-none-any.whl",
+   "sha256": "8994057c1feb455dc256254775bd87bb779badf6b0f12b5395aee939e6bbdda6",
+   "counted": 267,
+   "unread": []
+  },
+  {
+   "rank": 3555,
+   "project": "fireworks-ai",
+   "version": "1.2.49",
+   "names": [
+    "fireworks"
+   ],
+   "wheel": "fireworks_ai-1.2.49-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/c0/2f/03b18e9f0bdc1ee2e68e7fad78c257fe075908bb13ec22629426697d1f53/fireworks_ai-1.2.49-py3-none-any.whl",
+   "sha256": "9fdcc1601e4a5b98fc874bbdb4c2d91bccacaff3437b67cce5fa21314d52ee03",
+   "counted": 55,
+   "unread": []
+  },
+  {
+   "rank": 3558,
+   "project": "dataframely",
+   "version": "3.1.4",
+   "names": [
+    "dataframely"
+   ],
+   "wheel": "dataframely-3.1.4-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/95/7e/27de9f522357670b62e511d78154c28a9d92f3236a8fef4e4bc5b503ba9d/dataframely-3.1.4-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+   "sha256": "e8f7c1d5bc2f00e0679258492596c589360183e8238d2736232a2b93df3edc27",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3559,
+   "project": "flit",
+   "version": "4.2.0",
+   "names": [
+    "flit"
+   ],
+   "wheel": "flit-4.2.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/da/4c/144183ab0a4f342a185e58578947669b60f84edae870e8e3ef4539863cf9/flit-4.2.0-py3-none-any.whl",
+   "sha256": "0f38bac68bc99cb60ab3a1abef04a06fa083d420ca485125832569ebf611c928",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3564,
+   "project": "agnoctl",
+   "version": "0.2.1",
+   "names": [
+    "agnoctl"
+   ],
+   "wheel": "agnoctl-0.2.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1e/e6/126f7fa607b422980986d368f691f0f8649179108e23023b3a048d6dd16c/agnoctl-0.2.1-py3-none-any.whl",
+   "sha256": "b748ad43deb5d7acbf7f14988a868e22433c76fe059d6b955c34b5044e0e1ea4",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3565,
+   "project": "aws-lambda-builders",
+   "version": "1.73.0",
+   "names": [
+    "aws_lambda_builders"
+   ],
+   "wheel": "aws_lambda_builders-1.73.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/75/53/1044c24bb27e75a71966c5fef2629d6855272461953b6227ec5657ab01a2/aws_lambda_builders-1.73.0-py3-none-any.whl",
+   "sha256": "54316efb79ebfb20df4a89b9f435f7fe2993bbd404bbe2c385c071684a56dda1",
+   "counted": 37,
+   "unread": []
+  },
+  {
+   "rank": 3568,
+   "project": "ephem",
+   "version": "4.2.1",
+   "names": [
+    "ephem"
+   ],
+   "wheel": "ephem-4.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/1b/b4/116a78a309c975c05f69e6d26208d8e607fb84de8f0fa0090306d3cc63f0/ephem-4.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+   "sha256": "f16ed34b60056eeae3d8afc78ec528981d5a90977e1bc734b9308279eb016791",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3573,
+   "project": "pyreadline3",
+   "version": "3.6.1",
+   "names": [
+    "pyreadline3",
+    "readline"
+   ],
+   "wheel": "pyreadline3-3.6.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1f/98/73155707ee73a550a234698b22c785fae13a13eb36208bd3a9adbd4d0ac5/pyreadline3-3.6.1-py3-none-any.whl",
+   "sha256": "8645c2a14ea57a933c741fd26f0d8cc08bb5dc69b48c08b07b0d62fd66757375",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3589,
+   "project": "os-service-types",
+   "version": "1.9.0",
+   "names": [
+    "os_service_types"
+   ],
+   "wheel": "os_service_types-1.9.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e3/79/f8ae99ae9bb54cd63e7ab89251b2a4ff4ff07f02847403948b6a6f50f816/os_service_types-1.9.0-py3-none-any.whl",
+   "sha256": "f268545c896434177bf55c43f7d5129e65210d5d456df3f00a1c9832a71c3a4b",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3590,
+   "project": "django-nested-admin",
+   "version": "4.1.6",
+   "names": [
+    "nested_admin"
+   ],
+   "wheel": "django_nested_admin-4.1.6-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/29/fd/b27411aa40f35d57667eed368587aa2ee0bb5693897b6d7b01847296a1fb/django_nested_admin-4.1.6-py3-none-any.whl",
+   "sha256": "ae3e1d910631e6cc3b5815d80129f18c6c081b7dd7f775bf392d9bb1ac88ef93",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3591,
+   "project": "param",
+   "version": "2.6.0",
+   "names": [
+    "numbergen",
+    "param"
+   ],
+   "wheel": "param-2.6.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/8a/c0/3572ef5fccef4d2f5be9334174cf112bc23620b31e3bc11ee7d3e3586a76/param-2.6.0-py3-none-any.whl",
+   "sha256": "57cb4d3134cee7f0d2c207ee9eb4bbfeef97a836dfbdd268b44fec75d9a81def",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3603,
+   "project": "flask-restx",
+   "version": "1.3.2",
+   "names": [
+    "flask_restx"
+   ],
+   "wheel": "flask_restx-1.3.2-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/7a/3f/b82cd8e733a355db1abb8297afbf59ec972c00ef90bf8d4eed287958b204/flask_restx-1.3.2-py2.py3-none-any.whl",
+   "sha256": "6e035496e8223668044fc45bf769e526352fd648d9e159bd631d94fd645a687b",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 3605,
+   "project": "jwskate",
+   "version": "0.14.0",
+   "names": [
+    "jwskate"
+   ],
+   "wheel": "jwskate-0.14.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/a2/b9/d9932bddadd917ec6e81c6d068b9860af8b6eafabda6bafa650206e015af/jwskate-0.14.0-py3-none-any.whl",
+   "sha256": "14fb17d2269e7ec77b298008e3ee7a2cd3613134e5148f2f5db6e6a38ec0eb19",
+   "counted": 29,
+   "unread": []
+  },
+  {
+   "rank": 3611,
+   "project": "habluetooth",
+   "version": "10.0.1",
+   "names": [
+    "habluetooth"
+   ],
+   "wheel": "habluetooth-10.0.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/82/5f/f33acd6998746fe61fd6281f11d787a37625862562fd676bc23a6cb421d8/habluetooth-10.0.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl",
+   "sha256": "1f1ce5c12fcbb5aafaf9ca625be24bf1924b7a99ffc2b81cc94ec1363364ee42",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3617,
+   "project": "agentmail",
+   "version": "2.0.37",
+   "names": [
+    "agentmail"
+   ],
+   "wheel": "agentmail-2.0.37-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/f0/b2/990a6841b6e014643dc798beaceb239920dd6809e91413ade94c5ee0e895/agentmail-2.0.37-py3-none-any.whl",
+   "sha256": "1d6968a0b34e91a0ead1d33eaa65b3ffcd478d90b314e405b572e62e2cb123f4",
+   "counted": 22,
+   "unread": []
+  },
+  {
+   "rank": 3625,
+   "project": "requests-oauth2client",
+   "version": "1.8.0",
+   "names": [
+    "requests_oauth2client"
+   ],
+   "wheel": "requests_oauth2client-1.8.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/69/6d/18a6d7354924d5b9b71cbb6c247784c9eccf0f9f76c83c4e44bc891157bc/requests_oauth2client-1.8.0-py3-none-any.whl",
+   "sha256": "afff45c7dcabe3d7762bcc3e25c002b3645cee6f3ce99776dff54c1f6048b83d",
+   "counted": 56,
+   "unread": []
+  }
+ ]
+}
