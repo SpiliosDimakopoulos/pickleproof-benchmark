@@ -25,7 +25,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parent / os.environ.get("ROUND", "p3")  # the folder with the lists of the round
 SOURCE = "git+https://github.com/SpiliosDimakopoulos/pickleproof@"
-SEED = {"p3": 20261225, "p4": 20261226, "p5": 20261227, "p6": 20261228, "p7": 20261229, "p8": 20261230, "p9": 20261231, "p10": 20270101, "p11": 20270102, "p11/seen": 0}[os.environ.get("ROUND", "p3")]
+SEED = {"p3": 20261225, "p4": 20261226, "p5": 20261227, "p6": 20261228, "p7": 20261229, "p8": 20261230, "p9": 20261231, "p10": 20270101, "p11": 20270102, "p12": 20270103, "p11/seen": 0}[os.environ.get("ROUND", "p3")]
 LIMIT = {"fit": 1500, "none": 3000, "off": 3000, "report": 3000, "fail": 6000}  # one run of a suite
 AGAIN, MORE = 10, 20  # MORE only for a file with a test that is still open after AGAIN
 SURE = 0.01  # one-sided Fisher test: odd outcomes with the plugin against without it

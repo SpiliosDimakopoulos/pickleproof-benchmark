@@ -1,0 +1,435 @@
+{
+ "websockets": {
+  "repo": "python-websockets/websockets",
+  "tag": "17.4",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false
+ },
+ "kombu": {
+  "repo": "celery/kombu",
+  "tag": "v5.7.0",
+  "install": [
+   [
+    "-e",
+    ".[redis,sqlalchemy,yaml,msgpack]",
+    "pytest",
+    "hypothesis<7",
+    "Pyro4==4.82",
+    "pytest-freezer==0.4.9"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "t/unit"
+  ],
+  "reserve": false
+ },
+ "magic-wormhole": {
+  "repo": "warner/magic-wormhole",
+  "tag": "0.25.0",
+  "install": [
+   [
+    "-e",
+    ".[dev,dilate]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "src/wormhole/test"
+  ],
+  "reserve": false,
+  "import": "wormhole"
+ },
+ "chalice": {
+  "repo": "aws/chalice",
+  "tag": "1.34.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "requirements-test.txt"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests/unit",
+   "tests/functional"
+  ],
+  "reserve": false
+ },
+ "paramiko": {
+  "repo": "paramiko/paramiko",
+  "tag": "v1.18.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false
+ },
+ "starlette": {
+  "repo": "Kludex/starlette",
+  "tag": "1.11.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "dev"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false
+ },
+ "jinja": {
+  "repo": "pallets/jinja",
+  "tag": "3.1.6",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "trio"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "import": "jinja2"
+ },
+ "click": {
+  "repo": "pallets/click",
+  "tag": "8.5.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false
+ },
+ "jsonschema": {
+  "repo": "python-jsonschema/jsonschema",
+  "tag": "v4.26.0",
+  "install": [
+   [
+    "-e",
+    ".[format]",
+    "--group",
+    "test",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "jsonschema/tests"
+  ],
+  "reserve": false
+ },
+ "py-trie": {
+  "repo": "ethereum/py-trie",
+  "tag": "v4.0.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "import": "trie"
+ },
+ "parglare": {
+  "repo": "igordejanovic/parglare",
+  "tag": "0.22.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false
+ },
+ "django-storages": {
+  "repo": "jschneier/django-storages",
+  "tag": "1.14.6",
+  "install": [
+   [
+    "-e",
+    ".[azure,boto3,dropbox,google,libcloud,sftp]",
+    "pytest",
+    "pytest-django",
+    "cryptography",
+    "moto<5",
+    "rsa"
+   ]
+  ],
+  "options": [
+   "--ds=tests.settings",
+   "-o",
+   "pythonpath=."
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "import": "storages"
+ },
+ "hy": {
+  "repo": "hylang/hy",
+  "tag": "1.3.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false
+ },
+ "pygithub": {
+  "repo": "PyGithub/PyGithub",
+  "tag": "v2.11.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "requirements/test.txt"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "import": "github"
+ },
+ "caldav": {
+  "repo": "python-caldav/caldav",
+  "tag": "v3.7.0",
+  "install": [
+   [
+    "-e",
+    ".[test]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests/test_caldav_unit.py",
+   "tests/test_cdav.py",
+   "tests/test_vcal.py",
+   "tests/test_search.py",
+   "tests/test_utils.py",
+   "tests/test_async_davclient.py",
+   "tests/test_protocol.py",
+   "tests/test_discovery.py"
+  ],
+  "reserve": false
+ },
+ "rodi": {
+  "repo": "Neoteroi/rodi",
+  "tag": "v2.1.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-asyncio",
+    "pytest-cov"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 196
+ },
+ "petl": {
+  "repo": "petl-developers/petl",
+  "tag": "v1.8.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "tests"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "petl/test"
+  ],
+  "reserve": true,
+  "fit": 1889
+ },
+ "wireup": {
+  "repo": "maldoinc/wireup",
+  "tag": "v2.14.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-asyncio",
+    "pydantic-settings"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "test/unit"
+  ],
+  "reserve": true,
+  "fit": 455
+ },
+ "rope": {
+  "repo": "python-rope/rope",
+  "tag": "1.16.0",
+  "install": [
+   [
+    "-e",
+    ".[dev]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "ropetest"
+  ],
+  "reserve": true,
+  "fit": 2196
+ },
+ "textfsm": {
+  "repo": "google/textfsm",
+  "tag": "v2.1.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 113
+ },
+ "imapclient": {
+  "repo": "mjs/imapclient",
+  "tag": "4.3.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "tests/test_imapclient.py::TestCreateIMAP4::test_python_38_rejects_connect_timeout"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 296
+ },
+ "doit": {
+  "repo": "pydoit/doit",
+  "tag": "0.37.0",
+  "install": [
+   [
+    "-e",
+    ".[cloudpickle]",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "test___main__.py::test_execute"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 890
+ },
+ "confuse": {
+  "repo": "beetbox/confuse",
+  "tag": "v2.3.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "test"
+  ],
+  "reserve": true,
+  "fit": 306
+ },
+ "ofxtools": {
+  "repo": "csingley/ofxtools",
+  "tag": "1.2.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "requests"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 4053
+ }
+}
