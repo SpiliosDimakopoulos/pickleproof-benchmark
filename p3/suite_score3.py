@@ -14,7 +14,7 @@ from collections import Counter
 from pathlib import Path
 from statistics import median
 
-from suites import AGAIN, EXPLAINED, SURE, chance, hangs, own_says, said_differs, stood_says
+from suites import AGAIN, EXPLAINED, SURE, chance, hangs, own_names, own_says, said_differs, stood_says
 
 ALARM = ("crash", "unsendable", "replaced")
 FAULT = ("breaks", "replaced")
@@ -22,8 +22,6 @@ SAME = {"ok": "equal", "changed": "changed"}
 SAID = re.compile(r"(\d+) exception classes checked|Exception classes checked: (\d+)")
 ENOUGH = 10  # checked exceptions that a suite needs for S3
 QUIET = 5  # tests that differed and did not come back, or stayed open, over all suites
-MODULES = {"peewee": {"peewee", "playhouse"}, "smoke": {"smokepkg"}, "smoke-x": {"smokepkg"}}
-MODULES |= {"djangorestframework": {"rest_framework"}, "graphql-core": {"graphql"}, "poetry-core": {"poetry"}}
 DATA = Path(__file__).resolve().parents[1] / os.environ.get("ROUND", "p3")  # the folder with the lists of the round
 SUITES = json.loads((DATA / "suites.json").read_text("utf-8"))
 LOADED = {"none": [False, False], "off": [True, False], "report": [True, True], "fail": [True, True]}
@@ -154,7 +152,7 @@ def fail_run(name, result, checked, finish):
     if len(finish) != 1:
         return [f"{len(finish)} finish rows"]
     end, out = finish[0], []
-    mine = MODULES.get(name, {SUITES.get(name, {}).get("import", name)})
+    mine = own_names(name, SUITES.get(name, {}))
     alarms = [r for r in checked if r["check"] in ALARM and not r["hidden"]]
     for r in checked:
         if (r["owner"] == "project") != (r["cls"].partition(".")[0] in mine):

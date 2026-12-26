@@ -25,7 +25,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 DATA = HERE.parent / os.environ.get("ROUND", "p3")  # the folder with the lists of the round
 SOURCE = "git+https://github.com/SpiliosDimakopoulos/pickleproof@"
-SEED = {"p3": 20261225, "p4": 20261226, "p5": 20261227, "p6": 20261228, "p7": 20261229, "p8": 20261230, "p9": 20261231, "p10": 20270101, "p11": 20270102, "p12": 20270103, "p13": 20270104, "p11/seen": 0}[os.environ.get("ROUND", "p3")]
+SEED = {"p3": 20261225, "p4": 20261226, "p5": 20261227, "p6": 20261228, "p7": 20261229, "p8": 20261230, "p9": 20261231, "p10": 20270101, "p11": 20270102, "p12": 20270103, "p13": 20270104, "p14": 20270105, "p11/seen": 0, "p14/seen": 0}[os.environ.get("ROUND", "p3")]
 LIMIT = {"fit": 1500, "none": 3000, "off": 3000, "report": 3000, "fail": 6000}  # one run of a suite
 AGAIN, MORE = 10, 20  # MORE only for a file with a test that is still open after AGAIN
 SURE = 0.01  # one-sided Fisher test: odd outcomes with the plugin against without it
@@ -34,6 +34,15 @@ AGAIN_BUDGET = 7200  # seconds for all repeats together
 STOOD_BUDGET = 5400  # seconds for the repeats of files where a run stood still
 WORKING = 19200  # seconds for the whole job, below the 340 minutes after which the runner takes the results with it
 BEGUN = time.monotonic()
+
+
+MODULES = {"peewee": {"peewee", "playhouse"}, "smoke": {"smokepkg"}, "smoke-x": {"smokepkg"}}
+MODULES |= {"djangorestframework": {"rest_framework"}, "graphql-core": {"graphql"}, "poetry-core": {"poetry"}}
+
+
+def own_names(name, facts):
+    """The names under which a suite imports the package itself. `fit` prints it if it sees others."""
+    return set(facts.get("names", ())) or MODULES.get(name) or {facts.get("import", name)}
 
 
 def run(command, log, limit, cwd, env=None):
@@ -156,6 +165,8 @@ class Suite:
             "A2_CROSS": str(self.out / ("cross" if label in ("fail", "once-more-fail") else f"other-{label}")),
             **self.facts.get("env", {}),
         }
+        if label.startswith("fit-"):
+            env |= {"A2_NAMES": str(self.out / "names.jsonl"), "A2_IMPORT": self.facts.get("import", self.name)}
         command = [self.python, "-m", "pytest", "-p", "a2_record", *self.facts["options"]]
         if arm == "fail":
             command += ["-p", "crosscheck"]
@@ -498,7 +509,12 @@ def main():
     if mode == "fit":
         runs = [suite.pytest("none", f"fit-{number}", limit=LIMIT["fit"]) for number in range(3)]
         _, left = compare([{**r, "arm": "none"} for r in runs])
-        keep(runs=[short(r) for r in runs], left_out=left, done=True)
+        file, own = out / "names.jsonl", {}
+        for line in file.read_text("utf-8").splitlines() if file.exists() else ():
+            own.update(json.loads(line))
+        strange = sorted(set(own) ^ own_names(name, suite.facts))
+        keep(runs=[short(r) for r in runs], left_out=left, own_names=own, strange_names=strange, done=True)
+        print(f"{name}: imports itself as {own}, the scorer does not agree on {strange}", flush=True)
         print(f"{name}: {len(left)} tests are not the same in the three runs", *[*left.items()][:10], flush=True)
         for done in runs[:1]:
             print("FAILED", *[i[:150] for i in done["tests"] if said(done, i) == "failed"][:30], sep="\n  ", flush=True)
