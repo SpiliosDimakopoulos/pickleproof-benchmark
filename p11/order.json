@@ -1,0 +1,2363 @@
+{
+ "crash": [
+  {
+   "project": "gotrue",
+   "cls": "gotrue.errors.AuthError",
+   "carries": {}
+  },
+  {
+   "project": "suds-community",
+   "cls": "suds.BuildError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.exceptions.EngineFaultedError",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud.APIError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.exceptions.MaxQueuedTokensError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._environments.pixi.PixiUnsupportedVersionError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._lerc.LercError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml._utils._path_containment.LocalPathContainmentError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._environments.pixi.PixiNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._webp.WebpError",
+   "carries": {}
+  },
+  {
+   "project": "stone",
+   "cls": "stone.frontend.exception.InvalidSpec",
+   "carries": {}
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.TelegramForbiddenError",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "blosc2",
+   "cls": "blosc2.hdf5_source.HDF5GroupError",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "apify-client",
+   "cls": "apify_client.errors.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.core.exception.AccessTokenException",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.connections.MediaDownloadSizeExceededError",
+   "carries": {}
+  },
+  {
+   "project": "bibtexparser",
+   "cls": "bibtexparser.exceptions.ParserStateException",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._runtime.exceptions.MarimoNameError",
+   "carries": {}
+  },
+  {
+   "project": "supafunc",
+   "cls": "supafunc.errors.FunctionsError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._sperr.SperrError",
+   "carries": {}
+  },
+  {
+   "project": "apify-client",
+   "cls": "apify_client.errors.ServerError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._cli.errors.MarimoCLIMissingDependencyError",
+   "carries": {}
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.TelegramRetryAfter",
+   "carries": {}
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.RestartingTelegram",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.InvalidLocalEndpointError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.MultipleValueError",
+   "carries": {}
+  },
+  {
+   "project": "expandvars",
+   "cls": "expandvars.NegativeSubStringExpression",
+   "carries": {}
+  },
+  {
+   "project": "frostwork",
+   "cls": "frostwork.validation.ItemValidationError",
+   "carries": {}
+  },
+  {
+   "project": "deepeval",
+   "cls": "deepeval.models.system_one.limits.SystemOneContextLimitError",
+   "carries": {}
+  },
+  {
+   "project": "tweepy",
+   "cls": "tweepy.errors.TwitterServerError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.scene.registration.errors.RegisterAppError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._exr.ExrError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._pcx.PcxError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._lz4.Lz4fError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.MlException",
+   "carries": {}
+  },
+  {
+   "project": "mcp-for-blender",
+   "cls": "blender_mcp.renderboy.RenderBoyError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.ModelException",
+   "carries": {}
+  },
+  {
+   "project": "mini-racer",
+   "cls": "py_mini_racer._exc.JSArrayIndexError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._deflate.DeflateError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.scene.registration.errors.AppExpiredError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._environments.uv.UvCacheWriteError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._bz2.Bz2Error",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._environments.uv.UvCommandError",
+   "carries": {}
+  },
+  {
+   "project": "pynamodb",
+   "cls": "pynamodb.exceptions.AttributeDeserializationError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._environments.pixi.PixiCommandError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._utils.http.HTTPException",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._cli.pair.client.AmbiguousNotebookError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.ComponentException",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._environments.uv.UvResolutionError",
+   "carries": {}
+  },
+  {
+   "project": "gotrue",
+   "cls": "gotrue.errors.CustomAuthError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._jpegxl.JpegxlError",
+   "carries": {}
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.TelegramNotFound",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._cfitsio.RcompError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.MissingPositionalArgsError",
+   "carries": {}
+  },
+  {
+   "project": "tweepy",
+   "cls": "tweepy.errors.HTTPException",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.v1.executor.multiproc_executor.ExceptionWithKVConnectorOutput",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._aec.AecError",
+   "carries": {}
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.TelegramMigrateToChat",
+   "carries": {}
+  },
+  {
+   "project": "suds-community",
+   "cls": "suds.transport.TransportError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._environments.uv.UvMissingScriptMetadataError",
+   "carries": {}
+  },
+  {
+   "project": "apify-client",
+   "cls": "apify_client.errors.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "statsig",
+   "cls": "statsig._secret_redactor._RedactedRpcError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._plugins.ui._impl.tables.geometry_export.GeometryExportError",
+   "carries": {}
+  },
+  {
+   "project": "gotrue",
+   "cls": "gotrue.errors.AuthSessionMissingError",
+   "carries": {}
+  },
+  {
+   "project": "apify-client",
+   "cls": "apify_client.errors.ForbiddenError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._core.errors.DecisionRequired",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.distributed.ec_transfer.ec_connector.mooncake.worker._FanoutError",
+   "carries": {}
+  },
+  {
+   "project": "ibis-framework",
+   "cls": "ibis.common.annotations.SignatureValidationError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.core.exception.ClientAssertionException",
+   "carries": {}
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.TelegramNetworkError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._brotli.BrotliError",
+   "carries": {}
+  },
+  {
+   "project": "unstructured-client",
+   "cls": "unstructured_client.basesdk._RequestBoundCancelledError",
+   "carries": {}
+  },
+  {
+   "project": "deepeval",
+   "cls": "deepeval.templates.resolver.MetricTemplateInterpolationError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._snappy.SnappyError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._lzma.LzmaError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._szip.SzipError",
+   "carries": {}
+  },
+  {
+   "project": "pystac-core",
+   "cls": "pystac.validation.stac_validator.GetSchemaError",
+   "carries": {}
+  },
+  {
+   "project": "apify-client",
+   "cls": "apify_client.errors.ApifyApiError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._jpegls.JpeglsError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._pcodec.PcodecError",
+   "carries": {}
+  },
+  {
+   "project": "ibis-framework",
+   "cls": "ibis.common.annotations.AttributeValidationError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.channel.errors.FeishuChannelError",
+   "carries": {}
+  },
+  {
+   "project": "frostwork",
+   "cls": "frostwork.validation.FieldProcessingError",
+   "carries": {}
+  },
+  {
+   "project": "blosc2",
+   "cls": "blosc2.exceptions.MissingOperands",
+   "carries": {}
+  },
+  {
+   "project": "pydantic-xml",
+   "cls": "pydantic_xml.errors.ModelFieldError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.AssetException",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._bmp.BmpError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._cli.pair.client.NoNotebookError",
+   "carries": {}
+  },
+  {
+   "project": "hatch",
+   "cls": "hatch.config.model.ConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud.APIResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "gotrue",
+   "cls": "gotrue.errors.AuthUnknownError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.EmptyDirectoryError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.ws.exception.ServerException",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.connections.HTTPResponseSizeExceededError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.AssetPathException",
+   "carries": {}
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.TelegramAPIError",
+   "carries": {}
+  },
+  {
+   "project": "expandvars",
+   "cls": "expandvars.OperandExpected",
+   "carries": {}
+  },
+  {
+   "project": "mini-racer",
+   "cls": "py_mini_racer._dll.LibAlreadyInitializedError",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud._response.MissingStreamClassError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.TooManyPositionalArgsError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._bitshuffle.BitshuffleError",
+   "carries": {}
+  },
+  {
+   "project": "apify-client",
+   "cls": "apify_client.errors.UnauthorizedError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._gif.GifError",
+   "carries": {}
+  },
+  {
+   "project": "bibtexparser",
+   "cls": "bibtexparser.exceptions.BlockAbortedException",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.exceptions.NonDeterminismError",
+   "carries": {}
+  },
+  {
+   "project": "tweepy",
+   "cls": "tweepy.errors.TooManyRequests",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs.ZlibError",
+   "carries": {}
+  },
+  {
+   "project": "gotrue",
+   "cls": "gotrue.errors.AuthApiError",
+   "carries": {}
+  },
+  {
+   "project": "ibis-framework",
+   "cls": "ibis.common.annotations.ReturnValidationError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._tga.TgaError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._isal.IsalError",
+   "carries": {}
+  },
+  {
+   "project": "tweepy",
+   "cls": "tweepy.errors.BadRequest",
+   "carries": {}
+  },
+  {
+   "project": "rarfile",
+   "cls": "rarfile.NeedFirstVolume",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.exceptions.RetryAfterError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.ValidationException",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._ljpeg.LjpegError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._lzo.LzoError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.ws.exception.ClientException",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.DeploymentException",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._imcd.ImcdError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.CloudArtifactsNotSupportedError",
+   "carries": {}
+  },
+  {
+   "project": "blosc2",
+   "cls": "blosc2.b2z_source.B2ZArrayNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.JobParsingError",
+   "carries": {}
+  },
+  {
+   "project": "apify-client",
+   "cls": "apify_client.errors.InvalidRequestError",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "gotrue",
+   "cls": "gotrue.errors.AuthRetryableError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.scene.registration.errors.AppAccessDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.exceptions.GracefulHTTPError",
+   "carries": {}
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.TelegramServerError",
+   "carries": {}
+  },
+  {
+   "project": "pystac-core",
+   "cls": "pystac.errors.STACTypeError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.RequiredLocalArtifactsNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.TelegramBadRequest",
+   "carries": {}
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.TelegramUnauthorizedError",
+   "carries": {}
+  },
+  {
+   "project": "apify-client",
+   "cls": "apify_client.errors.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "mini-racer",
+   "cls": "py_mini_racer._exc.JSTimeoutException",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "pystac-core",
+   "cls": "pystac.errors.RequiredPropertyMissing",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._code_mode._context.StaleCellError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._environments.pixi.PixiMissingScriptMetadataError",
+   "carries": {}
+  },
+  {
+   "project": "tweepy",
+   "cls": "tweepy.errors.Unauthorized",
+   "carries": {}
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.TelegramConflictError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.exceptions.ProfilerAlreadyActiveError",
+   "carries": {}
+  },
+  {
+   "project": "unstructured-client",
+   "cls": "unstructured_client._hooks.custom.split_pdf_hook.ChunkExecutionError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._runtime.exceptions.MarimoUnhashableCacheError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.ParamValueNotExistsError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._ccitt.CcittError",
+   "carries": {}
+  },
+  {
+   "project": "tweepy",
+   "cls": "tweepy.errors.NotFound",
+   "carries": {}
+  },
+  {
+   "project": "gotrue",
+   "cls": "gotrue.errors.AuthWeakPasswordError",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._lzham.LzhamError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._core.errors.PreconditionFailed",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.JobException",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._cfitsio.PlioError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._cfitsio.HcompError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.ScheduleException",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "blosc2",
+   "cls": "blosc2.menudet_kernel.MenudetError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._dependencies.errors.ManyModulesNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.UnexpectedKeywordError",
+   "carries": {}
+  },
+  {
+   "project": "fal-client",
+   "cls": "fal_client.client.FalClientHTTPError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._spng.SpngError",
+   "carries": {}
+  },
+  {
+   "project": "influxdb-client",
+   "cls": "influxdb_client.client.exceptions.InfluxDBError",
+   "carries": {}
+  },
+  {
+   "project": "fal-client",
+   "cls": "fal_client.client.FalClientTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "thriftpy2",
+   "cls": "thriftpy2.thrift.TDecodeException",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud._response.StreamAlreadyConsumed",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._pixarlog.PixarlogError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._zlibng.ZlibngError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.exceptions.QueueOverflowError",
+   "carries": {}
+  },
+  {
+   "project": "tweepy",
+   "cls": "tweepy.errors.Forbidden",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud.APIStatusError",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.TelegramEntityTooLarge",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._jpegxr.JpegxrError",
+   "carries": {}
+  },
+  {
+   "project": "stone",
+   "cls": "stone.compiler.BackendException",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud.UnprocessableEntityError",
+   "carries": {}
+  }
+ ],
+ "fine": [
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.OperationalError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.UserErrorException",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.exceptions.VLLMValidationError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.UnknownPacketFromServerError",
+   "carries": {}
+  },
+  {
+   "project": "ibis-framework",
+   "cls": "ibis.common.exceptions.DuplicateUDFError",
+   "carries": {}
+  },
+  {
+   "project": "fal-client",
+   "cls": "fal_client.client.RealtimeError",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.UnauthorizedException",
+   "carries": {}
+  },
+  {
+   "project": "ibm-db",
+   "cls": "ibm_db_dbi.OperationalError",
+   "carries": {}
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.UnsupportedKeywordArgument",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._runtime.exceptions.MarimoMissingRefError",
+   "carries": {}
+  },
+  {
+   "project": "ibm-db",
+   "cls": "ibm_db_dbi.InterfaceError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.exceptions.LoRAAdapterNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.DetailedAiogramError",
+   "carries": {}
+  },
+  {
+   "project": "pynamodb",
+   "cls": "pynamodb.exceptions.TransactGetError",
+   "carries": {}
+  },
+  {
+   "project": "magic-filter",
+   "cls": "magic_filter.exceptions.SwitchModeToAll",
+   "carries": {}
+  },
+  {
+   "project": "ibm-db",
+   "cls": "ibm_db_dbi.NotSupportedError",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "mss",
+   "cls": "mss.exception.ScreenShotError",
+   "carries": {}
+  },
+  {
+   "project": "ibis-framework",
+   "cls": "ibis.common.exceptions.MissingReturnAnnotationError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.MilvusUnavailableException",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.exceptions.PromptUpdateMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "pynamodb",
+   "cls": "pynamodb.exceptions.ScanError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.ClusteringKeyException",
+   "carries": {}
+  },
+  {
+   "project": "pynamodb",
+   "cls": "pynamodb.exceptions.QueryError",
+   "carries": {}
+  },
+  {
+   "project": "stone",
+   "cls": "stone.backends.python_rsrc.stone_validators.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.core.exception.EventException",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._plugins.ui._impl.dataframes.dataframe.GetDataFrameError",
+   "carries": {}
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.CorruptedCacheException",
+   "carries": {}
+  },
+  {
+   "project": "unstructured-client",
+   "cls": "unstructured_client._hooks.custom.pdf_utils.PDFValidationError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_NoData",
+   "carries": {}
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.StorageError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.exceptions.VLLMUnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.ApiKeyError",
+   "carries": {}
+  },
+  {
+   "project": "kornia",
+   "cls": "kornia.core.download._TruncatedTransfer",
+   "carries": {}
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.DataNotDictLikeError",
+   "carries": {}
+  },
+  {
+   "project": "ibis-framework",
+   "cls": "ibis.common.exceptions.MissingParameterAnnotationError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.IndexNotExistException",
+   "carries": {}
+  },
+  {
+   "project": "deepeval",
+   "cls": "deepeval.errors.SpeechHTTPError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.InvalidConsistencyLevel",
+   "carries": {}
+  },
+  {
+   "project": "unstructured-client",
+   "cls": "unstructured_client.models.errors.httpvalidationerror.HTTPValidationError",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.UnexpectedAttributeError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.PrimaryKeyException",
+   "carries": {}
+  },
+  {
+   "project": "pynamodb",
+   "cls": "pynamodb.exceptions.PutError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_Uninitialized",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._server.exceptions.InvalidSessionException",
+   "carries": {}
+  },
+  {
+   "project": "deepeval",
+   "cls": "deepeval.errors.SpeechAuthError",
+   "carries": {}
+  },
+  {
+   "project": "python-barcode",
+   "cls": "barcode.errors.IllegalCharacterError",
+   "carries": {}
+  },
+  {
+   "project": "pynamodb",
+   "cls": "pynamodb.exceptions.UpdateError",
+   "carries": {}
+  },
+  {
+   "project": "python-barcode",
+   "cls": "barcode.errors.NumberOfDigitsError",
+   "carries": {}
+  },
+  {
+   "project": "unstructured-client",
+   "cls": "unstructured_client.utils.retries.PermanentError",
+   "carries": {}
+  },
+  {
+   "project": "ibm-db",
+   "cls": "ibm_db_dbi.IntegrityError",
+   "carries": {}
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub._download_control._DownloadTooSlowError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_InsufficientResources",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.DataError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.UnknownCompressionMethod",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.FunctionsTypeException",
+   "carries": {}
+  },
+  {
+   "project": "unstructured-client",
+   "cls": "unstructured_client.models.errors.unstructuredclienterror.UnstructuredClientError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_LibRmVersionMismatch",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.RestProtocolError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.client.global_topology.SrvTargetValidationError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._environments.uv.UvNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "kornia",
+   "cls": "kornia.core.exceptions.TypeCheckError",
+   "carries": {}
+  },
+  {
+   "project": "thriftpy2",
+   "cls": "thriftpy2.protocol.exc.TProtocolException",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.ApiValueError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.TooLargeStringSize",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.RestTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.UnprocessableEntityException",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.v1.engine.async_llm.InputStreamError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_OperatingSystem",
+   "carries": {}
+  },
+  {
+   "project": "unstructured-client",
+   "cls": "unstructured_client.models.errors.servererror.ServerError",
+   "carries": {}
+  },
+  {
+   "project": "bibtexparser",
+   "cls": "bibtexparser.exceptions.RegexMismatchException",
+   "carries": {}
+  },
+  {
+   "project": "pysmb",
+   "cls": "smb.smb_structs.SMB2ProtocolHeaderError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.IntegrityError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.NetworkError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_Timeout",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.ServerVersionIncompatibleException",
+   "carries": {}
+  },
+  {
+   "project": "ibm-db",
+   "cls": "ibm_db_dbi.DatabaseError",
+   "carries": {}
+  },
+  {
+   "project": "unstructured-client",
+   "cls": "unstructured_client.models.errors.sdkerror.SDKError",
+   "carries": {}
+  },
+  {
+   "project": "bibtexparser",
+   "cls": "bibtexparser.middlewares.names.InvalidNameError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.AmbiguousIndexName",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_NotReady",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._sql.error_utils.MarimoSQLException",
+   "carries": {}
+  },
+  {
+   "project": "pynamodb",
+   "cls": "pynamodb.exceptions.AttributeNullError",
+   "carries": {}
+  },
+  {
+   "project": "ibis-framework",
+   "cls": "ibis.common.exceptions.AmbiguousUDFError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.DataTypeNotMatchException",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.AutoIDException",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.DataTypeNotSupportException",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.ChecksumDoesntMatchError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.SocketTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.CacheNotFound",
+   "carries": {}
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.HubError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.v1.engine.exceptions.EngineUnhealthyError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_Unknown",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.ConnectError",
+   "carries": {}
+  },
+  {
+   "project": "deepeval",
+   "cls": "deepeval.errors.SpeechRateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "blosc2",
+   "cls": "blosc2.proxy_source.NotRanged",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.ws.exception.ConnectionClosedException",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.TypeMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "pynamodb",
+   "cls": "pynamodb.exceptions.TransactWriteError",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.ForbiddenException",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_InsufficientPower",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.FieldTypeException",
+   "carries": {}
+  },
+  {
+   "project": "kornia",
+   "cls": "kornia.core.exceptions.AsyncCheckError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.core.exception.NoAuthorizationException",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.ApiAttributeError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_FunctionNotFound",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.channel.errors.OutboundSendError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.core.exception.ObtainAccessTokenException",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_NotFound",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.MilvusException",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_FreqNotSupported",
+   "carries": {}
+  },
+  {
+   "project": "pynamodb",
+   "cls": "pynamodb.exceptions.GetError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.ConnectionNotExistException",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._tiff.TiffError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.exceptions.GenerationError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-oidc",
+   "cls": "vercel.oidc.token._CliUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_Memory",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.AsynchPoolError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.core.exception.AccessDeniedException",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.PartitionKeyException",
+   "carries": {}
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub._git.GitError",
+   "carries": {}
+  },
+  {
+   "project": "pystac-core",
+   "cls": "pystac.errors.STACValidationError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.ConnectionConfigException",
+   "carries": {}
+  },
+  {
+   "project": "kornia",
+   "cls": "kornia.core.exceptions.InputRankError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._runtime.control_flow.MarimoStopError",
+   "carries": {}
+  },
+  {
+   "project": "unstructured-client",
+   "cls": "unstructured_client.utils.retries.TemporaryError",
+   "carries": {}
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.FileIntegrityError",
+   "carries": {}
+  },
+  {
+   "project": "pynamodb",
+   "cls": "pynamodb.exceptions.PynamoDBException",
+   "carries": {}
+  },
+  {
+   "project": "django-import-export",
+   "cls": "import_export.exceptions.ImportError",
+   "carries": {}
+  },
+  {
+   "project": "unstructured-client",
+   "cls": "unstructured_client.models.errors.no_response_error.NoResponseError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_InsufficientSize",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.InternalError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.multimodal.tensor_transport.MMTensorTransportError",
+   "carries": {}
+  },
+  {
+   "project": "thriftpy2",
+   "cls": "thriftpy2.parser.parser._GrammarError",
+   "carries": {}
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub._download_control._DownloadDeferredError",
+   "carries": {}
+  },
+  {
+   "project": "supafunc",
+   "cls": "supafunc.errors.FunctionsRelayError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.channel.outbound.sender._OversizeHookFailure",
+   "carries": {}
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.FileDownloadError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.CannotParseUuidError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.exceptions.RetryableRequestError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.PartiallyConsumedQueryError",
+   "carries": {}
+  },
+  {
+   "project": "ibm-db",
+   "cls": "ibm_db_dbi.InternalError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.ws.exception.HeaderNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "unstructured-client",
+   "cls": "unstructured_client.models.errors.responsevalidationerror.ResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "ibis-framework",
+   "cls": "ibis.common.exceptions.BackendConfigurationNotRegistered",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.exceptions.CancelledRunError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.core.exception.CardException",
+   "carries": {}
+  },
+  {
+   "project": "thriftpy2",
+   "cls": "thriftpy2.thrift.TApplicationException",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_AlreadyInitialized",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_GpuNotFound",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.DescribeCollectionException",
+   "carries": {}
+  },
+  {
+   "project": "ibm-db",
+   "cls": "ibm_db_dbi.Error",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.ws.pb.google.protobuf.text_format.ParseError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.UnexpectedPacketFromServerError",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._blosc2.B2ndError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.ws.exception.ServerUnreachableException",
+   "carries": {}
+  },
+  {
+   "project": "influxdb-client",
+   "cls": "influxdb_client.client.flux_csv_parser.FluxQueryException",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.KeywordError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_IrqIssue",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.FieldsTypeException",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_LibraryNotFound",
+   "carries": {}
+  },
+  {
+   "project": "mcp-for-blender",
+   "cls": "blender_mcp.safe_mode.SandboxViolation",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_NotSupported",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.RestTransportError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_Deprecated",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.core.exception.InvalidArgsException",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.client.global_topology.SeedAuthError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.CannotInferSchemaException",
+   "carries": {}
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub._download_control._DownloadDeadlineError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_NoPermission",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._plugins.ui._impl.table.TableSearchError",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.exceptions.TaskRunError",
+   "carries": {}
+  },
+  {
+   "project": "blosc2",
+   "cls": "blosc2.proxy_source.PartsMissing",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.ConflictException",
+   "carries": {}
+  },
+  {
+   "project": "python-barcode",
+   "cls": "barcode.errors.BarcodeNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._utils.requests.RequestError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_ResetRequired",
+   "carries": {}
+  },
+  {
+   "project": "ibm-db",
+   "cls": "ibm_db_dbi.DataError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_InvalidArgument",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._blosc2.Blosc2Error",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.TooManyRequestsException",
+   "carries": {}
+  },
+  {
+   "project": "azure-ai-ml",
+   "cls": "azure.ai.ml.exceptions.DockerEngineNotAvailableError",
+   "carries": {}
+  },
+  {
+   "project": "lark-oapi",
+   "cls": "lark_oapi.core.exception.UnmarshalException",
+   "carries": {}
+  },
+  {
+   "project": "imagecodecs",
+   "cls": "imagecodecs._jpeg2k.Jpeg2kError",
+   "carries": {}
+  },
+  {
+   "project": "deepeval",
+   "cls": "deepeval.templates.resolver.MetricTemplateNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.SchemaMismatchRetryableException",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.exceptions.FailedTaskRunExceptionGroup",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.UnknownTypeError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.InterfaceError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.model_executor.model_loader.reload.bake._BakeStopped",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.ServiceException",
+   "carries": {}
+  },
+  {
+   "project": "unstructured-client",
+   "cls": "unstructured_client._hooks.custom.validation_errors.FileValidationError",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.ApiTypeError",
+   "carries": {}
+  },
+  {
+   "project": "onnxscript",
+   "cls": "onnxscript._internal.converter.TranslationError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.ServerException",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_CorruptedInforom",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.v1.engine.exceptions.EngineSleepingError",
+   "carries": {}
+  },
+  {
+   "project": "ibis-framework",
+   "cls": "ibis.common.exceptions.MissingUDFError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.LogicalError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.ColumnException",
+   "carries": {}
+  },
+  {
+   "project": "kornia",
+   "cls": "kornia.core.exceptions.ValueCheckError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.ClickHouseException",
+   "carries": {}
+  },
+  {
+   "project": "mss",
+   "cls": "mss.linux.xcbhelpers.XError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_InUse",
+   "carries": {}
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._save.loaders.loader.LoaderError",
+   "carries": {}
+  },
+  {
+   "project": "gotrue",
+   "cls": "gotrue.errors.AuthImplicitGrantRedirectError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.NotSupportedError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_InvalidState",
+   "carries": {}
+  },
+  {
+   "project": "ibm-db",
+   "cls": "ibm_db_dbi.ProgrammingError",
+   "carries": {}
+  },
+  {
+   "project": "pysmb",
+   "cls": "smb.smb_structs.OperationFailure",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.CannotParseDomainError",
+   "carries": {}
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.RequestTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.CacheError",
+   "carries": {}
+  },
+  {
+   "project": "pystac-core",
+   "cls": "pystac.layout.TemplateError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.SchemaNotReadyException",
+   "carries": {}
+  },
+  {
+   "project": "kornia",
+   "cls": "kornia.core.exceptions.ShapeError",
+   "carries": {}
+  },
+  {
+   "project": "python-barcode",
+   "cls": "barcode.errors.WrongCountryCodeError",
+   "carries": {}
+  },
+  {
+   "project": "ibis-framework",
+   "cls": "ibis.common.exceptions.InvalidDecoratorError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.ColumnTypeMismatchException",
+   "carries": {}
+  },
+  {
+   "project": "pynamodb",
+   "cls": "pynamodb.exceptions.DoesNotExist",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_GpuIsLost",
+   "carries": {}
+  },
+  {
+   "project": "vercel-oidc",
+   "cls": "vercel.oidc.token.VercelOidcTokenError",
+   "carries": {}
+  },
+  {
+   "project": "pynamodb",
+   "cls": "pynamodb.exceptions.PynamoDBConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.CollectionNotExistException",
+   "carries": {}
+  },
+  {
+   "project": "thriftpy2",
+   "cls": "thriftpy2.transport.base.TTransportException",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.ProgrammingError",
+   "carries": {}
+  },
+  {
+   "project": "deepeval",
+   "cls": "deepeval.confident.types.ConfidentApiError",
+   "carries": {}
+  },
+  {
+   "project": "kornia",
+   "cls": "kornia.core.exceptions.DeviceError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_VgpuEccNotSupported",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.RestTLSError",
+   "carries": {}
+  },
+  {
+   "project": "mss",
+   "cls": "mss.linux.xlib.XError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.DatabaseError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-oidc",
+   "cls": "vercel.oidc.verify.VercelOidcVerificationError",
+   "carries": {}
+  },
+  {
+   "project": "pynamodb",
+   "cls": "pynamodb.exceptions.DeleteError",
+   "carries": {}
+  },
+  {
+   "project": "gotrue",
+   "cls": "gotrue.errors.AuthInvalidJwtError",
+   "carries": {}
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.NotSupportedError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.entrypoints.anthropic.serving._StreamError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.PartitionAlreadyExistException",
+   "carries": {}
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.FileSizeMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "textblob",
+   "cls": "textblob.exceptions.MissingCorpusError",
+   "carries": {}
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.NetworkError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_ArgumentVersionMismatch",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.RestConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.ParamError",
+   "carries": {}
+  },
+  {
+   "project": "vllm",
+   "cls": "vllm.third_party.pynvml.NVMLError_DriverNotLoaded",
+   "carries": {}
+  },
+  {
+   "project": "pynamodb",
+   "cls": "pynamodb.exceptions.InvalidStateError",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud.APITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "asynch",
+   "cls": "asynch.errors.StructPackException",
+   "carries": {}
+  },
+  {
+   "project": "ibm-db",
+   "cls": "ibm_db_dbi.Warning",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.BadRequestException",
+   "carries": {}
+  },
+  {
+   "project": "hatchet-sdk",
+   "cls": "hatchet_sdk.clients.rest.exceptions.ApiException",
+   "carries": {}
+  },
+  {
+   "project": "pymilvus",
+   "cls": "pymilvus.exceptions.DataNotMatchException",
+   "carries": {}
+  },
+  {
+   "project": "supafunc",
+   "cls": "supafunc.errors.FunctionsHttpError",
+   "carries": {}
+  },
+  {
+   "project": "gotrue",
+   "cls": "gotrue.errors.AuthInvalidCredentialsError",
+   "carries": {}
+  },
+  {
+   "project": "llama-cloud",
+   "cls": "llama_cloud.types.beta.extracted_data.InvalidExtractionData",
+   "carries": {}
+  },
+  {
+   "project": "python-barcode",
+   "cls": "barcode.errors.BarcodeError",
+   "carries": {}
+  },
+  {
+   "project": "cadquery",
+   "cls": "cadquery.cqgi.ScriptExecutionError",
+   "carries": {}
+  }
+ ],
+ "carries": [
+  {
+   "project": "mini-racer",
+   "cls": "py_mini_racer._exc.JSPromiseError",
+   "carries": {
+    "reason": "of type PythonJSConvertedTypes"
+   }
+  },
+  {
+   "project": "pysmb",
+   "cls": "smb.smb_structs.ProtocolError",
+   "carries": {
+    "smb_message": "an object, its .isReply is used"
+   }
+  },
+  {
+   "project": "marimo",
+   "cls": "marimo._runtime.exceptions.MarimoRescheduleError",
+   "carries": {
+    "cells_to_rerun": "of type CellId_t"
+   }
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.QuotaExceededError",
+   "carries": {
+    "response": "an object, its .status_code is used, set in modelscope_hub._legacy_api"
+   }
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.APIError",
+   "carries": {
+    "response": "an object, its .status_code is used, set in modelscope_hub._legacy_api"
+   }
+  },
+  {
+   "project": "onnxscript",
+   "cls": "onnxscript.rewriter._basics.MatchFailureError",
+   "carries": {
+    "args": "of type Value"
+   }
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.ServerError",
+   "carries": {
+    "response": "an object, its .status_code is used, set in modelscope_hub._legacy_api"
+   }
+  },
+  {
+   "project": "aiogram",
+   "cls": "aiogram.exceptions.ClientDecodeError",
+   "carries": {
+    "original": "an object, its .errors is used"
+   }
+  },
+  {
+   "project": "fasttransport",
+   "cls": "fasttransport.errors.APIError",
+   "carries": {
+    "response": "an object, its .headers is used"
+   }
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.RateLimitError",
+   "carries": {
+    "response": "an object, its .status_code is used, set in modelscope_hub._legacy_api"
+   }
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.AuthenticationError",
+   "carries": {
+    "response": "an object, its .status_code is used, set in modelscope_hub._legacy_api"
+   }
+  },
+  {
+   "project": "runtype",
+   "cls": "runtype.pytypes.LengthMismatchError",
+   "carries": {
+    "args": "the ProductType itself"
+   }
+  },
+  {
+   "project": "ibis-framework",
+   "cls": "ibis.common.exceptions.InputTypeError",
+   "carries": {
+    "args": "of type dtype"
+   }
+  },
+  {
+   "project": "apify-client",
+   "cls": "apify_client.errors.InvalidResponseBodyError",
+   "carries": {
+    "response": "of type HttpResponse"
+   }
+  },
+  {
+   "project": "influxdb-client",
+   "cls": "influxdb_client.rest.ApiException",
+   "carries": {
+    "response": "of type RESTResponse"
+   }
+  },
+  {
+   "project": "ibis-framework",
+   "cls": "ibis.common.exceptions.IbisTypeError",
+   "carries": {
+    "args": "an object, its .expression is used"
+   }
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.NotExistError",
+   "carries": {
+    "response": "an object, its .status_code is used, set in modelscope_hub._legacy_api"
+   }
+  },
+  {
+   "project": "cadwyn",
+   "cls": "cadwyn.exceptions.RouteAlreadyExistsError",
+   "carries": {
+    "args": "an object, its .path is used"
+   }
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.AlreadyExistsError",
+   "carries": {
+    "response": "an object, its .status_code is used, set in modelscope_hub._legacy_api"
+   }
+  },
+  {
+   "project": "thriftpy2",
+   "cls": "thriftpy2.http.ResponseException",
+   "carries": {
+    "handler": "a function"
+   }
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.PermissionDeniedError",
+   "carries": {
+    "response": "an object, its .status_code is used, set in modelscope_hub._legacy_api"
+   }
+  },
+  {
+   "project": "pynamodb",
+   "cls": "pynamodb.exceptions.TableError",
+   "carries": {
+    "cause": "an object, its .response is used"
+   }
+  },
+  {
+   "project": "modelscope-hub",
+   "cls": "modelscope_hub.errors.InvalidParameter",
+   "carries": {
+    "response": "an object, its .status_code is used, set in modelscope_hub._legacy_api"
+   }
+  },
+  {
+   "project": "suds-community",
+   "cls": "suds.WebFault",
+   "carries": {
+    "fault": "an object, its .faultstring is used"
+   }
+  },
+  {
+   "project": "runtype",
+   "cls": "runtype.base_types.TypeMismatchError",
+   "carries": {
+    "args": "the _NoneType itself"
+   }
+  }
+ ]
+}

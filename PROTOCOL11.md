@@ -131,3 +131,8 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 
 ## 26 Dec 2026: the round has started
 Both with 83214b7 and the scripts of 6a3cbac: packages 51890062933, the ten suites 51890079593. The suites are not opened before the 50 cases by hand are committed.
+
+## 26 Dec 2026: the packages are scored, and every mark passes
+- 51890062933, all 12 shards, all 60 projects (p11/score.md, p11/disagreements.tsv). P0: 58 complete. P1(a): 0 of 180 alarms false. P2: 0 of 180 real faults missed. P3: a fix for 164 of 178 crashes, and all 165 offered fixes work (the 165th is of a class that cannot be sent). P4: 5 of 1017 not checked. P6: 2.5%.
+- Not complete: comfy-kitchen cannot be imported without torch, which its wheel does not ask for. ibm-db has a module `testfunctions` that wants a module `config` it does not bring; the 10 classes of its other modules were checked.
+- The 6 lines of p11/disagreements.tsv: five classes that pickleproof could not build and says so, and one of vllm that the pool could not answer, because the module can only be imported after vllm has changed the import path. No answer of pickleproof disagrees with the pool.
