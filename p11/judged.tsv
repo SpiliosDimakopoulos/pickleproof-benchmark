@@ -46,7 +46,7 @@ marimo._plugins.ui._impl.dataframes.dataframe.GetDataFrameError	yes	marimo/_plug
 py_mini_racer._exc.JSPromiseError	yes	py_mini_racer/_context.py:204
 smb.smb_structs.ProtocolError	yes	smb/base.py:260
 modelscope_hub.errors.QuotaExceededError	yes	modelscope_hub/errors.py, by the map at 527
-modelscope_hub.errors.APIError	yes	modelscope_hub/_legacy_api.py:1050
+modelscope_hub.errors.APIError	yes	modelscope_hub/errors.py, end of raise_for_status, response is filled at modelscope_hub/_legacy_api.py:328; at the site first drawn, _legacy_api.py:1050, it stays empty
 onnxscript.rewriter._basics.MatchFailureError	yes	onnxscript/rewriter/_fusion_utils.py:31
 fasttransport.errors.APIError	yes	fasttransport/errors.py:216
 runtype.pytypes.LengthMismatchError	yes	runtype/pytypes.py:82

@@ -141,3 +141,14 @@ Both with 83214b7 and the scripts of 6a3cbac: packages 51890062933, the ten suit
 - The 50 cases by hand were committed in 9fd4892, before any of them was run and before the suites were opened. A first start of the build (51893641891) went out on the commit before it, without cases, and failed at once; it built nothing. The build is 51893725544.
 - The ten suites (51890079593) all ran. No test differs in any arm, none stood still, 0 of 209 alarms are false and no fault was missed.
 - nornir has 7 exceptions checked, fewer than 10. So the first reserve runs, as the rule above says: schematics, 51893841817, with the same commit of pickleproof and unchanged scripts. All eleven will count.
+
+## 26 Dec 2026: the cases are built, and what has to be said about them before the pool runs
+- No pool run was made before this note. The first build (51893725544) ended at the drawn class in 46 of 50 cases, the second (51894470271) in 49. The others were faults of the cases, mended so that they reach their line, and for nothing else:
+  - lark AccessTokenException, twice: a wrong way to the class Config, then the address of the server given in the wrong field.
+  - lark EventException: at line 139 of dispatcher_handler.py, the site first drawn, the library keeps the exception to itself. The case takes the same raise at line 199, the way of its websocket client.
+  - mini-racer: the engine was closed before the answer came. ibis DuplicateUDFError: a package was missing in p11/needs.json.
+- The class APIError of modelscope-hub is raised by raise_for_status, because `response`, the attribute P7 looks at, is filled one step later at _legacy_api.py:328. At the site first drawn (_legacy_api.py:1050) it is never filled, so there it would not count. This is the rule of round 6, and it helps us in this one case.
+- Parts of the library were replaced by stand-ins in the cases of: ibis DuplicateUDFError (the list of functions of a server), mss (an object made without a screen), marimo MarimoRescheduleError (the value that could not be stored). The reply of the server in the case of pysmb is made by hand.
+  The class is still raised by the library's own line.
+- bibtexparser ParserStateException: the library calls the site an internal error, and no input is known that leads there. The case calls the inner method by itself.
+- For P7 we expect misses, and bend nothing for them: `reason` of JSPromiseError is always text, `cells_to_rerun` of MarimoRescheduleError is a set of texts, and MatchFailureError probably keeps only text in `args`. With three misses P7 fails, for 8 of 10 are needed.

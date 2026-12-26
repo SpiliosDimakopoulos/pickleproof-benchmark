@@ -187,7 +187,7 @@ def lark_token():
 
     config = Config()
     config.app_id, config.app_secret = "app", "secret"
-    config.domain = answering(400, b'{"code": 20003, "error": "invalid_grant", "error_description": "code expired"}')
+    config.oauth_base_url = answering(400, b'{"code": 20003, "error": "invalid_grant", "error_description": "code expired"}')
     AccessToken(config).retrieve_by_authorization_code("code")
 
 
@@ -433,7 +433,7 @@ CASES = {
     "smb.smb_structs.ProtocolError": ("smb/base.py:260", smb_negotiate),
     "marimo._runtime.exceptions.MarimoRescheduleError": ("marimo/_runtime/executor/lifecycles/cached.py:348", marimo_reschedule),
     "modelscope_hub.errors.QuotaExceededError": ("modelscope_hub/errors.py, by the map at 527", lambda: modelscope(403, {"code": "QuotaLimitExceed", "message": "quota used up"})),
-    "modelscope_hub.errors.APIError": ("modelscope_hub/_legacy_api.py:1050", lambda: modelscope(418, {"message": "no"})),
+    "modelscope_hub.errors.APIError": ("modelscope_hub/errors.py, end of raise_for_status, response is filled at modelscope_hub/_legacy_api.py:328; at the site first drawn, _legacy_api.py:1050, it stays empty", lambda: modelscope(418, {"message": "no"})),
     "onnxscript.rewriter._basics.MatchFailureError": ("onnxscript/rewriter/_fusion_utils.py:31", onnx_shape),
     "aiogram.exceptions.ClientDecodeError": ("aiogram/client/session/base.py:96", lambda: telegram(200, "<html>")),
     "fasttransport.errors.APIError": ("fasttransport/errors.py:216", transport_error),
