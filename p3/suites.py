@@ -32,6 +32,8 @@ SURE = 0.01  # one-sided Fisher test: odd outcomes with the plugin against witho
 WHOLE = 3  # more runs of the whole suite, with and without, for a test that did not come back
 AGAIN_BUDGET = 7200  # seconds for all repeats together
 STOOD_BUDGET = 5400  # seconds for the repeats of files where a run stood still
+WORKING = 19200  # seconds for the whole job, below the 340 minutes after which the runner takes the results with it
+BEGUN = time.monotonic()
 
 
 def run(command, log, limit, cwd, env=None):
@@ -160,7 +162,10 @@ class Suite:
         if arm != "none":
             command.append(f"--pickleproof={arm}")
         log = self.out / f"{label}.log"
-        code, seconds = run([*command, *(paths or self.facts["paths"])], log, limit or LIMIT[arm], self.source, env)
+        limit, rest = limit or LIMIT[arm], WORKING - (time.monotonic() - BEGUN)
+        code, seconds = run([*command, *(paths or self.facts["paths"])], log, max(1, min(limit, rest)), self.source, env)
+        if code == "timeout" and rest < limit:  # cut by us: it did not stand still, and the suite stays incomplete
+            raise RuntimeError(f"no time left for the job, in {label}")
         rows = record.read_text("utf-8").splitlines() if record.exists() else []
         record.unlink(missing_ok=True)
         with gzip.open(f"{record}.gz", "wt", encoding="utf-8") as file:
@@ -229,7 +234,7 @@ def compare(runs, stood=()):
             continue
         usual = said(plain[0], i)
         with_it = [*runs, *(r for r in stood if ended(r, i))]
-        arms = [a for a in ("report", "off") if any(said(r, i) != usual for r in with_it if r["arm"] == a)]
+        arms = [a for a in ("report", "off", "fail") if any(said(r, i) != usual for r in with_it if r["arm"] == a)]
         if arms and usual == "absent" and function(i) in loose:
             left[i] = "its function has other ids in each run without the plugin"
         elif arms:
@@ -267,10 +272,17 @@ def patience(runs, least=120):
     return min(LIMIT["none"], max(least, 1.5 * max(ended))) if ended else LIMIT["none"]
 
 
-def hang_says(odd, runs, odd_plain, runs_plain):
-    """The word for a place where repeats stood still: how often with the plugin, and how often without it."""
+def hang_says(odd, runs, odd_plain, runs_plain, known=False):
+    """The word for a place where repeats stood still: how often with the plugin, and how often without it.
+
+    "Known" says that a whole run without the plugin stood still there too.
+    """
+    if min(runs, runs_plain) < AGAIN:
+        return "not repeated 10 times"
     if odd + odd_plain == 0:
         return "did not come back"
+    if odd_plain == runs_plain and not known:  # alone the file always does it, the whole suite never: another thing
+        return "the repeats say nothing"
     if odd > odd_plain and chance(odd, runs, odd_plain, runs_plain) < SURE:
         return "fault of the plugin"
     if odd_plain == 0:
@@ -288,7 +300,7 @@ def hangs(row):
     """[(place, counts, word)] of the repeats of a row that stood still."""
     with_it, without = row["hung"]["with"], row["hung"]["without"]
     counts = {i: (with_it.get(i, 0), row["rounds"], without.get(i, 0), row["rounds"]) for i in {**with_it, **without}}
-    return [(i, c, hang_says(*c)) for i, c in sorted(counts.items())]
+    return [(i, c, hang_says(*c, i in row.get("plain", ()))) for i, c in sorted(counts.items())]
 
 
 def count(counts, side, done, ids):
@@ -300,8 +312,19 @@ def count(counts, side, done, ids):
             counts[i][side]["stood still"] += 1
 
 
-def repeat(suite, ids, usual, keep, limit):
-    """Each file with a differing test, for each arm that differed: 10 times with and 10 without, 30 if open."""
+def fell(row, side, done):
+    """Whether a repeat ended in a way that says nothing (a signal, no tests). Then the row has no rounds that count."""
+    if done["exit"] in (0, 1, "timeout"):
+        return False
+    row["rounds"], row["broken"] = 0, f"{side}: exit {done['exit']}"
+    return True
+
+
+def repeat(suite, ids, usual, keep, limit, plain=()):
+    """Each file with a differing test, for each arm that differed: 10 times with and 10 without, 30 if open.
+
+    "Plain" are the places where whole runs without the plugin stood still.
+    """
     again, started = {}, time.monotonic()
     todo = defaultdict(list)
     for i, arms in ids.items():
@@ -309,7 +332,8 @@ def repeat(suite, ids, usual, keep, limit):
             todo[arm, i.partition("::")[0]].append(i)
     for (arm, file), mine in sorted(todo.items()):
         counts = {i: {"with": Counter(), "without": Counter()} for i in mine}
-        row = {"arm": arm, "file": file, "rounds": 0, "tests": counts, "hung": {"with": Counter(), "without": Counter()}}
+        row = {"arm": arm, "file": file, "rounds": 0, "tests": counts, "plain": [*plain],
+               "hung": {"with": Counter(), "without": Counter()}}  # fmt: skip
         again[f"{arm} {file}"] = row
         where = suite.path(file)
         for number in range(AGAIN + MORE if where else 0):
@@ -323,6 +347,10 @@ def repeat(suite, ids, usual, keep, limit):
                 done = suite.pytest(which, f"again-{slug}-{number}-{side}", [where], limit)
                 count(counts, side, done, mine)
                 note_hang(row, side, done)
+                if fell(row, side, done):
+                    break
+            if "broken" in row:
+                break
             row["rounds"] = number + 1
         keep(again=again)
     # What did not come back in its file alone may need the whole suite before it.
@@ -334,7 +362,7 @@ def repeat(suite, ids, usual, keep, limit):
     whole = {}
     for arm, mine in sorted(quiet.items()):
         counts = {i: {"with": Counter(), "without": Counter()} for i in mine}
-        whole[arm] = {"rounds": 0, "tests": counts, "hung": {"with": Counter(), "without": Counter()}}
+        whole[arm] = {"rounds": 0, "tests": counts, "plain": [*plain], "hung": {"with": Counter(), "without": Counter()}}
         for number in range(WHOLE):
             if time.monotonic() - started > AGAIN_BUDGET:
                 break
@@ -342,6 +370,10 @@ def repeat(suite, ids, usual, keep, limit):
                 done = suite.pytest(which, f"whole-{arm}-{number}-{side}", limit=limit)
                 count(counts, side, done, mine)
                 note_hang(whole[arm], side, done)
+                if fell(whole[arm], side, done):
+                    break
+            if "broken" in whole[arm]:
+                break
             whole[arm]["rounds"] = number + 1
         keep(whole=whole)
     return all(r["rounds"] >= AGAIN for r in again.values()) and all(
@@ -355,6 +387,11 @@ def patient(arm, runs, least=(900, 1800)):
     return min(LIMIT[arm], max(least[1], 10 * longest) if arm == "fail" else max(least[0], 5 * longest))
 
 
+def own_says(row):
+    """The word for the very place where the whole run stood still."""
+    return hang_says(*said_differs(row["repeats"], "ended"), row.get("known", False))
+
+
 def stood_says(row):
     """What the repeats say about a run with the plugin that stood still. A run counts as "stood" or "ended"."""
     if row.get("second"):
@@ -365,7 +402,7 @@ def stood_says(row):
         return "not known where"
     if row["rounds"] < AGAIN:
         return "not repeated 10 times"
-    says = hang_says(*said_differs(row["repeats"], "ended"))
+    says = own_says(row)
     if says in EXPLAINED:  # and the other places of that file where a repeat stood still
         other = [word for *_, word in hangs(row)]
         bad = [word for word in other if word not in EXPLAINED]
@@ -377,6 +414,11 @@ EXPLAINED = ("also without it", "open")  # seen without the plugin, and not sure
 UNSURE = ("open", "only with it")  # more repeats can say more
 
 
+def plain_places(runs):
+    """The tests where whole runs without the plugin stood still."""
+    return sorted({i for r in runs if r["arm"] == "none" for i in r["stood"]})
+
+
 def stand_stills(suite, runs, keep):
     """A run that stood still: its file 10 times with that arm and 10 without the plugin, 30 if that says too little.
 
@@ -385,6 +427,7 @@ def stand_stills(suite, runs, keep):
     """
     rows, out, stood, samples = [], [], [], {}
     started, limit = time.monotonic(), patience(runs, suite.least_repeat)
+    plain = plain_places(runs)
     for done in runs:
         if done["exit"] != "timeout":
             out.append(done)
@@ -396,6 +439,7 @@ def stand_stills(suite, runs, keep):
         row = samples.get(key)
         if row is None:
             row = {"arm": arm, "file": file, "rounds": 0, "repeats": {"with": Counter(), "without": Counter()},
+                   "plain": plain, "known": bool({*plain} & {*done["stood"]}),
                    "hung": {"with": Counter(), "without": Counter()}}  # fmt: skip
             samples[key] = row
             where, broken = suite.path(file), False
@@ -426,6 +470,14 @@ def stand_stills(suite, runs, keep):
         out.append(done)
         keep(stood=rows)
     return out, stood
+
+
+def unfit(warm, fit):
+    """Why a suite cannot be run on this day, seen without pickleproof. One that stands still is no such case."""
+    if warm["exit"] not in (0, 1, "timeout"):
+        return f"exit {warm['exit']}"
+    tests = len(warm["tests"])
+    return f"{tests} tests, not {fit}" if fit and warm["exit"] != "timeout" and abs(tests - fit) > 0.02 * fit else ""
 
 
 def main():
@@ -459,6 +511,9 @@ def main():
     keep(order=order)
     # The first run warms the machine: its time does not count, its outcomes do.
     runs = [suite.pytest("none", "warm")] if mode == "run" else []
+    if runs and (why := unfit(runs[0], suite.facts["fit"])):  # no run with pickleproof was made, so a reserve may take its place
+        print(f"{name} cannot be run today: {why}", flush=True)
+        return keep(runs=[short(runs[0])], replace=why)
     for number, arm in enumerate(result["order"]):
         runs.append(suite.pytest(arm, f"{number}-{arm}", limit=patient(arm, runs, suite.least)))
         keep(runs=[short(r) for r in runs])
@@ -466,15 +521,16 @@ def main():
     keep(fail=short(runs[-1]))
     (*runs, fail), stood = stand_stills(suite, runs, keep)
     keep(runs=[short(r) for r in runs], fail=short(fail))
-    stood = [r for r in stood if r["arm"] != "fail"]
-    differ, left = compare(runs, stood)
-    seen = {i: {r["label"]: said(r, i) for r in [*runs, *stood]} for i in [*differ, *left]}
+    every = [*runs, fail]
+    differ, left = compare(every, stood)
+    seen = {i: {r["label"]: said(r, i) for r in [*every, *stood]} for i in [*differ, *left]}
     keep(differing=seen, arms=differ, left_out=left)
     print(f"{name}: {len(differ)} tests differ only with the plugin, {len(left)} left out", flush=True)
     for i, arms in [*differ.items()][:20]:
         print(f"  {i[:200]} {arms} {seen[i]}", flush=True)
     first = next(r for r in runs if r["arm"] == "none")
-    complete = mode == "dev" or repeat(suite, differ, {i: said(first, i) for i in differ}, keep, patience(runs, suite.least_repeat))
+    complete = mode == "dev" or repeat(suite, differ, {i: said(first, i) for i in differ}, keep, patience(every, suite.least_repeat),
+                                        plain_places([*every, *stood]))  # fmt: skip
     same = suite.freeze("freeze-after.txt") == (out / "freeze.txt").read_text("utf-8")
     keep(done=complete, repeats_complete=complete, same_packages=same)
     for path in out.glob("cross.*.jsonl"):

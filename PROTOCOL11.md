@@ -92,3 +92,28 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   - pexpect-race, with the race of round 9 made more likely, passes as "also without it" (2 of 10, 2 of 10). Two runs of it before said nothing: in one it stood still every time, in the other (51809309485) never.
 - Last development checks with e419d66, all on seen code, so they prove nothing about new code. The 60 packages of round 7 (51810769874, 1483 classes) and of round 8 (51810839260, 1595 classes): no answer of the pool differs from before.
   The words of pickleproof differ for two classes of oci: the one that goes between "fine" and "depends on what it carries" from run to run, and one where another argument is listed as open. The suites cookiecutter and platformdirs (51810752834): no fault, nothing changed by the plugin, 64 exceptions compared, as before.
+
+## 26 Dec 2026, before any run with pickleproof on the packages or the suites of this round: the last reading, and what was mended
+- **The last reading was made by Claude, not by Codex.** Two fresh Claude agents that had not seen the work read it, one the tool (`e289e5e..e419d66` of `src`), one the rule (p3/suites.py, p3/suite_score3.py and this file).
+  Claude also wrote the tool and the rule, so this is not the reading by an AI of another family that was meant. Codex had no quota left, and the owner decided not to wait for it.
+- **The rule: eight holes in the scripts, nearly all in our favour, mended before the start.** Every change makes S1 harder to pass. No mark is moved.
+  - A suite of the round that left no result was not noticed. Now it is incomplete and fails S1. So do results that are not of one commit, and a script that stopped before its end.
+  - A test that changes only in the `fail` run was not seen. Now `fail` counts like `report` and `off`: the test is repeated in that arm, and the same words and the same limit of 5 apply.
+    In 28 seen suites (rounds 8 and 9 and the trials) there was no such test, except in litestar, whose `fail` run stood still.
+  - A repeat that ended by a signal or without tests was read as "absent" or as nothing. Now that file has no repeats that count, and S1 fails.
+  - **A repeat that proves nothing:** when the file alone shows the difference, or stands still, in every repeat without pickleproof, while no whole run without it ever did, the word is "the repeats say nothing", and S1 fails.
+    By the table above it would have been "also without it".
+  - A place that stood still in the 3 and 3 runs of the whole suite was judged by them. The table asks for 10, so now S1 fails.
+  - Several open places in one file counted as one of the 5. Now each counts.
+  - Another exit code was accepted when any test of the suite was left out. Now a test of that very run has to explain it. The exit code of pytest before `fail` changes it is looked at too.
+  - The whole job has a limit of 320 minutes of its own, so that the results are kept. A run cut by it did not stand still; the suite is incomplete.
+- **Said more exactly, where the text above can be read in two ways:** a reserve takes the place of a suite only when the suite cannot be installed, or its first run, without pickleproof, ends with another exit code than 0 or 1 or with
+  a number of tests that is more than 2% off. The script then stops before any run with pickleproof, and the suite is named. A suite that stands still twice fails S1 by rule 4, also without pickleproof. All other suites that were run count.
+- **The tool: four faults, mended before the start.** None came with the last changes.
+  - A test that loads a module again leaves old copies of its classes behind. Pickle cannot find them, and `fail` blamed the project. Now the plugin does not show them, unless the file itself has two classes of that name.
+    The comparison with the pool lists them as hidden, like the mocks.
+  - Classes in the installed tests of the project were called the project's, and other packages of a shared namespace such as `google` too.
+  - The command searched all installed distributions even when no import had failed.
+  - Left for after the round, because they give at most a wrong warning or need rare conditions: the list of modules that only the main thread can import when time runs out; projects named only in setup.cfg or setup.py and tested as an installed copy;
+    helpers in folders such as `integration_tests`; the end of the child after Ctrl-C.
+- The README of the tool is the same, so A3 of round 9 stands. The new commit of the tool and the checks on seen code follow below.

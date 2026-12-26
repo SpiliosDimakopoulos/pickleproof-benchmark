@@ -140,7 +140,9 @@ def patch(plugin):
             pool, detail = safe_trip(caught)
             save(**row, check="error", error_type=type(err).__name__, pool=pool, detail=detail)
             raise
-        hidden = result.outcome == plugin.UNSENDABLE and bool(plugin._MOCK.search(result.error))
+        # What the plugin does not show, on purpose: a mock, or a class of a module that a test loaded again.
+        ours = plugin._MOCK.search(result.error) or plugin._reloaded(type(exc))
+        hidden = result.outcome == plugin.UNSENDABLE and bool(ours)
         row.update(check=result.outcome, error_type=result.error_type, key=result.key)
         row.update(changes=[str(c) for c in result.changes], hidden=hidden)
         pool, detail = safe_trip(caught)
