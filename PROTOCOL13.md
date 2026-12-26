@@ -80,3 +80,11 @@ From here on neither the tool, nor the scripts, nor the marks change.
 - **So P7 is not passed, the gate can not be passed, and round 12 gives no release, whatever the suites say.** This is no fault that was found in pickleproof, and it is no proof of it either: P7 has no result.
 - The cases by hand are not written in this round, as it was in PROTOCOL7.md and PROTOCOL8.md: they would cost much and could not change the answer. So P5 has no result here either. This is decided before any result of the suites was looked at. The suites are opened and reported.
 - What the next round has to say before it starts: where more classes come from when a group is not full.
+
+## 26 Dec 2026: the suites are scored, and round 12 is closed without a release
+- Suites 51995551905, the ten, and 51998889942, the first reserve docker-py. It ran by the rule, because keystoneauth has 8 exceptions checked and 10 are wanted. docker-py has 60. Eleven suites are scored (p13/suite-score.md, p13/suite-disagreements.tsv is empty).
+- S0: 11 of 11. S1: no fault of the plugin, no test differs, nothing stood still. S2: +0.5% in the median, +0.9% in the worst. S3: 1495 exceptions checked, 0 of 181 alarms false, 0 of 181 real faults missed.
+- **S3 fails on its last line, "`fail` breaks its promise", 10 times.** All ten are the same thing: classes of `src.pytfe.errors` in python-tfe, which pickleproof calls classes of the project. The scorer expected "not of the project", because it knows the package only as `pytfe`.
+  Some tests of python-tfe import it as `src.pytfe`, from the source folder. These are classes of the project, so what pickleproof says is right and the list of the scorer is wrong. The mark is not moved and the scorer is not changed in this round: S3 stays failed.
+- **Round 12 gives no release: P7 could not be measured, and S3 failed by a fault of this benchmark.** No fault of pickleproof was found in it. That is not a pass: P5 and P7 have no result.
+- What changes before the next round: the scorer learns the second name, the names under which a suite imports its own package are looked at before the round starts, and the protocol says beforehand what happens when a group of the draw is not full.
