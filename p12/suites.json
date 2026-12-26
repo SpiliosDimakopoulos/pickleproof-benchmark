@@ -6,7 +6,12 @@
    [
     "-e",
     ".",
-    "pytest"
+    "pytest",
+    "mitmproxy",
+    "python-socks[asyncio]",
+    "trio",
+    "uvloop",
+    "werkzeug"
    ]
   ],
   "options": [],
@@ -21,11 +26,17 @@
   "install": [
    [
     "-e",
-    ".[redis,sqlalchemy,yaml,msgpack]",
-    "pytest",
-    "hypothesis<7",
-    "Pyro4==4.82",
-    "pytest-freezer==0.4.9"
+    ".",
+    "-r",
+    "requirements/default.txt",
+    "-r",
+    "requirements/test.txt",
+    "-r",
+    "requirements/test-ci.txt",
+    "-r",
+    "requirements/extras/confluentkafka.txt",
+    "-r",
+    "requirements/extras/pgmq.txt"
    ]
   ],
   "options": [],
@@ -48,7 +59,8 @@
    "src/wormhole/test"
   ],
   "reserve": false,
-  "import": "wormhole"
+  "import": "wormhole",
+  "fit": 492
  },
  "chalice": {
   "repo": "aws/chalice",
@@ -66,16 +78,19 @@
    "tests/unit",
    "tests/functional"
   ],
-  "reserve": false
+  "reserve": false,
+  "fit": 1433
  },
  "paramiko": {
   "repo": "paramiko/paramiko",
-  "tag": "v1.18.1",
+  "tag": "5.1.0",
   "install": [
    [
     "-e",
     ".",
-    "pytest"
+    "pytest",
+    "pytest-relaxed",
+    "invoke"
    ]
   ],
   "options": [],
@@ -83,6 +98,29 @@
    "tests"
   ],
   "reserve": false
+ },
+ "caldav": {
+  "repo": "python-caldav/caldav",
+  "tag": "v3.7.0",
+  "install": [
+   [
+    "-e",
+    ".[test]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests/test_caldav_unit.py",
+   "tests/test_cdav.py",
+   "tests/test_vcal.py",
+   "tests/test_search.py",
+   "tests/test_utils.py",
+   "tests/test_async_davclient.py",
+   "tests/test_protocol.py",
+   "tests/test_discovery.py"
+  ],
+  "reserve": false,
+  "fit": 1058
  },
  "starlette": {
   "repo": "Kludex/starlette",
@@ -99,7 +137,44 @@
   "paths": [
    "tests"
   ],
-  "reserve": false
+  "reserve": false,
+  "fit": 1442
+ },
+ "pygithub": {
+  "repo": "PyGithub/PyGithub",
+  "tag": "v2.11.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "requirements/test.txt"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "import": "github",
+  "fit": 1294
+ },
+ "click": {
+  "repo": "pallets/click",
+  "tag": "8.5.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": false,
+  "fit": 2459
  },
  "jinja": {
   "repo": "pallets/jinja",
@@ -117,23 +192,8 @@
    "tests"
   ],
   "reserve": false,
-  "import": "jinja2"
- },
- "click": {
-  "repo": "pallets/click",
-  "tag": "8.5.1",
-  "install": [
-   [
-    "-e",
-    ".",
-    "pytest"
-   ]
-  ],
-  "options": [],
-  "paths": [
-   "tests"
-  ],
-  "reserve": false
+  "import": "jinja2",
+  "fit": 909
  },
  "jsonschema": {
   "repo": "python-jsonschema/jsonschema",
@@ -151,25 +211,8 @@
   "paths": [
    "jsonschema/tests"
   ],
-  "reserve": false
- },
- "py-trie": {
-  "repo": "ethereum/py-trie",
-  "tag": "v4.0.0",
-  "install": [
-   [
-    "-e",
-    ".",
-    "--group",
-    "test"
-   ]
-  ],
-  "options": [],
-  "paths": [
-   "tests"
-  ],
-  "reserve": false,
-  "import": "trie"
+  "reserve": true,
+  "fit": 7815
  },
  "parglare": {
   "repo": "igordejanovic/parglare",
@@ -185,7 +228,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": false
+  "reserve": true,
+  "fit": 271
  },
  "django-storages": {
   "repo": "jschneier/django-storages",
@@ -209,8 +253,9 @@
   "paths": [
    "tests"
   ],
-  "reserve": false,
-  "import": "storages"
+  "reserve": true,
+  "import": "storages",
+  "fit": 253
  },
  "hy": {
   "repo": "hylang/hy",
@@ -226,47 +271,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": false
- },
- "pygithub": {
-  "repo": "PyGithub/PyGithub",
-  "tag": "v2.11.0",
-  "install": [
-   [
-    "-e",
-    ".",
-    "-r",
-    "requirements/test.txt"
-   ]
-  ],
-  "options": [],
-  "paths": [
-   "tests"
-  ],
-  "reserve": false,
-  "import": "github"
- },
- "caldav": {
-  "repo": "python-caldav/caldav",
-  "tag": "v3.7.0",
-  "install": [
-   [
-    "-e",
-    ".[test]"
-   ]
-  ],
-  "options": [],
-  "paths": [
-   "tests/test_caldav_unit.py",
-   "tests/test_cdav.py",
-   "tests/test_vcal.py",
-   "tests/test_search.py",
-   "tests/test_utils.py",
-   "tests/test_async_davclient.py",
-   "tests/test_protocol.py",
-   "tests/test_discovery.py"
-  ],
-  "reserve": false
+  "reserve": true,
+  "fit": 640
  },
  "rodi": {
   "repo": "Neoteroi/rodi",
