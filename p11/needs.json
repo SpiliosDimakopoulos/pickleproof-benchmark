@@ -1,0 +1,12 @@
+{
+  "ibis-framework": [
+    "ibis-framework[impala]"
+  ],
+  "blosc2": [
+    "h5py",
+    "fsspec"
+  ],
+  "marimo": [
+    "pandas"
+  ]
+}

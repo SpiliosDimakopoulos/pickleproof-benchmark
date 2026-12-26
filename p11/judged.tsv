@@ -51,3 +51,7 @@ onnxscript.rewriter._basics.MatchFailureError	yes	onnxscript/rewriter/_fusion_ut
 fasttransport.errors.APIError	yes	fasttransport/errors.py:216
 runtype.pytypes.LengthMismatchError	yes	runtype/pytypes.py:82
 ibis.common.exceptions.InputTypeError	yes	ibis/expr/schema.py:448
+vllm.exceptions.EngineFaultedError	yes	vllm/v1/engine/async_llm.py:377
+vllm.exceptions.MaxQueuedTokensError	yes	vllm/v1/engine/async_llm.py:410
+vllm.exceptions.VLLMValidationError	yes	vllm/config/lora.py:117
+vllm.exceptions.LoRAAdapterNotFoundError	yes	vllm/lora/worker_manager.py:200

@@ -1,0 +1,294 @@
+{
+ "drawn": {
+  "crash": [
+   {
+    "project": "suds-community",
+    "cls": "suds.BuildError",
+    "carries": {}
+   },
+   {
+    "project": "vllm",
+    "cls": "vllm.exceptions.EngineFaultedError",
+    "carries": {}
+   },
+   {
+    "project": "vllm",
+    "cls": "vllm.exceptions.MaxQueuedTokensError",
+    "carries": {}
+   },
+   {
+    "project": "marimo",
+    "cls": "marimo._environments.pixi.PixiUnsupportedVersionError",
+    "carries": {}
+   },
+   {
+    "project": "imagecodecs",
+    "cls": "imagecodecs._lerc.LercError",
+    "carries": {}
+   },
+   {
+    "project": "azure-ai-ml",
+    "cls": "azure.ai.ml._utils._path_containment.LocalPathContainmentError",
+    "carries": {}
+   },
+   {
+    "project": "marimo",
+    "cls": "marimo._environments.pixi.PixiNotFoundError",
+    "carries": {}
+   },
+   {
+    "project": "imagecodecs",
+    "cls": "imagecodecs._webp.WebpError",
+    "carries": {}
+   },
+   {
+    "project": "stone",
+    "cls": "stone.frontend.exception.InvalidSpec",
+    "carries": {}
+   },
+   {
+    "project": "aiogram",
+    "cls": "aiogram.exceptions.TelegramForbiddenError",
+    "carries": {}
+   },
+   {
+    "project": "llama-cloud",
+    "cls": "llama_cloud.ConflictError",
+    "carries": {}
+   },
+   {
+    "project": "blosc2",
+    "cls": "blosc2.hdf5_source.HDF5GroupError",
+    "carries": {}
+   },
+   {
+    "project": "llama-cloud",
+    "cls": "llama_cloud.InternalServerError",
+    "carries": {}
+   },
+   {
+    "project": "apify-client",
+    "cls": "apify_client.errors.NotFoundError",
+    "carries": {}
+   },
+   {
+    "project": "lark-oapi",
+    "cls": "lark_oapi.core.exception.AccessTokenException",
+    "carries": {}
+   },
+   {
+    "project": "bibtexparser",
+    "cls": "bibtexparser.exceptions.ParserStateException",
+    "carries": {}
+   },
+   {
+    "project": "apify-client",
+    "cls": "apify_client.errors.ServerError",
+    "carries": {}
+   },
+   {
+    "project": "aiogram",
+    "cls": "aiogram.exceptions.TelegramRetryAfter",
+    "carries": {}
+   },
+   {
+    "project": "azure-ai-ml",
+    "cls": "azure.ai.ml.exceptions.InvalidLocalEndpointError",
+    "carries": {}
+   },
+   {
+    "project": "expandvars",
+    "cls": "expandvars.NegativeSubStringExpression",
+    "carries": {}
+   }
+  ],
+  "fine": [
+   {
+    "project": "azure-ai-ml",
+    "cls": "azure.ai.ml.exceptions.UserErrorException",
+    "carries": {}
+   },
+   {
+    "project": "vllm",
+    "cls": "vllm.exceptions.VLLMValidationError",
+    "carries": {}
+   },
+   {
+    "project": "ibis-framework",
+    "cls": "ibis.common.exceptions.DuplicateUDFError",
+    "carries": {}
+   },
+   {
+    "project": "fal-client",
+    "cls": "fal_client.client.RealtimeError",
+    "carries": {}
+   },
+   {
+    "project": "hatchet-sdk",
+    "cls": "hatchet_sdk.clients.rest.exceptions.UnauthorizedException",
+    "carries": {}
+   },
+   {
+    "project": "ibm-db",
+    "cls": "ibm_db_dbi.OperationalError",
+    "carries": {}
+   },
+   {
+    "project": "aiogram",
+    "cls": "aiogram.exceptions.UnsupportedKeywordArgument",
+    "carries": {}
+   },
+   {
+    "project": "marimo",
+    "cls": "marimo._runtime.exceptions.MarimoMissingRefError",
+    "carries": {}
+   },
+   {
+    "project": "ibm-db",
+    "cls": "ibm_db_dbi.InterfaceError",
+    "carries": {}
+   },
+   {
+    "project": "vllm",
+    "cls": "vllm.exceptions.LoRAAdapterNotFoundError",
+    "carries": {}
+   },
+   {
+    "project": "pynamodb",
+    "cls": "pynamodb.exceptions.TransactGetError",
+    "carries": {}
+   },
+   {
+    "project": "magic-filter",
+    "cls": "magic_filter.exceptions.SwitchModeToAll",
+    "carries": {}
+   },
+   {
+    "project": "hatchet-sdk",
+    "cls": "hatchet_sdk.clients.rest.exceptions.NotFoundError",
+    "carries": {}
+   },
+   {
+    "project": "mss",
+    "cls": "mss.exception.ScreenShotError",
+    "carries": {}
+   },
+   {
+    "project": "ibis-framework",
+    "cls": "ibis.common.exceptions.MissingReturnAnnotationError",
+    "carries": {}
+   },
+   {
+    "project": "pynamodb",
+    "cls": "pynamodb.exceptions.ScanError",
+    "carries": {}
+   },
+   {
+    "project": "pymilvus",
+    "cls": "pymilvus.exceptions.ClusteringKeyException",
+    "carries": {}
+   },
+   {
+    "project": "stone",
+    "cls": "stone.backends.python_rsrc.stone_validators.ValidationError",
+    "carries": {}
+   },
+   {
+    "project": "lark-oapi",
+    "cls": "lark_oapi.core.exception.EventException",
+    "carries": {}
+   },
+   {
+    "project": "marimo",
+    "cls": "marimo._plugins.ui._impl.dataframes.dataframe.GetDataFrameError",
+    "carries": {}
+   }
+  ],
+  "carries": [
+   {
+    "project": "mini-racer",
+    "cls": "py_mini_racer._exc.JSPromiseError",
+    "carries": {
+     "reason": "of type PythonJSConvertedTypes"
+    }
+   },
+   {
+    "project": "pysmb",
+    "cls": "smb.smb_structs.ProtocolError",
+    "carries": {
+     "smb_message": "an object, its .isReply is used"
+    }
+   },
+   {
+    "project": "marimo",
+    "cls": "marimo._runtime.exceptions.MarimoRescheduleError",
+    "carries": {
+     "cells_to_rerun": "of type CellId_t"
+    }
+   },
+   {
+    "project": "modelscope-hub",
+    "cls": "modelscope_hub.errors.QuotaExceededError",
+    "carries": {
+     "response": "an object, its .status_code is used, set in modelscope_hub._legacy_api"
+    }
+   },
+   {
+    "project": "modelscope-hub",
+    "cls": "modelscope_hub.errors.APIError",
+    "carries": {
+     "response": "an object, its .status_code is used, set in modelscope_hub._legacy_api"
+    }
+   },
+   {
+    "project": "onnxscript",
+    "cls": "onnxscript.rewriter._basics.MatchFailureError",
+    "carries": {
+     "args": "of type Value"
+    }
+   },
+   {
+    "project": "aiogram",
+    "cls": "aiogram.exceptions.ClientDecodeError",
+    "carries": {
+     "original": "an object, its .errors is used"
+    }
+   },
+   {
+    "project": "fasttransport",
+    "cls": "fasttransport.errors.APIError",
+    "carries": {
+     "response": "an object, its .headers is used"
+    }
+   },
+   {
+    "project": "runtype",
+    "cls": "runtype.pytypes.LengthMismatchError",
+    "carries": {
+     "args": "the ProductType itself"
+    }
+   },
+   {
+    "project": "ibis-framework",
+    "cls": "ibis.common.exceptions.InputTypeError",
+    "carries": {
+     "args": "of type dtype"
+    }
+   }
+  ]
+ },
+ "passed over": {
+  "crash": [
+   "gotrue.errors.AuthError",
+   "llama_cloud.APIError",
+   "supafunc.errors.FunctionsError"
+  ],
+  "fine": [
+   "asynch.errors.OperationalError",
+   "asynch.errors.UnknownPacketFromServerError",
+   "aiogram.exceptions.DetailedAiogramError",
+   "pymilvus.exceptions.MilvusUnavailableException"
+  ],
+  "carries": []
+ }
+}
