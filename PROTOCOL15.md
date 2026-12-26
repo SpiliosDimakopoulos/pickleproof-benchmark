@@ -73,3 +73,7 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   Functions that nobody calls, added to 4f3e5af, change how often it happens too. So it is a fault of that library that depends on where things lie in memory. pickleproof tries again without the module that crashed, at most five times, and then says that it stopped. The rule was not changed.
   In that run 4f3e5af itself never came to five crashes, so that the full stop was seen with 7cf2564 only.
 - The last change of the tool was read by a second reader (Codex) before the round. It found constructed cases in which a warning is lost, for example a subclass with more attributes that is only loaded after the first check. They are limits of the tool and were not mended.
+
+## 27 Dec 2026: the round has started
+Commit of the scripts and of this file: f3c8693. Tool: 0d54f33df1b5897c2583b7e70d5736e42a1e1862. Packages: run 52017675889. Suites: run 52017682671, the ten.
+From here on neither the tool, nor the scripts, nor the marks change.
