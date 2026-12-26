@@ -88,3 +88,12 @@ From here on neither the tool, nor the scripts, nor the marks change.
 - Three places in p14/judged.tsv were corrected while the cases were written, before any run. Both classes of gribapi/errors.py: line 386, not 387. _InvokeResponseException: activity_handler.py:520, because the one at 502 is caught in the same function.
   SourceConfigError: nab/config/assignments.py:101, because nab/_run.py:352 only prints the error and exits. No yes or no was changed.
 - The pool now runs once.
+
+## 26 Dec 2026: the cases by hand are scored, P7 fails, and with it round 13
+- 52005660297, one run, all 50 answered (p14/score-hand.md). **P5 passes:** 20 of 20 crashes are real, 0 of 20 "fine" classes have a fault.
+- **P7 FAILS: 6 of 10** hold an object in the attribute that pickleproof names, 8 are needed. **So round 13 gives no release, whatever the suites say.** The mark is not moved, no other raise site is taken for a class, and the cases are not run again.
+- In all ten pickleproof gave no wrong answer about the exception itself. One of the ten, nebius RequestError, does not get back: it holds a status with a lock in it, and pickleproof had named that status. The other nine arrive.
+- The four misses:
+  - SourceConfigError, UnsupportedSdistError and BuildBackendError of the nab packages. pickleproof says `args` may hold a `DiagnosticMessage`. The library does pass one at some of its raise sites, but at the first one it passes a text. A `DiagnosticMessage` holds a text and a tuple, so it would also arrive.
+  - SandboxResponseError of vercel-sandbox. pickleproof says `data` is an object whose `.id` is used. At the raise site it is a dict of plain values.
+- The suites are finished and reported all the same.
