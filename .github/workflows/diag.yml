@@ -1,0 +1,24 @@
+name: diag-pyqt
+on:
+  push:
+    branches: [diag-pyqt]
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        arm: [plain, padded, tool, trace]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - if: matrix.arm == 'trace'
+        run: sudo apt-get install -y -q gdb > /dev/null
+      - run: python diag.py ${{ matrix.arm }}
