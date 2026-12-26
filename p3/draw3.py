@@ -2,9 +2,12 @@
 
     python p3/draw3.py order RESULTS p3/chosen.json    writes p3/order.json, the whole shuffled lists
     python p3/draw3.py pick                            goes down them with p3/judged.tsv, writes p3/drawn.json
+    python p3/draw3.py lot 1 RESULTS                   puts the classes of p3/more1.json behind them (from round 13 on)
 
 judged.tsv: class, yes or no (does the library itself raise it), and the place or the reason. "pick" says
-which classes it still needs. It never looks past the class that fills a group.
+which classes it still needs. It never looks past the class that fills a group. If a list ends before its group
+is full, and the round has a more1.json, `pick` asks for that lot and writes nothing. `lot` takes only the lot
+that `pick` asks for, and only for the groups that are not full.
 """
 
 import json
@@ -19,12 +22,14 @@ DATA = HERE.parent / os.environ.get("ROUND", "p3")  # the folder with the lists 
 sys.path.insert(0, str(HERE.parent / "a1"))
 from facts import classes, load  # noqa: E402
 
-SEED = {"p3": 20261225, "p4": 20261226, "p5": 20261227, "p6": 20261228, "p7": 20261229, "p8": 20261230, "p9": 20261231, "p10": 20270101, "p11": 20270102, "p12": 20270103, "p13": 20270104}[DATA.name]
+SEED = {"p3": 20261225, "p4": 20261226, "p5": 20261227, "p6": 20261228, "p7": 20261229, "p8": 20261230, "p9": 20261231, "p10": 20270101, "p11": 20270102, "p12": 20270103, "p13": 20270104, "p14": 20270105}[DATA.name]
 WANTED = {"crash": 20, "fine": 20, "carries": 10}
 MOST = 2  # of one project, in each group
+LOTS = 3  # more1.json to more3.json, chosen and committed with chosen.json
 
 
-def order(results, chosen):
+def shuffled(results, chosen, lot=None):
+    """The classes of each group. A lot has a shuffle of its own, from the same seed and its name."""
     rows = [row for project in load(results, chosen) for row in classes(project)]
     kept = {id(r) for r in rows if r.get("a", {}).get("carries")}
     groups = {
@@ -35,16 +40,57 @@ def order(results, chosen):
     out = {}
     for kind, mine in groups.items():
         mine.sort(key=lambda r: (r["cls"], r["project"]))
-        random.Random(f"{SEED}-{kind}").shuffle(mine)
+        random.Random(f"{SEED}-{kind}" + (f"-{lot}" if lot else "")).shuffle(mine)
         out[kind] = [
             {"project": r["project"], "cls": r["cls"], "carries": r.get("a", {}).get("carries") or {}}
             for r in mine
         ]
+    return out
+
+
+def order(results, chosen):
+    out = shuffled(results, chosen)
     (DATA / "order.json").write_text(json.dumps(out, indent=1) + "\n", "utf-8")
     print({kind: len(mine) for kind, mine in out.items()})
 
 
+def lot(number, results):
+    name, short = wanting()
+    if name != f"more{number}":
+        raise SystemExit(f"more{number} is not the lot that is needed now: {name}")
+    lists = json.loads((DATA / "order.json").read_text("utf-8"))
+    for kind, rows in shuffled(results, DATA / f"{name}.json", name).items():
+        if kind in short:
+            lists[kind] += [{**row, "lot": name} for row in rows]
+            print(kind, len(rows), "classes more, from", len({row["project"] for row in rows}), "projects")
+    with (DATA / "lots.txt").open("a", encoding="utf-8") as log:
+        log.write(f"{name} {' '.join(short)}\n")
+    (DATA / "order.json").write_text(json.dumps(lists, indent=1) + "\n", "utf-8")
+
+
+def wanting():
+    """The lot that is needed now, if there is one left, and the groups that it is for."""
+    drawn, _, open_ = go_down(quiet=True)
+    short = [kind for kind in drawn if len(drawn[kind]) < WANTED[kind]]
+    log = DATA / "lots.txt"  # the lots that were taken
+    number = len(log.read_text("utf-8").splitlines() if log.exists() else []) + 1
+    left = number <= LOTS and (DATA / f"more{number}.json").exists()
+    return (f"more{number}" if short and left and not any(open_.values()) else None), short
+
+
 def pick():
+    drawn, passed, open_ = go_down()
+    if any(open_.values()):
+        return
+    name, short = wanting()
+    if short:
+        print("not full:", *short, "->", f"run {name}.json" if name else "no lot is left, the marks of these fail")
+    if not name:
+        text = json.dumps({"drawn": drawn, "passed over": passed}, indent=1)
+        (DATA / "drawn.json").write_text(text + "\n", "utf-8")
+
+
+def go_down(quiet=False):
     lines = (DATA / "judged.tsv").read_text("utf-8").splitlines() if (DATA / "judged.tsv").exists() else []
     judged = {cls: said for cls, said, _ in (line.split("\t") for line in lines if line.strip())}
     if set(judged.values()) - {"yes", "no"}:
@@ -66,14 +112,12 @@ def pick():
             (todo if said is None else mine).append(row)
         taken.update(row["cls"] for row in mine)
         drawn[kind], passed[kind], open_[kind] = mine, no, todo
-    for kind, todo in open_.items():
+    for kind, todo in () if quiet else open_.items():
         print(kind, len(drawn[kind]), "drawn,", len(passed[kind]), "passed over,", len(todo), "to judge")
         for row in todo:
             print("  ", row["project"], row["cls"], row["carries"] or "")
-    if not any(open_.values()):
-        text = json.dumps({"drawn": drawn, "passed over": passed}, indent=1)
-        (DATA / "drawn.json").write_text(text + "\n", "utf-8")
+    return drawn, passed, open_
 
 
 if __name__ == "__main__":
-    order(*sys.argv[2:4]) if sys.argv[1] == "order" else pick()
+    {"order": order, "pick": pick, "lot": lot}[sys.argv[1]](*sys.argv[2:4])

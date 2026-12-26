@@ -27,7 +27,8 @@ def main():
     for kind, rows in json.loads((DATA / "drawn.json").read_text("utf-8"))["drawn"].items():
         for row in rows:
             wanted.setdefault(row["project"], {})[row["cls"]] = {**row, "kind": kind}
-    chosen = json.loads((DATA / "chosen.json").read_text("utf-8"))["chosen"]
+    lists = [DATA / "chosen.json", *sorted(DATA.glob("more?.json"))]  # the 60, and the lots of the round
+    chosen = [p for file in lists for p in json.loads(file.read_text("utf-8"))["chosen"]]
     found = []
     for project in [p for p in chosen if p["project"] in wanted][shard::shards]:
         name = project["project"]
