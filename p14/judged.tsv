@@ -1,0 +1,54 @@
+chargebee.api_error.OperationFailedError	yes	chargebee/http_request.py:367
+together._response.MissingStreamClassError	yes	together/_response.py:172
+whoosh.index.IndexVersionError	yes	whoosh/index.py:648
+perplexity._response.MissingStreamClassError	yes	perplexity/_response.py:173
+crewai_tools.tools.brightdata_tool.brightdata_dataset.BrightDataDatasetToolException	yes	crewai_tools/tools/brightdata_tool/brightdata_dataset.py:508
+nebius.aio.request.RequestIsCancelledError	yes	nebius/aio/request.py:664
+dataclass_wizard.v0.errors.ExtraData	no	named only in lines that are commented out (v0/environ/wizard.py:329 and 330), nothing raises it
+opensandbox.api.lifecycle.errors.UnexpectedStatus	yes	opensandbox/api/lifecycle/api/credential_vault/get_egress_signing_jwk.py:67
+vercel.sandbox._internal.errors.SandboxFilesystemCommandError	yes	vercel/sandbox/_internal/service.py:1038
+sky.exceptions.ProvisionPrechecksError	yes	sky/jobs/controller.py:1153
+hogland._errors.ValidationError	yes	hogland/_errors.py:77
+perplexity.APIConnectionError	yes	perplexity/_base_client.py:1046
+hogland._errors.ServerError	yes	hogland/_errors.py:77
+posthoganalytics.emails.EmailError	yes	posthoganalytics/emails.py:953
+soda_core.common.exceptions.ContractNotFoundException	yes	soda_core/common/soda_cloud.py:1657
+dataclass_wizard.errors.ExtraData	no	nothing in the package names it but its own definition
+sky.exceptions.AWSAzFetchingError	yes	sky/catalog/data_fetchers/fetch_aws.py:169
+dvc_objects.fs.errors.RemoteMissingDepsError	yes	dvc_objects/fs/base.py:280
+microsoft_agents.hosting.core.activity_handler._InvokeResponseException	yes	microsoft_agents/hosting/core/activity_handler.py:502
+crewai_core.platform_apps.UnresolvedPlatformAppsWarning	no	nothing in the package gives or raises it, crewai does
+gribapi.errors.InvalidGribError	yes	gribapi/errors.py:387
+triad.exceptions.NoneArgumentError	yes	triad/utils/assertion.py:61
+bumpversion.exceptions.MercurialDoesNotSupportSignedTagsException	yes	bumpversion/vcs.py:173
+opensandbox.exceptions.sandbox.SandboxConnectionException	yes	opensandbox/adapters/converter/exception_converter.py:111
+sky.exceptions.ExecutionRetryableError	yes	sky/backends/cloud_vm_ray_backend.py:3717
+nebius.aio.service_descriptor.NoMethodsInServiceError	yes	nebius/aio/service_descriptor.py:144
+eventlet.green.http.client.RemoteDisconnected	yes	eventlet/green/http/client.py:320
+together.APITimeoutError	yes	together/_base_client.py:1030
+posthoganalytics.feature_flags.InconclusiveMatchError	yes	posthoganalytics/_feature_flags_v2.py:1622
+sky.exceptions.ServerTemporarilyUnavailableError	yes	sky/server/rest.py:276
+simple_parsing.conflicts.ConflictResolutionError	yes	simple_parsing/conflicts.py:95
+pymarkdown.api.PyMarkdownApiArgumentException	yes	pymarkdown/api.py:762
+kagglehub.exceptions.UnauthenticatedError	yes	kagglehub/auth.py:163
+agent_framework.exceptions.SettingNotFoundError	yes	agent_framework/_settings.py:393
+opensandbox.exceptions.sandbox.PoolDestroyIncompleteException	yes	opensandbox/pool_manager.py:114
+pymarkdown.general.bad_tokenization_error.BadTokenizationError	yes	pymarkdown/file_scan_helper.py:302
+gribapi.errors.ConceptNoMatchError	yes	gribapi/errors.py:387
+eventlet.green.http.client.BadStatusLine	yes	eventlet/green/http/client.py:333
+soda_core.common.exceptions.ContractParserException	yes	soda_core/contracts/impl/contract_yaml.py:252
+posthoganalytics.feature_flags._DeferredRegex	yes	posthoganalytics/feature_flags.py:1699
+nab_resolver.errors.ResolutionError	yes	nab_resolver/_search/report.py:67
+lit.ShellEnvironment.InternalShellError	yes	lit/InprocBuiltins.py:24
+nab_provider.errors.OverrideConflictError	yes	nab_provider/provider.py:1394
+vercel.sandbox._internal.errors.SandboxResponseError	yes	vercel/sandbox/_internal/api_client.py:614
+nebius.aio.service_error.RequestError	yes	nebius/aio/request.py:781
+nab.config.errors.SourceConfigError	yes	nab/_run.py:352
+zenpy.lib.exception.RecordNotFoundException	yes	zenpy/lib/api.py:392
+nab_provider.errors.UnsupportedSdistError	yes	nab_provider/_provider/build_remote.py:70
+sky.exceptions.ClusterNotUpError	yes	sky/backends/backend_utils.py:4407
+nab_resolver.errors.ResolutionTerminatedError	no	only its subclasses are raised, nothing makes it itself
+nebius.aio.request.RequestIsSentError	yes	nebius/aio/request.py:591
+nab_provider.yanked.search._AdmissionRequiredError	yes	nab_provider/yanked/search.py:220
+agent_framework._harness._loop_budget.AgentLoopBudgetTimeoutError	yes	agent_framework/_harness/_loop.py:833
+nab_project._build.errors.BuildBackendError	yes	nab_project/_build/metadata.py:31

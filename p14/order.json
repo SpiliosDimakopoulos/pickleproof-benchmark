@@ -1,0 +1,1962 @@
+{
+ "crash": [
+  {
+   "project": "chargebee",
+   "cls": "chargebee.api_error.OperationFailedError",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together._response.MissingStreamClassError",
+   "carries": {}
+  },
+  {
+   "project": "whoosh",
+   "cls": "whoosh.index.IndexVersionError",
+   "carries": {}
+  },
+  {
+   "project": "perplexityai",
+   "cls": "perplexity._response.MissingStreamClassError",
+   "carries": {}
+  },
+  {
+   "project": "crewai-tools",
+   "cls": "crewai_tools.tools.brightdata_tool.brightdata_dataset.BrightDataDatasetToolException",
+   "carries": {}
+  },
+  {
+   "project": "nebius",
+   "cls": "nebius.aio.request.RequestIsCancelledError",
+   "carries": {}
+  },
+  {
+   "project": "dataclass-wizard",
+   "cls": "dataclass_wizard.v0.errors.ExtraData",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.api.lifecycle.errors.UnexpectedStatus",
+   "carries": {}
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.errors.SandboxFilesystemCommandError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.ProvisionPrechecksError",
+   "carries": {}
+  },
+  {
+   "project": "posthog-hogland",
+   "cls": "hogland._errors.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "perplexityai",
+   "cls": "perplexity.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "posthog-hogland",
+   "cls": "hogland._errors.ServerError",
+   "carries": {}
+  },
+  {
+   "project": "posthoganalytics",
+   "cls": "posthoganalytics.emails.EmailError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.ContractNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "dataclass-wizard",
+   "cls": "dataclass_wizard.errors.ExtraData",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.AWSAzFetchingError",
+   "carries": {}
+  },
+  {
+   "project": "dvc-objects",
+   "cls": "dvc_objects.fs.errors.RemoteMissingDepsError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.provision.mithril.utils.MithrilHttpError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.FetchClusterInfoError",
+   "carries": {}
+  },
+  {
+   "project": "microsoft-agents-hosting-core",
+   "cls": "microsoft_agents.hosting.core.activity_handler._InvokeResponseException",
+   "carries": {}
+  },
+  {
+   "project": "crewai-core",
+   "cls": "crewai_core.platform_apps.UnresolvedPlatformAppsWarning",
+   "carries": {}
+  },
+  {
+   "project": "nebius",
+   "cls": "nebius.aio.request.RequestIsSentError",
+   "carries": {}
+  },
+  {
+   "project": "nab-provider",
+   "cls": "nab_provider.yanked.search._AdmissionRequiredError",
+   "carries": {}
+  },
+  {
+   "project": "perplexityai",
+   "cls": "perplexity._response.StreamAlreadyConsumed",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework._harness._loop_budget.AgentLoopBudgetTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "chargebee",
+   "cls": "chargebee.api_error.PaymentError",
+   "carries": {}
+  },
+  {
+   "project": "perplexityai",
+   "cls": "perplexity.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.errors.SandboxStreamError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.ContractFetchFailedException",
+   "carries": {}
+  },
+  {
+   "project": "aiodocker",
+   "cls": "aiodocker.exceptions.DockerContainerError",
+   "carries": {}
+  },
+  {
+   "project": "dataclass-wizard",
+   "cls": "dataclass_wizard.errors.InvalidConditionError",
+   "carries": {}
+  },
+  {
+   "project": "dataclass-wizard",
+   "cls": "dataclass_wizard.v0.errors.InvalidConditionError",
+   "carries": {}
+  },
+  {
+   "project": "perplexityai",
+   "cls": "perplexity.APIError",
+   "carries": {}
+  },
+  {
+   "project": "nab",
+   "cls": "nab._cli.parse.UsageError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework._workflows._validation.TypeCompatibilityError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.jobs.recovery_strategy._LaunchRequestParked",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "posthog-hogland",
+   "cls": "hogland._errors.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.lib.cli.utils._project_scope.ProjectScopeSwitched",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.DatasetQueryException",
+   "carries": {}
+  },
+  {
+   "project": "nebius",
+   "cls": "nebius.base.options.WrongTypeError",
+   "carries": {}
+  },
+  {
+   "project": "nebius",
+   "cls": "nebius.aio.token.renewable.IsStoppedError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.DataSourceNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "dvc-objects",
+   "cls": "dvc_objects.fs.base.LinkError",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "perplexityai",
+   "cls": "perplexity.APIResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "posthoganalytics",
+   "cls": "posthoganalytics.ai.evaluations._errors.EvaluationAPIError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework._tools._FunctionArgumentsChangedAfterApproval",
+   "carries": {}
+  },
+  {
+   "project": "posthog-hogland",
+   "cls": "hogland._errors.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.adaptors.verda.VerdaException",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.APIError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.errors.SandboxPathNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.errors.SandboxDriveApiError",
+   "carries": {}
+  },
+  {
+   "project": "mcp-atlassian",
+   "cls": "mcp_atlassian.utils.media.AttachmentTooLargeError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.provision.slurm.instance._Refusal",
+   "carries": {}
+  },
+  {
+   "project": "posthog-hogland",
+   "cls": "hogland._errors.APIError",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.APIResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "posthog-hogland",
+   "cls": "hogland._errors.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "aiodocker",
+   "cls": "aiodocker.exceptions.DockerError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.ResultsRejectedBySodaCloudException",
+   "carries": {}
+  },
+  {
+   "project": "m3u8",
+   "cls": "m3u8.version_matching_rules.VersionMatchingError",
+   "carries": {}
+  },
+  {
+   "project": "nebius",
+   "cls": "nebius.aio.request.RequestSentNoCallError",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.errors.SandboxStdinError",
+   "carries": {}
+  },
+  {
+   "project": "posthog-hogland",
+   "cls": "hogland._errors.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.errors.SandboxTerminalStateError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.service._SandboxTerminalState",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.CommandFailureException",
+   "carries": {}
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.process_stdin._RequestFailed",
+   "carries": {}
+  },
+  {
+   "project": "posthoganalytics",
+   "cls": "posthoganalytics._feature_flags_v2._Halt",
+   "carries": {}
+  },
+  {
+   "project": "perplexityai",
+   "cls": "perplexity.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.CommandError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework._workflows._functional.WorkflowInterrupted",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.api.diagnostic.errors.UnexpectedStatus",
+   "carries": {}
+  },
+  {
+   "project": "perplexityai",
+   "cls": "perplexity.UnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "ajsonrpc",
+   "cls": "ajsonrpc.core.JSONRPC20DispatchException",
+   "carries": {}
+  },
+  {
+   "project": "nebius",
+   "cls": "nebius.base.fieldmask_parser.TooComplexError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.DatasetNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "posthoganalytics",
+   "cls": "posthoganalytics.capture_send.CaptureError",
+   "carries": {}
+  },
+  {
+   "project": "posthoganalytics",
+   "cls": "posthoganalytics._feature_flags_v2._Rejected",
+   "carries": {}
+  },
+  {
+   "project": "chargebee",
+   "cls": "chargebee.api_error.APIError",
+   "carries": {}
+  },
+  {
+   "project": "adagio",
+   "cls": "adagio.exceptions.DependencyNotDefinedError",
+   "carries": {}
+  },
+  {
+   "project": "build123d",
+   "cls": "build123d.geometry.NotAllLocationLikeError",
+   "carries": {}
+  },
+  {
+   "project": "posthog-hogland",
+   "cls": "hogland._errors.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.provision.kubernetes.config.InvalidNamespaceError",
+   "carries": {}
+  },
+  {
+   "project": "dataclass-wizard",
+   "cls": "dataclass_wizard.v0.errors.RecursiveClassError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.KubernetesValidationError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.SodaCloudRequestException",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.UnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.PoolRefusedError",
+   "carries": {}
+  },
+  {
+   "project": "perplexityai",
+   "cls": "perplexity.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.errors.SandboxUploadSizeMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "simple-parsing",
+   "cls": "simple_parsing.helpers.hparams.hparam.ValueOutsidePriorException",
+   "carries": {}
+  },
+  {
+   "project": "molecule",
+   "cls": "molecule.exceptions.ImmediateExit",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.APIStatusError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.errors.SandboxFilesystemWriteError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.CloudError",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.api.execd.errors.UnexpectedStatus",
+   "carries": {}
+  },
+  {
+   "project": "perplexityai",
+   "cls": "perplexity.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "dataclass-wizard",
+   "cls": "dataclass_wizard.v0.errors.MissingData",
+   "carries": {}
+  },
+  {
+   "project": "perplexityai",
+   "cls": "perplexity.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework._workflows._validation.WorkflowValidationError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.api_client._RunProcessInterrupted",
+   "carries": {}
+  },
+  {
+   "project": "nab-provider",
+   "cls": "nab_provider.errors.YankAdmissionRequiredError",
+   "carries": {}
+  },
+  {
+   "project": "nebius",
+   "cls": "nebius.base.fieldmask_parser.ContextedParseError",
+   "carries": {}
+  },
+  {
+   "project": "nab-provider",
+   "cls": "nab_provider.yanked.search._ReleaseSelection",
+   "carries": {}
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.errors.SandboxApiError",
+   "carries": {}
+  },
+  {
+   "project": "posthoganalytics",
+   "cls": "posthoganalytics.request.APIError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.UserIdConflictError",
+   "carries": {}
+  },
+  {
+   "project": "dataclass-wizard",
+   "cls": "dataclass_wizard.errors.ParseError",
+   "carries": {}
+  },
+  {
+   "project": "chargebee",
+   "cls": "chargebee.api_error.UbbBatchIngestionInvalidRequestError",
+   "carries": {}
+  },
+  {
+   "project": "perplexityai",
+   "cls": "perplexity.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "nebius",
+   "cls": "nebius.aio.token.exchangeable.UnsupportedResponseError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.errors.SandboxCleanupError",
+   "carries": {}
+  },
+  {
+   "project": "perplexityai",
+   "cls": "perplexity.APIStatusError",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together._response.StreamAlreadyConsumed",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.api.egress.errors.UnexpectedStatus",
+   "carries": {}
+  },
+  {
+   "project": "nab-project",
+   "cls": "nab_project._build.env.requirements._WheelRequiresPythonError",
+   "carries": {}
+  },
+  {
+   "project": "perplexityai",
+   "cls": "perplexity.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "chargebee",
+   "cls": "chargebee.api_error.InvalidRequestError",
+   "carries": {}
+  },
+  {
+   "project": "simple-parsing",
+   "cls": "simple_parsing.helpers.serialization.decoding.UnsafeCastingWarning",
+   "carries": {}
+  },
+  {
+   "project": "dataclass-wizard",
+   "cls": "dataclass_wizard.v0.errors.ParseError",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "dataclass-wizard",
+   "cls": "dataclass_wizard.errors.MissingData",
+   "carries": {}
+  }
+ ],
+ "fine": [
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.InvalidGribError",
+   "carries": {}
+  },
+  {
+   "project": "triad",
+   "cls": "triad.exceptions.NoneArgumentError",
+   "carries": {}
+  },
+  {
+   "project": "bump2version",
+   "cls": "bumpversion.exceptions.MercurialDoesNotSupportSignedTagsException",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.SandboxConnectionException",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.ExecutionRetryableError",
+   "carries": {}
+  },
+  {
+   "project": "nebius",
+   "cls": "nebius.aio.service_descriptor.NoMethodsInServiceError",
+   "carries": {}
+  },
+  {
+   "project": "eventlet",
+   "cls": "eventlet.green.http.client.RemoteDisconnected",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.APITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "posthoganalytics",
+   "cls": "posthoganalytics.feature_flags.InconclusiveMatchError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.ServerTemporarilyUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "simple-parsing",
+   "cls": "simple_parsing.conflicts.ConflictResolutionError",
+   "carries": {}
+  },
+  {
+   "project": "pymarkdownlnt",
+   "cls": "pymarkdown.api.PyMarkdownApiArgumentException",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.adaptors.runpod.RunPodRestError",
+   "carries": {}
+  },
+  {
+   "project": "kagglehub",
+   "cls": "kagglehub.exceptions.UnauthenticatedError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.SettingNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.PoolDestroyIncompleteException",
+   "carries": {}
+  },
+  {
+   "project": "pymarkdownlnt",
+   "cls": "pymarkdown.general.bad_tokenization_error.BadTokenizationError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.ConceptNoMatchError",
+   "carries": {}
+  },
+  {
+   "project": "eventlet",
+   "cls": "eventlet.green.http.client.BadStatusLine",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.BufferTooSmallError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.InvalidIteratorError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.ContractParserException",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.provision.kubernetes.config.KubernetesError",
+   "carries": {}
+  },
+  {
+   "project": "posthoganalytics",
+   "cls": "posthoganalytics.feature_flags._DeferredRegex",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.MessageTooLargeError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.ChatClientException",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework._agent_hooks._AgentHooksWriteBackError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.SwitchNoMatchError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.ScanExecutionFailedException",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.InvalidDatasetQualifiedNameException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.InternalArrayTooSmallError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.HashArrayNoMatchError",
+   "carries": {}
+  },
+  {
+   "project": "eventlet",
+   "cls": "eventlet.green.http.client.IncompleteRead",
+   "carries": {}
+  },
+  {
+   "project": "ocp-gordon",
+   "cls": "ocp_gordon.internal.error.error",
+   "carries": {}
+  },
+  {
+   "project": "faststream",
+   "cls": "faststream.exceptions.RejectMessage",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.InvalidArgumentException",
+   "carries": {}
+  },
+  {
+   "project": "perplexityai",
+   "cls": "perplexity.APITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.ArrayTooSmallError",
+   "carries": {}
+  },
+  {
+   "project": "pymarkdownlnt",
+   "cls": "pymarkdown.api.PyMarkdownApiException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.UnsupportedEditionError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.FunctionNotImplementedError",
+   "carries": {}
+  },
+  {
+   "project": "eventlet",
+   "cls": "eventlet.dagpool.PropagateError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.WorkflowConvergenceException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.WrongGridError",
+   "carries": {}
+  },
+  {
+   "project": "faststream",
+   "cls": "faststream.exceptions.NackMessage",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.ChatClientInvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.GribInternalError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.ConstantFieldError",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.SandboxReadyTimeoutException",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.IntegrationInvalidAuthException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.WrongStepUnitError",
+   "carries": {}
+  },
+  {
+   "project": "aiodocker",
+   "cls": "aiodocker.exceptions.DockerContextTLSError",
+   "carries": {}
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.errors.SandboxDriveResponseError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.ReadOnlyError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.FileNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "triad",
+   "cls": "triad.collections.schema.SchemaError",
+   "carries": {}
+  },
+  {
+   "project": "bump2version",
+   "cls": "bumpversion.exceptions.WorkingDirectoryIsDirtyException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.EndError",
+   "carries": {}
+  },
+  {
+   "project": "faststream",
+   "cls": "faststream.exceptions.StartupValidationError",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.lib.utils.files.InvalidFileFormatError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.AgentFrameworkException",
+   "carries": {}
+  },
+  {
+   "project": "pymarkdownlnt",
+   "cls": "pymarkdown.api.PyMarkdownApiNoFilesFoundException",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.PoolDestroyedException",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.lib.realtime._exceptions.RealtimeBufferOverflowError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.WrongTypeError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.contracts.contract_verification.SodaException",
+   "carries": {}
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.log_stream._TruncatedStreamError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.EncodingError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.KubeAPIUnreachableError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.WrongLengthError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.InvalidContractException",
+   "carries": {}
+  },
+  {
+   "project": "eventlet",
+   "cls": "eventlet.green.http.client.UnknownProtocol",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.resolver_auth.verifier.VerifyError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.NullIndexError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.DataSourceConnectionException",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.PoolNotRunningException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.DifferentEditionError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.ChatClientContentFilterException",
+   "carries": {}
+  },
+  {
+   "project": "alibabacloud-tea-openapi",
+   "cls": "alibabacloud_tea_openapi.exceptions._client.ClientException",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.ExtensionException",
+   "carries": {}
+  },
+  {
+   "project": "faststream",
+   "cls": "faststream.exceptions.AckMessage",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.EndOfFileError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.ValueDifferentError",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.lib.realtime._exceptions.RealtimeConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "molecule",
+   "cls": "molecule.exceptions.MoleculeError",
+   "carries": {}
+  },
+  {
+   "project": "nebius",
+   "cls": "nebius.aio.service_descriptor.NotATrueCallError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.ResourcesUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.KeyValueNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.PoolEmptyException",
+   "carries": {}
+  },
+  {
+   "project": "microsoft-agents-hosting-core",
+   "cls": "microsoft_agents.hosting.core.app.app_error.ApplicationError",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.SandboxUnhealthyException",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.server.auth.impersonation.Refused",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.ResponseInvalidatedException",
+   "carries": {}
+  },
+  {
+   "project": "kagglehub",
+   "cls": "kagglehub.exceptions.BackendError",
+   "carries": {}
+  },
+  {
+   "project": "mcp-atlassian",
+   "cls": "mcp_atlassian.utils.http._DecodeStoppedError",
+   "carries": {}
+  },
+  {
+   "project": "bump2version",
+   "cls": "bumpversion.exceptions.MissingValueForSerializationException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.CodeNotFoundInTableError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.AgentInvalidAuthException",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.provision.primeintellect.utils.PrimeintellectAPIError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.ChatClientInvalidResponseException",
+   "carries": {}
+  },
+  {
+   "project": "alibabacloud-tea-openapi",
+   "cls": "alibabacloud_tea_openapi.exceptions._throttling.ThrottlingException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.MessageEndNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "triad",
+   "cls": "triad.exceptions.InvalidOperationError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.UnderflowError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.IntegrationInvalidResponseException",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework._agent_hooks._ToolSeamBlockFailure",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.ToolExecutionException",
+   "carries": {}
+  },
+  {
+   "project": "adagio",
+   "cls": "adagio.exceptions.AbortedError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.AttributeClashError",
+   "carries": {}
+  },
+  {
+   "project": "kagglehub",
+   "cls": "kagglehub.exceptions.ColabHTTPError",
+   "carries": {}
+  },
+  {
+   "project": "alibabacloud-tea-openapi",
+   "cls": "alibabacloud_tea_openapi.exceptions._server.ServerException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.MessageInvalidError",
+   "carries": {}
+  },
+  {
+   "project": "molecule",
+   "cls": "molecule.exceptions.ConfigLoadError",
+   "carries": {}
+  },
+  {
+   "project": "pymarkdownlnt",
+   "cls": "pymarkdown.general.parser_logger.ParserLoggerException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.OutOfAreaError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.InvalidDataSourceConfigurationException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.NoValuesError",
+   "carries": {}
+  },
+  {
+   "project": "simple-parsing",
+   "cls": "simple_parsing.utils.InconsistentArgumentError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.CorruptedIndexError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.SodaCloudException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.RuntimeError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.FunctionalityNotEnabledError",
+   "carries": {}
+  },
+  {
+   "project": "pymarkdownlnt",
+   "cls": "pymarkdown.plugins.plugin_one.PluginTestException",
+   "carries": {}
+  },
+  {
+   "project": "unearth",
+   "cls": "unearth.errors.HashMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.DecodingError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.MissingBufrEntryError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework._middleware.MiddlewareFailure",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework._middleware.MiddlewareTermination",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.StringTooSmallError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.WorkflowCheckpointException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.MissingKeyError",
+   "carries": {}
+  },
+  {
+   "project": "lit",
+   "cls": "lit.TestRunner.ScriptFatal",
+   "carries": {}
+  },
+  {
+   "project": "eventlet",
+   "cls": "eventlet.websocket.BadRequest",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.SandboxWakeTimeoutException",
+   "carries": {}
+  },
+  {
+   "project": "crewai-cli",
+   "cls": "crewai_cli.experimental.eval_crew.EvaluationStoppedError",
+   "carries": {}
+  },
+  {
+   "project": "pymarkdownlnt",
+   "cls": "pymarkdown.api.PyMarkdownApiNotSupportedException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.AttributeNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "eventlet",
+   "cls": "eventlet.websocket.FailedConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.WrongConversionError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.contracts.check_selector.CheckSelectorParseException",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.provision.fluidstack.fluidstack_utils.FluidstackAPIError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework._tools._FunctionArgumentValidationError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework._evaluation.EvalNotPassedError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.WrongBitmapSizeError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.WrongStepError",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.InvalidArgumentException",
+   "carries": {}
+  },
+  {
+   "project": "kagglehub",
+   "cls": "kagglehub.exceptions.KaggleApiHTTPError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.ToolException",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.MiddlewareException",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.AgentException",
+   "carries": {}
+  },
+  {
+   "project": "faststream",
+   "cls": "faststream.exceptions.ContextError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.IntegrationException",
+   "carries": {}
+  },
+  {
+   "project": "aiodocker",
+   "cls": "aiodocker.exceptions.DockerContextError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.InvalidFileError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.ValueCannotBeMissingError",
+   "carries": {}
+  },
+  {
+   "project": "aiodocker",
+   "cls": "aiodocker.exceptions.DockerContextInvalidError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.WorkflowException",
+   "carries": {}
+  },
+  {
+   "project": "molecule",
+   "cls": "molecule.interpolation.InvalidInterpolation",
+   "carries": {}
+  },
+  {
+   "project": "posthoganalytics",
+   "cls": "posthoganalytics.request.QuotaLimitError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.ContentError",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.PoolAcquireFailedException",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.IntegrationContentFilterException",
+   "carries": {}
+  },
+  {
+   "project": "m3u8",
+   "cls": "m3u8.parser.ParseError",
+   "carries": {}
+  },
+  {
+   "project": "aiodocker",
+   "cls": "aiodocker.exceptions.DockerStreamError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.NoMoreInSetError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.WorkspaceAmbiguousError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.TooManyAttributesError",
+   "carries": {}
+  },
+  {
+   "project": "bump2version",
+   "cls": "bumpversion.exceptions.IncompleteVersionRepresentationException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.InvalidKeyValueError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.ChatClientInvalidAuthException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.GeocalculusError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.MessageMalformedError",
+   "carries": {}
+  },
+  {
+   "project": "posthoganalytics",
+   "cls": "posthoganalytics.ai.prompts.PromptFetchError",
+   "carries": {}
+  },
+  {
+   "project": "alibabacloud-tea-openapi",
+   "cls": "alibabacloud_tea_openapi.exceptions._alibaba_cloud.AlibabaCloudException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.MemoryAllocationError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.InvalidTypeError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.AgentInvalidResponseException",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.PoolStateStoreUnavailableException",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.provision.yotta.yotta_utils.YottaAPIError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.IOProblemError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.WorkflowRunnerException",
+   "carries": {}
+  },
+  {
+   "project": "pymarkdownlnt",
+   "cls": "pymarkdown.extensions.extension_one.ExceptionTestException",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.SodaCoreException",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.AgentContentFilterException",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.SandboxTimeoutException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.InvalidKeysIteratorError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.InvalidSodaCloudConfigurationException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.NullPointerError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.IntegrationInitializationError",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.provision.primeintellect.utils.PrimeintellectResourcesUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.InternalError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.UnsupportedSqlStatementError",
+   "carries": {}
+  },
+  {
+   "project": "molecule",
+   "cls": "molecule.exceptions.ScenarioFailureError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.AdditionItemMismatch",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.IntegrationInvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.templates.websocket_proxy._RedirectTargetFailed",
+   "carries": {}
+  },
+  {
+   "project": "nab-index",
+   "cls": "nab_index.errors.SerializationMismatchError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.InvalidArgumentError",
+   "carries": {}
+  },
+  {
+   "project": "pymarkdownlnt",
+   "cls": "pymarkdown.plugin_manager.bad_plugin_fix_error.BadPluginFixError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.PrematureEndOfFileError",
+   "carries": {}
+  },
+  {
+   "project": "posthoganalytics",
+   "cls": "posthoganalytics.feature_flags.RequiresServerEvaluation",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.InvalidIndexError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.OutOfRangeError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.NullHandleError",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.AgentInvalidRequestException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.InvalidNearestError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.SodaCloudAuthenticationFailedException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.InvalidOrderByError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.EndOfIndexError",
+   "carries": {}
+  },
+  {
+   "project": "lit",
+   "cls": "lit.TestRunner.TestUpdaterException",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.YamlParserException",
+   "carries": {}
+  },
+  {
+   "project": "whoosh",
+   "cls": "whoosh.qparser.common.QueryParserError",
+   "carries": {}
+  },
+  {
+   "project": "together",
+   "cls": "together.lib.realtime._exceptions.RealtimeSessionError",
+   "carries": {}
+  },
+  {
+   "project": "soda-core",
+   "cls": "soda_core.common.exceptions.FailedContractSkeletonGenerationException",
+   "carries": {}
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework._workflows._validation.GraphConnectivityError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.NoDefinitionsError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.InvalidBitsPerValueError",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.WrongArraySizeError",
+   "carries": {}
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.SandboxException",
+   "carries": {}
+  },
+  {
+   "project": "eccodes",
+   "cls": "gribapi.errors.InvalidSectionNumberError",
+   "carries": {}
+  }
+ ],
+ "carries": [
+  {
+   "project": "nab-resolver",
+   "cls": "nab_resolver.errors.ResolutionError",
+   "carries": {
+    "args (message)": "of type DiagnosticMessage",
+    "incompatibility": "of type Incompatibility",
+    "unavailable_ranges": "of type RangeProtocol"
+   }
+  },
+  {
+   "project": "lit",
+   "cls": "lit.ShellEnvironment.InternalShellError",
+   "carries": {
+    "command": "an object, its .redirects is used"
+   }
+  },
+  {
+   "project": "nab-provider",
+   "cls": "nab_provider.errors.OverrideConflictError",
+   "carries": {
+    "args": "of type DiagnosticMessage"
+   }
+  },
+  {
+   "project": "vercel-sandbox",
+   "cls": "vercel.sandbox._internal.errors.SandboxResponseError",
+   "carries": {
+    "data": "an object, its .id is used"
+   }
+  },
+  {
+   "project": "nebius",
+   "cls": "nebius.aio.service_error.RequestError",
+   "carries": {
+    "status": "of type RequestStatusExtended"
+   }
+  },
+  {
+   "project": "nab",
+   "cls": "nab.config.errors.SourceConfigError",
+   "carries": {
+    "args": "of type DiagnosticMessage"
+   }
+  },
+  {
+   "project": "zenpy",
+   "cls": "zenpy.lib.exception.RecordNotFoundException",
+   "carries": {
+    "response": "an object, its .status_code is used"
+   }
+  },
+  {
+   "project": "nab-provider",
+   "cls": "nab_provider.errors.UnsupportedSdistError",
+   "carries": {
+    "args": "of type DiagnosticMessage"
+   }
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.ClusterNotUpError",
+   "carries": {
+    "handle": "of type ResourceHandle"
+   }
+  },
+  {
+   "project": "nab-resolver",
+   "cls": "nab_resolver.errors.ResolutionTerminatedError",
+   "carries": {
+    "args (message)": "of type DiagnosticMessage",
+    "incompatibility": "of type Incompatibility",
+    "unavailable_ranges": "of type RangeProtocol"
+   }
+  },
+  {
+   "project": "nab-project",
+   "cls": "nab_project._build.errors.BuildBackendError",
+   "carries": {
+    "args": "of type DiagnosticMessage"
+   }
+  },
+  {
+   "project": "zenpy",
+   "cls": "zenpy.lib.exception.SearchResponseLimitExceeded",
+   "carries": {
+    "response": "an object, its .status_code is used"
+   }
+  },
+  {
+   "project": "skypilot",
+   "cls": "sky.exceptions.ExecutionPausedError",
+   "carries": {
+    "continue_condition": "of type LockAcquirableCondition"
+   }
+  },
+  {
+   "project": "nab-project",
+   "cls": "nab_project.project_input.workspace.WorkspaceDiscoveryError",
+   "carries": {
+    "args": "of type DiagnosticMessage"
+   }
+  },
+  {
+   "project": "zenpy",
+   "cls": "zenpy.lib.exception.TooManyValuesException",
+   "carries": {
+    "response": "an object, its .status_code is used"
+   }
+  },
+  {
+   "project": "nab-project",
+   "cls": "nab_project.lockfile.errors.MissingSdistError",
+   "carries": {
+    "args": "of type DiagnosticMessage"
+   }
+  },
+  {
+   "project": "nab-resolver",
+   "cls": "nab_resolver.errors.ResolutionLimitError",
+   "carries": {
+    "args (message)": "of type DiagnosticMessage"
+   }
+  },
+  {
+   "project": "eventlet",
+   "cls": "eventlet.timeout.Timeout",
+   "carries": {
+    "seconds": "an object, its .cancel is used"
+   }
+  },
+  {
+   "project": "zenpy",
+   "cls": "zenpy.lib.exception.APIException",
+   "carries": {
+    "response": "an object, its .status_code is used"
+   }
+  },
+  {
+   "project": "nab-resolver",
+   "cls": "nab_resolver.errors.ResolutionStalledError",
+   "carries": {
+    "args (message)": "of type DiagnosticMessage",
+    "incompatibility": "of type Incompatibility"
+   }
+  },
+  {
+   "project": "agent-framework-core",
+   "cls": "agent_framework.exceptions.UserInputRequiredException",
+   "carries": {
+    "contents": "an object, its .type is used"
+   }
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.SandboxApiException",
+   "carries": {
+    "error": "of type SandboxError"
+   }
+  },
+  {
+   "project": "pyvirtualdisplay",
+   "cls": "pyvirtualdisplay.abstractdisplay.XStartError",
+   "carries": {
+    "args": "the AbstractDisplay itself"
+   }
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.SandboxRateLimitException",
+   "carries": {
+    "error": "of type SandboxError"
+   }
+  },
+  {
+   "project": "build123d",
+   "cls": "build123d.topology.three_d.DraftAngleError",
+   "carries": {
+    "face": "an object, its .geom_type is used"
+   }
+  },
+  {
+   "project": "nab",
+   "cls": "nab.config.errors.CliTableError",
+   "carries": {
+    "args": "of type DiagnosticMessage"
+   }
+  },
+  {
+   "project": "nab-resolver",
+   "cls": "nab_resolver.errors.ResolutionInvariantError",
+   "carries": {
+    "args (message)": "of type DiagnosticMessage",
+    "incompatibility": "of type Incompatibility"
+   }
+  },
+  {
+   "project": "opensandbox",
+   "cls": "opensandbox.exceptions.sandbox.SandboxInternalException",
+   "carries": {
+    "error": "of type SandboxError"
+   }
+  },
+  {
+   "project": "nab-provider",
+   "cls": "nab_provider.sources.vcs_admission.UnsupportedVcsError",
+   "carries": {
+    "args": "of type DiagnosticMessage"
+   }
+  }
+ ]
+}

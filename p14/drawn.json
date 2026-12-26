@@ -1,0 +1,293 @@
+{
+ "drawn": {
+  "crash": [
+   {
+    "project": "chargebee",
+    "cls": "chargebee.api_error.OperationFailedError",
+    "carries": {}
+   },
+   {
+    "project": "together",
+    "cls": "together._response.MissingStreamClassError",
+    "carries": {}
+   },
+   {
+    "project": "whoosh",
+    "cls": "whoosh.index.IndexVersionError",
+    "carries": {}
+   },
+   {
+    "project": "perplexityai",
+    "cls": "perplexity._response.MissingStreamClassError",
+    "carries": {}
+   },
+   {
+    "project": "crewai-tools",
+    "cls": "crewai_tools.tools.brightdata_tool.brightdata_dataset.BrightDataDatasetToolException",
+    "carries": {}
+   },
+   {
+    "project": "nebius",
+    "cls": "nebius.aio.request.RequestIsCancelledError",
+    "carries": {}
+   },
+   {
+    "project": "opensandbox",
+    "cls": "opensandbox.api.lifecycle.errors.UnexpectedStatus",
+    "carries": {}
+   },
+   {
+    "project": "vercel-sandbox",
+    "cls": "vercel.sandbox._internal.errors.SandboxFilesystemCommandError",
+    "carries": {}
+   },
+   {
+    "project": "skypilot",
+    "cls": "sky.exceptions.ProvisionPrechecksError",
+    "carries": {}
+   },
+   {
+    "project": "posthog-hogland",
+    "cls": "hogland._errors.ValidationError",
+    "carries": {}
+   },
+   {
+    "project": "perplexityai",
+    "cls": "perplexity.APIConnectionError",
+    "carries": {}
+   },
+   {
+    "project": "posthog-hogland",
+    "cls": "hogland._errors.ServerError",
+    "carries": {}
+   },
+   {
+    "project": "posthoganalytics",
+    "cls": "posthoganalytics.emails.EmailError",
+    "carries": {}
+   },
+   {
+    "project": "soda-core",
+    "cls": "soda_core.common.exceptions.ContractNotFoundException",
+    "carries": {}
+   },
+   {
+    "project": "skypilot",
+    "cls": "sky.exceptions.AWSAzFetchingError",
+    "carries": {}
+   },
+   {
+    "project": "dvc-objects",
+    "cls": "dvc_objects.fs.errors.RemoteMissingDepsError",
+    "carries": {}
+   },
+   {
+    "project": "microsoft-agents-hosting-core",
+    "cls": "microsoft_agents.hosting.core.activity_handler._InvokeResponseException",
+    "carries": {}
+   },
+   {
+    "project": "nebius",
+    "cls": "nebius.aio.request.RequestIsSentError",
+    "carries": {}
+   },
+   {
+    "project": "nab-provider",
+    "cls": "nab_provider.yanked.search._AdmissionRequiredError",
+    "carries": {}
+   },
+   {
+    "project": "agent-framework-core",
+    "cls": "agent_framework._harness._loop_budget.AgentLoopBudgetTimeoutError",
+    "carries": {}
+   }
+  ],
+  "fine": [
+   {
+    "project": "eccodes",
+    "cls": "gribapi.errors.InvalidGribError",
+    "carries": {}
+   },
+   {
+    "project": "triad",
+    "cls": "triad.exceptions.NoneArgumentError",
+    "carries": {}
+   },
+   {
+    "project": "bump2version",
+    "cls": "bumpversion.exceptions.MercurialDoesNotSupportSignedTagsException",
+    "carries": {}
+   },
+   {
+    "project": "opensandbox",
+    "cls": "opensandbox.exceptions.sandbox.SandboxConnectionException",
+    "carries": {}
+   },
+   {
+    "project": "skypilot",
+    "cls": "sky.exceptions.ExecutionRetryableError",
+    "carries": {}
+   },
+   {
+    "project": "nebius",
+    "cls": "nebius.aio.service_descriptor.NoMethodsInServiceError",
+    "carries": {}
+   },
+   {
+    "project": "eventlet",
+    "cls": "eventlet.green.http.client.RemoteDisconnected",
+    "carries": {}
+   },
+   {
+    "project": "together",
+    "cls": "together.APITimeoutError",
+    "carries": {}
+   },
+   {
+    "project": "posthoganalytics",
+    "cls": "posthoganalytics.feature_flags.InconclusiveMatchError",
+    "carries": {}
+   },
+   {
+    "project": "skypilot",
+    "cls": "sky.exceptions.ServerTemporarilyUnavailableError",
+    "carries": {}
+   },
+   {
+    "project": "simple-parsing",
+    "cls": "simple_parsing.conflicts.ConflictResolutionError",
+    "carries": {}
+   },
+   {
+    "project": "pymarkdownlnt",
+    "cls": "pymarkdown.api.PyMarkdownApiArgumentException",
+    "carries": {}
+   },
+   {
+    "project": "kagglehub",
+    "cls": "kagglehub.exceptions.UnauthenticatedError",
+    "carries": {}
+   },
+   {
+    "project": "agent-framework-core",
+    "cls": "agent_framework.exceptions.SettingNotFoundError",
+    "carries": {}
+   },
+   {
+    "project": "opensandbox",
+    "cls": "opensandbox.exceptions.sandbox.PoolDestroyIncompleteException",
+    "carries": {}
+   },
+   {
+    "project": "pymarkdownlnt",
+    "cls": "pymarkdown.general.bad_tokenization_error.BadTokenizationError",
+    "carries": {}
+   },
+   {
+    "project": "eccodes",
+    "cls": "gribapi.errors.ConceptNoMatchError",
+    "carries": {}
+   },
+   {
+    "project": "eventlet",
+    "cls": "eventlet.green.http.client.BadStatusLine",
+    "carries": {}
+   },
+   {
+    "project": "soda-core",
+    "cls": "soda_core.common.exceptions.ContractParserException",
+    "carries": {}
+   },
+   {
+    "project": "posthoganalytics",
+    "cls": "posthoganalytics.feature_flags._DeferredRegex",
+    "carries": {}
+   }
+  ],
+  "carries": [
+   {
+    "project": "nab-resolver",
+    "cls": "nab_resolver.errors.ResolutionError",
+    "carries": {
+     "args (message)": "of type DiagnosticMessage",
+     "incompatibility": "of type Incompatibility",
+     "unavailable_ranges": "of type RangeProtocol"
+    }
+   },
+   {
+    "project": "lit",
+    "cls": "lit.ShellEnvironment.InternalShellError",
+    "carries": {
+     "command": "an object, its .redirects is used"
+    }
+   },
+   {
+    "project": "nab-provider",
+    "cls": "nab_provider.errors.OverrideConflictError",
+    "carries": {
+     "args": "of type DiagnosticMessage"
+    }
+   },
+   {
+    "project": "vercel-sandbox",
+    "cls": "vercel.sandbox._internal.errors.SandboxResponseError",
+    "carries": {
+     "data": "an object, its .id is used"
+    }
+   },
+   {
+    "project": "nebius",
+    "cls": "nebius.aio.service_error.RequestError",
+    "carries": {
+     "status": "of type RequestStatusExtended"
+    }
+   },
+   {
+    "project": "nab",
+    "cls": "nab.config.errors.SourceConfigError",
+    "carries": {
+     "args": "of type DiagnosticMessage"
+    }
+   },
+   {
+    "project": "zenpy",
+    "cls": "zenpy.lib.exception.RecordNotFoundException",
+    "carries": {
+     "response": "an object, its .status_code is used"
+    }
+   },
+   {
+    "project": "nab-provider",
+    "cls": "nab_provider.errors.UnsupportedSdistError",
+    "carries": {
+     "args": "of type DiagnosticMessage"
+    }
+   },
+   {
+    "project": "skypilot",
+    "cls": "sky.exceptions.ClusterNotUpError",
+    "carries": {
+     "handle": "of type ResourceHandle"
+    }
+   },
+   {
+    "project": "nab-project",
+    "cls": "nab_project._build.errors.BuildBackendError",
+    "carries": {
+     "args": "of type DiagnosticMessage"
+    }
+   }
+  ]
+ },
+ "passed over": {
+  "crash": [
+   "dataclass_wizard.v0.errors.ExtraData",
+   "dataclass_wizard.errors.ExtraData",
+   "crewai_core.platform_apps.UnresolvedPlatformAppsWarning"
+  ],
+  "fine": [],
+  "carries": [
+   "nab_resolver.errors.ResolutionTerminatedError"
+  ]
+ }
+}

@@ -74,3 +74,10 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 ## 26 Dec 2026: the round has started
 Commit of the scripts and of this file: 3c75fd2. Tool: 4f3e5afe91f235b612d3737b0f9e3858706a4e44. Packages: run 52003695615. Suites: run 52003699173, the ten.
 From here on neither the tool, nor the scripts, nor the marks change.
+
+## 26 Dec 2026: the packages are scored, every mark of them passes, and the 50 are drawn
+- 52003695615, all 12 shards, all 60 projects (p14/score.md, p14/disagreements.tsv). P0: 57 complete, 1 incomplete (fugue), 2 without a result (skl2onnx, pinecone-plugin-assistant), passes. P1(a): 0 of 130 alarms false. P2: 0 of 130 real faults missed, with the limit said above.
+  P3: a fix for 124 of 129 crashes, all 124 work. P4: 14 of 872 not checked (1.6%), passes. P6: 3.3%, passes. No project has more than half of the classes.
+- The 14 disagreements are read. All are "not checked", none is a wrong answer. Their constructors refuse the made-up values: dataclass-wizard 6, posthoganalytics 2, eventlet 2, crewai-cli, nab-project, nebius and lit 1 each. The pool could not build them either.
+- The draw (p14/order.json, p14/judged.tsv, p14/drawn.json): 20, 20 and 10. All three groups are full from the 60, so no lot runs. Four classes were passed over because the library does not raise them itself; each stands with its reason in p14/judged.tsv.
+- The suites 52003699173 are not opened before the 50 cases are committed.
