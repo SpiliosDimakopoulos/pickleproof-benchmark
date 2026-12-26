@@ -81,3 +81,10 @@ From here on neither the tool, nor the scripts, nor the marks change.
 - The 14 disagreements are read. All are "not checked", none is a wrong answer. Their constructors refuse the made-up values: dataclass-wizard 6, posthoganalytics 2, eventlet 2, crewai-cli, nab-project, nebius and lit 1 each. The pool could not build them either.
 - The draw (p14/order.json, p14/judged.tsv, p14/drawn.json): 20, 20 and 10. All three groups are full from the 60, so no lot runs. Four classes were passed over because the library does not raise them itself; each stands with its reason in p14/judged.tsv.
 - The suites 52003699173 are not opened before the 50 cases are committed.
+
+## 26 Dec 2026: the 50 cases by hand are built
+- The 50 cases were committed in 13c4cbe, before any of them was run and before the suites were opened. No pool run was made before this note.
+- **The first build (52005298173) ended at the drawn class in all 50 cases.** No case was changed. The message of each one was laid beside the line of the source it should come from, and they agree.
+- Three places in p14/judged.tsv were corrected while the cases were written, before any run. Both classes of gribapi/errors.py: line 386, not 387. _InvokeResponseException: activity_handler.py:520, because the one at 502 is caught in the same function.
+  SourceConfigError: nab/config/assignments.py:101, because nab/_run.py:352 only prints the error and exits. No yes or no was changed.
+- The pool now runs once.
