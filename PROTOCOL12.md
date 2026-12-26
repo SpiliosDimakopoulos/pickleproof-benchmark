@@ -86,3 +86,14 @@ From here on neither the tool, nor the scripts, nor the marks change.
 - 51985944103, the ten suites, all in all arms (p12/suite-score.md). S0: 10 of 10. S1: no fault of the plugin, no test differs in any arm, none stood still. S2: +1.1% in the median suite.
   S3: 1313 exceptions checked, 0 of 71 alarms false, 0 of 71 real faults missed, `fail` keeps its promise everywhere. Every suite has more than 10 exceptions checked (click has the fewest, 24), so no reserve runs.
 - p12/suite-disagreements.tsv is empty: the check and the pool agree on every exception. The suite of starlette, named above, has 144 of them.
+
+## 26 Dec 2026: the cases are built, and what has to be said about them before the pool runs
+- The 50 cases by hand were committed in 671dcaa, before any of them was run and before the suites were opened. No pool run was made before this note.
+- The first build (51987500178) and the second (51987895414) ended at the drawn class in 49 of 50 cases. The other, agno SearchUnavailable, lacked two packages that agno names only as extras: greenlet, then pgvector. They were added to p12/needs.json (a9933b5, 32261a1). No case was changed.
+- **The third build (51988268774) ended at the drawn class in all 50 cases.**
+- Parts were replaced by stand-ins in the cases of: bleak BleakDeviceNotFoundError (the scanner), dbus-fast DBusError (the bus), crewai ToolUsageError (the converter) and ToolExecutionFailedError (a tool, only its policy), airflow DagIsPaused (the task instance), pycognito (the client of boto3), agno SearchUnavailable (a search that is too slow).
+  The class is still raised by the library's own line.
+- For P7 two cases do not take the very first site of the class, because the attribute that P7 looks at is filled elsewhere (the rule of round 6, and it helps us):
+  - crewai LegacyHookBlocked: raised at llm_hooks.py:214, but through `run_hooks`, which sets `source`. Called by itself, that line leaves it empty.
+  - azure-cli-core AAZShowHelp: through the action of an argument, _arg_action.py:131, which sets `schema`. Where it is first raised, `schema` is None.
+- azure-cli-core InvalidArgumentValueError is raised at validators.py:109, where the library hands over a CLIError as the message. In most other places the message is text.
