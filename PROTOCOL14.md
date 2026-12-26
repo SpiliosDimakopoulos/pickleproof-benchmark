@@ -97,3 +97,11 @@ From here on neither the tool, nor the scripts, nor the marks change.
   - SourceConfigError, UnsupportedSdistError and BuildBackendError of the nab packages. pickleproof says `args` may hold a `DiagnosticMessage`. The library does pass one at some of its raise sites, but at the first one it passes a text. A `DiagnosticMessage` holds a text and a tuple, so it would also arrive.
   - SandboxResponseError of vercel-sandbox. pickleproof says `data` is an object whose `.id` is used. At the raise site it is a dict of plain values.
 - The suites are finished and reported all the same.
+
+## 26 Dec 2026: the suites are scored, every mark of them passes, and round 13 is closed without a release
+- 52003699173, the ten suites, and 52005743975, the reserve llm (p14/suite-score.md, p14/suite-disagreements.tsv). llm ran because oslo.policy had 1 exception checked and the rule asks for 10. It gave 75, so no other reserve runs.
+- S0: 11 of 11 suites ran in all arms. S1: no fault of the plugin, no test that stayed open. S2: +1.4% in the median suite, +3.1% at worst. S3: 0 of 240 alarms false, 0 of 240 real faults missed, `fail` kept its promise everywhere.
+- One line is a disagreement, and it is right about the pool: one StreamlinkCLIError of streamlink of twelve arrives with another `message`. Its text falls back on `__context__`, which pickle does not send. The check said ok. It is no crash and counts in no mark.
+- **Round 13 fails on P7 alone (6 of 10), so there is no release.** Every other mark of the gate passes.
+- The cause of the fourth miss, read in the source after the scores. SandboxResponseError gets `data=result.session` at api_client.py:1493 and service.py:649, and `.id` is read from the same expression just before. That is all pickleproof saw. The type of it can be read from the annotations, and pickleproof did not follow them.
+- What is mended next, in the tool: a class that only stores its annotated arguments counts as plain when each of them is, and the type of such an expression is followed through the annotations before its use is taken as a sign.

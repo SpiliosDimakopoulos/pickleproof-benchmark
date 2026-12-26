@@ -1,0 +1,1 @@
+streamlink	streamlink_cli.exceptions.StreamlinkCLIError	ok	changed	message	tests/cli/test_argparser.py::TestSetupPluginArgsAndOptions::test_setup_options_user_input_oserror
