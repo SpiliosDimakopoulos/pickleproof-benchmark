@@ -185,7 +185,10 @@ def main():
     replaced = {n: r.get("replace", "not installed") for n, r in found.items()
                 if r["mode"] == "run" and ("replace" in r or "order" not in r)}  # fmt: skip
     # A suite of the round that left nothing behind is incomplete, and not forgotten.
-    names = sorted({*found, *(n for n, facts in SUITES.items() if not facts["reserve"])} - {*replaced})
+    # So is a reserve that had to run: one for each suite that was replaced or has too few exceptions, in their order.
+    few = [n for n in found if n not in replaced and len(ledger(Path(sys.argv[1]) / n)[0]) < ENOUGH]
+    reserves = [n for n, facts in SUITES.items() if facts["reserve"]][: len(replaced) + len(few)]
+    names = sorted({*found, *(n for n, facts in SUITES.items() if not facts["reserve"]), *reserves} - {*replaced})
     commits = {found[n]["commit"] for n in names if n in found}
     suites, tests, checks, lost, per_class = [], [], [], [], {}
     ran = s1_bad = quiet = left = enough = 0
@@ -320,6 +323,7 @@ def main():
         "# Score of the suites, S0 to S3 (made by p3/suite_score3.py; unit of S3 = one checked exception)",
         table(marks, ["Mark", "What", "Number", "Result"]),
         table(beside, ["Beside the marks", "Number"]),
+        "Commit of pickleproof: " + ", ".join(sorted(commits)),
         "Not run in all arms: " + ("; ".join(f"{n}: {w}" for n, w in lost) or "none"),
         "Replaced, seen before any run with pickleproof: " + ("; ".join(f"{n}: {w}" for n, w in replaced.items()) or "none"),
         "Runs that stood still. The repeats are of that file alone, with the plugin and without it.",

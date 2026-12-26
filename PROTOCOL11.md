@@ -107,6 +107,7 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   - Several open places in one file counted as one of the 5. Now each counts.
   - Another exit code was accepted when any test of the suite was left out. Now a test of that very run has to explain it. The exit code of pytest before `fail` changes it is looked at too.
   - The whole job has a limit of 320 minutes of its own, so that the results are kept. A run cut by it did not stand still; the suite is incomplete.
+  - A reserve that had to run and did not, or left no result, was not noticed. Now it is incomplete and fails S1. (Found when the same reader read the mended scripts.)
 - **Said more exactly, where the text above can be read in two ways:** a reserve takes the place of a suite only when the suite cannot be installed, or its first run, without pickleproof, ends with another exit code than 0 or 1 or with
   a number of tests that is more than 2% off. The script then stops before any run with pickleproof, and the suite is named. A suite that stands still twice fails S1 by rule 4, also without pickleproof. All other suites that were run count.
 - **The tool: four faults, mended before the start.** None came with the last changes.
