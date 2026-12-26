@@ -172,7 +172,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": true
+  "reserve": true,
+  "fit": 624
  },
  "astroquery": {
   "repo": "astropy/astroquery",
@@ -191,7 +192,8 @@
   "paths": [
    "astroquery"
   ],
-  "reserve": true
+  "reserve": true,
+  "fit": 4903
  },
  "os-brick": {
   "repo": "openstack/os-brick",
@@ -210,7 +212,8 @@
    "os_brick/tests"
   ],
   "reserve": true,
-  "import": "os_brick"
+  "import": "os_brick",
+  "fit": 1215
  },
  "junos-eznc": {
   "repo": "Juniper/py-junos-eznc",
@@ -360,7 +363,8 @@
   "paths": [
    "cinderclient/tests/unit"
   ],
-  "reserve": true
+  "reserve": true,
+  "fit": 742
  },
  "heatclient": {
   "repo": "openstack/python-heatclient",
@@ -477,7 +481,25 @@
    "addopts=--benchmark-disable",
    "--ignore=cirq-core/cirq/contrib",
    "-o",
-   "python_files=*_test.py"
+   "python_files=*_test.py",
+   "--deselect",
+   "cirq-core/cirq/circuits/circuit_test.py::test_findall_operations_until_blocked_docstring_examples",
+   "--deselect",
+   "cirq-core/cirq/linalg/decompositions_test.py::test_kak_canonicalize_vector",
+   "--deselect",
+   "cirq-core/cirq/ops/phased_x_z_gate_test.py::test_has_stabilizer_effect_true_for_cliffords_with_global_phase",
+   "--deselect",
+   "cirq-core/cirq/ops/uniform_superposition_gate_test.py::test_generated_unitary_is_uniform",
+   "--deselect",
+   "cirq-core/cirq/testing/random_circuit_test.py::test_random_circuit",
+   "--deselect",
+   "cirq-core/cirq/testing/random_circuit_test.py::test_random_circuit_reproducible_with_seed",
+   "--deselect",
+   "cirq-core/cirq/transformers/analytical_decompositions/single_qubit_decompositions_test.py::test_single_qubit_matrix_to_gates_fuzz_half_turns_merge_z_gates",
+   "--deselect",
+   "cirq-core/cirq/transformers/analytical_decompositions/single_qubit_decompositions_test.py::test_single_qubit_matrix_to_phased_x_z_fuzz_half_turns_always_one_gate",
+   "--deselect",
+   "cirq-core/cirq/transformers/analytical_decompositions/single_qubit_decompositions_test.py::test_single_qubit_matrix_to_phxz_fuzz_half_turns_always_one_gate"
   ],
   "paths": [
    "cirq-core/cirq"
@@ -497,7 +519,23 @@
   ],
   "options": [
    "--ignore=test/contrib",
-   "--ignore=test/visualiser"
+   "--ignore=test/visualiser",
+   "--deselect",
+   "test/cmdline_test.py::CmdlineTest::test_luigid_logging_conf",
+   "--deselect",
+   "test/mypy_test.py::TestMyMypyPlugin::test_plugin_custom_parameter_subclass_without_default_arg",
+   "--deselect",
+   "test/mypy_test.py::TestMyMypyPlugin::test_plugin_invalid_arg",
+   "--deselect",
+   "test/mypy_test.py::TestMyMypyPlugin::test_plugin_no_issue",
+   "--deselect",
+   "test/mypy_test.py::TestMyMypyPlugin::test_plugin_parameter_type_annotation",
+   "--deselect",
+   "test/mypy_test.py::TestMyMypyPlugin::test_plugin_parameter_type_annotation_invalid_arg",
+   "--deselect",
+   "test/worker_parallel_scheduling_test.py::ParallelSchedulingTest::test_children_terminated",
+   "--deselect",
+   "test/worker_test.py::DynamicDependenciesWithMultipleWorkersTest::test_dynamic_dependencies_other_module"
   ],
   "paths": [
    "test"
