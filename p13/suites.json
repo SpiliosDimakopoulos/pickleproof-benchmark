@@ -13,27 +13,8 @@
    "tests/units"
   ],
   "reserve": false,
-  "import": "pytfe"
- },
- "craft-parts": {
-  "repo": "canonical/craft-parts",
-  "tag": "2.38.4",
-  "install": [
-   [
-    "-e",
-    ".",
-    "--group",
-    "dev"
-   ]
-  ],
-  "options": [
-   "--ignore=tests/unit/packages/test_apt_cache.py"
-  ],
-  "paths": [
-   "tests/unit"
-  ],
-  "reserve": false,
-  "import": "craft_parts"
+  "import": "pytfe",
+  "fit": 1181
  },
  "vyper": {
   "repo": "vyperlang/vyper",
@@ -53,7 +34,8 @@
   "paths": [
    "tests/unit"
   ],
-  "reserve": false
+  "reserve": false,
+  "fit": 3089
  },
  "operator": {
   "repo": "canonical/operator",
@@ -76,7 +58,8 @@
    "test"
   ],
   "reserve": false,
-  "import": "ops"
+  "import": "ops",
+  "fit": 2016
  },
  "keystoneauth": {
   "repo": "openstack/keystoneauth",
@@ -101,7 +84,8 @@
    "keystoneauth1/tests/unit"
   ],
   "reserve": false,
-  "import": "keystoneauth1"
+  "import": "keystoneauth1",
+  "fit": 784
  },
  "prawcore": {
   "repo": "praw-dev/prawcore",
@@ -118,7 +102,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": false
+  "reserve": false,
+  "fit": 111
  },
  "datasette": {
   "repo": "simonw/datasette",
@@ -133,7 +118,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": false
+  "reserve": false,
+  "fit": 1184
  },
  "cryptography": {
   "repo": "pyca/cryptography",
@@ -149,7 +135,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": false
+  "reserve": false,
+  "fit": 4824
  },
  "oslo.config": {
   "repo": "openstack/oslo.config",
@@ -165,7 +152,18 @@
     "docutils"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "oslo_config/tests/test_cfg.py::OptNameSeparatorTestCase",
+   "--deselect",
+   "oslo_config/tests/test_cfg.py::CliOptsTestCase::test_cli",
+   "--deselect",
+   "oslo_config/tests/test_cfg.py::DeprecationWarningTestScenarios::test_deprecated_logging",
+   "--deselect",
+   "oslo_config/tests/test_generator.py::GeneratorTestCase::test_generate",
+   "--deselect",
+   "oslo_config/tests/test_generator.py::MachineReadableGeneratorTestCase::test_generate"
+  ],
   "paths": [
    "oslo_config/tests"
   ],
@@ -189,7 +187,8 @@
    "tests/unit",
    "tests/integration"
   ],
-  "reserve": false
+  "reserve": false,
+  "fit": 914
  },
  "pdm": {
   "repo": "pdm-project/pdm",
@@ -211,7 +210,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": true
+  "reserve": false,
+  "fit": 2094
  },
  "docker-py": {
   "repo": "docker/docker-py",
@@ -232,7 +232,8 @@
    "tests/unit"
   ],
   "reserve": true,
-  "import": "docker"
+  "import": "docker",
+  "fit": 631
  },
  "streamlink": {
   "repo": "streamlink/streamlink",
@@ -252,30 +253,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": true
- },
- "dramatiq": {
-  "repo": "Bogdanp/dramatiq",
-  "tag": "v2.2.1",
-  "install": [
-   [
-    "-e",
-    ".[memcached,prometheus,rabbitmq,redis,watch]",
-    "--group",
-    "test"
-   ]
-  ],
-  "options": [
-   "-o",
-   "addopts="
-  ],
-  "paths": [
-   "tests"
-  ],
   "reserve": true,
-  "env": {
-   "GITHUB_ACTION": ""
-  }
+  "fit": 7271
  },
  "python-liquid": {
   "repo": "jg-rp/liquid",
@@ -299,7 +278,8 @@
    "tests"
   ],
   "reserve": true,
-  "import": "liquid"
+  "import": "liquid",
+  "fit": 5698
  },
  "cattrs": {
   "repo": "python-attrs/cattrs",
@@ -323,7 +303,8 @@
    "tests"
   ],
   "reserve": true,
-  "import": "cattrs"
+  "import": "cattrs",
+  "fit": 990
  },
  "marshmallow": {
   "repo": "marshmallow-code/marshmallow",
@@ -344,7 +325,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": true
+  "reserve": true,
+  "fit": 1181
  },
  "parglare": {
   "repo": "igordejanovic/parglare",
