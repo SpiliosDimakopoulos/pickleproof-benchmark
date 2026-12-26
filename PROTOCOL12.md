@@ -80,3 +80,9 @@ From here on neither the tool, nor the scripts, nor the marks change.
 - The other 12: ifcopenshell 4, python-jsonpath 3, acme 2, arpeggio, nibabel and taskipy 1 each. In all of them the constructor wants more of a value than the made-up one has. No answer that pickleproof gave disagrees with the pool.
 - Not complete: redis-py-cluster and arsenic import `distutils`, which Python 3.12 does not have. qtpy wants a Qt binding. langgraph-api wants a setting in the environment for one of its packages, and flax brings a source folder that is no package of its own.
 - The cases by hand and the suites are done and reported all the same.
+
+## 26 Dec 2026: the suites are opened and scored, every mark of them passes
+- The 50 cases by hand were committed in 671dcaa, before any of them was run and before the suites were opened.
+- 51985944103, the ten suites, all in all arms (p12/suite-score.md). S0: 10 of 10. S1: no fault of the plugin, no test differs in any arm, none stood still. S2: +1.1% in the median suite.
+  S3: 1313 exceptions checked, 0 of 71 alarms false, 0 of 71 real faults missed, `fail` keeps its promise everywhere. Every suite has more than 10 exceptions checked (click has the fewest, 24), so no reserve runs.
+- p12/suite-disagreements.tsv is empty: the check and the pool agree on every exception. The suite of starlette, named above, has 144 of them.
