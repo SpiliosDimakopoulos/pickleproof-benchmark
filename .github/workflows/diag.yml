@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        arm: [plain, padded, tool, trace]
+        arm: [plain 0, plain 1, tool 0, tool 1, trace 0, trace 1, padded 0, padded 10, padded 30, padded 100, padded 200, padded 400, padded 800, padded 1600]
     steps:
       - uses: actions/checkout@v7
         with:
@@ -19,6 +19,6 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - if: matrix.arm == 'trace'
+      - if: startsWith(matrix.arm, 'trace')
         run: sudo apt-get install -y -q gdb > /dev/null
       - run: python diag.py ${{ matrix.arm }}

@@ -6,6 +6,7 @@ tool    both commits, unchanged
 trace   the native stack of the crash
 """
 import collections
+import concurrent.futures
 import json
 import pathlib
 import subprocess
@@ -30,6 +31,11 @@ def sh(*command, **more):
     return subprocess.run([str(c) for c in command], capture_output=True, text=True, **more)
 
 
+def many(times, read, *command, **more):
+    with concurrent.futures.ThreadPoolExecutor(4) as pool:
+        return dict(collections.Counter(pool.map(lambda _: read(sh(*command, **more)), range(times))))
+
+
 def tool(commit, folder):
     got = sh(PY, "-m", "pip", "install", "-q", "--no-deps", "--target", folder, SOURCE + commit)
     assert got.returncode == 0, got.stderr[-800:]
@@ -38,30 +44,24 @@ def tool(commit, folder):
 def audit(folder, times):
     code = ("import json; from pickleproof._run import audit; r = audit('PyQt5'); "
             "print(json.dumps([len(r['classes']), [k for k, v in r['failed_imports'].items() if v.startswith('hung')]]))")
-    seen = collections.Counter()
-    for _ in range(times):
-        got = sh(PY, "-c", code, env={"PYTHONPATH": str(pathlib.Path(folder).resolve()), "PATH": "/usr/bin:/bin"})
-        seen[got.stdout.strip() or got.stderr[-200:]] += 1
-    return dict(seen)
+    env = {"PYTHONPATH": str(pathlib.Path(folder).resolve()), "PATH": "/usr/bin:/bin"}
+    return many(times, lambda got: got.stdout.strip() or got.stderr[-200:], PY, "-c", code, env=env)
 
 
 sh(sys.executable, "-m", "venv", "env")
 got = sh(PY, "-m", "pip", "install", "-q", "pyqt5==5.15.12")
 assert got.returncode == 0, got.stderr[-800:]
-arm = sys.argv[1]
+arm, part = sys.argv[1:]
 if arm == "plain":
-    for take in (0, 100, 500, 1000, 2000, 3000, 5000, 8000, 12000, 20000, 40000):
-        seen = collections.Counter()
-        for _ in range(20):
-            got = sh(PY, "-c", PLAIN, take)
-            seen[(got.stdout.split() or ["?"])[-1] + f" exit {got.returncode}"] += 1
-        print("plain, taken", take, dict(seen), flush=True)
+    for take in [(0, 100, 500, 1000, 2000, 3000), (5000, 8000, 12000, 20000, 40000)][int(part)]:
+        seen = many(20, lambda got: (got.stdout.split() or ["?"])[-1] + f" exit {got.returncode}", PY, "-c", PLAIN, take)
+        print("plain, taken", take, seen, flush=True)
 elif arm == "tool":
-    for commit in (OLD, NEW):
+    for commit in ([OLD, NEW][int(part)],):
         tool(commit, commit[:7])
         print(commit[:7], audit(commit[:7], 25), flush=True)
 elif arm == "padded":
-    for size in (0, 10, 30, 100, 200, 400, 800, 1600):
+    for size in (int(part),):
         folder = f"pad{size}"
         tool(OLD, folder)
         with open(f"{folder}/pickleproof/_carries.py", "a") as out:
@@ -69,7 +69,7 @@ elif arm == "padded":
                 out.write(f"\n\ndef _dead{i}(a, b):\n    c = [a, b, {i}, 'text {i}']\n    return c\n")
         print("old with", size, "dead functions", audit(folder, 12), flush=True)
 else:
-    for commit in (OLD, NEW):
+    for commit in ([OLD, NEW][int(part)],):
         tool(commit, commit[:7])
         for _ in range(4):
             options = json.dumps({"name": "PyQt5", "skip": [], "skip_fix": [], "import_budget": 100})
