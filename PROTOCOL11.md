@@ -118,3 +118,13 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   - Left for after the round, because they give at most a wrong warning or need rare conditions: the list of modules that only the main thread can import when time runs out; projects named only in setup.cfg or setup.py and tested as an installed copy;
     helpers in folders such as `integration_tests`; the end of the child after Ctrl-C.
 - The README of the tool is the same, so A3 of round 9 stands. The new commit of the tool and the checks on seen code follow below.
+
+## 26 Dec 2026, later: the tool of the round, and the last checks on seen code
+- **The tool of this round is 83214b7f2ded723f2932c9feaae8340c2081aeb1**, the merge of ac4fb7f (PR 14 of pickleproof, 12 of 12 checks) into its main branch. It replaces e419d66. Its `src` and its README are the same as those of ac4fb7f, and the README is the same as in round 9, so A3 stands.
+- The checks below ran with ac4fb7f, all on seen code, so they prove nothing about new code.
+  - The 60 packages of round 7 (51880150235, 1483 classes) and of round 8 (51880156554, 1595 classes): no answer of the pool differs. The words of pickleproof differ for two classes of oci in round 7, the same project as in the check before: one goes from "fine" to
+    "depends on what it carries", and one argument is no longer listed as open in the other. In round 8 nothing differs.
+  - The suites cookiecutter and platformdirs (51880144394): no fault, nothing changed by the plugin, 64 exceptions compared, as before.
+  - The rule for a suite that stands still (51880138408) came out as planned in all six. stand-plugin, stand-once and stand-repeat fail S1. pexpect (256 tests, 23 exceptions) and stand-both pass.
+    pexpect-race stood still in three runs, with the words "also without it" and one time "open" (5 of 30 with, 1 of 30 without), and passes with 1 of the 5 open places.
+- The round starts with the commit of this note. From here neither the tool, nor the scripts, nor the marks change.
