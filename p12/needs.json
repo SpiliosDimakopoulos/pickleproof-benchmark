@@ -1,5 +1,5 @@
 {
   "agno": [
-    "sqlalchemy"
+    "sqlalchemy[asyncio]"
   ]
 }
