@@ -1,0 +1,56 @@
+debian.changelog.VersionError	no	named in the text of the class Changelog only, nothing raises it
+cloudflare.APIError	no	only a base class, nothing makes it itself
+algoliasearch.http.exceptions.ApiAttributeError	no	nothing in the package raises it
+ifcopenshell.express.rule_executor.error	no	made at rule_executor.py:140, 197 and 273 to be printed as text, never raised
+agno.knowledge.page.types.SearchUnavailable	yes	agno/knowledge/knowledge.py:636
+pybtex.scanner.PrematureEOF	yes	pybtex/scanner.py:100
+opik.rest_api.errors.forbidden_error.ForbiddenError	yes	opik/rest_api/attachments/raw_client.py:103
+opik.rest_api.errors.internal_server_error.InternalServerError	yes	opik/rest_api/ollama/raw_client.py:87
+taskipy.exceptions.InvalidVariableError	yes	taskipy/pyproject.py:60
+agno.fs.errors.VersionConflictError	yes	agno/fs/db.py:449
+cloudflare.APIStatusError	yes	cloudflare/_client.py:1580, returned by _make_status_error for a status without a class of its own and raised by _base_client.py
+box_sdk_gen.box.errors.BoxAPIError	yes	box_sdk_gen/networking/box_network_client.py:347
+pydantic_handlebars._exceptions.TemplateSchemaError	yes	pydantic_handlebars/_schema.py:707
+jsonpath.exceptions.JSONPathRecursionError	yes	jsonpath/segments.py:105
+bleak.exc.BleakDeviceNotFoundError	yes	bleak/backends/bluezdbus/client.py:152
+cucumber_expressions.errors.CantEscape	yes	cucumber_expressions/expression_tokenizer.py:87
+pdpyras.PDHTTPError	yes	pdpyras.py:836
+bleak.exc.BleakDBusError	yes	bleak/backends/bluezdbus/utils.py:53
+acme.errors.BadNonce	yes	acme/client.py:792
+traceloop.sdk.guardrail.model.GuardInputTypeError	yes	traceloop/sdk/guardrail/guardrail.py:375
+dbus_fast.errors.DBusError	yes	dbus_fast/aio/proxy_object.py:163
+copier.errors.InteractiveSessionError	yes	copier/_main.py:530
+opik.file_upload.s3_multipart_upload.s3_upload_error.S3UploadErrorFileIsTooLarge	yes	opik/file_upload/s3_multipart_upload/file_parts_strategy.py:50
+arango.exceptions.SortValidationError	yes	arango/utils.py:167
+agno.exceptions.EmbeddingError	yes	agno/knowledge/embedder/base.py:22
+slackblocks.errors.TypeMismatchError	yes	slackblocks/attachments.py:132
+jsonpath.exceptions.JSONPathValueError	yes	jsonpath/parse.py:669
+airflow.providers.standard.operators.trigger_dagrun.DagIsPaused	yes	airflow/providers/standard/operators/trigger_dagrun.py:300
+langgraph_api.event_streaming.capabilities.ProtocolV2UnsupportedError	yes	langgraph_api/event_streaming/service.py:775
+ase.utils.structure_comparator.SpgLibNotFoundError	yes	ase/utils/structure_comparator.py:624
+slackblocks.errors.RangeError	yes	slackblocks/utils.py:295
+arpeggio.GrammarError	yes	arpeggio/peg.py:239
+azure.cli.core.azclierror.AzureConnectionError	no	made by handle_exception to be printed as text, azure/cli/core/util.py:82, 115, 122, 125 and 221, never raised
+azure.cli.core.azclierror.ArgumentUsageError	yes	azure/cli/core/util.py:1682
+box_sdk_gen.box.errors.BoxSDKError	yes	box_sdk_gen/box/developer_token_auth.py:61
+bleak.exc.BleakBluetoothNotAvailableError	yes	bleak/backends/bluezdbus/manager.py:497
+agno.exceptions.AgentRunException	yes	agno/agents/_response.py:80
+pycognito.exceptions.SoftwareTokenMFAChallengeException	yes	pycognito/aws_srp.py:434
+crewai.tools.tool_usage.ToolUsageError	yes	crewai/tools/tool_usage.py:861
+ase.io.aims.AimsParseError	yes	ase/io/aims.py:979
+dropbox.exceptions.RateLimitError	yes	dropbox/dropbox_client.py:802
+copier.errors.CopierAnswersInterrupt	yes	copier/_main.py:689
+crewai.tools.tool_failure.ToolExecutionFailedError	yes	crewai/tools/tool_failure.py:385
+agno.exceptions.DecisionRefusedError	yes	agno/models/decision/base.py:425
+crewai.hooks.llm_hooks.LegacyHookBlocked	yes	crewai/hooks/llm_hooks.py:214
+azure.cli.core.aaz._help.AAZShowHelp	yes	azure/cli/core/aaz/_utils.py:39, raised on by _arg_action.py:131 once schema is set
+agno.exceptions.DecisionOutputError	yes	agno/models/decision/base.py:433
+dropbox.exceptions.AuthError	yes	dropbox/dropbox_client.py:783
+azure.cli.core.azclierror.InvalidArgumentValueError	yes	azure/cli/core/commands/validators.py:109, where error_msg is an object
+pybtex.database.input.bibtex.DuplicateField	yes	pybtex/database/input/bibtex.py:380, raised by report_error, pybtex/errors.py:73
+cloudflare.AuthenticationError	yes	cloudflare/_client.py:1561, raised by _base_client.py
+crewai.memory.storage.backend.EmbeddingDimensionMismatchError	yes	crewai/memory/storage/lancedb_storage.py:326
+algoliasearch.http.exceptions.AlgoliaUnreachableHostException	yes	algoliasearch/http/transporter_sync.py:158
+evergreen.errors.exceptions.ActiveTaskMetricsException	yes	evergreen/metrics/buildmetrics.py:284
+azure.cli.core.azclierror.ClientRequestError	no	as AzureConnectionError: made at azure/cli/core/util.py:128 and 219 to be printed, never raised
+azure.cli.core.azclierror.DeploymentError	yes	azure/cli/core/commands/arm.py:104

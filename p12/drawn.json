@@ -1,0 +1,295 @@
+{
+ "drawn": {
+  "crash": [
+   {
+    "project": "agno",
+    "cls": "agno.knowledge.page.types.SearchUnavailable",
+    "carries": {}
+   },
+   {
+    "project": "pybtex",
+    "cls": "pybtex.scanner.PrematureEOF",
+    "carries": {}
+   },
+   {
+    "project": "pybtex",
+    "cls": "pybtex.database.input.bibtex.DuplicateField",
+    "carries": {}
+   },
+   {
+    "project": "opik",
+    "cls": "opik.rest_api.errors.forbidden_error.ForbiddenError",
+    "carries": {}
+   },
+   {
+    "project": "taskipy",
+    "cls": "taskipy.exceptions.InvalidVariableError",
+    "carries": {}
+   },
+   {
+    "project": "opik",
+    "cls": "opik.rest_api.errors.internal_server_error.InternalServerError",
+    "carries": {}
+   },
+   {
+    "project": "agno",
+    "cls": "agno.fs.errors.VersionConflictError",
+    "carries": {}
+   },
+   {
+    "project": "boxsdk",
+    "cls": "box_sdk_gen.box.errors.BoxAPIError",
+    "carries": {}
+   },
+   {
+    "project": "pydantic-handlebars",
+    "cls": "pydantic_handlebars._exceptions.TemplateSchemaError",
+    "carries": {}
+   },
+   {
+    "project": "python-jsonpath",
+    "cls": "jsonpath.exceptions.JSONPathRecursionError",
+    "carries": {}
+   },
+   {
+    "project": "bleak",
+    "cls": "bleak.exc.BleakDeviceNotFoundError",
+    "carries": {}
+   },
+   {
+    "project": "cucumber-expressions",
+    "cls": "cucumber_expressions.errors.CantEscape",
+    "carries": {}
+   },
+   {
+    "project": "cloudflare",
+    "cls": "cloudflare.APIStatusError",
+    "carries": {}
+   },
+   {
+    "project": "cloudflare",
+    "cls": "cloudflare.AuthenticationError",
+    "carries": {}
+   },
+   {
+    "project": "pdpyras",
+    "cls": "pdpyras.PDHTTPError",
+    "carries": {}
+   },
+   {
+    "project": "bleak",
+    "cls": "bleak.exc.BleakDBusError",
+    "carries": {}
+   },
+   {
+    "project": "acme",
+    "cls": "acme.errors.BadNonce",
+    "carries": {}
+   },
+   {
+    "project": "traceloop-sdk",
+    "cls": "traceloop.sdk.guardrail.model.GuardInputTypeError",
+    "carries": {}
+   },
+   {
+    "project": "dbus-fast",
+    "cls": "dbus_fast.errors.DBusError",
+    "carries": {}
+   },
+   {
+    "project": "crewai",
+    "cls": "crewai.memory.storage.backend.EmbeddingDimensionMismatchError",
+    "carries": {}
+   }
+  ],
+  "fine": [
+   {
+    "project": "copier",
+    "cls": "copier.errors.InteractiveSessionError",
+    "carries": {}
+   },
+   {
+    "project": "opik",
+    "cls": "opik.file_upload.s3_multipart_upload.s3_upload_error.S3UploadErrorFileIsTooLarge",
+    "carries": {}
+   },
+   {
+    "project": "python-arango",
+    "cls": "arango.exceptions.SortValidationError",
+    "carries": {}
+   },
+   {
+    "project": "agno",
+    "cls": "agno.exceptions.EmbeddingError",
+    "carries": {}
+   },
+   {
+    "project": "slackblocks",
+    "cls": "slackblocks.errors.TypeMismatchError",
+    "carries": {}
+   },
+   {
+    "project": "python-jsonpath",
+    "cls": "jsonpath.exceptions.JSONPathValueError",
+    "carries": {}
+   },
+   {
+    "project": "apache-airflow-providers-standard",
+    "cls": "airflow.providers.standard.operators.trigger_dagrun.DagIsPaused",
+    "carries": {}
+   },
+   {
+    "project": "langgraph-api",
+    "cls": "langgraph_api.event_streaming.capabilities.ProtocolV2UnsupportedError",
+    "carries": {}
+   },
+   {
+    "project": "ase",
+    "cls": "ase.utils.structure_comparator.SpgLibNotFoundError",
+    "carries": {}
+   },
+   {
+    "project": "slackblocks",
+    "cls": "slackblocks.errors.RangeError",
+    "carries": {}
+   },
+   {
+    "project": "arpeggio",
+    "cls": "arpeggio.GrammarError",
+    "carries": {}
+   },
+   {
+    "project": "azure-cli-core",
+    "cls": "azure.cli.core.azclierror.ArgumentUsageError",
+    "carries": {}
+   },
+   {
+    "project": "azure-cli-core",
+    "cls": "azure.cli.core.azclierror.DeploymentError",
+    "carries": {}
+   },
+   {
+    "project": "boxsdk",
+    "cls": "box_sdk_gen.box.errors.BoxSDKError",
+    "carries": {}
+   },
+   {
+    "project": "bleak",
+    "cls": "bleak.exc.BleakBluetoothNotAvailableError",
+    "carries": {}
+   },
+   {
+    "project": "agno",
+    "cls": "agno.exceptions.AgentRunException",
+    "carries": {}
+   },
+   {
+    "project": "pycognito",
+    "cls": "pycognito.exceptions.SoftwareTokenMFAChallengeException",
+    "carries": {}
+   },
+   {
+    "project": "crewai",
+    "cls": "crewai.tools.tool_usage.ToolUsageError",
+    "carries": {}
+   },
+   {
+    "project": "ase",
+    "cls": "ase.io.aims.AimsParseError",
+    "carries": {}
+   },
+   {
+    "project": "algoliasearch",
+    "cls": "algoliasearch.http.exceptions.AlgoliaUnreachableHostException",
+    "carries": {}
+   }
+  ],
+  "carries": [
+   {
+    "project": "dropbox",
+    "cls": "dropbox.exceptions.RateLimitError",
+    "carries": {
+     "error": "an object, its .retry_after is used"
+    }
+   },
+   {
+    "project": "copier",
+    "cls": "copier.errors.CopierAnswersInterrupt",
+    "carries": {
+     "answers": "of type AnswersMap",
+     "last_question": "of type Question"
+    }
+   },
+   {
+    "project": "crewai",
+    "cls": "crewai.tools.tool_failure.ToolExecutionFailedError",
+    "carries": {
+     "record": "an object, its .agent_role is used"
+    }
+   },
+   {
+    "project": "agno",
+    "cls": "agno.exceptions.DecisionRefusedError",
+    "carries": {
+     "result": "of type DecisionResult, set in agno.models.decision.base"
+    }
+   },
+   {
+    "project": "crewai",
+    "cls": "crewai.hooks.llm_hooks.LegacyHookBlocked",
+    "carries": {
+     "source": "a function, set in crewai.hooks.dispatch"
+    }
+   },
+   {
+    "project": "azure-cli-core",
+    "cls": "azure.cli.core.aaz._help.AAZShowHelp",
+    "carries": {
+     "schema": "an object, its ._blank is used, set in azure.cli.core.aaz._arg_action"
+    }
+   },
+   {
+    "project": "agno",
+    "cls": "agno.exceptions.DecisionOutputError",
+    "carries": {
+     "result": "of type DecisionResult"
+    }
+   },
+   {
+    "project": "dropbox",
+    "cls": "dropbox.exceptions.AuthError",
+    "carries": {
+     "error": "an object, its .retry_after is used"
+    }
+   },
+   {
+    "project": "azure-cli-core",
+    "cls": "azure.cli.core.azclierror.InvalidArgumentValueError",
+    "carries": {
+     "error_msg": "an object, its .recommendations is used"
+    }
+   },
+   {
+    "project": "evergreen-py",
+    "cls": "evergreen.errors.exceptions.ActiveTaskMetricsException",
+    "carries": {
+     "task": "of type Task"
+    }
+   }
+  ]
+ },
+ "passed over": {
+  "crash": [
+   "debian.changelog.VersionError",
+   "cloudflare.APIError"
+  ],
+  "fine": [
+   "azure.cli.core.azclierror.AzureConnectionError",
+   "algoliasearch.http.exceptions.ApiAttributeError",
+   "azure.cli.core.azclierror.ClientRequestError"
+  ],
+  "carries": [
+   "ifcopenshell.express.rule_executor.error"
+  ]
+ }
+}
