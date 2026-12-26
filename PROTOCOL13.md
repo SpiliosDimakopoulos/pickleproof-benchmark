@@ -1,0 +1,67 @@
+# Proof of pickleproof, round 12, on code it has never seen
+
+Written before any run with pickleproof on the packages and suites named here. The date of this file is the date of its commit on GitHub. Changes after that go in a dated section at
+the end, never in the text above it. Rounds 1 to 4 failed. Round 5 passed its gate and gave no release, because of a fault of the plugin. Round 6 gave no release, because pickleproof could take
+the memory of a machine, and because S3 was not measured by a fault of this benchmark. Round 7 failed on P2, round 8 on P1(a), round 9 on S1 alone, round 10 on P7 alone. Round 11 failed on P4 alone: 19.2% of the
+classes were not checked, and 5% is the mark. 217 of the 229 were of one project, python-arango. Nothing of them is counted again and nothing here changes them.
+
+Tool: one commit of the main branch of pickleproof, written in the notes at the end before the first run with it. The same commit in every part. A change of the tool after a first look
+at results ends this round: what is run after it is development, and the next proof needs fresh packages and suites again.
+Everything as in PROTOCOL12.md with its notes, and where that says so in the ones before it (runners, Python 3.12, words, how the scripts count, all numbers and marks), except what stands here.
+The rule for a suite that stands still is the one of PROTOCOL11.md, as its scripts were mended before round 10 started.
+Scripts are committed before the run whose data they read. They were tried on seen projects only. `ROUND=p13` tells them where the lists are.
+
+## What changed in the tool since round 11
+All of it is about the values that pickleproof makes up to build an exception. It was developed on seen code, the misses of round 11 among it, so those prove nothing any more.
+- A class that takes a part of an object, as in `super().__init__(capabilities.error_message)`, is made once more with a text in that place, or with a value of the type that the annotation gives. Before, every part of a made-up object was another made-up object,
+  the rebuild worked with it, and pickleproof said "ok" where the class breaks a pool. This is the miss of langgraph-api that the cases by hand found in round 11.
+- `Response` and `Request` of another library no longer get the object of httpx or requests. This is the fault of python-arango under P4.
+- A made-up `requests.Response` has its request and a status. As a last try, a made-up object has the parts that its class names, as text and numbers.
+- **What this round can not see, said before it starts:** the pool of the packages builds the exceptions with the same made-up values as the check. If such a value hides a fault, both miss it, and P2 does not count it. Only the cases by hand can show it, because there the library raises the exception itself.
+- The new crash answers are true when that part of the object is a text in the program. If it is something else there, the answer can be a false alarm. The pool, with the same value, would not show that either.
+
+## Packages (p13/choose13.py, a1/a1.py, p3/score3.py)
+The next 60 of `top-pypi.json` by the rules of round 1, with the same cutoff. Left out: every project that shares an import name with the 51, with the 60 of round 1 to 11 or with the 240, and every one
+whose suite was run in any part, or was run or tried for this round. "Related": a base class from any of the 951 of before.
+A score is made only from a download that has all 12 shards and all 60 projects. Anything made from less is void and is said to be.
+
+## By hand (p3/draw3.py, p3/hand3.py, p3/handscore3.py)
+Seed 20270104. The same three groups, the same 20, 20 and 10, at most 2 of one project in each, and the rules of PROTOCOL6.md, with P7 counted as there.
+After the cases are committed and built the pool runs once.
+
+## Suites (p13/suites.json, p3/suites.py, p3/suite_score3.py)
+Ten, none ever run with the plugin, none among the 951 packages:
+python-tfe, vyper, operator, keystoneauth, prawcore, datasette, cryptography, oslo.config, planet, pdm.
+Reserve, in this order: docker-py, streamlink, python-liquid, cattrs, marshmallow, parglare, django-storages, hy, rodi, petl, wireup, rope, textfsm, IMAPClient, doit, confuse, ofxtools.
+The last twelve were the reserves of round 11. None of them was needed there, so none was ever run with pickleproof.
+Tried and not taken, for reasons seen without pickleproof: dramatiq (14 of its tests fail, and 150 more want servers), craft-parts (512 of its tests fail, for want of the `apt` of the system).
+Not all tests are run. Of docker-py and vyper only `tests/unit`, and of vyper not the ones marked "fuzzing". Of operator not `test/smoke`, `test/integration`, `test/benchmark` and `test/charms`. Of keystoneauth not the ones for kerberos.
+Of planet not `tests/drift`. Of pdm not the ones marked "network" or "integration". Of python-liquid not one file whose data is another repository.
+Single tests are left out because they fail without pickleproof too: two of keystoneauth, fourteen of oslo.config (pytest does not give them the scenarios that they are written for), one of planet, one of pdm with its four shells, one of docker-py, two of cattrs. One of marshmallow has the time of day in its name, so it is a new test in every run.
+All of them stand by name in p13/suites.json. The choice was made before any run with pickleproof.
+The suites were chosen by reading for the number of their own classes that their tests expect (p13/look13.py). That makes S3 easier to measure, not easier to pass.
+A reserve runs, in the order of the list, only when a suite has fewer than 10 exceptions checked, or cannot be run on that day for a reason that is also there without pickleproof, as the notes of PROTOCOL11.md say it exactly.
+`fit` was run three times for each, without pickleproof. A test that was not the same in the three runs is named in the notes.
+
+## A newcomer
+As in round 9, with the README of the commit as the page and a fresh agent. If the README and what it says of the tool are the same as in round 9, that result stands for this round and is said to be from there.
+
+## Marks
+P0 to P7, S0 to S3 and A3 with the numbers of the table in PROTOCOL3.md. Not one is moved.
+Gate: P0, P1(a), P2, P4, P5, P6, P7, S0, S1, S3, A3. P1(b), P3 and S2 are reported as they fall. Every disagreement is read by hand and explained, whatever the marks say.
+If a mark of the gate fails: no release, we say so, fix, and prove again on fresh packages and suites.
+
+# Notes (nothing above is changed)
+
+## 26 Dec 2026, before any run with pickleproof on the packages or the suites
+- **`fit` (no pickleproof), three runs each: 51992636995, 51993992004 and 51994902248**; the twelve old reserves have theirs from round 11 (51970635481, 51972037914). With the settings of p13/suites.json all twenty-eight run, no test fails, and none was different in the three runs.
+  Tests, with the skipped: python-tfe 1181, vyper 3089, operator 2016, keystoneauth 784, prawcore 111, datasette 1184, cryptography 4824, oslo.config 800, planet 914, pdm 2094;
+  reserve: docker-py 631, streamlink 7271, python-liquid 5698, cattrs 990, marshmallow 1181, and the old ones as in PROTOCOL12.md. The scorer wants these numbers within 2%.
+- **Packages** (p13/chosen.json, chosen by run 51994032423): 60 projects, places 2883 to 3092 of the list, 2068 classes that a reader of the source counts, 1256 of them in one project, openmed. None shares a name with anything seen before or with a suite.
+  They were chosen while craft-parts still stood in p13/suites.json. It was dropped after that and is left out by name in p13/choose13.py, so the choice is the same.
+- **The tool of this round is 4f3e5afe91f235b612d3737b0f9e3858706a4e44**, the merge of 3789ce1 (PR 16 of pickleproof, 12 of 12 checks) into its main branch. Its `src` is the same as that of 3789ce1.
+  The README is the same as in round 9, 10 and 11, so A3 of round 9 stands for this round. It is from there, not measured again.
+- The change was read by fresh readers that had not written it (Claude). The findings that real code is likely to have were mended before the commit above.
+  A known limit that stays: `result.get("error", result)`, where the value is a dict and not a text, is called a crash.
+- **Checks on seen code with 3789ce1** (they prove nothing, they look for damage): the 60 of round 11 (51991935650), of round 10 (51991951159), of round 9 (51992068279) and of round 8 (51992016816). In round 11 all 217 classes of python-arango are now checked.
+  The answers that became "crash" were read in the source and are true. One class, LoopDetectedError of pydantic-ai-harness in round 8, went from "not checked" to a crash. The project `expression` has no result there, because its download broke on that day.

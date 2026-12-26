@@ -168,7 +168,8 @@
    "oslo_config/tests"
   ],
   "reserve": false,
-  "import": "oslo_config"
+  "import": "oslo_config",
+  "fit": 800
  },
  "planet": {
   "repo": "planetlabs/planet-client-python",
