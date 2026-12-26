@@ -1,0 +1,69 @@
+# Proof of pickleproof, round 11, on code it has never seen
+
+Written before any run with pickleproof on the packages and suites named here. The date of this file is the date of its commit on GitHub. Changes after that go in a dated section at
+the end, never in the text above it. Rounds 1 to 4 failed. Round 5 passed its gate and gave no release, because of a fault of the plugin. Round 6 gave no release, because pickleproof could take
+the memory of a machine, and because S3 was not measured by a fault of this benchmark. Round 7 failed on P2, round 8 on P1(a), round 9 on S1 alone. Round 10 failed on P7 alone: in 7 of 10 classes the attribute that
+pickleproof named held an object, and 8 were needed. Nothing of them is counted again and nothing here changes them.
+
+Tool: one commit of the main branch of pickleproof, written in the notes at the end before the first run with it. The same commit in every part. A change of the tool after a first look
+at results ends this round: what is run after it is development, and the next proof needs fresh packages and suites again.
+Everything as in PROTOCOL11.md with its notes, and where that says so in the ones before it (runners, Python 3.12, words, how the scripts count, all numbers and marks), except what stands here.
+The rule for a suite that stands still is the one of PROTOCOL11.md, as its scripts were mended before round 10 started.
+Scripts are committed before the run whose data they read. They were tried on seen projects only. `ROUND=p12` tells them where the lists are.
+
+## What changed in the tool since round 10
+All of it is about the classes said to keep an object, the kind that failed P7. It was developed on seen code, the three misses of round 10 among it, so those prove nothing any more.
+- A name that is imported only for the type checker is looked up in the source. Before, an unknown word in an annotation was taken for a class, also when it was a new name for text.
+  What the program itself binds to the name comes first, but a None or a stand-in beside it says nothing about the type. A name that stands for a function, such as `Lock` before Python 3.13, still counts as an object.
+- A class that pickle refuses is an object also when it has a method for pickle or the methods of a container: a socket, an open file, a queue or a shared value of multiprocessing, a row of sqlite3, an element of lxml, a class of Cython that cannot be pickled.
+  Before, these were taken for plain when the class could be found.
+- What goes into `*args` is followed to the attribute that keeps it, and that attribute is named.
+- A function or a generator that the package passes where the annotation says text is named too. This is the fault of ibis under P5.
+- **Not mended, on purpose:** when an annotation allows an object among other things, pickleproof still says "depends on what it carries", also when every call it can find passes text. That all calls were found cannot be known, and a lost warning is worse.
+  One of the three misses (mini-racer) is of this kind and would be a miss again. So P7 can fail again, and nothing is bent for it.
+
+## Packages (p12/choose12.py, a1/a1.py, p3/score3.py)
+The next 60 of `top-pypi.json` by the rules of round 1, with the same cutoff. Left out: every project that shares an import name with the 51, with the 60 of round 1 to 10 or with the 240, and every one
+whose suite was run in any part, or was run or tried for this round. "Related": a base class from any of the 891 of before.
+A score is made only from a download that has all 12 shards and all 60 projects. Anything made from less is void and is said to be.
+
+## By hand (p3/draw3.py, p3/hand3.py, p3/handscore3.py)
+Seed 20270103. The same three groups, the same 20, 20 and 10, at most 2 of one project in each, and the rules of PROTOCOL6.md, with P7 counted as there.
+After the cases are committed and built the pool runs once.
+
+## Suites (p12/suites.json, p3/suites.py, p3/suite_score3.py)
+Ten, none ever run with the plugin, none among the 891 packages:
+websockets, kombu, magic-wormhole, chalice, caldav, starlette, PyGithub, click, jinja, jsonschema.
+Reserve, in this order: parglare, django-storages, hy, rodi, petl, wireup, rope, textfsm, IMAPClient, doit, confuse, ofxtools.
+The last nine were reserves of round 10 too. None of them was needed there, so none was ever run with pickleproof.
+Tried and not taken, for reasons seen without pickleproof: paramiko (pytest ends with an error of use), py-trie (its test data is another repository).
+Not all tests of three suites are run: of kombu only `t/unit` (not `t/integration`), of chalice only `tests/unit` and `tests/functional` (not `tests/aws`, `tests/integration` and `tests/plugins`), of caldav only the eight files named in p12/suites.json.
+Most of what is left out needs a server or an account. Of caldav some of the files left out may not, and they were not looked at one by one. The choice was made before any run with pickleproof.
+One test each of IMAPClient and doit is left out, because it fails without pickleproof too.
+The suites were chosen by reading for the number of their own classes that their tests expect (p12/look12.py). That makes S3 easier to measure, not easier to pass.
+A reserve runs, in the order of the list, only when a suite has fewer than 10 exceptions checked, or cannot be run on that day for a reason that is also there without pickleproof, as the notes of PROTOCOL11.md say it exactly.
+`fit` was run three times for each, without pickleproof. A test that was not the same in the three runs is named in the notes.
+
+## A newcomer
+As in round 9, with the README of the commit as the page and a fresh agent. If the README and what it says of the tool are the same as in round 9, that result stands for this round and is said to be from there.
+
+## Marks
+P0 to P7, S0 to S3 and A3 with the numbers of the table in PROTOCOL3.md. Not one is moved.
+Gate: P0, P1(a), P2, P4, P5, P6, P7, S0, S1, S3, A3. P1(b), P3 and S2 are reported as they fall. Every disagreement is read by hand and explained, whatever the marks say.
+If a mark of the gate fails: no release, we say so, fix, and prove again on fresh packages and suites.
+
+# Notes (nothing above is changed)
+
+## 26 Dec 2026, before any run with pickleproof on the packages or the suites
+- **`fit` (no pickleproof), three runs each: 51970635481 and 51972037914.** With the settings of p12/suites.json all twenty-two run, and no test was different in the three runs.
+  Tests, with the skipped: websockets 3143, kombu 2507, magic-wormhole 492, chalice 1433, caldav 1058, starlette 1442, PyGithub 1294, click 2459, jinja 909, jsonschema 7815;
+  reserve: parglare 271, django-storages 253, hy 640, rodi 196, petl 1889, wireup 455, rope 2196, textfsm 113, IMAPClient 296, doit 890, confuse 306, ofxtools 4053. The scorer wants these numbers within 2%.
+- **Packages** (p12/chosen.json, chosen by run 51973328664): 60 projects, places 2609 to 2879 of the list, 1360 classes that a reader of the source counts. None shares a name with anything seen before or with a suite.
+- **The tool of this round is 40f920d2e6340b74f2fea92674fdc7480b4dffdd**, the merge of 90acb63ecaf14e60a9ed7e153f5df6ff682d782c (PR 15 of pickleproof, 12 of 12 checks) into its main branch. Its `src` is the same as that of 90acb63.
+  The README is the same as in round 10 and round 9, so A3 of round 9 stands for this round. It is from there, not measured again.
+- The change was read by several readers that had not written it (Claude). They found true warnings that it had lost, and those that real code is likely to have were mended before the commit above.
+  Known limits that stay: WeakSet and WeakKeyDictionary, and the proxies of wrapt and werkzeug, are taken for plain when they are named in an annotation, though pickle refuses them; so is an array of a package that is not installed, written `ndarray | None`, and a list of a class of its own that holds elements of lxml.
+  A class with a parameter `Any`, as `Context[Any]`, is "unknown" also when one of its fields is an object. The tool of round 10 did not see it either.
+  To be open about it: one of the lost warnings was found with the `Request` of starlette, and the suite of starlette is in this round. The suite was not run with pickleproof. The mend is general and brings back what the tool of round 10 said.
+- **Checks on seen code with 90acb63** (they prove nothing, they look for damage): the 60 of round 10 (51984330488), of round 9 (51984334322) and of round 8 (51984337995). No answer of the pool differs from the run with the tool of round 10, in 1017, 1595 and 1483 classes.
+  What differs is what is said to be kept, in a few classes, as meant above; each was read. Two classes of oci in the list of round 8 change from run to run by themselves.
