@@ -18,7 +18,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": false
+  "reserve": false,
+  "fit": 3143
  },
  "kombu": {
   "repo": "celery/kombu",
@@ -43,7 +44,8 @@
   "paths": [
    "t/unit"
   ],
-  "reserve": false
+  "reserve": false,
+  "fit": 2507
  },
  "magic-wormhole": {
   "repo": "warner/magic-wormhole",
@@ -80,24 +82,6 @@
   ],
   "reserve": false,
   "fit": 1433
- },
- "paramiko": {
-  "repo": "paramiko/paramiko",
-  "tag": "5.1.0",
-  "install": [
-   [
-    "-e",
-    ".",
-    "pytest",
-    "pytest-relaxed",
-    "invoke"
-   ]
-  ],
-  "options": [],
-  "paths": [
-   "tests"
-  ],
-  "reserve": false
  },
  "caldav": {
   "repo": "python-caldav/caldav",
@@ -211,7 +195,7 @@
   "paths": [
    "jsonschema/tests"
   ],
-  "reserve": true,
+  "reserve": false,
   "fit": 7815
  },
  "parglare": {
