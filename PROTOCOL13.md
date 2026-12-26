@@ -65,3 +65,7 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   A known limit that stays: `result.get("error", result)`, where the value is a dict and not a text, is called a crash.
 - **Checks on seen code with 3789ce1** (they prove nothing, they look for damage): the 60 of round 11 (51991935650), of round 10 (51991951159), of round 9 (51992068279) and of round 8 (51992016816). In round 11 all 217 classes of python-arango are now checked.
   The answers that became "crash" were read in the source and are true. One class, LoopDetectedError of pydantic-ai-harness in round 8, went from "not checked" to a crash. The project `expression` has no result there, because its download broke on that day.
+
+## 26 Dec 2026: the round has started
+Commit of the scripts and of this file: 93efd6d. Tool: 4f3e5afe91f235b612d3737b0f9e3858706a4e44. Packages: run 51995539678. Suites: run 51995551905, the ten.
+From here on neither the tool, nor the scripts, nor the marks change.
