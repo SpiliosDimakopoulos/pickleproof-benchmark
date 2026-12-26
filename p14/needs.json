@@ -1,0 +1,6 @@
+{
+  "skypilot": [
+    "boto3",
+    "pandas"
+  ]
+}

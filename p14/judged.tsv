@@ -16,9 +16,9 @@ soda_core.common.exceptions.ContractNotFoundException	yes	soda_core/common/soda_
 dataclass_wizard.errors.ExtraData	no	nothing in the package names it but its own definition
 sky.exceptions.AWSAzFetchingError	yes	sky/catalog/data_fetchers/fetch_aws.py:169
 dvc_objects.fs.errors.RemoteMissingDepsError	yes	dvc_objects/fs/base.py:280
-microsoft_agents.hosting.core.activity_handler._InvokeResponseException	yes	microsoft_agents/hosting/core/activity_handler.py:502
+microsoft_agents.hosting.core.activity_handler._InvokeResponseException	yes	microsoft_agents/hosting/core/activity_handler.py:520
 crewai_core.platform_apps.UnresolvedPlatformAppsWarning	no	nothing in the package gives or raises it, crewai does
-gribapi.errors.InvalidGribError	yes	gribapi/errors.py:387
+gribapi.errors.InvalidGribError	yes	gribapi/errors.py:386
 triad.exceptions.NoneArgumentError	yes	triad/utils/assertion.py:61
 bumpversion.exceptions.MercurialDoesNotSupportSignedTagsException	yes	bumpversion/vcs.py:173
 opensandbox.exceptions.sandbox.SandboxConnectionException	yes	opensandbox/adapters/converter/exception_converter.py:111
@@ -34,7 +34,7 @@ kagglehub.exceptions.UnauthenticatedError	yes	kagglehub/auth.py:163
 agent_framework.exceptions.SettingNotFoundError	yes	agent_framework/_settings.py:393
 opensandbox.exceptions.sandbox.PoolDestroyIncompleteException	yes	opensandbox/pool_manager.py:114
 pymarkdown.general.bad_tokenization_error.BadTokenizationError	yes	pymarkdown/file_scan_helper.py:302
-gribapi.errors.ConceptNoMatchError	yes	gribapi/errors.py:387
+gribapi.errors.ConceptNoMatchError	yes	gribapi/errors.py:386
 eventlet.green.http.client.BadStatusLine	yes	eventlet/green/http/client.py:333
 soda_core.common.exceptions.ContractParserException	yes	soda_core/contracts/impl/contract_yaml.py:252
 posthoganalytics.feature_flags._DeferredRegex	yes	posthoganalytics/feature_flags.py:1699
@@ -43,7 +43,7 @@ lit.ShellEnvironment.InternalShellError	yes	lit/InprocBuiltins.py:24
 nab_provider.errors.OverrideConflictError	yes	nab_provider/provider.py:1394
 vercel.sandbox._internal.errors.SandboxResponseError	yes	vercel/sandbox/_internal/api_client.py:614
 nebius.aio.service_error.RequestError	yes	nebius/aio/request.py:781
-nab.config.errors.SourceConfigError	yes	nab/_run.py:352
+nab.config.errors.SourceConfigError	yes	nab/config/assignments.py:101
 zenpy.lib.exception.RecordNotFoundException	yes	zenpy/lib/api.py:392
 nab_provider.errors.UnsupportedSdistError	yes	nab_provider/_provider/build_remote.py:70
 sky.exceptions.ClusterNotUpError	yes	sky/backends/backend_utils.py:4407
