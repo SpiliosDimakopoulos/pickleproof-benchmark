@@ -1,0 +1,32 @@
+name: p15-choose
+on:
+  workflow_dispatch:
+    inputs:
+      what:
+        description: look (possible suites, read only) or choose (the 60 packages and three lots)
+        required: true
+permissions:
+  contents: read
+jobs:
+  choose:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - if: inputs.what == 'look'
+        run: python p15/look15.py
+      - if: inputs.what == 'choose'
+        run: pip install packaging && python p15/choose15.py p15
+      - if: inputs.what == 'choose'
+        uses: actions/upload-artifact@v7
+        with:
+          name: p15-chosen
+          path: |
+            p15/all.json
+            p15/chosen.json
+            p15/more?.json
