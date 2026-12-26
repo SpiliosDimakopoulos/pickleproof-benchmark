@@ -54,7 +54,7 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
 # Notes (nothing above is changed)
 
 ## 26 Dec 2026, before any run with pickleproof on the packages or the suites
-- **`fit` (no pickleproof), three runs each: 51992636995, 51993992004 and 51994902248**; the twelve old reserves have theirs from round 11 (51970635481, 51972037914). With the settings of p13/suites.json all twenty-eight run, no test fails, and none was different in the three runs.
+- **`fit` (no pickleproof), three runs each: 51992636995, 51993992004 and 51994902248**; the twelve old reserves have theirs from round 11 (51970635481, 51972037914). With the settings of p13/suites.json all twenty-seven run, no test fails, and none was different in the three runs.
   Tests, with the skipped: python-tfe 1181, vyper 3089, operator 2016, keystoneauth 784, prawcore 111, datasette 1184, cryptography 4824, oslo.config 800, planet 914, pdm 2094;
   reserve: docker-py 631, streamlink 7271, python-liquid 5698, cattrs 990, marshmallow 1181, and the old ones as in PROTOCOL12.md. The scorer wants these numbers within 2%.
 - **Packages** (p13/chosen.json, chosen by run 51994032423): 60 projects, places 2883 to 3092 of the list, 2068 classes that a reader of the source counts, 1256 of them in one project, openmed. None shares a name with anything seen before or with a suite.
