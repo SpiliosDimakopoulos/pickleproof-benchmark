@@ -18,6 +18,6 @@ Each round has a protocol, written before the first run: which packages, how the
 | 10, [PROTOCOL11.md](PROTOCOL11.md) | 60 | failed: in 7 of 10 classes said to keep an object the named attribute held one, 8 were needed. Every other mark of the gate passed: 0 of 180 alarms false, 0 of 180 real faults missed, no fault in eleven test suites |
 | 11, [PROTOCOL12.md](PROTOCOL12.md) | 60 | failed: 229 of 1195 classes could not be checked (19.2%, at most 5% allowed), 217 of them in one project (python-arango), because pickleproof made up the wrong kind of response for them. Every other mark of the gate passed: 0 of 183 alarms false, 0 of 183 real faults missed, no fault in ten test suites |
 
-The packages are installed and run only on GitHub's runners (`.github/workflows`). `a1` holds the scripts for packages, `p3` those for test suites and for the cases written by hand. The lists and scores of rounds 2 to 10 are in `p3`, `p4`, `p5`, `p6`, `p7`, `p8`, `p9`, `p10` and `p11`.
+The packages are installed and run only on GitHub's runners (`.github/workflows`). `a1` holds the scripts for packages, `p3` those for test suites and for the cases written by hand. The lists and scores of rounds 2 to 11 are in `p3`, `p4`, `p5`, `p6`, `p7`, `p8`, `p9`, `p10`, `p11` and `p12`.
 
 Rounds 1 to 3 were run in a private repository, so the run numbers in the protocols and notes cannot be opened from here.
