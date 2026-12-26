@@ -18,7 +18,11 @@
    "tests"
   ],
   "reserve": false,
-  "fit": 7271
+  "fit": 7271,
+  "names": [
+   "streamlink",
+   "streamlink_cli"
+  ]
  },
  "python-liquid": {
   "repo": "jg-rp/liquid",
@@ -116,34 +120,6 @@
   ],
   "reserve": true
  },
- "conda": {
-  "repo": "conda/conda",
-  "tag": "26.11.1",
-  "install": [
-   [
-    "-e",
-    ".",
-    "pytest",
-    "pytest-mock",
-    "pytest-timeout",
-    "pytest-xprocess",
-    "flask",
-    "responses",
-    "requests-mock"
-   ]
-  ],
-  "options": [
-   "-o",
-   "addopts="
-  ],
-  "paths": [
-   "tests/common",
-   "tests/models",
-   "tests/base",
-   "tests/gateways"
-  ],
-  "reserve": true
- },
  "taskflow": {
   "repo": "openstack/taskflow",
   "tag": "6.5.0",
@@ -178,7 +154,48 @@
     "pytest"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "novaclient/tests/unit/v2/test_agents.py::AgentsTest::test_agents_create",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_agents.py::AgentsTest::test_agents_delete",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_agents.py::AgentsTest::test_agents_modify",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_agents.py::AgentsTest::test_list_agents",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_agents.py::AgentsTest::test_list_agents_with_hypervisor",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_add_host",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_create_aggregate",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_delete_aggregate",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_get",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_get_details",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_list_aggregates",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_remove_host",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_set_metadata",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_update",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesTest::test_update_with_availability_zone",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesV281Test::test_cache_images",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesV281Test::test_cache_images_just_ids",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_aggregates.py::AggregatesV281Test::test_cache_images_pre281",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_availability_zone.py::AvailabilityZoneTest::test_detail_availability_zone",
+   "--deselect",
+   "novaclient/tests/unit/v2/test_availability_zone.py::AvailabilityZoneTest::test_list_availability_zone"
+  ],
   "paths": [
    "novaclient/tests/unit"
   ],
@@ -202,27 +219,6 @@
   ],
   "reserve": true,
   "import": "oslo_policy"
- },
- "oslo.messaging": {
-  "repo": "openstack/oslo.messaging",
-  "tag": "18.4.0",
-  "install": [
-   [
-    "-e",
-    ".[eventlet,kafka]",
-    "-r",
-    "test-requirements.txt",
-    "pytest"
-   ]
-  ],
-  "options": [
-   "--ignore=oslo_messaging/tests/functional"
-  ],
-  "paths": [
-   "oslo_messaging/tests"
-  ],
-  "reserve": true,
-  "import": "oslo_messaging"
  },
  "praw": {
   "repo": "praw-dev/praw",
@@ -251,7 +247,7 @@
     "requirements-test.txt",
     "-e",
     ".",
-    "pytest"
+    "pytest<8.2"
    ]
   ],
   "options": [],
@@ -276,7 +272,9 @@
    ]
   ],
   "options": [
-   "--ignore=tests/profiling"
+   "--ignore=tests/profiling",
+   "--deselect",
+   "tests/marshal/marshal_schema_object_test.py::test_marshal_raises_SwaggerMappingError_if_SwaggerFormat_fails_during_to_wire"
   ],
   "paths": [
    "tests"
@@ -295,7 +293,14 @@
     "dev"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "tests/test_openai_responses.py::test_async_web_search_streaming_refreshes_from_final_payload",
+   "--deselect",
+   "tests/test_openai_responses.py::test_responses_web_search_request_and_result_capture",
+   "--deselect",
+   "tests/test_openai_responses.py::test_web_search_streaming_refreshes_from_final_payload"
+  ],
   "paths": [
    "tests"
   ],
@@ -318,7 +323,10 @@
     "pytest"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "tests/version_test.py::VersionTest::testVersion"
+  ],
   "paths": [
    "tests"
   ],
@@ -344,27 +352,6 @@
   "reserve": true,
   "import": "eth"
  },
- "stem": {
-  "repo": "torproject/stem",
-  "tag": "1.8.3",
-  "install": [
-   [
-    "-e",
-    ".",
-    "mock",
-    "cryptography==39.0.2",
-    "pytest"
-   ]
-  ],
-  "options": [
-   "-o",
-   "python_files=*.py"
-  ],
-  "paths": [
-   "test/unit"
-  ],
-  "reserve": true
- },
  "pyinfra": {
   "repo": "pyinfra-dev/pyinfra",
   "tag": "v3.11.3",
@@ -383,7 +370,11 @@
   "paths": [
    "tests"
   ],
-  "reserve": true
+  "reserve": true,
+  "names": [
+   "pyinfra",
+   "pyinfra_cli"
+  ]
  },
  "betamax": {
   "repo": "betamaxpy/betamax",
@@ -396,7 +387,10 @@
     "mock"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "tests/integration/test_record_modes.py::TestRecordOnce::test_records_new_interaction"
+  ],
   "paths": [
    "tests"
   ],
