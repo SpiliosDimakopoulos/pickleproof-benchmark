@@ -1,5 +1,6 @@
 {
   "agno": [
-    "sqlalchemy[asyncio]"
+    "sqlalchemy[asyncio]",
+    "pgvector"
   ]
 }
