@@ -1,6 +1,6 @@
 """Chooses the 60 fresh projects of PROTOCOL12.md: the rules of a1/choose.py, and nothing this proof has seen.
 
-    python p11/choose12.py p12/chosen.json [HOW_MANY]
+    python p12/choose12.py p12/chosen.json [HOW_MANY]
 
 Left out: the 51, the 60 each of rounds 1 to 10, the 240 of the development hunt, and every project whose suite was run or is run now.
 """
