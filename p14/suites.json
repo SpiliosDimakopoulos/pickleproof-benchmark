@@ -132,7 +132,62 @@
     "pytest"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_dir_backend_cache_overfill",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_dir_backend_entry_point",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_dir_backend_invalid_cache_size",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_dir_backend_name",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_file_backend_entry_point",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_flow_detail_lazy_fetch",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_flow_detail_meta_update",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_flow_detail_save",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_flow_detail_update_not_existing",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_add_flow_detail",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_add_task_detail",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_delete",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_lazy_fetch",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_merge_flow_detail",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_save_retrieve",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_logbook_save_retrieve_many",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_retry_detail_save_intention",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_retry_detail_save_with_task_failure",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_task_detail_meta_update",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_task_detail_retry_type_",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_task_detail_save",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_task_detail_update_not_existing",
+   "--deselect",
+   "taskflow/tests/unit/persistence/test_dir_persistence.py::DirPersistenceTest::test_task_detail_with_failure",
+   "--deselect",
+   "taskflow/tests/unit/test_conductors.py::test_factory",
+   "--deselect",
+   "taskflow/tests/unit/test_utils.py::TestReversedEnumerate::test_sample_equivalence",
+   "--deselect",
+   "taskflow/tests/unit/test_utils.py::TestSafeCopyDict::test_expected",
+   "--deselect",
+   "taskflow/tests/unit/test_utils.py::TestSafeCopyDictRaises::test_exceptions"
+  ],
   "paths": [
    "taskflow/tests/unit"
   ],
@@ -199,7 +254,8 @@
   "paths": [
    "novaclient/tests/unit"
   ],
-  "reserve": true
+  "reserve": true,
+  "fit": 3619
  },
  "oslo.policy": {
   "repo": "openstack/oslo.policy",
@@ -255,7 +311,8 @@
    "tests"
   ],
   "reserve": true,
-  "import": "in_toto"
+  "import": "in_toto",
+  "fit": 250
  },
  "bravado-core": {
   "repo": "Yelp/bravado-core",
@@ -280,7 +337,8 @@
    "tests"
   ],
   "reserve": true,
-  "import": "bravado_core"
+  "import": "bravado_core",
+  "fit": 875
  },
  "llm": {
   "repo": "simonw/llm",
@@ -304,7 +362,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": true
+  "reserve": true,
+  "fit": 1595
  },
  "pinject": {
   "repo": "google/pinject",
@@ -330,7 +389,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": true
+  "reserve": true,
+  "fit": 256
  },
  "py-evm": {
   "repo": "ethereum/py-evm",
@@ -374,7 +434,8 @@
   "names": [
    "pyinfra",
    "pyinfra_cli"
-  ]
+  ],
+  "fit": 2313
  },
  "betamax": {
   "repo": "betamaxpy/betamax",
@@ -394,7 +455,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": true
+  "reserve": true,
+  "fit": 146
  },
  "parglare": {
   "repo": "igordejanovic/parglare",

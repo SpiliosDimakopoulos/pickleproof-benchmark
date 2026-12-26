@@ -1,0 +1,264 @@
+{
+ "chosen": [
+  {
+   "rank": 3462,
+   "project": "kopf",
+   "version": "1.45.2",
+   "names": [
+    "kopf"
+   ],
+   "wheel": "kopf-1.45.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/9b/cc/09d467019084f7031adcd7bdcf70425d45205615d04fed9051f7fa010808/kopf-1.45.2-py3-none-any.whl",
+   "sha256": "14582509dfdf6d9b01996914d1c1727bec58740b3ce224d559aa2c0d9255780b",
+   "counted": 25,
+   "unread": []
+  },
+  {
+   "rank": 3463,
+   "project": "pygsheets",
+   "version": "2.0.6",
+   "names": [
+    "pygsheets"
+   ],
+   "wheel": "pygsheets-2.0.6-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/07/c5/f462089614ae9d9f3354b34ec6e527c2d520d5cdad85925ad89f65beaf2d/pygsheets-2.0.6-py3-none-any.whl",
+   "sha256": "3338c2eb8990fdee9f463b42a370ec0870c118d607d775471a6dfb8b08f6cd87",
+   "counted": 14,
+   "unread": []
+  },
+  {
+   "rank": 3464,
+   "project": "ytsaurus-client",
+   "version": "0.13.55",
+   "names": [
+    "yt"
+   ],
+   "wheel": "ytsaurus_client-0.13.55-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0c/55/03ce6aba107d9eae717f6f401eedb19f824372fbcd9fa17bb5f40b08e811/ytsaurus_client-0.13.55-py2.py3-none-any.whl",
+   "sha256": "56eaafbb86f7560f0a93b36a33fb4f52130eb6c66ad22681098e46d15d3f1328",
+   "counted": 125,
+   "unread": []
+  },
+  {
+   "rank": 3466,
+   "project": "lmfit",
+   "version": "1.3.4",
+   "names": [
+    "lmfit"
+   ],
+   "wheel": "lmfit-1.3.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/38/7e/7b91c89a4cf0f543a83be978657afb20c86af6d725253e319589dcc4ce52/lmfit-1.3.4-py3-none-any.whl",
+   "sha256": "afce1593b42324d37ae2908249b0c55445e2f4c1a0474ff706a8e2f7b5d949fa",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3467,
+   "project": "deep-translator",
+   "version": "1.11.4",
+   "names": [
+    "deep_translator"
+   ],
+   "wheel": "deep_translator-1.11.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/38/3f/61a8ef73236dbea83a1a063a8af2f8e1e41a0df64f122233938391d0f175/deep_translator-1.11.4-py3-none-any.whl",
+   "sha256": "d635df037e23fa35d12fd42dab72a0b55c9dd19e6292009ee7207e3f30b9e60a",
+   "counted": 14,
+   "unread": []
+  },
+  {
+   "rank": 3475,
+   "project": "strawberry-graphql-django",
+   "version": "0.99.4",
+   "names": [
+    "strawberry_django"
+   ],
+   "wheel": "strawberry_graphql_django-0.99.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e7/a9/e75cda1d66e72d4bb95a4f6a9450b7ba765155c101ebf110275c62973b73/strawberry_graphql_django-0.99.4-py3-none-any.whl",
+   "sha256": "4570c81a5e69746195406aad6516bb89c27e81bb9d62f7b4a8a9310c4e1fac1f",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3478,
+   "project": "awkward",
+   "version": "2.15.1",
+   "names": [
+    "awkward"
+   ],
+   "wheel": "awkward-2.15.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/39/f7/a772195f7badc2dca53ddb27dca1ffaca804c089b533ed09c3eeed0b22d1/awkward-2.15.1-py3-none-any.whl",
+   "sha256": "d33fee2a1f64352f405c21802a0dc42d77d7a82ce8c216abcc65f71da5eccd6a",
+   "counted": 18,
+   "unread": []
+  },
+  {
+   "rank": 3479,
+   "project": "aioredis",
+   "version": "2.0.1",
+   "names": [
+    "aioredis"
+   ],
+   "wheel": "aioredis-2.0.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/9b/a9/0da089c3ae7a31cbcd2dcf0214f6f571e1295d292b6139e2bac68ec081d0/aioredis-2.0.1-py3-none-any.whl",
+   "sha256": "9ac0d0b3b485d293b8ca1987e6de8658d7dafcca1cddfcd1d506cae8cdebfdd6",
+   "counted": 21,
+   "unread": []
+  },
+  {
+   "rank": 3480,
+   "project": "gto",
+   "version": "1.10.1",
+   "names": [
+    "gto"
+   ],
+   "wheel": "gto-1.10.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/88/af/23fba84f3e03fcf58bd73e1d28ef9db7b46c5b48df95fae4b5f658db7993/gto-1.10.1-py3-none-any.whl",
+   "sha256": "f357f7dee2cf91552408545e17f53a4ea54d0d16e676e35b92edf1291414d06d",
+   "counted": 29,
+   "unread": []
+  },
+  {
+   "rank": 3481,
+   "project": "esp-pylib",
+   "version": "1.2.1",
+   "names": [
+    "esp_pylib"
+   ],
+   "wheel": "esp_pylib-1.2.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/73/9b/7ecb4bf9b563431aa9c0b5f3579b57d1f6d2a9903f5c1f2d951d977561bf/esp_pylib-1.2.1-py3-none-any.whl",
+   "sha256": "fb05017676200e38dc182013c994e62d9088d377081c88562e14a2f5aaae6456",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3482,
+   "project": "txtorcon",
+   "version": "26.6.0",
+   "names": [
+    "txtorcon"
+   ],
+   "wheel": "txtorcon-26.6.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/41/27/c8b133268a62f7afa637f0cba1a02741a91cb91ad24596bc3f947c1754a2/txtorcon-26.6.0-py3-none-any.whl",
+   "sha256": "2c5a6e9bf639e48a8fb8a19ceedca0c8b40a8b15c7c049483671fec625dc93a0",
+   "counted": 15,
+   "unread": []
+  },
+  {
+   "rank": 3488,
+   "project": "scenedetect",
+   "version": "0.7.4",
+   "names": [
+    "scenedetect"
+   ],
+   "wheel": "scenedetect-0.7.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d3/65/53da82475d37e93224b161054d71260b7e91514cffe21b65b5a9e16400e2/scenedetect-0.7.4-py3-none-any.whl",
+   "sha256": "c3e8dc4ec2d5e85f3431469cc3a2f389ae24f098c19bd3e345336a8c1b56f6ad",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 3492,
+   "project": "treelib",
+   "version": "1.8.0",
+   "names": [
+    "treelib"
+   ],
+   "wheel": "treelib-1.8.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/2e/24/32361f5d0e2eff7ff1881ac6833b6b090cfe34515b1ee9082636cbe69442/treelib-1.8.0-py3-none-any.whl",
+   "sha256": "5235d1ebf988c5026f26ce6e5e0cd470007f16d4978185f5c9b3eee8a25aef81",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 3493,
+   "project": "amazon-transcribe",
+   "version": "0.6.4",
+   "names": [
+    "amazon_transcribe"
+   ],
+   "wheel": "amazon_transcribe-0.6.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/91/c9/d13edab9292aff456f10250bc9d2ad7584de69d35878574e24631efac630/amazon_transcribe-0.6.4-py3-none-any.whl",
+   "sha256": "ba5a27616106e659f031c975da12c331665d122d2518e2018a88b308e66fdee7",
+   "counted": 23,
+   "unread": []
+  },
+  {
+   "rank": 3498,
+   "project": "versioningit",
+   "version": "3.3.0",
+   "names": [
+    "versioningit"
+   ],
+   "wheel": "versioningit-3.3.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1c/59/964ecb8008722d27d8a835baea81f56a91cea8e097b3be992bc6ccde6367/versioningit-3.3.0-py3-none-any.whl",
+   "sha256": "23b1db3c4756cded9bd6b0ddec6643c261e3d0c471707da3e0b230b81ce53e4b",
+   "counted": 11,
+   "unread": []
+  },
+  {
+   "rank": 3505,
+   "project": "aiomqtt",
+   "version": "2.5.1",
+   "names": [
+    "aiomqtt"
+   ],
+   "wheel": "aiomqtt-2.5.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/01/9e/5089fa596220bf0dc73deeb23db27904e4b3504986caf08571f6f5cb84a8/aiomqtt-2.5.1-py3-none-any.whl",
+   "sha256": "fd58c3593160e4d475d90ce911cdfc4239cd64de96b0ba22edf6c86bd7afa278",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3510,
+   "project": "whatthepatch",
+   "version": "1.0.7",
+   "names": [
+    "whatthepatch"
+   ],
+   "wheel": "whatthepatch-1.0.7-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/8e/93/af1d6ccb69ab6b5a00e03fa0cefa563f9862412667776ea15dd4eece3a90/whatthepatch-1.0.7-py3-none-any.whl",
+   "sha256": "1b6f655fd31091c001c209529dfaabbabdbad438f5de14e3951266ea0fc6e7ed",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3511,
+   "project": "kgb",
+   "version": "7.3",
+   "names": [
+    "kgb"
+   ],
+   "wheel": "kgb-7.3-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/eb/d6/1c81a1292fc50ad93d0b145f1c241ecb7d541fba4dcec7166e2e1d99f9cd/kgb-7.3-py2.py3-none-any.whl",
+   "sha256": "0b300cd6d234a951f60e54ccda78c99a355393d6ae878d3d5925e726ae2f0450",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3515,
+   "project": "datacompy",
+   "version": "1.3.0",
+   "names": [
+    "datacompy"
+   ],
+   "wheel": "datacompy-1.3.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/4f/eb/71350417a909a4a62008a78174eb7e94e8f4b1522f451a1cf5afc81ddc58/datacompy-1.3.0-py3-none-any.whl",
+   "sha256": "3b8ff9cf1dc904c410eaf30e524136a1fb652707600c89480e7c110afbdcb9a7",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3516,
+   "project": "botframework-connector",
+   "version": "4.17.1",
+   "names": [
+    "botframework.connector"
+   ],
+   "wheel": "botframework_connector-4.17.1-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/9a/37/6c325f4e6441cba2b3184e6c9a15c3ddc00b5e5aa47966398c3d9836b598/botframework_connector-4.17.1-py2.py3-none-any.whl",
+   "sha256": "929d242a242f16c7c637eec7c239a84fd7f5f5bb7f95968407d3a9aa9d7bdf8d",
+   "counted": 3,
+   "unread": []
+  }
+ ]
+}

@@ -1,0 +1,802 @@
+{
+ "chosen": [
+  {
+   "rank": 3096,
+   "project": "triad",
+   "version": "1.0.4",
+   "names": [
+    "triad"
+   ],
+   "wheel": "triad-1.0.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d9/49/c33ff06bb643ee598de44676143a502ba7242c7ec51620a15d6fa3a006ab/triad-1.0.4-py3-none-any.whl",
+   "sha256": "84d5edff10d9c50660f67ee185350453e4be366a7626568897a5441d8e563478",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3101,
+   "project": "pyqt5",
+   "version": "5.15.12",
+   "names": [
+    "PyQt5"
+   ],
+   "wheel": "pyqt5-5.15.12-cp310-abi3-manylinux_2_17_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/f5/66/93c57178b8f1e3f5c4af091f9558b422b4fd4f8ccb17defc47a8f8336ab2/pyqt5-5.15.12-cp310-abi3-manylinux_2_17_x86_64.whl",
+   "sha256": "c1330747b01ea5b25cc70d8492a09da0f23385346a3c6c45a47c9a97af28b642",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3102,
+   "project": "androguard",
+   "version": "4.1.4",
+   "names": [
+    "androguard"
+   ],
+   "wheel": "androguard-4.1.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/50/fc/dc0df02bcfb4c5182e2c15a60b2cd823f11470ddce8abcf3f99a43394434/androguard-4.1.4-py3-none-any.whl",
+   "sha256": "6265a6d4007401cf5a62a98fa99a1c2994644d4311da031a5398efe3bcaa63b0",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3105,
+   "project": "spandrel",
+   "version": "0.4.2",
+   "names": [
+    "spandrel"
+   ],
+   "wheel": "spandrel-0.4.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/74/31/411ea965835534c43d4b98d451968354876e0e867ea1fd42669e4cca0732/spandrel-0.4.2-py3-none-any.whl",
+   "sha256": "6c93e3ecbeb0e548fd2df45a605472b34c1614287c56b51bb33cdef7ae5235b5",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3113,
+   "project": "model-bakery",
+   "version": "1.25.1",
+   "names": [
+    "model_bakery"
+   ],
+   "wheel": "model_bakery-1.25.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/c7/0e/5b986161b942b696a137fd54f9fc3cc687c69c8978e2f36b8df90de3dc12/model_bakery-1.25.1-py3-none-any.whl",
+   "sha256": "1476c1b0228e54b3ed008fa90753b2d75088935021a0f78b0a5f84f7714ee72e",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3116,
+   "project": "unearth",
+   "version": "0.19.0",
+   "names": [
+    "unearth"
+   ],
+   "wheel": "unearth-0.19.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e1/20/24b7fbb4760d65d9749489b103ee6723287110325b93b1596e60e8e70a70/unearth-0.19.0-py3-none-any.whl",
+   "sha256": "f12c65341303ece9bee986db35ac8aa0d17df4fa000c728a76c8c3798b1f4cf1",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3125,
+   "project": "fugue",
+   "version": "0.9.9",
+   "names": [
+    "fugue",
+    "fugue_contrib",
+    "fugue_dask",
+    "fugue_duckdb",
+    "fugue_ibis",
+    "fugue_notebook",
+    "fugue_polars",
+    "fugue_ray",
+    "fugue_spark",
+    "fugue_sql"
+   ],
+   "wheel": "fugue-0.9.9-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/99/34/f6dec8c7c50b51aa75478b4b7e9cae2f784ff60602f1758863997eed717b/fugue-0.9.9-py3-none-any.whl",
+   "sha256": "2ee599d4a74afc9c8b6de81b30dfd52c0b1d48f6a0224fe478ccad258075630e",
+   "counted": 17,
+   "unread": []
+  },
+  {
+   "rank": 3126,
+   "project": "dbutils",
+   "version": "3.2.0",
+   "names": [
+    "dbutils"
+   ],
+   "wheel": "dbutils-3.2.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/51/08/7b88774c4af482423684157374a90df8e0f54b04b63787c62fe45776f6f7/dbutils-3.2.0-py3-none-any.whl",
+   "sha256": "5b512edbff29697d118359c1a7a48ce9f93b9b6e4ecebad25396b987b4bce947",
+   "counted": 15,
+   "unread": []
+  },
+  {
+   "rank": 3133,
+   "project": "posthoganalytics",
+   "version": "8.20.1",
+   "names": [
+    "posthoganalytics"
+   ],
+   "wheel": "posthoganalytics-8.20.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/b3/05/2895f6d472ef4b2f50cca4054aa88c12d9db694e485909c546579c6fa65f/posthoganalytics-8.20.1-py3-none-any.whl",
+   "sha256": "ab93eafd959edd33d1fe4c08f7aa9c7222304f24338bed80eff86978cee66c0e",
+   "counted": 19,
+   "unread": []
+  },
+  {
+   "rank": 3139,
+   "project": "alibabacloud-tea-openapi",
+   "version": "0.4.9",
+   "names": [
+    "alibabacloud_tea_openapi"
+   ],
+   "wheel": "alibabacloud_tea_openapi-0.4.9-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0f/6d/602f81dfb07ae6d5934220fee1fc162e2cdf88f8d2df3b036c2f1f9b70d8/alibabacloud_tea_openapi-0.4.9-py3-none-any.whl",
+   "sha256": "66fd177e12730bebae9853fc5563e6cd141ecb0eb2d62c43707959be0f7ffe91",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3140,
+   "project": "eventlet",
+   "version": "0.41.4",
+   "names": [
+    "eventlet"
+   ],
+   "wheel": "eventlet-0.41.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/4f/6b/babdd477808e1a50cd7a19ba1779f58dece8fe36c3db24ee3faa2ff3ef2d/eventlet-0.41.4-py3-none-any.whl",
+   "sha256": "97426b03a892c0924ca84a487e9ecaa59c5f878d26dd3f1e2632ef11dc50e088",
+   "counted": 37,
+   "unread": []
+  },
+  {
+   "rank": 3141,
+   "project": "pymarkdownlnt",
+   "version": "0.9.43",
+   "names": [
+    "pymarkdown"
+   ],
+   "wheel": "pymarkdownlnt-0.9.43-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/fc/fc/d58482c677799db2549414c2bee65ca55f6b6504807808fd4b029f2bfb7f/pymarkdownlnt-0.9.43-py3-none-any.whl",
+   "sha256": "6d3e0ca5019b607623787762bcaf131c2dd97a155f7d05753a520016bd2eca33",
+   "counted": 11,
+   "unread": []
+  },
+  {
+   "rank": 3142,
+   "project": "zenpy",
+   "version": "2.0.57",
+   "names": [
+    "zenpy"
+   ],
+   "wheel": "zenpy-2.0.57-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/35/48/4940750a346b2e16054c91213e8f70d77c0bade319ed64b0842a32aca774/zenpy-2.0.57-py3-none-any.whl",
+   "sha256": "e28c1fba5944eb50f35122deb0ddf447a567bf9b82829b86a0a295a833950b01",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3144,
+   "project": "astronomer-cosmos",
+   "version": "1.16.1",
+   "names": [
+    "cosmos"
+   ],
+   "wheel": "astronomer_cosmos-1.16.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/71/56/a47f3a021a1f3f29937fbc1e21f3335cf7f81086eb35b4caa1c7dad5e999/astronomer_cosmos-1.16.1-py3-none-any.whl",
+   "sha256": "cbfae2f2121457536b592fe66d4288bf7ffcfcf8c183e3ccc057032e2065d2b6",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3147,
+   "project": "dataclass-wizard",
+   "version": "1.0.0",
+   "names": [
+    "dataclass_wizard"
+   ],
+   "wheel": "dataclass_wizard-1.0.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/2d/8b/d4db2e85e6f0a5dd2e590eb646aea1cabbf3c4629aec2bc5a5540c7a4250/dataclass_wizard-1.0.0-py3-none-any.whl",
+   "sha256": "0dc53acbfed4ca5fe6bbdc517003959afbd50c0794dec1f8405d3c4d8ae6690c",
+   "counted": 17,
+   "unread": []
+  },
+  {
+   "rank": 3148,
+   "project": "skl2onnx",
+   "version": "1.21.0",
+   "names": [
+    "skl2onnx"
+   ],
+   "wheel": "skl2onnx-1.21.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/53/83/7a860de64e6bf3d8220570886b3261ddb6f5da4c71b96b4b2562c4354cb6/skl2onnx-1.21.0-py3-none-any.whl",
+   "sha256": "7f2176b79aa0a8b9700cb5e39412df1b9fa485aeae027ea3ba904a41903202c3",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3150,
+   "project": "crewai-core",
+   "version": "1.15.54",
+   "names": [
+    "crewai_core"
+   ],
+   "wheel": "crewai_core-1.15.54-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/02/da/01d1fbd2e07040c761db813dfcaf215301ea34faf5853338b45bd94bfb1b/crewai_core-1.15.54-py3-none-any.whl",
+   "sha256": "e81b4b16d75666102c74d5b8bd59cbbb4e5564e6b8e8938489439749a460d76e",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3152,
+   "project": "adagio",
+   "version": "0.2.6",
+   "names": [
+    "adagio",
+    "adagio_version"
+   ],
+   "wheel": "adagio-0.2.6-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/f4/40/3592ba5232475778ab690cdbfbc38e73886c26c361a82484b49fab427e60/adagio-0.2.6-py3-none-any.whl",
+   "sha256": "1bb8317d41bfff8b11373bc03c9859ff166c498214bb2b7ce1e21638c0babb2c",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 3154,
+   "project": "crewai-cli",
+   "version": "1.15.54",
+   "names": [
+    "crewai_cli"
+   ],
+   "wheel": "crewai_cli-1.15.54-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/57/ce/84967b223523da76e19c787b1e8e27318bb64251c0d2fee08bfb50c526e8/crewai_cli-1.15.54-py3-none-any.whl",
+   "sha256": "a4ea04da164b7059e8a5851bc01835b92a4e44dd86f75524bedaf7dcab2d4fce",
+   "counted": 8,
+   "unread": [
+    "crewai_cli/templates/crew/crew.py: SyntaxError",
+    "crewai_cli/templates/crew/main.py: SyntaxError",
+    "crewai_cli/templates/flow/main.py: SyntaxError",
+    "crewai_cli/templates/tool/src/{{folder_name}}/__init__.py: SyntaxError",
+    "crewai_cli/templates/tool/src/{{folder_name}}/tool.py: SyntaxError"
+   ]
+  },
+  {
+   "rank": 3155,
+   "project": "grain",
+   "version": "0.2.19",
+   "names": [
+    "grain"
+   ],
+   "wheel": "grain-0.2.19-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/96/23/0b61cc3ef5046d99616823cd614304119e5756b944f59aada3a7c3bd5965/grain-0.2.19-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+   "sha256": "b3a17f4c0484c487316ccec867cba4b0870d15bfd7bd2de8c1cd4f03afd8b570",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3158,
+   "project": "microsoft-agents-hosting-core",
+   "version": "1.11.0",
+   "names": [
+    "microsoft_agents.hosting.core"
+   ],
+   "wheel": "microsoft_agents_hosting_core-1.11.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e7/3a/5fc6b7ba9a029adfca85cc77649da2e9d10b138f868f03588e8503233a4c/microsoft_agents_hosting_core-1.11.0-py3-none-any.whl",
+   "sha256": "cea33d3955705eae0bf5f8563533746fbc9a989af8872d1e4a9dc334950a7d9b",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3160,
+   "project": "django-compressor",
+   "version": "4.7.0",
+   "names": [
+    "compressor"
+   ],
+   "wheel": "django_compressor-4.7.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/97/f9/d6073169abc12f04fa5c7fc01dfcb4fffbccb0fd3c0fe97999558501dbfb/django_compressor-4.7.0-py3-none-any.whl",
+   "sha256": "efcd895467e41251b775fbfa440dd06db61c01e6c503ff93cfc10e2772c3fa2a",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 3164,
+   "project": "mcp-atlassian",
+   "version": "0.24.11",
+   "names": [
+    "mcp_atlassian"
+   ],
+   "wheel": "mcp_atlassian-0.24.11-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/12/18/44a8c0b442bada344ffd4cc4bbbbb28a60bb5b976feae6fc7014c9515dbe/mcp_atlassian-0.24.11-py3-none-any.whl",
+   "sha256": "da587da9441721e78cd64945e08c8f26f50a1bf7b8405c91c8b9474a301aec4e",
+   "counted": 11,
+   "unread": []
+  },
+  {
+   "rank": 3168,
+   "project": "eccodes",
+   "version": "2.51.0",
+   "names": [
+    "eccodes",
+    "gribapi"
+   ],
+   "wheel": "eccodes-2.51.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/15/6c/e2183191901532897723d121861cfa196d8c5034eeeafa523f49170af669/eccodes-2.51.0-py3-none-any.whl",
+   "sha256": "67d291c4cec0fd413be3d8a39b1fd95ef4134fa6892844c2141d077381e6d8e6",
+   "counted": 69,
+   "unread": []
+  },
+  {
+   "rank": 3172,
+   "project": "ajsonrpc",
+   "version": "1.2.0",
+   "names": [
+    "ajsonrpc"
+   ],
+   "wheel": "ajsonrpc-1.2.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/cf/6f/6abff7fe6813e6f94129a50c8c70bf70fb33ed2515b1037e703cef6d7a7e/ajsonrpc-1.2.0-py3-none-any.whl",
+   "sha256": "0fa2c1cf8e619d18ffee96043822032d6520eda65d3b712f9540a3a63e9cac25",
+   "counted": 11,
+   "unread": []
+  },
+  {
+   "rank": 3185,
+   "project": "opensandbox",
+   "version": "1.3.1",
+   "names": [
+    "opensandbox"
+   ],
+   "wheel": "opensandbox-1.3.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0e/96/62b8dc5c58bc44e8e1ef01c46aebb94fafcb4ac836ff7c497b2abc73b27f/opensandbox-1.3.1-py3-none-any.whl",
+   "sha256": "a82fb6a8e909ea4a8b20d745b500c79acbae7504e9b905a64b2e15cf37794356",
+   "counted": 23,
+   "unread": []
+  },
+  {
+   "rank": 3188,
+   "project": "pinecone-plugin-assistant",
+   "version": "3.0.3",
+   "names": [
+    "pinecone_plugins.assistant"
+   ],
+   "wheel": "pinecone_plugin_assistant-3.0.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/f6/0d/188293ade97616983cc6764d64867322dc40a4ee7009f21a1cf99f10149c/pinecone_plugin_assistant-3.0.3-py3-none-any.whl",
+   "sha256": "a42cff1e0b28df40596e440527c41888881eefedb1008117819506db60273808",
+   "counted": 30,
+   "unread": []
+  },
+  {
+   "rank": 3193,
+   "project": "perplexityai",
+   "version": "0.52.0",
+   "names": [
+    "perplexity"
+   ],
+   "wheel": "perplexityai-0.52.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/20/83/92b56b01f22f780f318ed7ea513bac3f9ea9d2c90447730091ac4b3b438a/perplexityai-0.52.0-py3-none-any.whl",
+   "sha256": "107d7df3515619e789042669bf7a582a2b02194630fc44f9419cba0764d56dca",
+   "counted": 16,
+   "unread": []
+  },
+  {
+   "rank": 3199,
+   "project": "aiodocker",
+   "version": "0.27.0",
+   "names": [
+    "aiodocker"
+   ],
+   "wheel": "aiodocker-0.27.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/de/54/cd3aa680c9653b8708e164d610948e7a9aa50bba619705ac6169f61b0837/aiodocker-0.27.0-py3-none-any.whl",
+   "sha256": "c55647bdcaf546dd4fc9b52794a9510575e126888dff478a9185f580a40dc45e",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3201,
+   "project": "vercel-sandbox",
+   "version": "1.5.1",
+   "names": [
+    "vercel.sandbox"
+   ],
+   "wheel": "vercel_sandbox-1.5.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/4e/cc/2fcac4a8afc823b5fcc4fede8ee3be19c58de0e40145146885320856b512/vercel_sandbox-1.5.1-py3-none-any.whl",
+   "sha256": "b68aa1eb2e17655dbe8133955ea01760d29053e33adea8da124a3cceee623284",
+   "counted": 25,
+   "unread": []
+  },
+  {
+   "rank": 3202,
+   "project": "nab-index",
+   "version": "0.0.35",
+   "names": [
+    "nab_index"
+   ],
+   "wheel": "nab_index-0.0.35-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/99/42/3eaad7e5412be34b4b810f1419975dadc10ae85b7e4a78b8b5bc56df9436/nab_index-0.0.35-py3-none-any.whl",
+   "sha256": "2528c26bcb13fe786b9929e1b553c893fd7bda10117ac4eaddba66dfda9b2e75",
+   "counted": 19,
+   "unread": []
+  },
+  {
+   "rank": 3206,
+   "project": "nab-resolver",
+   "version": "0.0.35",
+   "names": [
+    "nab_resolver"
+   ],
+   "wheel": "nab_resolver-0.0.35-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/36/ee/49543c4264d5d7e534bd961865fad92c49399bf7fc4fe6d38ab10d4de410/nab_resolver-0.0.35-py3-none-any.whl",
+   "sha256": "af14fa83b95becd879bed46c30e9426e943e76fb621751db4f010e4451b1333c",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3213,
+   "project": "simple-parsing",
+   "version": "0.1.10",
+   "names": [
+    "simple_parsing"
+   ],
+   "wheel": "simple_parsing-0.1.10-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0a/ec/c59c99e03be7d3a82ceeb7398ec1c21813e21219f10a371f405260b162dc/simple_parsing-0.1.10-py3-none-any.whl",
+   "sha256": "118c8f1401fe6a664a09c56bb26ba8d29a8b33b3151db1d5a60bd9ae8125ca81",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3224,
+   "project": "django-reversion",
+   "version": "6.5.2",
+   "names": [
+    "reversion"
+   ],
+   "wheel": "django_reversion-6.5.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/01/a4/a121b28a45ba3ff85f1b4d1b7858fa41329e460637fbe942f358ca79e30f/django_reversion-6.5.2-py3-none-any.whl",
+   "sha256": "34a18f45f9a735bb9f33bb5494773e69df11ff797e6b13c379dfdf529437cc8e",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3234,
+   "project": "tensordict",
+   "version": "0.16.1",
+   "names": [
+    "tensordict"
+   ],
+   "wheel": "tensordict-0.16.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/7a/d4/b6c7f494a1d99f348fc8a3c4d11455d2676565765a94974722dd9deb70d1/tensordict-0.16.1-py3-none-any.whl",
+   "sha256": "9d7992422bf32b78ee48d563e9d63bbf1168e778e357e313eb9ba89abbbdea84",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 3235,
+   "project": "posthog-hogland",
+   "version": "0.5.0",
+   "names": [
+    "hogland"
+   ],
+   "wheel": "posthog_hogland-0.5.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/09/ee/23cf8ee1a5099102b5a74830bb7a4db791e1092f0606a6140cc70ec24b30/posthog_hogland-0.5.0-py3-none-any.whl",
+   "sha256": "62dabdd1373f7d643ba5657427725e4f32dfbe574e2c79ad3054a11bf00bd9c5",
+   "counted": 10,
+   "unread": []
+  },
+  {
+   "rank": 3239,
+   "project": "beanie",
+   "version": "2.2.1",
+   "names": [
+    "beanie"
+   ],
+   "wheel": "beanie-2.2.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/62/d1/82ce18215a4eef2de532f8c8f8d4ff82f26e39e8977d07feb66cc511ede7/beanie-2.2.1-py3-none-any.whl",
+   "sha256": "9d5d7fb7b5a34a530fcd44e0014544f4aa3a145e0831cce6bc85012a79c960fa",
+   "counted": 20,
+   "unread": []
+  },
+  {
+   "rank": 3240,
+   "project": "soda-core",
+   "version": "4.35.0",
+   "names": [
+    "soda_core"
+   ],
+   "wheel": "soda_core-4.35.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/9d/15/290a261c570fd8281fde5197db8833a5a509a02aceb5e0cf3413e62331a5/soda_core-4.35.0-py3-none-any.whl",
+   "sha256": "eca7436ab8e7d643fe2027bef607f0a0b880b094a0759bdabf563baed514c315",
+   "counted": 26,
+   "unread": []
+  },
+  {
+   "rank": 3241,
+   "project": "nab-provider",
+   "version": "0.0.35",
+   "names": [
+    "nab_provider"
+   ],
+   "wheel": "nab_provider-0.0.35-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/64/10/8b4dafd3db7f5fd8abca6a0652ed3e96d298bfeed45203b80e2e5e276c06/nab_provider-0.0.35-py3-none-any.whl",
+   "sha256": "30ae3b812f6caa3871433a9427cb4754dfb30eec9d958d8a4ca092cadf53d7d5",
+   "counted": 20,
+   "unread": []
+  },
+  {
+   "rank": 3243,
+   "project": "nab-project",
+   "version": "0.0.35",
+   "names": [
+    "nab_project"
+   ],
+   "wheel": "nab_project-0.0.35-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/9e/f9/9a5577e8b1d4af3e0e231bd098d7bdc5b8b33493a612cbcc540436598acb/nab_project-0.0.35-py3-none-any.whl",
+   "sha256": "d91c539f3b842560615640e1f676127bbd3f7f06634c75a29a40e81cf088ef50",
+   "counted": 23,
+   "unread": []
+  },
+  {
+   "rank": 3244,
+   "project": "nab",
+   "version": "0.0.35",
+   "names": [
+    "nab"
+   ],
+   "wheel": "nab-0.0.35-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/0b/c3/d940e96cd2a3e7e0f824d45bf34a2fa24dd0a4456e8097872203cb6f75da/nab-0.0.35-py3-none-any.whl",
+   "sha256": "6fe3b95d4a2e9ac8f291f0c96ba5836c45a6d60e9f286f749d29b6210ff76b32",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3250,
+   "project": "py-walk",
+   "version": "0.3.3",
+   "names": [
+    "py_walk"
+   ],
+   "wheel": "py_walk-0.3.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/27/38/56b67abdbf6797475dfe2f62d391b4a6ead851c76acbaf07e118e53651b6/py_walk-0.3.3-py3-none-any.whl",
+   "sha256": "238fc018165138021ce0bfd9c351cdc473d3120ccc5534df35611b92608c94d5",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3262,
+   "project": "faststream",
+   "version": "0.7.9",
+   "names": [
+    "faststream"
+   ],
+   "wheel": "faststream-0.7.9-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/81/62/d2b129f2f1822645c6e06e08a4b9c678a9ee5fdde07e377af253326a66dd/faststream-0.7.9-py3-none-any.whl",
+   "sha256": "63f3375c7450f91fc97748996a49c966f7933c74f0814a4657ddf6dee5ec0401",
+   "counted": 20,
+   "unread": []
+  },
+  {
+   "rank": 3268,
+   "project": "pyvirtualdisplay",
+   "version": "3.0",
+   "names": [
+    "pyvirtualdisplay"
+   ],
+   "wheel": "PyVirtualDisplay-3.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/90/eb/c3b8deb661cb3846db63288c99bbb39f217b7807fc8acb2fd058db41e2e6/PyVirtualDisplay-3.0-py3-none-any.whl",
+   "sha256": "40d4b8dfe4b8de8552e28eb367647f311f88a130bf837fe910e7f180d5477f0e",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3274,
+   "project": "kagglehub",
+   "version": "1.0.4",
+   "names": [
+    "kagglehub"
+   ],
+   "wheel": "kagglehub-1.0.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/7f/e3/8d662c5ee645114483a17d6fce13f8b5821ffd6190665c62f808fb834de6/kagglehub-1.0.4-py3-none-any.whl",
+   "sha256": "8eb80bfc6d06a15c0346441e7cd066483b615f4f4f1fc15dfd87683c26018069",
+   "counted": 10,
+   "unread": []
+  },
+  {
+   "rank": 3275,
+   "project": "nebius",
+   "version": "0.6.57",
+   "names": [
+    "nebius"
+   ],
+   "wheel": "nebius-0.6.57-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1e/c3/0a89bbf7e6a26dca54a55bc35b45d28c2b2f805f4973d77ea8bd39c90bfa/nebius-0.6.57-py3-none-any.whl",
+   "sha256": "54cd64e9bfb41c079b54d0ee758464533af4a1535eab7ba65590be28a99887c3",
+   "counted": 33,
+   "unread": []
+  },
+  {
+   "rank": 3282,
+   "project": "agent-framework-core",
+   "version": "1.29.0",
+   "names": [
+    "agent_framework"
+   ],
+   "wheel": "agent_framework_core-1.29.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/4d/66/0df9a263c4a995fa1bc6b65c8786b75c19aca983600e3a01993e756e3802/agent_framework_core-1.29.0-py3-none-any.whl",
+   "sha256": "aee12a887e0b27e19e317808a779d32c39eaf57502dc42d46eb8aa744b54db77",
+   "counted": 49,
+   "unread": []
+  },
+  {
+   "rank": 3283,
+   "project": "chargebee",
+   "version": "3.34.0",
+   "names": [
+    "chargebee"
+   ],
+   "wheel": "chargebee-3.34.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e3/a1/854a9af1185c5f0b0ecca2a9be7beb8b8ada46eff0455238e9248492aacf/chargebee-3.34.0-py3-none-any.whl",
+   "sha256": "7b12368ca21470951118fa4b616bae02e3b5986d1cd4e0153d2638a9eb4e65a5",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3285,
+   "project": "whoosh",
+   "version": "2.7.4",
+   "names": [
+    "whoosh"
+   ],
+   "wheel": "Whoosh-2.7.4-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ba/19/24d0f1f454a2c1eb689ca28d2f178db81e5024f42d82729a4ff6771155cf/Whoosh-2.7.4-py2.py3-none-any.whl",
+   "sha256": "aa39c3c3426e3fd107dcb4bde64ca1e276a65a889d9085a6e4b54ba82420a852",
+   "counted": 25,
+   "unread": []
+  },
+  {
+   "rank": 3290,
+   "project": "python-semantic-release",
+   "version": "10.7.0",
+   "names": [
+    "semantic_release"
+   ],
+   "wheel": "python_semantic_release-10.7.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/4b/59/25f4f143e61c616de79f604e1f5f4fb429013f70be3841e828d236e4faf5/python_semantic_release-10.7.0-py3-none-any.whl",
+   "sha256": "85c0ab86357693c7b43ac3097475a0039ddd765ddc9c2fac11f5c3db7db3554b",
+   "counted": 22,
+   "unread": []
+  },
+  {
+   "rank": 3296,
+   "project": "m3u8",
+   "version": "6.0.0",
+   "names": [
+    "m3u8"
+   ],
+   "wheel": "m3u8-6.0.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/f8/31/50f3c38b38ff28635ff9c4a4afefddccc5f1b57457b539bdbdf75ce18669/m3u8-6.0.0-py3-none-any.whl",
+   "sha256": "566d0748739c552dad10f8c87150078de6a0ec25071fa48e6968e96fc6dcba5d",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3299,
+   "project": "crewai-tools",
+   "version": "1.15.54",
+   "names": [
+    "crewai_tools"
+   ],
+   "wheel": "crewai_tools-1.15.54-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/82/03/996481bc3af5f5114709ba715dd0b0d71553bc4cfc2c6b966d39a840a6ec/crewai_tools-1.15.54-py3-none-any.whl",
+   "sha256": "0005f9e622fedb14e6470541a4c7420a6cb3418632b7a5c504858320059fc015",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 3301,
+   "project": "molecule",
+   "version": "26.12.0",
+   "names": [
+    "molecule"
+   ],
+   "wheel": "molecule-26.12.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/27/8f/7055cf365d812369bf7c5318948d184d10d78b8bfe4ee9d8259926572ab3/molecule-26.12.0-py3-none-any.whl",
+   "sha256": "4dc536b27e5a44b8ff3fbbb56035402cbbd6cf16da8d96f03969b4d4b8985fde",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 3302,
+   "project": "build123d",
+   "version": "0.15.0",
+   "names": [
+    "build123d"
+   ],
+   "wheel": "build123d-0.15.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/2e/3f/93270c0945fde40a6a36e7f6205eecc98d6d1b149ef9732642c65ed7df47/build123d-0.15.0-py3-none-any.whl",
+   "sha256": "0dbcebd8a3bcaf2a8b5fe093fdad9017c214c45a1a46d96a975a408f56ff6748",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3304,
+   "project": "lit",
+   "version": "23.1.8",
+   "names": [
+    "lit"
+   ],
+   "wheel": "lit-23.1.8-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/4e/5e/d82e1f8518c140ac66caf317e647036f430776e5b1ef8edba17f855985b4/lit-23.1.8-py3-none-any.whl",
+   "sha256": "362de728f61b9c8f77c85d3fdb329ea1bba6bc2c1903889644bfbc659b36e4a9",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3305,
+   "project": "together",
+   "version": "3.7.0",
+   "names": [
+    "together"
+   ],
+   "wheel": "together-3.7.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/65/e5/e82c9a2c0aec468cebbe0260f8bec531d50437c02aad07cf178e3c1d842d/together-3.7.0-py3-none-any.whl",
+   "sha256": "05044a06ec03e014baec914b2989fe4f63aeb8e3bb8db3c191a5bad53ca6d951",
+   "counted": 32,
+   "unread": []
+  },
+  {
+   "rank": 3310,
+   "project": "dvc-objects",
+   "version": "5.3.1",
+   "names": [
+    "dvc_objects"
+   ],
+   "wheel": "dvc_objects-5.3.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/70/7c/5a6bb0858ec0f71490153d60cf6eee25e71d3b5ae0a330197b70728855d4/dvc_objects-5.3.1-py3-none-any.whl",
+   "sha256": "eab3d6992eef51de0a303f789485afcd285e1e1ebc19d9c300cc7bb43e935179",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3313,
+   "project": "skypilot",
+   "version": "0.15.0",
+   "names": [
+    "sky",
+    "sky_templates"
+   ],
+   "wheel": "skypilot-0.15.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/09/49/b63fb84ab8ec4351fe323e4d87752723202a5ac7bc73650725c35905d8c8/skypilot-0.15.0-py3-none-any.whl",
+   "sha256": "830c0f3ad5e4ef9a32ba7cb0a9b66d22c94a1e804c63cd99685e2eab5424b39c",
+   "counted": 126,
+   "unread": []
+  },
+  {
+   "rank": 3318,
+   "project": "ocp-gordon",
+   "version": "0.4.0",
+   "names": [
+    "ocp_gordon"
+   ],
+   "wheel": "ocp_gordon-0.4.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ec/74/43308315ee5c573e20000b5c1e13206d1e09592124b90af56613c45f7273/ocp_gordon-0.4.0-py3-none-any.whl",
+   "sha256": "7cbe4bde4d542b0b1c464055a4ec04487146a6a0c39d34ae864eb8ae042c1e92",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3319,
+   "project": "bump2version",
+   "version": "1.0.1",
+   "names": [
+    "bumpversion"
+   ],
+   "wheel": "bump2version-1.0.1-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1d/e3/fa60c47d7c344533142eb3af0b73234ef8ea3fb2da742ab976b947e717df/bump2version-1.0.1-py2.py3-none-any.whl",
+   "sha256": "37f927ea17cde7ae2d7baf832f8e80ce3777624554a653006c9144f8017fe410",
+   "counted": 6,
+   "unread": []
+  }
+ ]
+}

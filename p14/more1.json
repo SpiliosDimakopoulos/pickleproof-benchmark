@@ -1,0 +1,264 @@
+{
+ "chosen": [
+  {
+   "rank": 3323,
+   "project": "chispa",
+   "version": "0.12.0",
+   "names": [
+    "chispa"
+   ],
+   "wheel": "chispa-0.12.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/80/19/9a431f9f52cbaa5ba5b0d46f489337f51948cf579cb7eea7137c675fdb73/chispa-0.12.0-py3-none-any.whl",
+   "sha256": "e7a04239d5edf2001f3d5b1f349ce6378233684901915e8c984609ea5837f91d",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3326,
+   "project": "inscriptis",
+   "version": "2.9.0",
+   "names": [
+    "inscriptis"
+   ],
+   "wheel": "inscriptis-2.9.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/f8/f8/414108c43c6ae4be48cdeaad9dd0ca911f9c5d9e2c0eb6c509b17f769da2/inscriptis-2.9.0-py3-none-any.whl",
+   "sha256": "c45efbf9f536506ca4550a3f680ab22484f3a43da2cfc8d48aee78cad99bf8ed",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3328,
+   "project": "dvc-data",
+   "version": "3.18.3",
+   "names": [
+    "dvc_data"
+   ],
+   "wheel": "dvc_data-3.18.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/65/e0/695d043a0a2a4e830456e841c4a14be99d31305198fc4feccaeaace0b979/dvc_data-3.18.3-py3-none-any.whl",
+   "sha256": "ab459a033c07ad94ec23ad4e83c14c68b73e7291367629813e751f882b10b4f3",
+   "counted": 13,
+   "unread": []
+  },
+  {
+   "rank": 3332,
+   "project": "crawl4ai",
+   "version": "0.9.6",
+   "names": [
+    "crawl4ai"
+   ],
+   "wheel": "crawl4ai-0.9.6-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/a2/9f/86b352e11d898d9a2d0249c1ff4d3408aac0646a45a9a69115329891ba80/crawl4ai-0.9.6-py3-none-any.whl",
+   "sha256": "38471aabd137ebb26e487b4fba74cee77460b52c1ad9bb80bba854fcced33adb",
+   "counted": 9,
+   "unread": []
+  },
+  {
+   "rank": 3340,
+   "project": "ruyaml",
+   "version": "0.91.0",
+   "names": [
+    "ruyaml"
+   ],
+   "wheel": "ruyaml-0.91.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1e/9a/16ca152a04b231c179c626de40af1d5d0bc2bc57bc875c397706016ddb2b/ruyaml-0.91.0-py3-none-any.whl",
+   "sha256": "50e0ee3389c77ad340e209472e0effd41ae0275246df00cdad0a067532171755",
+   "counted": 21,
+   "unread": []
+  },
+  {
+   "rank": 3342,
+   "project": "taskiq-redis",
+   "version": "1.2.4",
+   "names": [
+    "taskiq_redis"
+   ],
+   "wheel": "taskiq_redis-1.2.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/2b/4c/d969bea733f1450e05af8738fb0eaf843852932901598c959ec82200d746/taskiq_redis-1.2.4-py3-none-any.whl",
+   "sha256": "76e3621517a3c285bc9b72830cb7fa065be8213c08033025b4b13401eec9268e",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3346,
+   "project": "pyqt6",
+   "version": "6.12.2",
+   "names": [
+    "PyQt6"
+   ],
+   "wheel": "pyqt6-6.12.2-cp310-abi3-manylinux_2_34_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/0c/4c/5c0afc82bec7248449da21771dbb02e34c91b513cb8744521cc7f4ac4c44/pyqt6-6.12.2-cp310-abi3-manylinux_2_34_x86_64.whl",
+   "sha256": "aa4248c59ce457e597cc78efcbd2c16eafa072c875c865acda21de590548a03a",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3347,
+   "project": "ariadne",
+   "version": "1.1.1",
+   "names": [
+    "ariadne"
+   ],
+   "wheel": "ariadne-1.1.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/46/f3/26840f06bd2e31810a478cfda1b72ae8481ec7413ca285cf779cf8a482cf/ariadne-1.1.1-py3-none-any.whl",
+   "sha256": "af71765ac085b333545bbf7a08217308e2f9c5db62737fea03b2de958b1b446c",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3357,
+   "project": "bullmq",
+   "version": "3.8.0",
+   "names": [
+    "bullmq"
+   ],
+   "wheel": "bullmq-3.8.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/1c/e6/72e59d55d23e52845e31381d49b46b52c6224047e9d6ef34a22a3a6eecec/bullmq-3.8.0-py3-none-any.whl",
+   "sha256": "1060c8b73b55b808295594c2bf03f8ef82e0572c53d260dc0fa90f9b4f1f0253",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3360,
+   "project": "dvc-studio-client",
+   "version": "0.24.0",
+   "names": [
+    "dvc_studio_client"
+   ],
+   "wheel": "dvc_studio_client-0.24.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/6d/16/f281251b08b6a4fc1219a24575ec15175371a031d1b22abee0bf00263e40/dvc_studio_client-0.24.0-py3-none-any.whl",
+   "sha256": "5dea7cdeaf9871b1d4727d153aebd1a36f29ae73bb85e7cda3db6699e80bf5ff",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3361,
+   "project": "flagsmith",
+   "version": "6.7.0",
+   "names": [
+    "flagsmith"
+   ],
+   "wheel": "flagsmith-6.7.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/de/c7/8d61a93140efc55b5fddda39994d967652aa21700927f1e61e89cf8a0cc1/flagsmith-6.7.0-py3-none-any.whl",
+   "sha256": "65f65ea1e9ddecfdb65842cb6fc28ca74ff955ec18f384dafa9507977466cdaf",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3367,
+   "project": "mongoengine",
+   "version": "0.29.3",
+   "names": [
+    "mongoengine"
+   ],
+   "wheel": "mongoengine-0.29.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/c7/b5/214ea32710fa3ad7c13820cbb9f9a457d4809a5d54995e0d081f33c75116/mongoengine-0.29.3-py3-none-any.whl",
+   "sha256": "2d5a216cf2368867d43e5321b13044ecc3e72c3f19ace21b1c5e7403951ca685",
+   "counted": 19,
+   "unread": []
+  },
+  {
+   "rank": 3374,
+   "project": "google-apitools",
+   "version": "0.5.35",
+   "names": [
+    "apitools"
+   ],
+   "wheel": "google_apitools-0.5.35-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/76/42/b622c27391f2579a752a72ccfb33439c18628213cdad1058507c8e6eaf6f/google_apitools-0.5.35-py3-none-any.whl",
+   "sha256": "0f6f67fbe6f228f4777ae7e9d00e01476f7b8a48dca3a4353a1c32369437bbd0",
+   "counted": 42,
+   "unread": []
+  },
+  {
+   "rank": 3380,
+   "project": "stagehand",
+   "version": "4.5.0",
+   "names": [
+    "stagehand"
+   ],
+   "wheel": "stagehand-4.5.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/c5/5a/91c903551a1a696ce92d1786c0f749630269f5b0f6567ead049363f58ca6/stagehand-4.5.0-py3-none-any.whl",
+   "sha256": "864c98ab0409d68e5f3af6e8f57c6177d9536cf8f9b0a29ef5142f74190c3e70",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3383,
+   "project": "rpyc",
+   "version": "6.0.2",
+   "names": [
+    "rpyc"
+   ],
+   "wheel": "rpyc-6.0.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/3f/99/2e119d541d596daea39643eb9312b47c7847383951300f889166938035b1/rpyc-6.0.2-py3-none-any.whl",
+   "sha256": "8072308ad30725bc281c42c011fc8c922be15f3eeda6eafb2917cafe1b6f00ec",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3385,
+   "project": "scmrepo",
+   "version": "3.6.2",
+   "names": [
+    "scmrepo"
+   ],
+   "wheel": "scmrepo-3.6.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/16/42/f4bb5e4612681d28fb01335d5faa67e1478adc63077c86555776fe89e584/scmrepo-3.6.2-py3-none-any.whl",
+   "sha256": "b6d2a904562d3fc8a1a375234ce6f9a3e47ce83cb67257381fa5dc43c6006d4a",
+   "counted": 13,
+   "unread": []
+  },
+  {
+   "rank": 3388,
+   "project": "rx",
+   "version": "3.2.0",
+   "names": [
+    "rx"
+   ],
+   "wheel": "Rx-3.2.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e2/a9/efeaeca4928a9a56d04d609b5730994d610c82cf4d9dd7aa173e6ef4233e/Rx-3.2.0-py3-none-any.whl",
+   "sha256": "922c5f4edb3aa1beaa47bf61d65d5380011ff6adcd527f26377d05cb73ed8ec8",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3390,
+   "project": "asyncio-mqtt",
+   "version": "0.16.2",
+   "names": [
+    "asyncio_mqtt"
+   ],
+   "wheel": "asyncio_mqtt-0.16.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/2a/64/c8a8c2ed51f3c1f4b8d2f244424d3bad3fbd4333eb01589c6b00a6dd2c04/asyncio_mqtt-0.16.2-py3-none-any.whl",
+   "sha256": "fe70ea2c648b248779a7ff3d9218262cdd739083743dfaa7c0d52ba458a8ad71",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3392,
+   "project": "platformio",
+   "version": "6.2.0",
+   "names": [
+    "platformio"
+   ],
+   "wheel": "platformio-6.2.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/bf/98/6c5cc249129c72b076ca238a435c48b48568d866c12890e01ee50fb8f322/platformio-6.2.0-py3-none-any.whl",
+   "sha256": "c3de675539f90cbd51466dd326f2fb64c7b83a54c7229b6c30c55865a85eddc2",
+   "counted": 55,
+   "unread": []
+  },
+  {
+   "rank": 3393,
+   "project": "jh2",
+   "version": "5.0.15",
+   "names": [
+    "jh2"
+   ],
+   "wheel": "jh2-5.0.15-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/60/9f/f94e7a18e880824bef49a1f80b4ce081570a3c19e8a3937ad2fea0544651/jh2-5.0.15-py3-none-any.whl",
+   "sha256": "0ed7246846e68109fef261fdb00534ca5af3363d48dbf881d06a2d0e3a814e99",
+   "counted": 25,
+   "unread": []
+  }
+ ]
+}
