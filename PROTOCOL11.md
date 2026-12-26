@@ -128,3 +128,6 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   - The rule for a suite that stands still (51880138408) came out as planned in all six. stand-plugin, stand-once and stand-repeat fail S1. pexpect (256 tests, 23 exceptions) and stand-both pass.
     pexpect-race stood still in three runs, with the words "also without it" and one time "open" (5 of 30 with, 1 of 30 without), and passes with 1 of the 5 open places.
 - The round starts with the commit of this note. From here neither the tool, nor the scripts, nor the marks change.
+
+## 26 Dec 2026: the round has started
+Both with 83214b7 and the scripts of 6a3cbac: packages 51890062933, the ten suites 51890079593. The suites are not opened before the 50 cases by hand are committed.
