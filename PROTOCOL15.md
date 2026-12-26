@@ -100,3 +100,14 @@ From here on neither the tool, nor the scripts, nor the marks change.
   - The two of sagemaker-studio use boto3's own client against a server on the same machine.
   - YtBatchRequestFailedError has stand-ins for execute_batch and get_api_version, and the Microsoft translator one for its list of languages, which it asks from the network.
 - The pool now runs once.
+
+## 27 Dec 2026: the cases by hand are scored, P5 and P7 pass
+- 52021024447, the only pool run, all 50 answered (p15/score-hand.md). **P5 passes:** 20 of 20 crashes are real, 1 of 20 "fine" classes has a fault (at most 2). **P7 passes: 9 of 10** hold an object in the attribute that pickleproof names, 8 are needed.
+- **P7 is weaker than that number says. At the very first sites it is 6 of 10, under the mark.** YtError, StreamClosedError of jh2 and SSLError of niquests hold their object only at a later site.
+  Counting where the attribute is filled is the rule of PROTOCOL4.md, which this protocol points to through PROTOCOL6.md. It was set before this round. Round 13 was counted at the first site for three of its misses. That is not reopened.
+- The miss is YsonError, as was said before the run: no site passes the `code` that pickleproof names.
+- The one fault among the "fine" classes is ChunkedEncodingError of niquests. Its `args` hold urllib3's IncompleteRead, which can not be made again from its own `args`. pickleproof does not say so.
+- In three cases the pool stopped at something that belongs to the case, not to the library: BadViewMap of pytensor holds an Op, and the two of strawberry-django a resolver, that the case defines inside a function. Pickle refuses those.
+  For P5 this touches only BadViewMap. Without it 19 of 20 crashes are real, and 18 are needed. For P7 it changes nothing, because P7 asks only what the attribute holds.
+- Of the ten classes of P7, three have a fault in the pool: MqttConnectError, and the two of strawberry-django for the reason above. The message of SSLError arrives changed. The other six arrive as they were.
+- The suites are opened now.
