@@ -1,0 +1,31 @@
+name: diag
+on:
+  push:
+    branches: [diag-briefcase]
+permissions:
+  contents: read
+jobs:
+  look:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        way: [fail, fail-cross, report-cross]
+        number: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: sudo $(which python) -m pip install --quiet py-spy
+      - run: python diag.py ${{ matrix.way }} 0d54f33df1b5897c2583b7e70d5736e42a1e1862
+        env:
+          ROUND: p15
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: diag-${{ matrix.way }}-${{ matrix.number }}
+          path: results
