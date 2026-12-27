@@ -10,8 +10,10 @@ import concurrent.futures as cf
 import json
 import multiprocessing as mp
 import multiprocessing.connection
+import multiprocessing.popen_fork
 import os
 import time
+import types
 import warnings
 
 import pytest
@@ -19,6 +21,9 @@ import pytest
 TIMEOUT = 30
 stored = {}  # inherited by the worker
 now = {"owner": None, "test": "", "when": ""}
+# The os module for multiprocessing.popen_fork, as it was before any test. A test of briefcase puts a mock in
+# the place of os.kill and leaves it there. Then the pool cannot stop its worker, and waits for it without end.
+real_os = types.SimpleNamespace(**vars(os))
 originals = {}  # id of what the plugin keeps -> (what it keeps, the caught exception)
 
 
@@ -83,6 +88,7 @@ def trip(exc):
     stored.update({0: plain, 1: exc})
     sent = describe(plain), describe(exc)
     usual, multiprocessing.connection.time = multiprocessing.connection.time, RealClock()
+    usual_os, multiprocessing.popen_fork.os = multiprocessing.popen_fork.os, real_os
     pool = cf.ProcessPoolExecutor(1, mp_context=mp.get_context("fork"), initializer=silence)
     try:
         first = outcome_of(pool, 0, sent[0])
@@ -105,6 +111,7 @@ def trip(exc):
             process.kill()
         pool.shutdown(wait=True, cancel_futures=True)
         multiprocessing.connection.time = usual
+        multiprocessing.popen_fork.os = usual_os
 
 
 def safe_trip(exc):

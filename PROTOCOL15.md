@@ -123,3 +123,9 @@ From here on neither the tool, nor the scripts, nor the marks change.
 - The cause is not known. The two `report` runs of briefcase ended as usual. In a `fail` run the comparison of this benchmark (p3/help/crosscheck.py) is loaded too, and in a `report` run it is not, so either of the two can be the cause. Until something else is shown it counts as a fault of pickleproof, and the mark does not move, whatever is found.
 - 311 rows of suite-disagreements.tsv come from the tests of briefcase that this run did not finish or did not reach. The row of junos-eznc: `column`, `found` and `lineno` of ParseException of pyparsing are worked out when its message is read, and sent on they arrive equal. That is no loss, and it counts in no mark.
 - **Round 14 fails on S1 and S3, so there is no release.** P0, P1(a), P2, P4, P5, P6, P7 and S0 pass. P7 is 9 of 10, and 6 of 10 at the very first sites.
+
+## 27 Dec 2026, after the round: the cause of briefcase
+- 52049979997 (branch diag-briefcase), the whole suite, three runs each. With `--pickleproof=fail` and without the comparison of this benchmark it ended in 3 of 3 (44 to 48 seconds). With the comparison it stood still in 6 of 6, at the same test, with `fail` and with `report` alike.
+- Two test files of briefcase (tests/platforms/macOS/app/test_run.py and xcode/test_run.py) set `command.tools.os.kill` to a mock. `tools.os` is the os module itself, and nothing puts `os.kill` back. The next exception that breaks the pool of the comparison comes after them: the pool cannot stop its worker, and waits for it without end. The stacks show that wait.
+- So the comparison stood still, and not pickleproof. p3/help/crosscheck.py now gives the pool the os module as it was before the tests. With a mocked `os.kill` the old one stands still in a small trial, and the new one ends.
+- **Round 14 stays failed**, as written above.
