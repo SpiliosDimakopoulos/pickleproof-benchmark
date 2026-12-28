@@ -1,0 +1,24 @@
+name: p16-choose
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  choose:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install packaging && python p16/choose16.py p16
+      - uses: actions/upload-artifact@v7
+        with:
+          name: p16-chosen
+          path: |
+            p16/all.json
+            p16/chosen.json
+            p16/more?.json

@@ -1,0 +1,756 @@
+{
+ "craft-providers": {
+  "repo": "canonical/craft-providers",
+  "tag": "3.8.3",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "dev"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts="
+  ],
+  "paths": [
+   "tests/unit"
+  ],
+  "reserve": true,
+  "import": "craft_providers"
+ },
+ "cloudformation-cli": {
+  "repo": "aws-cloudformation/cloudformation-cli",
+  "tag": "v0.2.43",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest<8",
+    "pytest-random-order",
+    "pytest-localserver",
+    "hypothesis",
+    "setuptools<81"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts="
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "names": [
+   "rpdk"
+  ],
+  "import": "rpdk.core"
+ },
+ "ironicclient": {
+  "repo": "openstack/python-ironicclient",
+  "tag": "6.4.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "ironicclient/tests/unit"
+  ],
+  "reserve": true
+ },
+ "os-vif": {
+  "repo": "openstack/os-vif",
+  "tag": "5.3.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "os_vif/tests/unit"
+  ],
+  "reserve": true,
+  "import": "os_vif"
+ },
+ "tooz": {
+  "repo": "openstack/tooz",
+  "tag": "9.2.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tooz/tests"
+  ],
+  "reserve": true
+ },
+ "matrix-nio": {
+  "repo": "matrix-nio/matrix-nio",
+  "tag": "0.26.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "dev"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts=",
+   "--benchmark-disable"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "import": "nio"
+ },
+ "osc-lib": {
+  "repo": "openstack/osc-lib",
+  "tag": "4.7.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "osc_lib/tests"
+  ],
+  "reserve": true,
+  "import": "osc_lib"
+ },
+ "keystonemiddleware": {
+  "repo": "openstack/keystonemiddleware",
+  "tag": "14.0.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "keystonemiddleware/tests/unit"
+  ],
+  "reserve": true
+ },
+ "pyro5": {
+  "repo": "irmen/Pyro5",
+  "tag": "v5.17",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "import": "Pyro5"
+ },
+ "piccolo": {
+  "repo": "piccolo-orm/piccolo",
+  "tag": "1.40.0",
+  "install": [
+   [
+    "-e",
+    ".[all]",
+    "-r",
+    "requirements/test-requirements.txt"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts="
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true
+ },
+ "craft-archives": {
+  "repo": "canonical/craft-archives",
+  "tag": "2.2.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "dev"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts="
+  ],
+  "paths": [
+   "tests/unit"
+  ],
+  "reserve": true,
+  "import": "craft_archives"
+ },
+ "oslo.service": {
+  "repo": "openstack/oslo.service",
+  "tag": "4.9.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest",
+    "eventlet"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "oslo_service/tests"
+  ],
+  "reserve": true,
+  "import": "oslo_service"
+ },
+ "flit": {
+  "repo": "pypa/flit",
+  "tag": "4.2.0",
+  "install": [
+   [
+    "-e",
+    ".[test]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true
+ },
+ "tosca-parser": {
+  "repo": "openstack/tosca-parser",
+  "tag": "2.15.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "-r",
+    "test-requirements.txt",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "toscaparser/tests/test_scalarunit.py::GetNumFromScalarUnitFrequencyPositive::test_scenario_get_num_from_scalar_unit_frequency",
+   "--deselect",
+   "toscaparser/tests/test_scalarunit.py::GetNumFromScalarUnitSizePositive::test_scenario_get_num_from_scalar_unit_size",
+   "--deselect",
+   "toscaparser/tests/test_scalarunit.py::GetNumFromScalarUnitTimePositive::test_scenario_get_num_from_scalar_unit_time",
+   "--deselect",
+   "toscaparser/tests/test_scalarunit.py::ScalarUnitPositiveTest::test_scenario_scalar_unit_positive"
+  ],
+  "paths": [
+   "toscaparser/tests"
+  ],
+  "reserve": true,
+  "import": "toscaparser",
+  "fit": 360
+ },
+ "openstacksdk": {
+  "repo": "openstack/openstacksdk",
+  "tag": "4.27.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "openstack/tests/unit/cloud/test_baremetal_node.py::TestUpdateMachinePatch::test_update_machine_patch",
+   "--deselect",
+   "openstack/tests/unit/object_store/v1/test_proxy.py::TestExtractName::test_extract_name",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestExtractName::test_extract_name",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestOrchestrationStackSnapshot::test_create_stack_snapshot",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestOrchestrationStackSnapshot::test_delete_stack_snapshot",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestOrchestrationStackSnapshot::test_delete_stack_snapshot_missing_stack",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestOrchestrationStackSnapshot::test_delete_stack_snapshot_not_ignored",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestOrchestrationStackSnapshot::test_get_stack_snapshot",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestOrchestrationStackSnapshot::test_restore_stack_from_snapshot",
+   "--deselect",
+   "openstack/tests/unit/orchestration/v1/test_proxy.py::TestOrchestrationStackSnapshot::test_stack_snapshots",
+   "--deselect",
+   "openstack/tests/unit/test_proxy.py::TestExtractName::test_extract_name",
+   "--deselect",
+   "openstack/tests/unit/test_utils.py::test_walker_fn"
+  ],
+  "paths": [
+   "openstack/tests/unit"
+  ],
+  "reserve": true,
+  "import": "openstack",
+  "fit": 5155
+ },
+ "cirq": {
+  "repo": "quantumlib/Cirq",
+  "tag": "v1.8.0",
+  "install": [
+   [
+    "-e",
+    "./cirq-core",
+    "pytest",
+    "pytest-asyncio",
+    "pytest-benchmark",
+    "freezegun",
+    "setuptools"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts=--benchmark-disable",
+   "--ignore=cirq-core/cirq/contrib",
+   "-o",
+   "python_files=*_test.py",
+   "--deselect",
+   "cirq-core/cirq/circuits/circuit_test.py::test_findall_operations_until_blocked_docstring_examples",
+   "--deselect",
+   "cirq-core/cirq/linalg/decompositions_test.py::test_kak_canonicalize_vector",
+   "--deselect",
+   "cirq-core/cirq/ops/phased_x_z_gate_test.py::test_has_stabilizer_effect_true_for_cliffords_with_global_phase",
+   "--deselect",
+   "cirq-core/cirq/ops/uniform_superposition_gate_test.py::test_generated_unitary_is_uniform",
+   "--deselect",
+   "cirq-core/cirq/testing/random_circuit_test.py::test_random_circuit",
+   "--deselect",
+   "cirq-core/cirq/testing/random_circuit_test.py::test_random_circuit_reproducible_with_seed",
+   "--deselect",
+   "cirq-core/cirq/transformers/analytical_decompositions/single_qubit_decompositions_test.py::test_single_qubit_matrix_to_gates_fuzz_half_turns_merge_z_gates",
+   "--deselect",
+   "cirq-core/cirq/transformers/analytical_decompositions/single_qubit_decompositions_test.py::test_single_qubit_matrix_to_phased_x_z_fuzz_half_turns_always_one_gate",
+   "--deselect",
+   "cirq-core/cirq/transformers/analytical_decompositions/single_qubit_decompositions_test.py::test_single_qubit_matrix_to_phxz_fuzz_half_turns_always_one_gate"
+  ],
+  "paths": [
+   "cirq-core/cirq"
+  ],
+  "reserve": true,
+  "fit": 19112
+ },
+ "luigi": {
+  "repo": "spotify/luigi",
+  "tag": "v3.8.1",
+  "install": [
+   [
+    "-e",
+    ".[jsonschema,prometheus,toml]",
+    "--group",
+    "common"
+   ]
+  ],
+  "options": [
+   "--ignore=test/contrib",
+   "--ignore=test/visualiser",
+   "--deselect",
+   "test/cmdline_test.py::CmdlineTest::test_luigid_logging_conf",
+   "--deselect",
+   "test/mypy_test.py::TestMyMypyPlugin::test_plugin_custom_parameter_subclass_without_default_arg",
+   "--deselect",
+   "test/mypy_test.py::TestMyMypyPlugin::test_plugin_invalid_arg",
+   "--deselect",
+   "test/mypy_test.py::TestMyMypyPlugin::test_plugin_no_issue",
+   "--deselect",
+   "test/mypy_test.py::TestMyMypyPlugin::test_plugin_parameter_type_annotation",
+   "--deselect",
+   "test/mypy_test.py::TestMyMypyPlugin::test_plugin_parameter_type_annotation_invalid_arg",
+   "--deselect",
+   "test/worker_parallel_scheduling_test.py::ParallelSchedulingTest::test_children_terminated",
+   "--deselect",
+   "test/worker_test.py::DynamicDependenciesWithMultipleWorkersTest::test_dynamic_dependencies_other_module"
+  ],
+  "paths": [
+   "test"
+  ],
+  "reserve": true,
+  "fit": 1478
+ },
+ "llm": {
+  "repo": "simonw/llm",
+  "tag": "0.38",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "dev"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "tests/test_openai_responses.py::test_async_web_search_streaming_refreshes_from_final_payload",
+   "--deselect",
+   "tests/test_openai_responses.py::test_responses_web_search_request_and_result_capture",
+   "--deselect",
+   "tests/test_openai_responses.py::test_web_search_streaming_refreshes_from_final_payload"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 1595
+ },
+ "pinject": {
+  "repo": "google/pinject",
+  "tag": "v0.15.3",
+  "install": [
+   [
+    "semver<3",
+    "setuptools",
+    "wheel"
+   ],
+   [
+    "--no-build-isolation",
+    "-e",
+    ".",
+    "mock",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "tests/version_test.py::VersionTest::testVersion"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 256
+ },
+ "py-evm": {
+  "repo": "ethereum/py-evm",
+  "tag": "v0.12.1-beta.1",
+  "install": [
+   [
+    "-e",
+    ".[eth,test]"
+   ]
+  ],
+  "options": [
+   "-o",
+   "addopts="
+  ],
+  "paths": [
+   "tests/core",
+   "tests/database"
+  ],
+  "reserve": true,
+  "import": "eth",
+  "fit": 5071
+ },
+ "pyinfra": {
+  "repo": "pyinfra-dev/pyinfra",
+  "tag": "v3.11.3",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "test"
+   ]
+  ],
+  "options": [
+   "-m",
+   "not end_to_end"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "names": [
+   "pyinfra",
+   "pyinfra_cli"
+  ],
+  "fit": 2313
+ },
+ "betamax": {
+  "repo": "betamaxpy/betamax",
+  "tag": "0.9.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "mock"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "tests/integration/test_record_modes.py::TestRecordOnce::test_records_new_interaction"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 146
+ },
+ "parglare": {
+  "repo": "igordejanovic/parglare",
+  "tag": "0.22.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 271
+ },
+ "django-storages": {
+  "repo": "jschneier/django-storages",
+  "tag": "1.14.6",
+  "install": [
+   [
+    "-e",
+    ".[azure,boto3,dropbox,google,libcloud,sftp]",
+    "pytest",
+    "pytest-django",
+    "cryptography",
+    "moto<5",
+    "rsa"
+   ]
+  ],
+  "options": [
+   "--ds=tests.settings",
+   "-o",
+   "pythonpath=."
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "import": "storages",
+  "fit": 253
+ },
+ "hy": {
+  "repo": "hylang/hy",
+  "tag": "1.3.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 640
+ },
+ "rodi": {
+  "repo": "Neoteroi/rodi",
+  "tag": "v2.1.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-asyncio",
+    "pytest-cov"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 196
+ },
+ "petl": {
+  "repo": "petl-developers/petl",
+  "tag": "v1.8.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "--group",
+    "tests"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "petl/test"
+  ],
+  "reserve": true,
+  "fit": 1889
+ },
+ "wireup": {
+  "repo": "maldoinc/wireup",
+  "tag": "v2.14.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "pytest-asyncio",
+    "pydantic-settings"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "test/unit"
+  ],
+  "reserve": true,
+  "fit": 455
+ },
+ "rope": {
+  "repo": "python-rope/rope",
+  "tag": "1.16.0",
+  "install": [
+   [
+    "-e",
+    ".[dev]"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "ropetest"
+  ],
+  "reserve": true,
+  "fit": 2196
+ },
+ "textfsm": {
+  "repo": "google/textfsm",
+  "tag": "v2.1.2",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 113
+ },
+ "imapclient": {
+  "repo": "mjs/imapclient",
+  "tag": "4.3.0",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "tests/test_imapclient.py::TestCreateIMAP4::test_python_38_rejects_connect_timeout"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 296
+ },
+ "doit": {
+  "repo": "pydoit/doit",
+  "tag": "0.37.0",
+  "install": [
+   [
+    "-e",
+    ".[cloudpickle]",
+    "pytest"
+   ]
+  ],
+  "options": [
+   "--deselect",
+   "test___main__.py::test_execute"
+  ],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 890
+ },
+ "confuse": {
+  "repo": "beetbox/confuse",
+  "tag": "v2.3.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "test"
+  ],
+  "reserve": true,
+  "fit": 306
+ },
+ "ofxtools": {
+  "repo": "csingley/ofxtools",
+  "tag": "1.2.1",
+  "install": [
+   [
+    "-e",
+    ".",
+    "pytest",
+    "requests"
+   ]
+  ],
+  "options": [],
+  "paths": [
+   "tests"
+  ],
+  "reserve": true,
+  "fit": 4053
+ }
+}
