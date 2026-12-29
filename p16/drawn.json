@@ -1,0 +1,301 @@
+{
+ "drawn": {
+  "crash": [
+   {
+    "project": "aws-lambda-builders",
+    "cls": "aws_lambda_builders.workflows.python_uv.exceptions.UvBuildError",
+    "carries": {}
+   },
+   {
+    "project": "requests-oauth2client",
+    "cls": "requests_oauth2client.tokens.MismatchingIdTokenAudience",
+    "carries": {}
+   },
+   {
+    "project": "aws-sam-cli",
+    "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayV2StageToGatewayV2ApiLocalVariablesLinkingLimitationException",
+    "carries": {}
+   },
+   {
+    "project": "ldaptor",
+    "cls": "ldaptor.protocols.pureber.UnknownBERTag",
+    "carries": {}
+   },
+   {
+    "project": "aws-sam-cli",
+    "cls": "samcli.commands.deploy.exceptions.DeployFailedError",
+    "carries": {}
+   },
+   {
+    "project": "requests-oauth2client",
+    "cls": "requests_oauth2client.client.InvalidEndpointUri",
+    "carries": {}
+   },
+   {
+    "project": "jwskate",
+    "cls": "jwskate.token.MissingHeader",
+    "carries": {}
+   },
+   {
+    "project": "orb-billing",
+    "cls": "orb.ResourceTooLarge",
+    "carries": {}
+   },
+   {
+    "project": "fireworks-ai",
+    "cls": "fireworks.PermissionDeniedError",
+    "carries": {}
+   },
+   {
+    "project": "habluetooth",
+    "cls": "habluetooth.channels.att.ATTError",
+    "carries": {}
+   },
+   {
+    "project": "prisma",
+    "cls": "prisma.errors.MissingRequiredValueError",
+    "carries": {}
+   },
+   {
+    "project": "orb-billing",
+    "cls": "orb.RequestTooLarge",
+    "carries": {}
+   },
+   {
+    "project": "prisma",
+    "cls": "prisma.errors.ClientNotRegisteredError",
+    "carries": {}
+   },
+   {
+    "project": "pagerduty",
+    "cls": "pagerduty.errors.ServerHttpError",
+    "carries": {}
+   },
+   {
+    "project": "fireworks-ai",
+    "cls": "fireworks._response.StreamAlreadyConsumed",
+    "carries": {}
+   },
+   {
+    "project": "aws-lambda-builders",
+    "cls": "aws_lambda_builders.exceptions.WorkflowUnknownError",
+    "carries": {}
+   },
+   {
+    "project": "ldaptor",
+    "cls": "ldaptor.protocols.ldap.ldapclient.LDAPStartTLSBusyError",
+    "carries": {}
+   },
+   {
+    "project": "pyomo",
+    "cls": "pyomo.tpl.ply.lex.LexError",
+    "carries": {}
+   },
+   {
+    "project": "einx",
+    "cls": "einx.errors.RankError",
+    "carries": {}
+   },
+   {
+    "project": "agentmail",
+    "cls": "agentmail.apps.errors.app_signup_limit_error.AppSignupLimitError",
+    "carries": {}
+   }
+  ],
+  "fine": [
+   {
+    "project": "pagerduty",
+    "cls": "pagerduty.errors.Error",
+    "carries": {}
+   },
+   {
+    "project": "presto-python-client",
+    "cls": "prestodb.exceptions.PrestoQueryError",
+    "carries": {}
+   },
+   {
+    "project": "python-lsp-jsonrpc",
+    "cls": "pylsp_jsonrpc.exceptions.JsonRpcParseError",
+    "carries": {}
+   },
+   {
+    "project": "inngest",
+    "cls": "inngest._internal.step_lib.base.SkipInterrupt",
+    "carries": {}
+   },
+   {
+    "project": "pysnmp",
+    "cls": "pysnmp.smi.error.WrongTypeError",
+    "carries": {}
+   },
+   {
+    "project": "fireworks-ai",
+    "cls": "fireworks.training.sdk._core._exceptions.NotFoundError",
+    "carries": {}
+   },
+   {
+    "project": "edgartools",
+    "cls": "edgar.xbrl.statements.StatementValidationError",
+    "carries": {}
+   },
+   {
+    "project": "rl-rock",
+    "cls": "rock.sdk.common.exceptions.RockException",
+    "carries": {}
+   },
+   {
+    "project": "requests-oauth2client",
+    "cls": "requests_oauth2client.authorization_request.InvalidCodeVerifierParam",
+    "carries": {}
+   },
+   {
+    "project": "fireworks-ai",
+    "cls": "fireworks.training.sdk._core._exceptions.UnprocessableEntityError",
+    "carries": {}
+   },
+   {
+    "project": "pyomo",
+    "cls": "pyomo.common.errors.InvalidExpressionError",
+    "carries": {}
+   },
+   {
+    "project": "aws-sam-cli",
+    "cls": "samcli.commands.remote.exceptions.ResourceNotSupportedForRemoteInvoke",
+    "carries": {}
+   },
+   {
+    "project": "aws-sam-cli",
+    "cls": "samcli.lib.hook.exceptions.TerraformCloudException",
+    "carries": {}
+   },
+   {
+    "project": "presto-python-client",
+    "cls": "prestodb.exceptions.PrestoUserError",
+    "carries": {}
+   },
+   {
+    "project": "rl-rock",
+    "cls": "rock.sdk.common.exceptions.BadRequestRockError",
+    "carries": {}
+   },
+   {
+    "project": "edgartools",
+    "cls": "edgar.exceptions.ParsingError",
+    "carries": {}
+   },
+   {
+    "project": "pysnmp",
+    "cls": "pysnmp.smi.error.WrongValueError",
+    "carries": {}
+   },
+   {
+    "project": "ldaptor",
+    "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPProtocolError",
+    "carries": {}
+   },
+   {
+    "project": "agnoctl",
+    "cls": "agnoctl.errors.CLIError",
+    "carries": {}
+   },
+   {
+    "project": "c2pa-python",
+    "cls": "c2pa.c2pa._C2paFileNotFound",
+    "carries": {}
+   }
+  ],
+  "carries": [
+   {
+    "project": "requests-oauth2client",
+    "cls": "requests_oauth2client.client.MissingRefreshToken",
+    "carries": {
+     "token": "of type TokenResponse"
+    }
+   },
+   {
+    "project": "proxy-protocol",
+    "cls": "proxyprotocol.ProxyProtocolIncompleteError",
+    "carries": {
+     "want_read": "of type ProxyProtocolWantRead"
+    }
+   },
+   {
+    "project": "ldaptor",
+    "cls": "ldaptor.protocols.ldap.autofill.ObjectMissingObjectClassException",
+    "carries": {
+     "args": "an object, its .client is used"
+    }
+   },
+   {
+    "project": "requests-oauth2client",
+    "cls": "requests_oauth2client.tokens.InvalidIdToken",
+    "carries": {
+     "id_token": "of type IdToken",
+     "token_resp": "of type TokenResponse"
+    }
+   },
+   {
+    "project": "inngest",
+    "cls": "inngest._internal.errors.BodyInvalidError",
+    "carries": {
+     "args": "an object, its .headers is used"
+    }
+   },
+   {
+    "project": "codemagic-cli-tools",
+    "cls": "codemagic.tools.xcode_project.XcodeProjectException",
+    "carries": {
+     "cli_process": "of type CliProcess",
+     "called_process_error": "an object, its .returncode is used"
+    }
+   },
+   {
+    "project": "kedro",
+    "cls": "kedro.validation.exceptions.DataValidationError",
+    "carries": {
+     "__cause__": "an object, its .dataset_name is used, set in kedro.io.data_catalog"
+    }
+   },
+   {
+    "project": "arxiv",
+    "cls": "arxiv.UnexpectedEmptyPageError",
+    "carries": {
+     "raw_feed": "of type ParsedFeed"
+    }
+   },
+   {
+    "project": "codemagic-cli-tools",
+    "cls": "codemagic.tools.keychain.KeychainError",
+    "carries": {
+     "cli_process": "of type CliProcess"
+    }
+   },
+   {
+    "project": "fireworks-ai",
+    "cls": "fireworks.training.sdk._core._exceptions.RequestFailedError",
+    "carries": {
+     "category": "of type RequestErrorCategory"
+    }
+   }
+  ]
+ },
+ "passed over": {
+  "crash": [
+   "inngest._internal.errors.CodedError",
+   "opsgenie_sdk.errors.EndpointMissingError",
+   "aws_lambda_builders.exceptions.UnsupportedManifestError",
+   "opsgenie_sdk.errors.ApiKeyMissingError"
+  ],
+  "fine": [
+   "opsgenie_sdk.errors.InvalidRequestError",
+   "pysnmp.proto.errind.UnknownSecurityName",
+   "pysnmp.proto.errind.UnsupportedAuthProtocol",
+   "pysnmp.proto.error.InternalError",
+   "pysnmp.proto.errind.UnknownCommunityName",
+   "pysnmp.smi.error.TooBigError",
+   "pysnmp.proto.error.RequestTimeout",
+   "edgar.xbrl.xbrl.XBRLFilingWithNoXbrlData"
+  ],
+  "carries": []
+ }
+}

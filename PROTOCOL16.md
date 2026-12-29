@@ -71,3 +71,19 @@ If a mark of the gate fails: no release, we say so, fix, and prove again on fres
   No list shares a name with another one, with anything seen before or with a suite that was run. The 60 are among the three lots of round 14, of which none was ever run.
   The first try of that run stopped before it wrote any list, because the download of one wheel of 684 MB (nvidia-nvshmem-cu12) had a wrong hash. The same commit was run again, and it went through.
 - **What the seen packages showed**: the 60 of round 14 were run with the tool of this round (52530680304). All 958 classes that were checked have the same answers as in round 14, from the check and from the pool alike. briefcase, the suite on which round 14 failed, was run as a whole (52147380021), and its `fail` run ended.
+
+## 29 Dec 2026: the round has started
+Commit of the scripts and of this file: c0d4cb1. Tool: 2675a084e7f8c42ef2730878b150e7382685e76e. Packages: run 52533991917. Suites: run 52534053967, the ten.
+From here on neither the tool, nor the scripts, nor the marks change.
+
+## 29 Dec 2026: the packages are scored, every mark of them passes, and the 50 are drawn
+- 52533991917, all 60 projects (p16/score.md, p16/disagreements.tsv). P0: 58 complete, 1 incomplete (pyreadline3, whose module only imports on Windows), 1 without a result (django-nested-admin wants django), passes. P1(a): 0 of 308 alarms false. P2: 0 of 308 real faults missed, with the limit said above.
+  P3: a fix for 306 of 308 crashes, all 306 work. P4: 7 of 1187 not checked (0.6%), passes. P6: 1.9%, passes.
+- 42 more classes break only when they are built by keyword; the tool warns of all 42. If each of them counted as missed, P2 would be 42 of 350 (12.0%).
+- 21 of the 308 alarms rest on a call that the first run did not make. Counted without that call, P1(a) would be 21 of 308 (6.8%), over the mark, as in earlier rounds.
+- The 8 disagreements are read, none is a wrong answer. Six are "not checked": the constructors refuse the made-up values (ct3 4, flask-restx 1, python-lsp-jsonrpc 1). One of rl-rock can not be sent by the tool nor built by the pool. One of inngest is not listed, because its module wants google, which is not installed.
+- The draw (p16/order.json, p16/judged.tsv, p16/drawn.json): 20, 20 and 10. All three groups are full from the 60, so no lot runs. 12 classes were passed over because the library does not raise them itself; each stands with its reason in p16/judged.tsv.
+  Among them are three of pysnmp of which the library makes one object at import and carries it inside another exception, and CodedError of inngest, which is only handed on as a value.
+- For P7 the site is the first one that fills an attribute the tool names (the rule of PROTOCOL4.md). One class therefore does not take its very first site: XcodeProjectException of codemagic-cli-tools. Both places stand in p16/judged.tsv.
+  The rule was read strictly for two others: InvalidIdToken of requests-oauth2client gets a text as `id_token` at its first site, and BodyInvalidError of inngest gets a text in `args`. Both are filled there, so they keep that site and are expected to hold nothing. Later sites pass an object.
+- The suites 52534053967 are not opened before the 50 cases are committed.

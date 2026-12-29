@@ -1,0 +1,62 @@
+aws_lambda_builders.workflows.python_uv.exceptions.UvBuildError	yes	aws_lambda_builders/workflows/python_uv/packager.py:377
+requests_oauth2client.tokens.MismatchingIdTokenAudience	yes	requests_oauth2client/tokens.py:435
+samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayV2StageToGatewayV2ApiLocalVariablesLinkingLimitationException	yes	samcli/hook_packages/terraform/hooks/prepare/resource_linking.py:463 (the class is handed over at line 2357)
+ldaptor.protocols.pureber.UnknownBERTag	yes	ldaptor/protocols/pureber.py:382
+samcli.commands.deploy.exceptions.DeployFailedError	yes	samcli/commands/deploy/deploy_context.py:142
+requests_oauth2client.client.InvalidEndpointUri	yes	requests_oauth2client/client.py:420
+jwskate.token.MissingHeader	yes	jwskate/token.py:130
+orb.ResourceTooLarge	yes	orb/_client.py:500
+fireworks.PermissionDeniedError	yes	fireworks/_client.py:456
+habluetooth.channels.att.ATTError	yes	habluetooth/channels/att.py:342
+inngest._internal.errors.CodedError	no	only built as original_error of a step answer (step_async.py:280, step_sync.py:275), never raised itself; its subclasses are
+prisma.errors.MissingRequiredValueError	yes	prisma/engine/utils.py:163
+orb.RequestTooLarge	yes	orb/_client.py:497
+prisma.errors.ClientNotRegisteredError	yes	prisma/_registry.py:45
+pagerduty.errors.ServerHttpError	yes	pagerduty/api_client.py:346
+fireworks._response.StreamAlreadyConsumed	yes	fireworks/_response.py:333
+opsgenie_sdk.errors.EndpointMissingError	no	named nowhere but in its own class (errors.py:18)
+aws_lambda_builders.exceptions.UnsupportedManifestError	no	named nowhere but in its own class (exceptions.py:13)
+ldaptor.protocols.ldap.ldapclient.LDAPStartTLSBusyError	yes	ldaptor/protocols/ldap/ldapclient.py:329
+pyomo.tpl.ply.lex.LexError	yes	pyomo/tpl/ply/lex.py:385
+pagerduty.errors.Error	yes	pagerduty/api_client.py:286
+opsgenie_sdk.errors.InvalidRequestError	no	named nowhere but in its own class (errors.py:9)
+prestodb.exceptions.PrestoQueryError	yes	prestodb/client.py:388
+pysnmp.proto.errind.UnknownSecurityName	no	one object made at import (errind.py:349), carried as errorIndication by StatusInformation, never raised itself
+pylsp_jsonrpc.exceptions.JsonRpcParseError	yes	pylsp_jsonrpc/endpoint.py:257 (made by exceptions.py:38 for code -32700, set on the future of the request)
+pysnmp.proto.errind.UnsupportedAuthProtocol	no	one object made at import (errind.py:327), carried as errorIndication by StatusInformation, never raised itself
+inngest._internal.step_lib.base.SkipInterrupt	yes	inngest/_internal/execution_lib/v0.py:65
+fireworks.training.sdk._core._exceptions.NotFoundError	yes	fireworks/training/sdk/_core/_client.py:352
+edgar.xbrl.statements.StatementValidationError	yes	edgar/xbrl/statements.py:1981
+rock.sdk.common.exceptions.RockException	yes	rock/sdk/common/exceptions.py:72
+requests_oauth2client.authorization_request.InvalidCodeVerifierParam	yes	requests_oauth2client/authorization_request.py:93
+fireworks.training.sdk._core._exceptions.UnprocessableEntityError	yes	fireworks/training/sdk/_core/_client.py:358
+pyomo.common.errors.InvalidExpressionError	yes	pyomo/repn/linear_template.py:104
+samcli.commands.remote.exceptions.ResourceNotSupportedForRemoteInvoke	yes	samcli/commands/remote/remote_invoke_context.py:109
+samcli.lib.hook.exceptions.TerraformCloudException	yes	samcli/hook_packages/terraform/hooks/prepare/hook.py:240
+prestodb.exceptions.PrestoUserError	yes	prestodb/client.py:386
+rock.sdk.common.exceptions.BadRequestRockError	yes	rock/admin/entrypoints/sandbox_api.py:180
+edgar.xbrl.xbrl.XBRLFilingWithNoXbrlData	no	no raise in the package, only its name is looked at (edgar/ai/mcp/tools/base.py:624)
+ldaptor.protocols.ldap.ldaperrors.LDAPProtocolError	yes	ldaptor/entryhelpers.py:356
+agnoctl.errors.CLIError	yes	agnoctl/clients/base.py:91
+requests_oauth2client.client.MissingRefreshToken	yes	requests_oauth2client/client.py:793
+proxyprotocol.ProxyProtocolIncompleteError	yes	proxyprotocol/detect.py:48
+ldaptor.protocols.ldap.autofill.ObjectMissingObjectClassException	yes	ldaptor/protocols/ldap/autofill/posixAccount.py:27
+requests_oauth2client.tokens.InvalidIdToken	yes	requests_oauth2client/tokens.py:226 (passes id_token, a text there)
+inngest._internal.errors.BodyInvalidError	yes	inngest/_internal/client_lib/client.py:354 (args gets a text there)
+kedro.validation.exceptions.DataValidationError	yes	kedro/io/data_catalog.py:1369
+arxiv.UnexpectedEmptyPageError	yes	arxiv/__init__.py:576
+codemagic.tools.keychain.KeychainError	yes	codemagic/tools/keychain.py:149
+fireworks.training.sdk._core._exceptions.RequestFailedError	yes	fireworks/training/sdk/_core/lib/api_future_impl.py:794
+aws_lambda_builders.exceptions.WorkflowUnknownError	yes	aws_lambda_builders/workflow.py:400
+einx.errors.RankError	yes	einx/_src/namedtensor/stage2/solve.py:189
+opsgenie_sdk.errors.ApiKeyMissingError	no	named nowhere but in its own class (errors.py:13)
+pysnmp.smi.error.WrongTypeError	yes	pysnmp/smi/mibs/SNMPv2-SMI.py:901
+pysnmp.proto.error.InternalError	no	named nowhere but in its own class
+edgar.exceptions.ParsingError	yes	edgar/_filings.py:2212
+c2pa.c2pa._C2paFileNotFound	yes	c2pa/c2pa.py:1814 (as C2paError.FileNotFound, the same class)
+codemagic.tools.xcode_project.XcodeProjectException	yes	codemagic/tools/xcode_project.py:285 (cli_process, from the args of xcodebuild.py:333); the very first site is :95 and fills nothing
+agentmail.apps.errors.app_signup_limit_error.AppSignupLimitError	yes	agentmail/apps/raw_client.py:361
+pysnmp.proto.errind.UnknownCommunityName	no	one object made at import (errind.py:256), carried as errorIndication by StatusInformation, never raised itself
+pysnmp.smi.error.TooBigError	no	only named as a key of a table (entity/rfc3413/cmdrsp.py:26), no raise in the package
+pysnmp.proto.error.RequestTimeout	no	named nowhere but in its own class (error.py:79)
+pysnmp.smi.error.WrongValueError	yes	pysnmp/smi/mibs/SNMP-USM-DH-OBJECTS-MIB.py:319

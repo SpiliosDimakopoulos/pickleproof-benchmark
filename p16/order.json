@@ -1,0 +1,3820 @@
+{
+ "crash": [
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.workflows.python_uv.exceptions.UvBuildError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.tokens.MismatchingIdTokenAudience",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayV2StageToGatewayV2ApiLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.pureber.UnknownBERTag",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.deploy.exceptions.DeployFailedError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.client.InvalidEndpointUri",
+   "carries": {}
+  },
+  {
+   "project": "jwskate",
+   "cls": "jwskate.token.MissingHeader",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.list.exceptions.NoOutputsForStackError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.ResourceTooLarge",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.AuthorizationPending",
+   "carries": {}
+  },
+  {
+   "project": "habluetooth",
+   "cls": "habluetooth.channels.att.ATTError",
+   "carries": {}
+  },
+  {
+   "project": "inngest",
+   "cls": "inngest._internal.errors.CodedError",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.MissingRequiredValueError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.RequestTooLarge",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayResourceToApiGatewayIntegrationResponseLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.ClientNotRegisteredError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.tokens.MismatchingIdTokenIssuer",
+   "carries": {}
+  },
+  {
+   "project": "pagerduty",
+   "cls": "pagerduty.errors.ServerHttpError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.IntrospectionError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.InvalidScope",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.client.InvalidIssuer",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks._response.StreamAlreadyConsumed",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.tokens.MismatchingIdTokenNonce",
+   "carries": {}
+  },
+  {
+   "project": "opsgenie-sdk",
+   "cls": "opsgenie_sdk.errors.EndpointMissingError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.cookiecutter.exceptions.PostprocessingError",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.exceptions.UnsupportedManifestError",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.exceptions.WorkflowUnknownError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldapclient.LDAPStartTLSBusyError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.LambdaFunctionToApiGatewayIntegrationLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneLambdaLayerLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.InvalidClient",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.tpl.ply.lex.LexError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.UnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "einx",
+   "cls": "einx.errors.RankError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayMethodToGatewayAuthorizerLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "opsgenie-sdk",
+   "cls": "opsgenie_sdk.errors.ApiKeyMissingError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.AccessDenied",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.InvalidMappingKeyError",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.apps.errors.app_signup_limit_error.AppSignupLimitError",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.RawQueryError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.authorization_request.UnsupportedResponseTypeParam",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.MissingAuthCode",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.exceptions.MisMatchRuntimeError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.deploy.exceptions.ChangeSetError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.FunctionLayerLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.ClientNotConnectedError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldapsyntax.CannotRemoveRDNError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayResourceToRestApiLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.calendar.errors.rate_limit_error.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneRestApiToApiGatewayStageLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayAuthorizerToRestApiLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.init.exceptions.GenerateProjectFailedError",
+   "carries": {}
+  },
+  {
+   "project": "inngest",
+   "cls": "inngest._internal.errors.URLInvalidError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.PackageFailedError",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.engine.errors.MismatchedVersionsError",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.workflows.python_uv.exceptions.UvInstallationError",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.UnknownRelationalFieldError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.NoSuchBucketError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.InvalidTarget",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayV2RouteToGatewayV2IntegrationLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.APIResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "rl-rock",
+   "cls": "rock.sdk.common.exceptions.WorkerCommitError",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.exceptions.LambdaBuilderError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.RestApiToApiGatewayStageLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks._response.MissingStreamClassError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayMethodToGatewayAuthorizerLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayV2RouteToGatewayV2AuthorizerLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.delete.exceptions.CfDeleteFailedStatusError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayResourceToApiGatewayIntegrationLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.engine.errors.UnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.PackageResolveS3AndS3SetError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.MismatchingIssuer",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.providers.exceptions.MissingLocalDefinition",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayV2IntegrationToGatewayV2ApiLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.InvalidTokenResponse",
+   "carries": {}
+  },
+  {
+   "project": "jwskate",
+   "cls": "jwskate.token.HeaderError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.ExpiredToken",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.exceptions.SharedProjectNotSupportedError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.client.MissingIdTokenEncryptedResponseAlgParam",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.UnsupportedTokenType",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.workflows.python_uv.exceptions.LockFileError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.PackageResolveS3WebFunctionError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayResourceToGatewayRestApiLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.exceptions.WorkflowNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.deploy.exceptions.DeployBucketRequiredError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.errors.not_found_error.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.MissingIssuer",
+   "carries": {}
+  },
+  {
+   "project": "jwskate",
+   "cls": "jwskate.token.InvalidHeader",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.workflows.rust_cargo.exceptions.CargoLambdaExecutionException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.InvalidBackChannelAuthenticationResponse",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.APIStatusError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.InvalidTemplateUrlParameterError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.cookiecutter.exceptions.PreprocessingError",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.workflows.nodejs_npm_esbuild.exceptions.EsbuildExecutionError",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.exceptions.WorkflowFailedError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayAuthorizerToLambdaFunctionLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.UnhandledException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneResourceLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.tokens.MismatchingIdTokenAcr",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayV2RouteToGatewayV2IntegrationLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.RestApiToApiGatewayMethodLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayResourceToParentResourceLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.ServerError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.URLNotFound",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.errors.unprocessable_error.UnprocessableError",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.calendar.errors.payload_too_large_error.PayloadTooLargeError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.utils.InvalidUri",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneRestApiToApiGatewayMethodLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayV2IntegrationToLambdaFunctionLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayV2AuthorizerToGatewayV2ApiLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.InvalidDeviceAuthorizationResponse",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.LocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.client.UnknownActorTokenType",
+   "carries": {}
+  },
+  {
+   "project": "inngest",
+   "cls": "inngest._internal.errors.SendEventsError",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.exceptions.SharedProjectPreparationError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayV2RouteToGatewayV2ApiLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "einx",
+   "cls": "einx.errors.AxisSizeError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.dpop.InvalidUseDPoPNonceResponse",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.DeleteArtifactFailedError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.BackChannelAuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "proxy-protocol",
+   "cls": "proxyprotocol.ProxyProtocolChecksumError",
+   "carries": {}
+  },
+  {
+   "project": "python-lsp-jsonrpc",
+   "cls": "pylsp_jsonrpc.exceptions.JsonRpcException",
+   "carries": {}
+  },
+  {
+   "project": "objprint",
+   "cls": "objprint.executing._exceptions.VerifierFailure",
+   "carries": {}
+  },
+  {
+   "project": "rl-rock",
+   "cls": "rock.sdk.common.exceptions.E2BConnectError",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.exceptions.RuntimeValidatorError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.ExportFailedError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.ImageNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "kedro",
+   "cls": "kedro.inspection.grouping.DeploymentGroupingError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.tokens.ExpiredIdToken",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.MismatchingState",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.build.exceptions.UnsupportedBuilderLibraryVersionError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.ResourceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "jwskate",
+   "cls": "jwskate.jwk.base.MissingParameter",
+   "carries": {}
+  },
+  {
+   "project": "plaster",
+   "cls": "plaster.exceptions.MultipleLoadersFound",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.cfn_language_extensions.exceptions.UnresolvableReferenceError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayV2AuthorizerToGatewayV2ApiLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.authorization_request.InvalidMaxAgeParam",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb._legacy_response.MissingStreamClassError",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.ForeignKeyViolationError",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.workflows.nodejs_npm.exceptions.NpmExecutionError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneRestApiToApiGatewayIntegrationLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.deploy.exceptions.DeployStackOutPutFailedError",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.workflows.ruby_bundler.bundler.BundlerExecutionError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.cookiecutter.exceptions.CookiecutterErrorException",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.calendar.errors.event_expired_error.EventExpiredError",
+   "carries": {}
+  },
+  {
+   "project": "dagster-rest-resources",
+   "cls": "dagster_rest_resources.__generated__.exceptions.GraphQLClientHttpError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.DuplicateResourceCreation",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.APIError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.OrbAuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.ldapfilter.InvalidLDAPFilter",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.smart_labels.errors.smart_labels_forbidden_error.SmartLabelsForbiddenError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.OAuth2Error",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.TransactionNotStartedError",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.messages.errors.message_rejected_error.MessageRejectedError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.EndpointError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneRestApiToApiGatewayIntegrationResponseLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.UniqueViolationError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.providers.exceptions.MissingFunctionNameException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.InvalidAuthResponse",
+   "carries": {}
+  },
+  {
+   "project": "jwskate",
+   "cls": "jwskate.jwe.compact.InvalidJwe",
+   "carries": {}
+  },
+  {
+   "project": "inngest",
+   "cls": "inngest._internal.sandbox_lib.errors.SandboxError",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.calendar.errors.forbidden_error.ForbiddenError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.FieldNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.workflows.go_modules.builder.BuilderError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.deploy.exceptions.MissingMappingKeyError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayResourceToApiGatewayMethodLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.exceptions.UnsupportedRuntimeError",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.cli._node.UnknownTargetError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.APIError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "pagerduty",
+   "cls": "pagerduty.errors.HttpError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneLambdaFunctionResourceToApiGatewayIntegrationLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldapclient.LDAPStartTLSInvalidResponseName",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.forwarding.errors.forwarding_forbidden_error.ForwardingForbiddenError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.cookiecutter.exceptions.InvalidLocationError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.distinguishedname.InvalidRelativeDistinguishedName",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.engine.errors.EngineRequestError",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.credentials.errors.credential_forbidden_error.CredentialForbiddenError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.RestApiToApiGatewayIntegrationResponseLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "jwskate",
+   "cls": "jwskate.jwk.base.ParameterError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.deploy.exceptions.DeployResolveS3AndS3SetError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.init.exceptions.ArbitraryProjectDownloadFailed",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.InvalidRequest",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.errors.validation_error.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "pyngrok",
+   "cls": "pyngrok.exception.PyngrokNgrokHTTPError",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.workflows.java_gradle.gradle.GradleExecutionError",
+   "carries": {}
+  },
+  {
+   "project": "jwskate",
+   "cls": "jwskate.jwt.base.InvalidClaim",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.dpop.InvalidDPoPProof",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.UseDPoPNonce",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPUnknownError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayResourceToParentResourceLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.init.exceptions.InitErrorException",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk.errors.FreeTierError",
+   "carries": {}
+  },
+  {
+   "project": "jwskate",
+   "cls": "jwskate.jwt.base.ClaimError",
+   "carries": {}
+  },
+  {
+   "project": "jwskate",
+   "cls": "jwskate.jwk.base.InvalidParameter",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.cli._node.MissingNodejsBinError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayV2AuthorizerToLambdaFunctionLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayResourceToApiGatewayMethodLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.InvalidPushedAuthorizationResponse",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.UnauthorizedClient",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.providers.exceptions.InvalidTemplateFile",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.tokens.UnsupportedIdTokenAlg",
+   "carries": {}
+  },
+  {
+   "project": "dataframely",
+   "cls": "dataframely.exc.AnnotationImplementationError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayV2RouteToGatewayV2AuthorizerLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.BucketNotSpecifiedError",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.workflows.custom_make.make.MakeExecutionError",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.forwarding.errors.forwarding_rate_limit_error.ForwardingRateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.UnknownIntrospectionError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayV2RouteToGatewayV2ApiLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.exceptions.UnsupportedArchitectureError",
+   "carries": {}
+  },
+  {
+   "project": "jwskate",
+   "cls": "jwskate.jwt.base.MissingClaim",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.tokens.MismatchingIdTokenAzp",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.workflows.dotnet_clipackage.dotnetcli.DotnetCLIExecutionError",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.RecordNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.APIResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldapsyntax.PasswordSetAggregateError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.SlowDown",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.delete.exceptions.FetchTemplateFailedError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayV2ApiToLambdaFunctionLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayResourceToApiGatewayIntegrationLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayV2IntegrationToLambdaFunctionLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.files.errors.file_forbidden_error.FileForbiddenError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.ConstraintViolation",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.workflows.python_uv.exceptions.MissingUvError",
+   "carries": {}
+  },
+  {
+   "project": "replicate",
+   "cls": "replicate.exceptions.ModelError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.ResourceConflict",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk.errors.TrainingAPIError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.list.exceptions.StackDoesNotExistInRegionError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.documents.exceptions.DocumentTooLargeError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.APIStatusError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldapsyntax.MatchNotImplemented",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.providers.exceptions.InvalidLayerReference",
+   "carries": {}
+  },
+  {
+   "project": "codemagic-cli-tools",
+   "cls": "codemagic.models.altool.altool.AltoolCommandError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.cookiecutter.exceptions.GenerateProjectFailedError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.client.InvalidDiscoveryDocument",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.delete.exceptions.FetchChangeSetError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayV2IntegrationToGatewayV2ApiLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "inngest",
+   "cls": "inngest._internal.errors.StepFailureError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.TooManyRequests",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.calendar.errors.precondition_failed_error.PreconditionFailedError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.RestApiToApiGatewayIntegrationLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._core._exceptions.APITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.PackageResolveS3AndS3NotSetError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.OrbInternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "einx",
+   "cls": "einx.errors.SyntaxError",
+   "carries": {}
+  },
+  {
+   "project": "inngest",
+   "cls": "inngest._internal.errors.RetryAfterError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.UnknownTokenEndpointError",
+   "carries": {}
+  },
+  {
+   "project": "codemagic-cli-tools",
+   "cls": "codemagic.models.xctests.xcresulttool.XcResultToolError",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.browsers.errors.browser_forbidden_error.BrowserForbiddenError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.client.UnknownSubjectTokenType",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb._response.MissingStreamClassError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayAuthorizerToLambdaFunctionLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "jwskate",
+   "cls": "jwskate.jwt.signed.ExpiredJwt",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._core._exceptions.APIError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.GatewayV2ApiToLambdaFunctionLocalVariablesLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar._liability_derivation.LiabilityDerivationError",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.UnsupportedDatabaseError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.RevocationError",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.workflows.python_pip.exceptions.MissingPipError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.InvalidLocalPathError",
+   "carries": {}
+  },
+  {
+   "project": "jwskate",
+   "cls": "jwskate.jws.signature.InvalidSignature",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.ClientAlreadyRegisteredError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.httprequests.SSLVerificationError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayV2StageToGatewayV2ApiLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb._response.StreamAlreadyConsumed",
+   "carries": {}
+  },
+  {
+   "project": "dagster-rest-resources",
+   "cls": "dagster_rest_resources.__generated__.exceptions.GraphQLClientInvalidResponseError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.TokenEndpointError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.tokens.MismatchingIdTokenAlg",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.sync.exceptions.SyncFlowException",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.DataError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.InvalidGrant",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.UnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.common.errors.TemplateExpressionError",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.errors.conflict_error.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayAuthorizerToRestApiLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.RequestValidationError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayV2AuthorizerToLambdaFunctionLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.delete.exceptions.DeleteFailedError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.build.exceptions.BuildError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.authorization_request.MissingIssuerParam",
+   "carries": {}
+  },
+  {
+   "project": "jwskate",
+   "cls": "jwskate.token.MaximumTokenSizeExceeded",
+   "carries": {}
+  },
+  {
+   "project": "inngest",
+   "cls": "inngest._internal.errors.StepError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.delete.exceptions.StackFetchError",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.workflows.java_maven.maven.MavenExecutionError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.init.exceptions.InvalidLocationError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.client.UnknownTokenType",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.DeviceAuthorizationError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.FeatureNotAvailable",
+   "carries": {}
+  },
+  {
+   "project": "pyngrok",
+   "cls": "pyngrok.exception.PyngrokNgrokURLError",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.HTTPClientClosedError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.OneGatewayResourceToApiGatewayIntegrationResponseLinkingLimitationException",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.organizations.errors.organization_forbidden_error.OrganizationForbiddenError",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.InputError",
+   "carries": {}
+  }
+ ],
+ "fine": [
+  {
+   "project": "pagerduty",
+   "cls": "pagerduty.errors.Error",
+   "carries": {}
+  },
+  {
+   "project": "opsgenie-sdk",
+   "cls": "opsgenie_sdk.errors.InvalidRequestError",
+   "carries": {}
+  },
+  {
+   "project": "presto-python-client",
+   "cls": "prestodb.exceptions.PrestoQueryError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.UnknownSecurityName",
+   "carries": {}
+  },
+  {
+   "project": "python-lsp-jsonrpc",
+   "cls": "pylsp_jsonrpc.exceptions.JsonRpcParseError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.UnsupportedAuthProtocol",
+   "carries": {}
+  },
+  {
+   "project": "inngest",
+   "cls": "inngest._internal.step_lib.base.SkipInterrupt",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.WrongTypeError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._core._exceptions.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.error.InternalError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.UnknownCommunityName",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.TooBigError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.xbrl.statements.StatementValidationError",
+   "carries": {}
+  },
+  {
+   "project": "rl-rock",
+   "cls": "rock.sdk.common.exceptions.RockException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.authorization_request.InvalidCodeVerifierParam",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._core._exceptions.UnprocessableEntityError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.error.RequestTimeout",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.common.errors.InvalidExpressionError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.remote.exceptions.ResourceNotSupportedForRemoteInvoke",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.hook.exceptions.TerraformCloudException",
+   "carries": {}
+  },
+  {
+   "project": "presto-python-client",
+   "cls": "prestodb.exceptions.PrestoUserError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.cli_common.user_exceptions.ImageBuildException",
+   "carries": {}
+  },
+  {
+   "project": "rl-rock",
+   "cls": "rock.sdk.common.exceptions.BadRequestRockError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._core._exceptions.BadRequestError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.xbrl.xbrl.XBRLFilingWithNoXbrlData",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.hook.exceptions.PrepareHookException",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.ParsingError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.XBRLProcessingError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.WrongValueError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPProtocolError",
+   "carries": {}
+  },
+  {
+   "project": "agnoctl",
+   "cls": "agnoctl.errors.CLIError",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paFileNotFound",
+   "carries": {}
+  },
+  {
+   "project": "objprint",
+   "cls": "objprint.executing.executing.NotOneValueFound",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.cfn_language_extensions.exceptions.InvalidTemplateException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.UserException",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paManifest",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPAttributeOrValueExists",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.contrib.solver.common.util.NoSolutionError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.NoSuchInstanceError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.AccessAllowed",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.APITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paVerify",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.NoSuchNameError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._core._exceptions.RateLimitError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.AuthorizationError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.ResourceUnavailableError",
+   "carries": {}
+  },
+  {
+   "project": "flask-restx",
+   "cls": "flask_restx.mask.MaskError",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.core.base.units_container.UnitsError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPOther",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._core.lib.retryable_exception.RetryableException",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPInappropriateMatching",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.docker.exceptions.ContainerCreationFailedException",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.RequestTimedOut",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.common.errors.IntervalException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.docker.exceptions.ContainerFailureError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPObjectClassModsProhibited",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.documents.exceptions.NodeNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.docker.exceptions.BuildkitNotAvailableException",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.RowDestructionWanted",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPAuthMethodNotSupported",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.common.errors.TempfileContextError",
+   "carries": {}
+  },
+  {
+   "project": "valkey-glide",
+   "cls": "glide_shared.exceptions.CircuitBreakerError",
+   "carries": {}
+  },
+  {
+   "project": "k8s-agent-sandbox",
+   "cls": "k8s_agent_sandbox.exceptions.SandboxRequestError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.NonReportable",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.contrib.solver.common.util.IncompatibleModelError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.client_authentication.InvalidClientAssertionSigningKeyOrAlg",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPInsufficientAccessRights",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paEncoding",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.common.plugin_base.PluginError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.documents.exceptions.XBRLParsingError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.MibNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "agnoctl",
+   "cls": "agnoctl.errors.APIError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldapserver.LDAPServerConnectionLostException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.apigw.exceptions.IncorrectOasWithDefaultAuthorizerException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.AccountSelectionRequired",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.NotInView",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.PipelineTemplateCloneException",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._core._exceptions.AuthenticationError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._core._exceptions.PermissionDeniedError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.RegionError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.IdentityNotSetError",
+   "carries": {}
+  },
+  {
+   "project": "arxiv",
+   "cls": "arxiv.ArxivError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.AppTemplateUpdateException",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.UnknownUserName",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPEntryAlreadyExists",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.client.InvalidScopeParam",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.DataMismatch",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.UnknownEngineID",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.ECRAuthorizationError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.LowConfidenceSectionError",
+   "carries": {}
+  },
+  {
+   "project": "valkey-glide",
+   "cls": "glide_shared.exceptions.ConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "opsgenie-sdk",
+   "cls": "opsgenie_sdk.exceptions.ApiValueError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPAliasDereferencingProblem",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.NoAccessEntry",
+   "carries": {}
+  },
+  {
+   "project": "opsgenie-sdk",
+   "cls": "opsgenie_sdk.exceptions.ApiKeyError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.cli_common.invoke_context.NoFunctionIdentifierProvidedException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.list.exceptions.SamListUnknownBotoCoreError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.docker.exceptions.RuntimeResolutionException",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.common.errors.InvalidValueError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.logs.logs_context.InvalidTimestampError",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.core.api_error.ApiError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.DockerLoginFailedError",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paResourceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.LoginRequired",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldapclient.LDAPClientConnectionLostException",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paManifestNotFound",
+   "carries": {}
+  },
+  {
+   "project": "flask-restx",
+   "cls": "flask_restx.mask.ParseError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.hook.exceptions.InvalidHookPackageException",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.ErrorIndication",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.remote.exceptions.InvalidStackNameProvidedForRemoteInvoke",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.utils.git_repo.GitExecutableNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._sse._UpstreamStreamError",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.contrib.pyros.config.SolverNotResolvable",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.carrier.error.CarrierError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPException",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paNotSupported",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.contrib.solver.common.util.NoDualsError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.error.CacheExpiredError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.SchemasApiException",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.UnknownPDUHandler",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.build.exceptions.MissingBuildMethodException",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.documents.exceptions.InvalidConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.init.init_templates.InvalidInitTemplateError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.UnsupportedSecurityModel",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.FilingNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPNoSuchAttribute",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.cli_common.user_exceptions.InvalidFunctionPropertyType",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPCompareFalse",
+   "carries": {}
+  },
+  {
+   "project": "flask-restx",
+   "cls": "flask_restx.fields.MarshallingError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.InvalidInitOptionException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.remote.exceptions.InvalidSchema",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._core._exceptions.InternalServerError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.hook_packages.terraform.hooks.prepare.exceptions.InvalidSamMetadataPropertiesException",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.TooBig",
+   "carries": {}
+  },
+  {
+   "project": "einx",
+   "cls": "einx.errors.OperationNotSupportedError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPStrongAuthRequired",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paWrongPointerType",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.contrib.fbbt.fbbt.FBBTException",
+   "carries": {}
+  },
+  {
+   "project": "presto-python-client",
+   "cls": "prestodb.exceptions.PrestoExternalError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.EncryptionError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.build.exceptions.InvalidBuildGraphException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.dpop.MissingDPoPNonce",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.AuthenticationFailure",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.deploy.exceptions.GuidedDeployFailedError",
+   "carries": {}
+  },
+  {
+   "project": "jwskate",
+   "cls": "jwskate.jwk.alg.MismatchingAlg",
+   "carries": {}
+  },
+  {
+   "project": "arxiv",
+   "cls": "arxiv.HTTPError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.SegmentDataNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "inngest",
+   "cls": "inngest._internal.sandbox_lib.errors.SandboxValidationError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPUndefinedAttributeType",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.error.ProtocolError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._core._exceptions.APIConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPNamingViolation",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.api_client.InvalidPathParam",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.documents.exceptions.StyleParsingError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.InconsistentValueError",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.common.errors.IterationLimitError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPCompareTrue",
+   "carries": {}
+  },
+  {
+   "project": "flask-restx",
+   "cls": "flask_restx.errors.SpecsError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPInappropriateAuthentication",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.contrib.appsi.solvers.highs.DegreeError",
+   "carries": {}
+  },
+  {
+   "project": "rl-rock",
+   "cls": "rock.sdk.common.exceptions.SandboxNotFoundRockError",
+   "carries": {}
+  },
+  {
+   "project": "python-lsp-jsonrpc",
+   "cls": "pylsp_jsonrpc.exceptions.JsonRpcRequestCancelled",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paOther",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.dataportal.plugins.db_table.ODBCError",
+   "carries": {}
+  },
+  {
+   "project": "kr8s",
+   "cls": "kr8s._exceptions.ServerError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.AppPipelineTemplateMetadataException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.apigw.exceptions.MultipleAuthorizerException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.InteractionRequired",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.contrib.solver.common.util.NoOptimalSolutionError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.cli_common.invoke_context.InvalidEnvironmentVariablesFileException",
+   "carries": {}
+  },
+  {
+   "project": "valkey-glide",
+   "cls": "glide_shared.exceptions.ClosingError",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paAssertion",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.docker.log_streamer.LogStreamError",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.common.errors.MouseTrap",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.cli_common.user_exceptions.CredentialsRequired",
+   "carries": {}
+  },
+  {
+   "project": "codemagic-cli-tools",
+   "cls": "codemagic.tools.google_play.errors.GooglePlayError",
+   "carries": {}
+  },
+  {
+   "project": "rl-rock",
+   "cls": "rock.rocklet.exceptions.BashIncorrectSyntaxError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._core._exceptions.APIStatusError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.InconsistentNameError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.InvalidDateError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.ReportPduReceived",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.AppPipelineTemplateManifestException",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.NotInTimeWindow",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.UnsupportedPDUtype",
+   "carries": {}
+  },
+  {
+   "project": "aws-lambda-builders",
+   "cls": "aws_lambda_builders.workflows.python_pip.packager.MissingDependencyError",
+   "carries": {}
+  },
+  {
+   "project": "mergepythonclient",
+   "cls": "merge.core.parse_error.ParsingError",
+   "carries": {}
+  },
+  {
+   "project": "valkey-glide",
+   "cls": "glide_shared.exceptions.TimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "python-lsp-jsonrpc",
+   "cls": "pylsp_jsonrpc.exceptions.JsonRpcMethodNotFound",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.dpop.RepeatedDPoPNonce",
+   "carries": {}
+  },
+  {
+   "project": "valkey-glide",
+   "cls": "glide_shared.exceptions.ExecAbortError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.cli_common.user_exceptions.UnsupportedIntrinsic",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.SessionSelectionRequired",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.cli_common.user_exceptions.NotAvailableInRegion",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.core.base.set.TuplizeError",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.common.errors.InfeasibleConstraintException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.LambdaImagesTemplateException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.client_authentication.InvalidRequestForClientAuthentication",
+   "carries": {}
+  },
+  {
+   "project": "inngest",
+   "cls": "inngest._internal.execution_lib.models.UserError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPSaslBindInProgress",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.NoSuchView",
+   "carries": {}
+  },
+  {
+   "project": "opsgenie-sdk",
+   "cls": "opsgenie_sdk.errors.ServerError",
+   "carries": {}
+  },
+  {
+   "project": "python-lsp-jsonrpc",
+   "cls": "pylsp_jsonrpc.exceptions.JsonRpcInternalError",
+   "carries": {}
+  },
+  {
+   "project": "prisma",
+   "cls": "prisma.errors.TableNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.ReadOnlyError",
+   "carries": {}
+  },
+  {
+   "project": "python-lsp-jsonrpc",
+   "cls": "pylsp_jsonrpc.exceptions.JsonRpcInvalidParams",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.lib.exceptions.UnsupportedRuntimeArchitectureError",
+   "carries": {}
+  },
+  {
+   "project": "opsgenie-sdk",
+   "cls": "opsgenie_sdk.exceptions.ApiException",
+   "carries": {}
+  },
+  {
+   "project": "opsgenie-sdk",
+   "cls": "opsgenie_sdk.exceptions.ApiTypeError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.EndOfMibViewError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.NoAccessError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.ContainersInitializationException",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.ldiftree.LDAPCannotRemoveRootError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.LoopTerminated",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.contrib.appsi.solvers.gurobi.DegreeError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.NotWritableError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.SDKError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._core._exceptions.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.NoGroupName",
+   "carries": {}
+  },
+  {
+   "project": "rl-rock",
+   "cls": "rock.rocklet.exceptions.DeploymentNotStartedError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.apigw.exceptions.AuthorizerUnauthorizedRequest",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.lib.exceptions.UnsupportedInlineCodeError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._core._exceptions.APIResponseValidationError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.DockerGetLocalImageFailedError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.SerializationError",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.contrib.solver.common.util.NoReducedCostsError",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.opt.base.error.ConverterError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPUnavailableCriticalExtension",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPReferral",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.docker.exceptions.InvalidRuntimeException",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.SmiError",
+   "carries": {}
+  },
+  {
+   "project": "valkey-glide",
+   "cls": "glide_shared.exceptions.LoggerError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.InvalidMsg",
+   "carries": {}
+  },
+  {
+   "project": "python-lsp-jsonrpc",
+   "cls": "pylsp_jsonrpc.exceptions.JsonRpcInvalidRequest",
+   "carries": {}
+  },
+  {
+   "project": "flask-restx",
+   "cls": "flask_restx.errors.RestError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.logs.puller_factory.NoPullerGeneratedException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.remote.exceptions.AmbiguousResourceForRemoteInvoke",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.build.exceptions.DockerConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPOperationsError",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.ConsentRequired",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.lib.exceptions.TenantIdValidationError",
+   "carries": {}
+  },
+  {
+   "project": "opsgenie-sdk",
+   "cls": "opsgenie_sdk.exceptions.ServerErrorException",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.UnsupportedSecurityLevel",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa.C2paError",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.opt.parallel.manager.ActionManagerError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.WrongEncodingError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.remote.exceptions.IllFormedEventData",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.WrongDigest",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.docs.exceptions.InvalidDocsCommandException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.apigw.exceptions.InvalidSecurityDefinition",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.docker.exceptions.ContainerEnforcementException",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.common.errors.DeveloperError",
+   "carries": {}
+  },
+  {
+   "project": "opsgenie-sdk",
+   "cls": "opsgenie_sdk.errors.HTTPException",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.EmptyResponse",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.config.exceptions.SamConfigFileReadException",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.documents.exceptions.ExtractionError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPObjectClassViolation",
+   "carries": {}
+  },
+  {
+   "project": "darabonba-core",
+   "cls": "darabonba.exceptions.ResponseException",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPBusy",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPNotAllowedOnNonLeaf",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.NoSuchObjectError",
+   "carries": {}
+  },
+  {
+   "project": "flask-restx",
+   "cls": "flask_restx.errors.ValidationError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPConfidentialityRequired",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.GenError",
+   "carries": {}
+  },
+  {
+   "project": "valkey-glide",
+   "cls": "glide_shared.exceptions.RequestError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.documents.exceptions.TableParsingError",
+   "carries": {}
+  },
+  {
+   "project": "codemagic-cli-tools",
+   "cls": "codemagic.apple.app_store_connect.api_error.AppStoreConnectApiError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.logs.logs_context.TimeParseError",
+   "carries": {}
+  },
+  {
+   "project": "dagster-rest-resources",
+   "cls": "dagster_rest_resources.__generated__.exceptions.GraphQLClientGraphQLMultiError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.apigw.exceptions.InvalidOasVersion",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.SectionNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.docker.exceptions.ContainerArchiveImageLoadFailedException",
+   "carries": {}
+  },
+  {
+   "project": "rl-rock",
+   "cls": "rock.rocklet.exceptions.PowerShellError",
+   "carries": {}
+  },
+  {
+   "project": "valkey-glide",
+   "cls": "glide_shared.exceptions.ConnectionError",
+   "carries": {}
+  },
+  {
+   "project": "inngest",
+   "cls": "inngest._internal.errors.NonRetriableError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.DecryptionError",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paSignature",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPNoSuchObject",
+   "carries": {}
+  },
+  {
+   "project": "arxiv",
+   "cls": "arxiv.Result.MissingFieldError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.cli_common.user_exceptions.InvalidSamTemplateException",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.error.SnmpV3Error",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.cli_common.user_exceptions.SamTemplateNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.remote.exceptions.EventTooLarge",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.common.errors.InvalidConstraintError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.cookiecutter.interactive_flow_creator.QuestionsNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "presto-python-client",
+   "cls": "prestodb.exceptions.PrestoInternalError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPAffectsMultipleDSAs",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.gdp.disjunct.GDP_Error",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.DeserializationError",
+   "carries": {}
+  },
+  {
+   "project": "opsgenie-sdk",
+   "cls": "opsgenie_sdk.errors.InvalidConfigurationError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.MibOperationError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.lib.exceptions.InvalidHandlerPathError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.docker.exceptions.ContainerInvalidSocketPathException",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paRemoteManifest",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.dpop.InvalidDPoPAccessToken",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.sgml.sgml_parser.SECHTMLResponseError",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.core.expr.visitor.NonConstantExpressionError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.hook.exceptions.InvalidHookPackageConfigException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.exceptions.AuthorizationResponseError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.documents.exceptions.SectionDetectionError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.error.PySnmpError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.hook.exceptions.UnallowedEnvironmentVariableArgumentException",
+   "carries": {}
+  },
+  {
+   "project": "opsgenie-sdk",
+   "cls": "opsgenie_sdk.errors.OpsGenieError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.cli_common.user_exceptions.DockerDistributionAPIError",
+   "carries": {}
+  },
+  {
+   "project": "draccus",
+   "cls": "draccus.utils.DecodingError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.remote.exceptions.NoResourceFoundForRemoteInvoke",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.error.MalformedPduError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.NoCreationError",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.common.errors.NondifferentiableError",
+   "carries": {}
+  },
+  {
+   "project": "valkey-glide",
+   "cls": "glide_shared.exceptions.RdmaError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPInvalidCredentials",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.LinterRuleMatchedException",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.EdgarError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.list.exceptions.SamListError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.DataObjectError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.utils.architecture.InvalidArchitecture",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.build.exceptions.MissingBuildMethodException",
+   "carries": {}
+  },
+  {
+   "project": "darabonba-core",
+   "cls": "darabonba.exceptions.RequiredArgumentException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.cookiecutter.interactive_flow_creator.QuestionsFailedParsingException",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.SECIdentityError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.apigw.exceptions.InvalidLambdaAuthorizerResponse",
+   "carries": {}
+  },
+  {
+   "project": "codemagic-cli-tools",
+   "cls": "codemagic.google.errors.GoogleHttpError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.NotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.NoEncryption",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.UnsupportedMsgProcessingModel",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPSizeLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "dagster-rest-resources",
+   "cls": "dagster_rest_resources.__generated__.exceptions.GraphQLClientGraphQLError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands._utils.template.TemplateFailedParsingException",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.WrongLengthError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPInvalidAttributeSyntax",
+   "carries": {}
+  },
+  {
+   "project": "valkey-glide",
+   "cls": "glide_shared.exceptions.GlideError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.NoSuchContext",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPLoopDetect",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.CommitFailedError",
+   "carries": {}
+  },
+  {
+   "project": "rl-rock",
+   "cls": "rock.sdk.common.exceptions.InternalServerRockError",
+   "carries": {}
+  },
+  {
+   "project": "einx",
+   "cls": "einx._src.util.solver.SolveExceptionTooManySolutions",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.ParseError",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.contrib.solver.common.util.NoFeasibleSolutionError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.hook.exceptions.HookPackageExecuteFunctionalityException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.dpop.InvalidDPoPAlg",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.cli_common.user_exceptions.InvokeContextException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.api_client.InvalidBoolFieldsParam",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.build.exceptions.DockerfileOutSideOfContext",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.OtherError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.OidNotIncreasing",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.remote.exceptions.InvalidRemoteInvokeParameters",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.TableRowManagement",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.NoAuthentication",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.AttachmentNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.build.exceptions.DockerBuildFailed",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.hook.exceptions.InvalidHookWrapperException",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPUnwillingToPerform",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.list.exceptions.SamListUnknownClientError",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.common.errors.PyomoException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.list.exceptions.SamListLocalResourcesNotFoundError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.cli_common.user_exceptions.InvalidLayerVersionArn",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.EngineIDMismatch",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paIo",
+   "carries": {}
+  },
+  {
+   "project": "opsgenie-sdk",
+   "cls": "opsgenie_sdk.exceptions.ConfigurationException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.docker.lambda_build_container.InvalidArchitectureForImage",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.build.exceptions.MicrovmImageSourceError",
+   "carries": {}
+  },
+  {
+   "project": "orb-billing",
+   "cls": "orb.APITimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.InvalidStackNameException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.iac.exceptions.InvalidProjectTypeException",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPConstraintViolation",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.MibLoadError",
+   "carries": {}
+  },
+  {
+   "project": "mergepythonclient",
+   "cls": "merge.core.api_error.ApiError",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk.sampling_observability.SamplingRequestError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.remote.exceptions.InvalidEventOutputFile",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.package.exceptions.DockerPushFailedError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.RowCreationWanted",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPAdminLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paJson",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paDecoding",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.lib.build.exceptions.MissingFunctionHandlerException",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paAssertionNotFound",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.inmemory.LDAPCannotRemoveRootError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.AWSServiceClientError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.local.docker.exceptions.ContainerNotReachableException",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.lib.workload_identity.WorkloadIdentityError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.remote.exceptions.DuplicateEventName",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.build.exceptions.InvalidBuildDirException",
+   "carries": {}
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk.sampling_observability.DeploymentSamplerTimeoutError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.cli_common.user_exceptions.DebugContextException",
+   "carries": {}
+  },
+  {
+   "project": "replicate",
+   "cls": "replicate.exceptions.ReplicateError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPNotAllowedOnRDN",
+   "carries": {}
+  },
+  {
+   "project": "codemagic-cli-tools",
+   "cls": "codemagic.tools.firebase_app_distribution.errors.FirebaseAppDistributionError",
+   "carries": {}
+  },
+  {
+   "project": "dagster-rest-resources",
+   "cls": "dagster_rest_resources.__generated__.exceptions.GraphQLClientInvalidMessageFormat",
+   "carries": {}
+  },
+  {
+   "project": "einx",
+   "cls": "einx.errors.SemanticError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.UndoFailedError",
+   "carries": {}
+  },
+  {
+   "project": "inngest",
+   "cls": "inngest._internal.step_lib.base.ResponseInterrupt",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.TransportError",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPAliasProblem",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.core.base.units_container.InconsistentUnitsError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.remote.exceptions.UnsupportedServiceForRemoteInvoke",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.cli_common.user_exceptions.ResourceNotFound",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.core.base.component.CloneError",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands._utils.template.TemplateNotFoundException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.remote.exceptions.ResourceNotSupportedForTestEvents",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPInvalidDNSyntax",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPUnavailable",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.errind.UnsupportedPrivProtocol",
+   "carries": {}
+  },
+  {
+   "project": "opsgenie-sdk",
+   "cls": "opsgenie_sdk.exceptions.AuthenticationException",
+   "carries": {}
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.client.MissingEndpointUri",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.smi.error.BadValueError",
+   "carries": {}
+  },
+  {
+   "project": "rl-rock",
+   "cls": "rock.sdk.common.exceptions.CommandRockError",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.core.expr.visitor.FixedExpressionError",
+   "carries": {}
+  },
+  {
+   "project": "codemagic-cli-tools",
+   "cls": "codemagic.tools.android_keystore.android_keystore.AndroidKeystoreError",
+   "carries": {}
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.error.MessageProcessingError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.documents.exceptions.HTMLParsingError",
+   "carries": {}
+  },
+  {
+   "project": "darabonba-core",
+   "cls": "darabonba.exceptions.DaraException",
+   "carries": {}
+  },
+  {
+   "project": "agnoctl",
+   "cls": "agnoctl.errors.ConflictError",
+   "carries": {}
+  },
+  {
+   "project": "einx",
+   "cls": "einx._src.util.solver.SolveException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.exceptions.InvalidImageException",
+   "carries": {}
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.ldaperrors.LDAPTimeLimitExceeded",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.core.parse_error.ParsingError",
+   "carries": {}
+  },
+  {
+   "project": "c2pa-python",
+   "cls": "c2pa.c2pa._C2paUntrackedPointer",
+   "carries": {}
+  },
+  {
+   "project": "agentmail",
+   "cls": "agentmail.errors.is_taken_error.IsTakenError",
+   "carries": {}
+  },
+  {
+   "project": "edgartools",
+   "cls": "edgar.exceptions.IdentityError",
+   "carries": {}
+  },
+  {
+   "project": "pyomo",
+   "cls": "pyomo.contrib.solver.common.util.SolverError",
+   "carries": {}
+  },
+  {
+   "project": "codemagic-cli-tools",
+   "cls": "codemagic.cli.cli_app.CliAppException",
+   "carries": {}
+  },
+  {
+   "project": "aws-sam-cli",
+   "cls": "samcli.commands.local.cli_common.user_exceptions.SchemaPermissionsError",
+   "carries": {}
+  }
+ ],
+ "carries": [
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.client.MissingRefreshToken",
+   "carries": {
+    "token": "of type TokenResponse"
+   }
+  },
+  {
+   "project": "proxy-protocol",
+   "cls": "proxyprotocol.ProxyProtocolIncompleteError",
+   "carries": {
+    "want_read": "of type ProxyProtocolWantRead"
+   }
+  },
+  {
+   "project": "ldaptor",
+   "cls": "ldaptor.protocols.ldap.autofill.ObjectMissingObjectClassException",
+   "carries": {
+    "args": "an object, its .client is used"
+   }
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.tokens.InvalidIdToken",
+   "carries": {
+    "id_token": "of type IdToken",
+    "token_resp": "of type TokenResponse"
+   }
+  },
+  {
+   "project": "inngest",
+   "cls": "inngest._internal.errors.BodyInvalidError",
+   "carries": {
+    "args": "an object, its .headers is used"
+   }
+  },
+  {
+   "project": "codemagic-cli-tools",
+   "cls": "codemagic.tools.xcode_project.XcodeProjectException",
+   "carries": {
+    "cli_process": "of type CliProcess",
+    "called_process_error": "an object, its .returncode is used"
+   }
+  },
+  {
+   "project": "kedro",
+   "cls": "kedro.validation.exceptions.DataValidationError",
+   "carries": {
+    "__cause__": "an object, its .dataset_name is used, set in kedro.io.data_catalog"
+   }
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.tokens.MissingIdToken",
+   "carries": {
+    "id_token": "of type TokenResponse"
+   }
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.client.MissingDeviceCode",
+   "carries": {
+    "device_authorization_response": "of type DeviceAuthorizationResponse"
+   }
+  },
+  {
+   "project": "arxiv",
+   "cls": "arxiv.UnexpectedEmptyPageError",
+   "carries": {
+    "raw_feed": "of type ParsedFeed"
+   }
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.client.MissingAuthRequestId",
+   "carries": {
+    "backchannel_authentication_response": "of type BackChannelAuthenticationResponse"
+   }
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.dpop.InvalidDPoPKey",
+   "carries": {
+    "key": "an object, its .SIGNATURE_ALGORITHMS is used"
+   }
+  },
+  {
+   "project": "codemagic-cli-tools",
+   "cls": "codemagic.tools.keychain.KeychainError",
+   "carries": {
+    "cli_process": "of type CliProcess"
+   }
+  },
+  {
+   "project": "fireworks-ai",
+   "cls": "fireworks.training.sdk._core._exceptions.RequestFailedError",
+   "carries": {
+    "category": "of type RequestErrorCategory"
+   }
+  },
+  {
+   "project": "codemagic-cli-tools",
+   "cls": "codemagic.tools.git_changelog.GitChangelogError",
+   "carries": {
+    "cli_process": "of type CliProcess"
+   }
+  },
+  {
+   "project": "pyngrok",
+   "cls": "pyngrok.exception.PyngrokNgrokError",
+   "carries": {
+    "ngrok_logs": "of type NgrokLog"
+   }
+  },
+  {
+   "project": "codemagic-cli-tools",
+   "cls": "codemagic.tools.universal_apk_generator.UniversalApkGeneratorError",
+   "carries": {
+    "cli_process": "of type CliProcess",
+    "called_process_error": "an object, its .returncode is used"
+   }
+  },
+  {
+   "project": "pysnmp",
+   "cls": "pysnmp.proto.error.StatusInformation",
+   "carries": {
+    "_StatusInformation__errorIndication": "an object, its .prettyPrint is used"
+   }
+  },
+  {
+   "project": "codemagic-cli-tools",
+   "cls": "codemagic.tools.android_app_bundle.AndroidAppBundleError",
+   "carries": {
+    "called_process_error": "an object, its .returncode is used"
+   }
+  },
+  {
+   "project": "codemagic-cli-tools",
+   "cls": "codemagic.tools.app_store_connect.errors.AppStoreConnectError",
+   "carries": {
+    "api_error": "of type ErrorResponse"
+   }
+  },
+  {
+   "project": "requests-oauth2client",
+   "cls": "requests_oauth2client.tokens.ExpiredAccessToken",
+   "carries": {
+    "args": "the BearerToken itself"
+   }
+  },
+  {
+   "project": "darabonba-core",
+   "cls": "darabonba.exceptions.UnretryableException",
+   "carries": {
+    "args (_context)": "of type RetryPolicyContext"
+   }
+  }
+ ]
+}
