@@ -1,0 +1,268 @@
+{
+ "chosen": [
+  {
+   "rank": 3756,
+   "project": "curies",
+   "version": "0.15.11",
+   "names": [
+    "curies"
+   ],
+   "wheel": "curies-0.15.11-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/88/b1/3950a67c2107f401e2d619dc6a95ddc0043c4c52b5b33f72081f8cfc02eb/curies-0.15.11-py3-none-any.whl",
+   "sha256": "9c59ce74fb72c90da193f293c100b0dbc255224fd6b6a2ddcb8d944923cb9330",
+   "counted": 21,
+   "unread": []
+  },
+  {
+   "rank": 3761,
+   "project": "coremltools",
+   "version": "9.0",
+   "names": [
+    "coremltools"
+   ],
+   "wheel": "coremltools-9.0-cp312-none-manylinux1_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/b5/87/add15e7b4537765bef9cb47ffbd6a5d48493e65181df9864afeffa13b99b/coremltools-9.0-cp312-none-manylinux1_x86_64.whl",
+   "sha256": "99a101085a7919de9f1c18e514c17d2b3e6a06ad4f7a35aae9515ad47f5a843f",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3775,
+   "project": "smartsheet-python-sdk",
+   "version": "5.1.0",
+   "names": [
+    "smartsheet"
+   ],
+   "wheel": "smartsheet_python_sdk-5.1.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/a9/5a/0136ced1719fb6dc4a964c9218388f4fd5592c1892ffc782328c652ddbfd/smartsheet_python_sdk-5.1.0-py3-none-any.whl",
+   "sha256": "bb5862a7569ffd5aa112e154863ecddb9a0b3f27e42a26c360928436e39a90a3",
+   "counted": 10,
+   "unread": []
+  },
+  {
+   "rank": 3776,
+   "project": "fastapi-users",
+   "version": "15.0.5",
+   "names": [
+    "fastapi_users"
+   ],
+   "wheel": "fastapi_users-15.0.5-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/5a/8e/1ed6bbe36c486b98217c4be6769d61fcb98c38b334fb39706de661a905b6/fastapi_users-15.0.5-py3-none-any.whl",
+   "sha256": "10fd4f3e85ed66f694a6ca2ecac609af4e59d1f9ec64d1557f5912dccfd87c7f",
+   "counted": 13,
+   "unread": []
+  },
+  {
+   "rank": 3780,
+   "project": "dagster-pandas",
+   "version": "0.29.35",
+   "names": [
+    "dagster_pandas"
+   ],
+   "wheel": "dagster_pandas-0.29.35-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ea/a0/972835654e92836c00b44edb37c75f0f263bb8ac08ff1e8595c439f3c2ff/dagster_pandas-0.29.35-py3-none-any.whl",
+   "sha256": "82690790361ef65233f6ba9db6e00bb8d3129122738e6ee2c2848a1d79045dea",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3781,
+   "project": "azureml-mlflow",
+   "version": "1.62.0.post7",
+   "names": [
+    "azureml"
+   ],
+   "wheel": "azureml_mlflow-1.62.0.post7-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/46/28/95a49941165a7bfe93c07cd2362dc0ba5a11f8accfaf0bef5043462ebc30/azureml_mlflow-1.62.0.post7-py3-none-any.whl",
+   "sha256": "8f0acef3224b4fecf5a7fc45ced08e4c45d7fd6f50bacf73e97f7cb9f9f2d78f",
+   "counted": 17,
+   "unread": []
+  },
+  {
+   "rank": 3782,
+   "project": "pymc",
+   "version": "6.5.1",
+   "names": [
+    "pymc"
+   ],
+   "wheel": "pymc-6.5.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/a0/6a/0361096eb1970cd6e948adc61be2843f72b06c6e7f10bb6dc5abf9c0ad92/pymc-6.5.1-py3-none-any.whl",
+   "sha256": "15db792e417fa717d373f835b43540203c78e343a567f8b77112e34977cc063d",
+   "counted": 25,
+   "unread": []
+  },
+  {
+   "rank": 3787,
+   "project": "pyxtal",
+   "version": "1.1.5",
+   "names": [
+    "pyxtal"
+   ],
+   "wheel": "pyxtal-1.1.5-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ce/69/22de1eb4f0e2b5e765fbab2d15f08d9e91d38286d7a11c325ccd29b3d915/pyxtal-1.1.5-py3-none-any.whl",
+   "sha256": "da846e8708659b1744c4140569ef76538113cda37d9415a1f211e7df8d1294cb",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 3790,
+   "project": "contree-sdk",
+   "version": "0.5.9",
+   "names": [
+    "contree_sdk"
+   ],
+   "wheel": "contree_sdk-0.5.9-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/84/d2/f9ee7c26ced64cbcf50b4d08c434caa5211a1d0a1b4bc330a82f3a646f08/contree_sdk-0.5.9-py3-none-any.whl",
+   "sha256": "97b09c4cce88e8b54e0a5b21b5767ca8f76380ea4f6beb0c24a85d004424393c",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3791,
+   "project": "cupy-cuda12x",
+   "version": "14.3.0",
+   "names": [
+    "cupy",
+    "cupy_backends",
+    "cupyx"
+   ],
+   "wheel": "cupy_cuda12x-14.3.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/31/64/7b74c846cea692b23cef8f8c3de40b36d2f23f1c3d63ba704b3dfd83a845/cupy_cuda12x-14.3.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+   "sha256": "50d7b1c0e9f92fce35fb9222e519640245371070a29f3bef7fea7f2f773bda12",
+   "counted": 10,
+   "unread": []
+  },
+  {
+   "rank": 3794,
+   "project": "mike",
+   "version": "2.2.0",
+   "names": [
+    "mike"
+   ],
+   "wheel": "mike-2.2.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/76/8e/56ccb09c7232a55403a7637caa21922f3b65901a37f5e8bdb405d0de0946/mike-2.2.0-py3-none-any.whl",
+   "sha256": "e1f4981c1152eec7c2490a3401142292cc47d686194188416db2648fdfe1d040",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3797,
+   "project": "colored",
+   "version": "2.3.2",
+   "names": [
+    "colored"
+   ],
+   "wheel": "colored-2.3.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ee/93/2cfa674b84be707dc0b1653b00f7da9270c78a8fd43f7d80f0d8b1f5ead9/colored-2.3.2-py3-none-any.whl",
+   "sha256": "f192e0545b7214f5479031495d14f4a46b29695650c46a50bf5bb8fb5cbd7893",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3798,
+   "project": "singer-sdk",
+   "version": "0.54.9",
+   "names": [
+    "singer_sdk"
+   ],
+   "wheel": "singer_sdk-0.54.9-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/5b/84/28d08253041612525f49bae1bd1dba48535aa457059c1f89360593dbaa5f/singer_sdk-0.54.9-py3-none-any.whl",
+   "sha256": "e931af59bcc36e9f1c6c985b1590c72f92e0acfd3226ccdfee6e68cbdb4794be",
+   "counted": 38,
+   "unread": []
+  },
+  {
+   "rank": 3809,
+   "project": "opencage",
+   "version": "3.5.1",
+   "names": [
+    "opencage"
+   ],
+   "wheel": "opencage-3.5.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/5a/9b/68145bb022b068b38e37ac0aeab1d287b577da79184e20edeb036ba1a71d/opencage-3.5.1-py3-none-any.whl",
+   "sha256": "a500e8b7f997a8e0d2438a5a16e0c8b701acb4a95842ea0cf62002eb74827cb2",
+   "counted": 10,
+   "unread": []
+  },
+  {
+   "rank": 3810,
+   "project": "awsume",
+   "version": "4.5.4",
+   "names": [
+    "awsume",
+    "awsume_autocomplete"
+   ],
+   "wheel": "awsume-4.5.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e3/f6/7a39705f9cf9a9ddcac9133d3dbd858999311a29ede4936450815aa69a95/awsume-4.5.4-py3-none-any.whl",
+   "sha256": "7637efb6f9dda633c466f4c3dd897db3a0734b7d2fe278759d66537294a565d3",
+   "counted": 15,
+   "unread": []
+  },
+  {
+   "rank": 3814,
+   "project": "argh",
+   "version": "0.31.3",
+   "names": [
+    "argh"
+   ],
+   "wheel": "argh-0.31.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/d2/52/fcd83710b6f8786df80e5d335882d1b24d1f610f397703e94a6ffb0d6f66/argh-0.31.3-py3-none-any.whl",
+   "sha256": "2edac856ff50126f6e47d884751328c9f466bacbbb6cbfdac322053d94705494",
+   "counted": 9,
+   "unread": []
+  },
+  {
+   "rank": 3826,
+   "project": "django-treebeard",
+   "version": "7.0.3",
+   "names": [
+    "treebeard"
+   ],
+   "wheel": "django_treebeard-7.0.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/ea/8f/8f1e02f1da570cd4fb11dbec986b55ef5a9f0310bbe6240296d8766e045d/django_treebeard-7.0.3-py3-none-any.whl",
+   "sha256": "7f1ddcad9cc4ee214c708d9496d574d9d92c155e59c1f335807ef5b0a83aad55",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3829,
+   "project": "crosshair-tool",
+   "version": "0.0.118",
+   "names": [
+    "_crosshair_tracers",
+    "crosshair"
+   ],
+   "wheel": "crosshair_tool-0.0.118-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/a3/84/65550d9f40fd37b951b1d5eed4ed945aedc98fef98bb701e02a720205675/crosshair_tool-0.0.118-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl",
+   "sha256": "e93d2f05178a632fb6e85bd796dd5ca94366221a91cf5655917b00075bccea83",
+   "counted": 18,
+   "unread": []
+  },
+  {
+   "rank": 3838,
+   "project": "wand",
+   "version": "0.7.4",
+   "names": [
+    "wand"
+   ],
+   "wheel": "wand-0.7.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/55/cf/cdb116abd32eee90d9b34f6db972628e1e951c46274fb6492f880c66999b/wand-0.7.4-py3-none-any.whl",
+   "sha256": "204a7b7fae4e6406dec76b86f4b602cf7c768ce1a367a9c9ebed95b536dc5f9d",
+   "counted": 71,
+   "unread": []
+  },
+  {
+   "rank": 3840,
+   "project": "c7n",
+   "version": "0.9.53",
+   "names": [
+    "c7n"
+   ],
+   "wheel": "c7n-0.9.53-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/8d/58/3b873ee237f3bca06c054e1ab470fa137dae3025e038fc7303a390e91587/c7n-0.9.53-py3-none-any.whl",
+   "sha256": "5f129237addd2c678b2e722f30fc7fdfdca8cf96ae897cb0994cb5a429e3a159",
+   "counted": 12,
+   "unread": []
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "chosen": [
+  {
+   "rank": 3841,
+   "project": "certbot",
+   "version": "5.12.1",
+   "names": [
+    "certbot"
+   ],
+   "wheel": "certbot-5.12.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/60/a0/2df8913757bc9a7c743b16acdf5c93de52bd88192cf403b43251bf597964/certbot-5.12.1-py3-none-any.whl",
+   "sha256": "fd59281ee2999af03218abf53cc7118edc42978d341fd81977568bda0e5d0b39",
+   "counted": 24,
+   "unread": []
+  },
+  {
+   "rank": 3843,
+   "project": "polling2",
+   "version": "0.5.0",
+   "names": [
+    "polling2"
+   ],
+   "wheel": "polling2-0.5.0-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/a3/de/e5bf2556ebd6db12590788207575c7c75b1de62f5ddc8b4916b668e04e6b/polling2-0.5.0-py2.py3-none-any.whl",
+   "sha256": "ad86d56fbd7502f0856cac2d0109d595c18fa6c7fb12c88cee5e5d16c17286c1",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3845,
+   "project": "pyannote-audio",
+   "version": "4.2.0",
+   "names": [
+    "pyannote.audio"
+   ],
+   "wheel": "pyannote_audio-4.2.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e6/ae/de6ee073912f8c34362d34d3d8b6b9a6e1eab3da08183109b012d93106f8/pyannote_audio-4.2.0-py3-none-any.whl",
+   "sha256": "8ad0b9e4d7dacbe2d9bc20871d0435379edd0a8a6f257e7bb92bebf3e0f47fc3",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3849,
+   "project": "bayesian-optimization",
+   "version": "3.4.0",
+   "names": [
+    "bayes_opt"
+   ],
+   "wheel": "bayesian_optimization-3.4.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/05/f1/e1efda3cd996c8bbd656cbf2c39a473c0564a8b66f0e429f1cc607a7b092/bayesian_optimization-3.4.0-py3-none-any.whl",
+   "sha256": "4282fd9948329627f7899d9e49909d5aa3e04bf3402f62700f0549bb4db473a4",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3850,
+   "project": "bce-python-sdk",
+   "version": "0.9.87",
+   "names": [
+    "baidubce"
+   ],
+   "wheel": "bce_python_sdk-0.9.87-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/c3/ef/515b85518a21c6d4b1c917320170654b46a8b6c1474546d565233a40c6ee/bce_python_sdk-0.9.87-py3-none-any.whl",
+   "sha256": "fa9103e49b6fe9e870b00fdfa8496c761acfd2552fb1dc8cc8def781abab01f9",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3856,
+   "project": "akshare",
+   "version": "1.20.94",
+   "names": [
+    "akshare"
+   ],
+   "wheel": "akshare-1.20.94-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/c7/5a/60b0894e86e0df85d66d241a6487acac4618d24de33a9d3ae923d056a1ff/akshare-1.20.94-py3-none-any.whl",
+   "sha256": "373ff09ca0318db9867f56778ebbddea58ed51590cad301cf7d932819b53a48d",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 3862,
+   "project": "clamd",
+   "version": "1.0.2",
+   "names": [
+    "clamd"
+   ],
+   "wheel": "clamd-1.0.2-py2.py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/3d/d0/84614de2a53ad52370adc9f9260bea420e53e0c228a248ec0eacfa65ccbb/clamd-1.0.2-py2.py3-none-any.whl",
+   "sha256": "5c32546b7d1eb00fd6be00a889d79e00fbf980ed082826ccfa369bce3dcff5e7",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3863,
+   "project": "autocommand",
+   "version": "2.2.2",
+   "names": [
+    "autocommand"
+   ],
+   "wheel": "autocommand-2.2.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/b5/62/05203c39d21aa3171454a6c5391ea3b582a97bfb1bc1adad25628331a1cd/autocommand-2.2.2-py3-none-any.whl",
+   "sha256": "710afe251075e038e19e815e25f8155cabe02196cfb545b2185e0d9c8b2b0459",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3864,
+   "project": "json-stream-rs-tokenizer",
+   "version": "0.5.5",
+   "names": [
+    "json_stream_rs_tokenizer"
+   ],
+   "wheel": "json_stream_rs_tokenizer-0.5.5-cp312-cp312-manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/0d/19/f69502bc997d2c3a8271f558a817c1de3ab0e48dc0528339688ab14bb95e/json_stream_rs_tokenizer-0.5.5-cp312-cp312-manylinux_2_28_x86_64.whl",
+   "sha256": "0245f74aff89f2769599f428f4ee03627db49c0dd6750ebc09d5b775613dfdb1",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3865,
+   "project": "chz",
+   "version": "0.4.0",
+   "names": [
+    "chz"
+   ],
+   "wheel": "chz-0.4.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/3c/eb/77789ad6f1807328a61c205881580546af597f60334f1f96fd4f3bb6e929/chz-0.4.0-py3-none-any.whl",
+   "sha256": "5db5ffe42f6be38f1c37e1b18f0d5559572ee8a8dc941116e67f1bd5396e2a9b",
+   "counted": 8,
+   "unread": []
+  },
+  {
+   "rank": 3868,
+   "project": "outlines",
+   "version": "1.3.3",
+   "names": [
+    "outlines"
+   ],
+   "wheel": "outlines-1.3.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/2b/2d/54727dcaa15ceb8279e0bcd9c06eb6f30e1b0147004359bf5a78f12cd85e/outlines-1.3.3-py3-none-any.whl",
+   "sha256": "0e185dd5a0cfeb62e0268018972d3c22bb9b7d43db3dc1f39f3b754175a82c54",
+   "counted": 12,
+   "unread": []
+  },
+  {
+   "rank": 3871,
+   "project": "monty",
+   "version": "2026.10.21",
+   "names": [
+    "monty"
+   ],
+   "wheel": "monty-2026.10.21-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/5b/8f/e3666ee61653ad455b1416fbc3ba7ba66169329abaee6c283ffa751c9e5a/monty-2026.10.21-py3-none-any.whl",
+   "sha256": "6b83891666ea9eb0d81fa1ebde17bfbd12056018aac231a7d7dd372224170bb5",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3872,
+   "project": "vercel-workflow",
+   "version": "0.13.6",
+   "names": [
+    "vercel.workflow"
+   ],
+   "wheel": "vercel_workflow-0.13.6-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/39/13/4b1bd379c743029f834fd2aa4b158c2db520520ef86ff4d8a515d424bb2e/vercel_workflow-0.13.6-py3-none-any.whl",
+   "sha256": "ddcea789f07bcc4ee83a77b6aa362b87f40880127b47bbb4d51f1a76c407585d",
+   "counted": 27,
+   "unread": []
+  },
+  {
+   "rank": 3879,
+   "project": "intersystems-irispython",
+   "version": "5.4.3",
+   "names": [
+    "iris",
+    "irisnative"
+   ],
+   "wheel": "intersystems_irispython-5.4.3-cp39.cp310.cp311.cp312.cp313.cp314-cp39.cp310.cp311.cp312.cp313.cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/a8/ba/01257273ee44163acfe57f23c3d1c29aeb523449f0c807d4c6146d8696ba/intersystems_irispython-5.4.3-cp39.cp310.cp311.cp312.cp313.cp314-cp39.cp310.cp311.cp312.cp313.cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+   "sha256": "37addb492ea7e874d28d69c5340c4c3c78def19b844d7815bb61f377641397b7",
+   "counted": 11,
+   "unread": []
+  },
+  {
+   "rank": 3883,
+   "project": "mockito",
+   "version": "2.0.4",
+   "names": [
+    "mockito"
+   ],
+   "wheel": "mockito-2.0.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/01/70/625563b5925ee5393a971f4790aab4b0059deda3bf9196c57ba7172e9ab3/mockito-2.0.4-py3-none-any.whl",
+   "sha256": "04d7e6e9b9b7288e76235b894f9b3cbfdc9cfc631e548ed607933146ae9db1f5",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3885,
+   "project": "paddleocr",
+   "version": "3.8.0",
+   "names": [
+    "paddleocr"
+   ],
+   "wheel": "paddleocr-3.8.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/72/73/3a8e166001abce9463426f6bff79d31398ad5a6a6f78eed3e471b0a76b9a/paddleocr-3.8.0-py3-none-any.whl",
+   "sha256": "50d4411047876b10f082ab8e65c0401535fb9f85120b6b435587236421c58010",
+   "counted": 13,
+   "unread": []
+  },
+  {
+   "rank": 3889,
+   "project": "robotframework-pythonlibcore",
+   "version": "4.6.0",
+   "names": [
+    "robotlibcore"
+   ],
+   "wheel": "robotframework_pythonlibcore-4.6.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/dc/b5/188f79e1d6ba281880a6817156d2fa8b89a1e034f6be0390425f4fb2969b/robotframework_pythonlibcore-4.6.0-py3-none-any.whl",
+   "sha256": "db8d707961a0b83a5497d9c02b8919805e47b73907d0a588c79593518dc133a7",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3892,
+   "project": "music21",
+   "version": "10.5.3",
+   "names": [
+    "music21"
+   ],
+   "wheel": "music21-10.5.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/f6/3a/8b762bb3172034ee83a9974b35dad632943d30a7ac0d6e27bb31155fefb2/music21-10.5.3-py3-none-any.whl",
+   "sha256": "55463b646957139b92970178276dc9d9658f279ac802dc4a0f48d913c682ffcf",
+   "counted": 162,
+   "unread": []
+  },
+  {
+   "rank": 3893,
+   "project": "linkml-runtime",
+   "version": "1.12.2",
+   "names": [
+    "linkml_runtime"
+   ],
+   "wheel": "linkml_runtime-1.12.2-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/59/0e/00a388f299d43eaffa382aef7fb80d5a20ff98f485968fe385017de2d667/linkml_runtime-1.12.2-py3-none-any.whl",
+   "sha256": "2f9ed1a43d88f3fbfd234c145c8f8d665354cbf766c532afa3e0ff037208093a",
+   "counted": 5,
+   "unread": []
+  },
+  {
+   "rank": 3903,
+   "project": "livekit-plugins-krisp-internal",
+   "version": "0.2.3",
+   "names": [
+    "livekit.plugins.krisp_internal"
+   ],
+   "wheel": "livekit_plugins_krisp_internal-0.2.3-cp310-abi3-manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/b3/2c/ad5415194f654ada392c93e1ae29d4c2aa1ac8c86eef8fd80bea7134ae7d/livekit_plugins_krisp_internal-0.2.3-cp310-abi3-manylinux_2_28_x86_64.whl",
+   "sha256": "22240e40403a348a794e88e76c74e4fdab3c497703aa3bd9bf78c9543890503a",
+   "counted": 7,
+   "unread": []
+  }
+ ]
+}

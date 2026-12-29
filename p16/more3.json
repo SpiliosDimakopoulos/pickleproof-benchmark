@@ -1,0 +1,295 @@
+{
+ "chosen": [
+  {
+   "rank": 3907,
+   "project": "oslo-utils",
+   "version": "10.4.0",
+   "names": [
+    "oslo_utils"
+   ],
+   "wheel": "oslo_utils-10.4.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/74/8f/729c97acf08bb8cdb8a730f611504ba9cc8351f1bcd872d86b9c3f83e6fd/oslo_utils-10.4.0-py3-none-any.whl",
+   "sha256": "8721a063bf186a4d9c7aab65fc0f2068a57e1eef28909ac6925ec872f97fc878",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3909,
+   "project": "cocotb",
+   "version": "2.1.0",
+   "names": [
+    "cocotb",
+    "cocotb_tools",
+    "pygpi"
+   ],
+   "wheel": "cocotb-2.1.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/45/d0/e53049bf4efbc97b213ae6cddb0c32b3559ea38badb69ea6a8c97e46ca07/cocotb-2.1.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+   "sha256": "959eb79c76214162f726fdc52eea75dac0ddc907792343b00aeada40432d4920",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3916,
+   "project": "pydevd",
+   "version": "4.0.0",
+   "names": [
+    "_pydev_bundle",
+    "_pydev_runfiles",
+    "_pydevd_bundle",
+    "_pydevd_frame_eval",
+    "pydev_app_engine_debug_startup",
+    "pydev_ipython",
+    "pydev_run_in_console",
+    "pydevconsole",
+    "pydevd",
+    "pydevd_attach_to_process.winappdbg",
+    "pydevd_file_utils",
+    "pydevd_plugins",
+    "pydevd_tracing",
+    "setup_pydevd_cython"
+   ],
+   "wheel": "pydevd-4.0.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/f7/25/078b9ce5023fe16a2f295dc7f78e975b118e0d1fa43e6b39dd2c761132a2/pydevd-4.0.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+   "sha256": "8c5e152abbcb59147ed9420e477f56e91015ee629335e02c37184ea80538b7d4",
+   "counted": 13,
+   "unread": []
+  },
+  {
+   "rank": 3922,
+   "project": "arize-phoenix-client",
+   "version": "5.1.1",
+   "names": [
+    "phoenix.client"
+   ],
+   "wheel": "arize_phoenix_client-5.1.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/2c/9e/dab0bcef13e84babc291e8de07290d32306b16e1d4b2ba6f19c9010825ba/arize_phoenix_client-5.1.1-py3-none-any.whl",
+   "sha256": "a66f149d03920daefe04e90bbb0e0dcfaec5551be469a05b0e990f87907e57b1",
+   "counted": 12,
+   "unread": []
+  },
+  {
+   "rank": 3924,
+   "project": "prefixcommons",
+   "version": "0.1.12",
+   "names": [
+    "prefixcommons"
+   ],
+   "wheel": "prefixcommons-0.1.12-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/31/e8/715b09df3dab02b07809d812042dc47a46236b5603d9d3a2572dbd1d8a97/prefixcommons-0.1.12-py3-none-any.whl",
+   "sha256": "16dbc0a1f775e003c724f19a694fcfa3174608f5c8b0e893d494cf8098ac7f8b",
+   "counted": 6,
+   "unread": []
+  },
+  {
+   "rank": 3927,
+   "project": "stream-inflate",
+   "version": "0.0.43",
+   "names": [
+    "stream_inflate"
+   ],
+   "wheel": "stream_inflate-0.0.43-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/00/e6/f96479b748a823934e3212860138014dad9a47c30656772a12f44a419ec6/stream_inflate-0.0.43-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+   "sha256": "2da930d26124c2980dd04a11aa89434ae225d00f76d2514ecf4996ebc17f4363",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3935,
+   "project": "mux-python",
+   "version": "5.3.0",
+   "names": [
+    "mux_python"
+   ],
+   "wheel": "mux_python-5.3.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/25/94/6b7fd16a04f9fc95c5eaba1be6e2028a6beebf12c1b582607fac41efbb72/mux_python-5.3.0-py3-none-any.whl",
+   "sha256": "bf282f620eaab13c6ba8adc075a6092332394a61c3561706b8c72bc96ec5c2bd",
+   "counted": 10,
+   "unread": []
+  },
+  {
+   "rank": 3936,
+   "project": "mistral-vibe",
+   "version": "3.2.9",
+   "names": [
+    "mistralai_vibe_local_harness",
+    "vibe"
+   ],
+   "wheel": "mistral_vibe-3.2.9-cp312-abi3-manylinux_2_28_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/70/46/b1b18c3f4247fb9713a902a4ab73f5f8c6e59aaa01cba62b6749f4009dba/mistral_vibe-3.2.9-cp312-abi3-manylinux_2_28_x86_64.whl",
+   "sha256": "6876c601f4f997c98c4b375f17f27a80d98724181251e1e17df1fe6a67d0268e",
+   "counted": 365,
+   "unread": []
+  },
+  {
+   "rank": 3939,
+   "project": "stream-unzip",
+   "version": "0.0.101",
+   "names": [
+    "stream_unzip"
+   ],
+   "wheel": "stream_unzip-0.0.101-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/a6/08/81a8a896fec2b7e7a5bddc8fbc2d8e32186bd216f6aaac453a64e6a20413/stream_unzip-0.0.101-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+   "sha256": "a9006a8125041f37587980f1a9c2e1541b8597d1e3e29aefffb61b90095915dc",
+   "counted": 36,
+   "unread": []
+  },
+  {
+   "rank": 3940,
+   "project": "modin",
+   "version": "0.37.1",
+   "names": [
+    "modin"
+   ],
+   "wheel": "modin-0.37.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/39/98/027653454863ee32379faa5b9242ab4e9540c4da2a9427d0ceaa5169478b/modin-0.37.1-py3-none-any.whl",
+   "sha256": "afb96c4b1fc4953c6895f5376b49af765575ad6f4d948a7726055614777e7b90",
+   "counted": 9,
+   "unread": []
+  },
+  {
+   "rank": 3941,
+   "project": "luqum",
+   "version": "1.0.0",
+   "names": [
+    "luqum"
+   ],
+   "wheel": "luqum-1.0.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/92/25/cfcd4c64369b24b5bf28ccada686f228440897bf001bc165c0dd4f8aebe3/luqum-1.0.0-py3-none-any.whl",
+   "sha256": "25e8723aa7b4a522f296eaf8553f7c887b75a29cc92479293cb44333a3b0bc2b",
+   "counted": 7,
+   "unread": []
+  },
+  {
+   "rank": 3948,
+   "project": "chonkie",
+   "version": "1.7.0",
+   "names": [
+    "chonkie"
+   ],
+   "wheel": "chonkie-1.7.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/04/c0/b5f91fb340d354a8c20e2f65d08b9dab357360da78d230e96c6d79b36a2e/chonkie-1.7.0-py3-none-any.whl",
+   "sha256": "98822ca80fbf3c0775f59329a4f6b6bfedb34edff004b5e04e53c3281369b921",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3949,
+   "project": "aqtinstall",
+   "version": "3.3.0",
+   "names": [
+    "aqt"
+   ],
+   "wheel": "aqtinstall-3.3.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/7f/70/849fa1005fa197fc28a744fd69598ab9da883b737a1ab9461d88721ddd0b/aqtinstall-3.3.0-py3-none-any.whl",
+   "sha256": "e88dbd87226f276fdd5d05347a44578d390d93a7f176e9476fbda0a7c9635f69",
+   "counted": 15,
+   "unread": []
+  },
+  {
+   "rank": 3951,
+   "project": "paypalrestsdk",
+   "version": "1.13.3",
+   "names": [
+    "paypalrestsdk"
+   ],
+   "wheel": "paypalrestsdk-1.13.3-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/10/e0/ce62183f4ca1d9cab773a086a5d49e934f3a782960558ff971adc9fc9d05/paypalrestsdk-1.13.3-py3-none-any.whl",
+   "sha256": "a3f51616ee8f6d975a5a5a8c2049db63653c843479c8fdd71c9d588a31e14560",
+   "counted": 15,
+   "unread": []
+  },
+  {
+   "rank": 3959,
+   "project": "pact-python",
+   "version": "4.3.0",
+   "names": [
+    "pact"
+   ],
+   "wheel": "pact_python-4.3.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/01/d7/96456276032e5aec2d39642e10c82c20f7d5f9294eb00e0335dfa478b835/pact_python-4.3.0-py3-none-any.whl",
+   "sha256": "805114db2be4774d5c7f877db239b944696e37ab70482765cf1c69a35197b93d",
+   "counted": 4,
+   "unread": []
+  },
+  {
+   "rank": 3963,
+   "project": "ragas",
+   "version": "0.4.4",
+   "names": [
+    "ragas"
+   ],
+   "wheel": "ragas-0.4.4-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/64/2c/e6951bb5e7066739e5545fc195939bb580ff73825a3524b32bb1a35d9fb9/ragas-0.4.4-py3-none-any.whl",
+   "sha256": "75c5edbcb377f85d4db89406f96a1716d4d586078f027ec495b0f529b620c6a9",
+   "counted": 17,
+   "unread": []
+  },
+  {
+   "rank": 3964,
+   "project": "pydeprecate",
+   "version": "0.16.0",
+   "names": [
+    "deprecate"
+   ],
+   "wheel": "pydeprecate-0.16.0-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/b2/7f/c11515a1f150227a5b79f8ae73187193258ae9066252dfc1901393668875/pydeprecate-0.16.0-py3-none-any.whl",
+   "sha256": "22481535fd81309250f7b73fd06b1d2f36f439b87f853f6b28ee7a643c639a5a",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3967,
+   "project": "exchangelib",
+   "version": "5.6.1",
+   "names": [
+    "exchangelib"
+   ],
+   "wheel": "exchangelib-5.6.1-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/e6/6f/b390ede3f7a53e7d3994d5c5bb193bf73be3cf6e772af1a5924eb900347e/exchangelib-5.6.1-py3-none-any.whl",
+   "sha256": "f951a314b6e28cc8778cbe91e97f6e16e9a34d1cec3845dfc653d16430b480e8",
+   "counted": 413,
+   "unread": []
+  },
+  {
+   "rank": 3968,
+   "project": "tableauhyperapi",
+   "version": "0.0.27579",
+   "names": [
+    "tableauhyperapi"
+   ],
+   "wheel": "tableauhyperapi-0.0.27579-py3-none-manylinux2014_x86_64.whl",
+   "url": "https://files.pythonhosted.org/packages/cf/d7/31ec873f06dff31022e8a25683158fa2c01af7748866fb2a24ccd1714dd7/tableauhyperapi-0.0.27579-py3-none-manylinux2014_x86_64.whl",
+   "sha256": "a755a7e016714b84c7fb1cebaad65ed0a487653e784de0323fe69cc3dd20ee10",
+   "counted": 3,
+   "unread": []
+  },
+  {
+   "rank": 3978,
+   "project": "pymatgen",
+   "version": "2026.10.24",
+   "names": [
+    "pymatgen.analysis.chemenv",
+    "pymatgen.analysis.compatibility",
+    "pymatgen.analysis.diffraction",
+    "pymatgen.analysis.elasticity",
+    "pymatgen.analysis.ferroelectricity",
+    "pymatgen.analysis.interfaces",
+    "pymatgen.analysis.magnetism",
+    "pymatgen.analysis.prototypes",
+    "pymatgen.analysis.solar",
+    "pymatgen.analysis.structure_prediction",
+    "pymatgen.analysis.topological",
+    "pymatgen.analysis.xas",
+    "pymatgen.apps",
+    "pymatgen.cli",
+    "pymatgen.entries",
+    "pymatgen.vis"
+   ],
+   "wheel": "pymatgen-2026.10.24-py3-none-any.whl",
+   "url": "https://files.pythonhosted.org/packages/4a/f0/0207ab3a15f86200f4fe798eb0f05eab0237380d8574b0d9f1ee107bc875/pymatgen-2026.10.24-py3-none-any.whl",
+   "sha256": "bd341f2e0550ec38358de2c95a65cabd9f1efa433df48ed5b615cc2d0115d827",
+   "counted": 6,
+   "unread": []
+  }
+ ]
+}

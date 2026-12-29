@@ -26,7 +26,7 @@ SUITES = {
     for file in ("a2/suites.json", "p3/suites.json", "p4/suites.json", "p5/suites.json", "p6/suites.json", "p7/suites.json", "p8/suites.json", "p9/suites.json", "p10/suites.json", "p11/suites.json", "p12/suites.json", "p13/suites.json", "p14/suites.json", "p15/suites.json", "p16/suites.json")
     for name, facts in json.loads((ROOT / file).read_text("utf-8")).items()
 }
-SUITES |= {"tatsu", "quart", "ZODB", "paramiko", "trie", "dramatiq", "craft_parts", "blacksheep", "ape", "conda", "stem", "oslo_messaging", "keystoneclient", "oslo_versionedobjects", "craft_application", "zope.schema", "web3", "aws_encryption_sdk", "beets", "acme", "craft_providers", "piccolo"}  # tried for a round, without pickleproof, and not taken
+SUITES |= {"tatsu", "quart", "ZODB", "paramiko", "trie", "dramatiq", "craft_parts", "blacksheep", "ape", "conda", "stem", "oslo_messaging", "keystoneclient", "oslo_versionedobjects", "craft_application", "zope.schema", "web3", "aws_encryption_sdk", "beets", "acme", "craft_providers", "piccolo", "tooz"}  # tried for a round, without pickleproof, and not taken
 
 if __name__ == "__main__":
     choose.KNOWN += [*SEEN, *sorted(SUITES)]  # the log calls all of them "among the 51"

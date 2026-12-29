@@ -30,11 +30,12 @@
   "paths": [
    "tests"
   ],
-  "reserve": true,
+  "reserve": false,
   "names": [
    "rpdk"
   ],
-  "import": "rpdk.core"
+  "import": "rpdk.core",
+  "fit": 1107
  },
  "ironicclient": {
   "repo": "openstack/python-ironicclient",
@@ -65,7 +66,8 @@
   "paths": [
    "ironicclient/tests/unit"
   ],
-  "reserve": true
+  "reserve": false,
+  "fit": 1165
  },
  "os-vif": {
   "repo": "openstack/os-vif",
@@ -83,31 +85,13 @@
   "paths": [
    "os_vif/tests/unit"
   ],
-  "reserve": true,
+  "reserve": false,
   "names": [
    "os_vif",
    "vif_plug_ovs"
   ],
   "import": "os_vif",
   "fit": 81
- },
- "tooz": {
-  "repo": "openstack/tooz",
-  "tag": "9.2.0",
-  "install": [
-   [
-    "-e",
-    ".[etcd3gw,redis,zookeeper,memcached,ipc]",
-    "-r",
-    "test-requirements.txt",
-    "pytest"
-   ]
-  ],
-  "options": [],
-  "paths": [
-   "tooz/tests"
-  ],
-  "reserve": true
  },
  "matrix-nio": {
   "repo": "matrix-nio/matrix-nio",
@@ -128,7 +112,7 @@
   "paths": [
    "tests"
   ],
-  "reserve": true,
+  "reserve": false,
   "import": "nio",
   "fit": 433
  },
@@ -148,7 +132,7 @@
   "paths": [
    "osc_lib/tests"
   ],
-  "reserve": true,
+  "reserve": false,
   "import": "osc_lib",
   "fit": 229
  },
@@ -171,7 +155,8 @@
   "paths": [
    "keystonemiddleware/tests/unit"
   ],
-  "reserve": true
+  "reserve": false,
+  "fit": 287
  },
  "pyro5": {
   "repo": "irmen/Pyro5",
@@ -187,7 +172,7 @@
   "paths": [
    "tests"
   ],
-  "reserve": true,
+  "reserve": false,
   "import": "Pyro5",
   "fit": 427
  },
@@ -209,7 +194,7 @@
   "paths": [
    "tests/unit"
   ],
-  "reserve": true,
+  "reserve": false,
   "import": "craft_archives",
   "fit": 226
  },
@@ -229,8 +214,9 @@
   "paths": [
    "oslo_service/tests"
   ],
-  "reserve": true,
-  "import": "oslo_service"
+  "reserve": false,
+  "import": "oslo_service",
+  "fit": 257
  },
  "flit": {
   "repo": "pypa/flit",
@@ -245,7 +231,7 @@
   "paths": [
    "tests"
   ],
-  "reserve": true,
+  "reserve": false,
   "fit": 152
  },
  "tosca-parser": {
