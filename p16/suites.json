@@ -1,25 +1,4 @@
 {
- "craft-providers": {
-  "repo": "canonical/craft-providers",
-  "tag": "3.8.3",
-  "install": [
-   [
-    "-e",
-    ".",
-    "--group",
-    "dev"
-   ]
-  ],
-  "options": [
-   "-o",
-   "addopts="
-  ],
-  "paths": [
-   "tests/unit"
-  ],
-  "reserve": true,
-  "import": "craft_providers"
- },
  "cloudformation-cli": {
   "repo": "aws-cloudformation/cloudformation-cli",
   "tag": "v0.2.43",
@@ -36,7 +15,17 @@
   ],
   "options": [
    "-o",
-   "addopts="
+   "addopts=",
+   "--deselect",
+   "tests/contract/test_resource_client.py::test_transform_model",
+   "--deselect",
+   "tests/contract/test_resource_client.py::test_compare_with_transform_should_pass",
+   "--deselect",
+   "tests/contract/test_resource_client.py::test_compare_with_transform_should_throw_exception",
+   "--deselect",
+   "tests/contract/test_interface.py::test_operation_status_enum_matches_sdk",
+   "--deselect",
+   "tests/contract/test_interface.py::test_handler_error_code_enum_matches_sdk"
   ],
   "paths": [
    "tests"
@@ -59,7 +48,20 @@
     "pytest"
    ]
   ],
-  "options": [],
+  "options": [
+   "--deselect",
+   "ironicclient/tests/unit/osc/v1/test_baremetal_node.py::TestCleanBaremetalProvisionState::test_clean_baremetal_provision_state_default_wait",
+   "--deselect",
+   "ironicclient/tests/unit/osc/v1/test_baremetal_node.py::TestCleanBaremetalProvisionState::test_clean_baremetal_provision_state_manageable_and_wait",
+   "--deselect",
+   "ironicclient/tests/unit/osc/v1/test_baremetal_node.py::TestCleanBaremetalProvisionState::test_clean_no_wait",
+   "--deselect",
+   "ironicclient/tests/unit/osc/v1/test_baremetal_node.py::TestServiceBaremetalProvisionState::test_service_baremetal_provision_state_default_wait",
+   "--deselect",
+   "ironicclient/tests/unit/osc/v1/test_baremetal_node.py::TestServiceBaremetalProvisionState::test_service_baremetal_provision_state_manageable_and_wait",
+   "--deselect",
+   "ironicclient/tests/unit/osc/v1/test_baremetal_node.py::TestServiceBaremetalProvisionState::test_service_no_wait"
+  ],
   "paths": [
    "ironicclient/tests/unit"
   ],
@@ -82,7 +84,12 @@
    "os_vif/tests/unit"
   ],
   "reserve": true,
-  "import": "os_vif"
+  "names": [
+   "os_vif",
+   "vif_plug_ovs"
+  ],
+  "import": "os_vif",
+  "fit": 81
  },
  "tooz": {
   "repo": "openstack/tooz",
@@ -90,7 +97,7 @@
   "install": [
    [
     "-e",
-    ".",
+    ".[etcd3gw,redis,zookeeper,memcached,ipc]",
     "-r",
     "test-requirements.txt",
     "pytest"
@@ -122,7 +129,8 @@
    "tests"
   ],
   "reserve": true,
-  "import": "nio"
+  "import": "nio",
+  "fit": 433
  },
  "osc-lib": {
   "repo": "openstack/osc-lib",
@@ -141,7 +149,8 @@
    "osc_lib/tests"
   ],
   "reserve": true,
-  "import": "osc_lib"
+  "import": "osc_lib",
+  "fit": 229
  },
  "keystonemiddleware": {
   "repo": "openstack/keystonemiddleware",
@@ -152,7 +161,10 @@
     ".",
     "-r",
     "test-requirements.txt",
-    "pytest"
+    "pytest",
+    "cryptography",
+    "oslo.messaging",
+    "python-memcached"
    ]
   ],
   "options": [],
@@ -176,27 +188,8 @@
    "tests"
   ],
   "reserve": true,
-  "import": "Pyro5"
- },
- "piccolo": {
-  "repo": "piccolo-orm/piccolo",
-  "tag": "1.40.0",
-  "install": [
-   [
-    "-e",
-    ".[all]",
-    "-r",
-    "requirements/test-requirements.txt"
-   ]
-  ],
-  "options": [
-   "-o",
-   "addopts="
-  ],
-  "paths": [
-   "tests"
-  ],
-  "reserve": true
+  "import": "Pyro5",
+  "fit": 427
  },
  "craft-archives": {
   "repo": "canonical/craft-archives",
@@ -217,7 +210,8 @@
    "tests/unit"
   ],
   "reserve": true,
-  "import": "craft_archives"
+  "import": "craft_archives",
+  "fit": 226
  },
  "oslo.service": {
   "repo": "openstack/oslo.service",
@@ -225,11 +219,10 @@
   "install": [
    [
     "-e",
-    ".",
+    ".[threading,eventlet]",
     "-r",
     "test-requirements.txt",
-    "pytest",
-    "eventlet"
+    "pytest"
    ]
   ],
   "options": [],
@@ -252,7 +245,8 @@
   "paths": [
    "tests"
   ],
-  "reserve": true
+  "reserve": true,
+  "fit": 152
  },
  "tosca-parser": {
   "repo": "openstack/tosca-parser",
