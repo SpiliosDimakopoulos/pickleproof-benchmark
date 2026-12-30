@@ -320,7 +320,7 @@ def pager_method():
 
 def action_unknown():
     from aws_lambda_builders.actions import BaseAction, Purpose
-    from aws_lambda_builders.workflow import BaseWorkflow
+    from aws_lambda_builders.workflow import BaseWorkflow, BuildDirectory, BuildInSourceSupport
 
     class Copy(BaseAction):
         NAME = "CopyLicense"
@@ -332,6 +332,11 @@ def action_unknown():
     class Workflow(BaseWorkflow):
         __TESTING__ = True
         NAME = "ShopBuilder"
+        BUILD_IN_SOURCE_SUPPORT = BuildInSourceSupport.NOT_SUPPORTED
+        DEFAULT_BUILD_DIR = BuildDirectory.SCRATCH
+
+        def get_resolvers(self):
+            return []  # this build needs no program
 
     place = folder()
     workflow = Workflow(str(place), str(place / "out"), str(place / "tmp"), str(place / "requirements.txt"))

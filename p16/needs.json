@@ -1,8 +1,22 @@
 {
   "rl-rock": [
-    "rl-rock[admin]"
+    "fastapi",
+    "sqlmodel",
+    "greenlet",
+    "nacos-sdk-python<2",
+    "redis==7.2.0",
+    "ray[default]==2.43.0",
+    "apscheduler",
+    "websockets>=15.0.1",
+    "cryptography"
   ],
   "einx": [
     "numpy"
+  ],
+  "pysnmp": [
+    "cryptography"
+  ],
+  "fireworks-ai": [
+    "fireworks-ai[training-sdk]"
   ]
 }
